@@ -1,0 +1,34 @@
+# One35
+'TP01.OneCell.equalSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.OneCell.sizeTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.OneCell.genuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.OneCell.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.OneCell.possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.OneCell.tooMany' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.OneCell.clash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.OneCell.unstable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Disclosure741
+Disclosure741.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+'TP01.OneCell.named' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.OneCell.permute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.OneCell.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.OneCell.onlyRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.OneCell.checkable' depends on axioms: [propext, Classical.choice, Quot.sound]

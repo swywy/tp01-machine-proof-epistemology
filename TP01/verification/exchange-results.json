@@ -1,0 +1,324 @@
+{
+  "frontiers": {
+    "1": [
+      [
+        1,
+        1
+      ]
+    ],
+    "2": [
+      [
+        2,
+        2
+      ]
+    ],
+    "3": [
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "4": [
+      [
+        6,
+        10
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "5": [
+      [
+        10,
+        27
+      ],
+      [
+        11,
+        23
+      ],
+      [
+        12,
+        20
+      ],
+      [
+        13,
+        19
+      ],
+      [
+        14,
+        18
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        17,
+        15
+      ],
+      [
+        18,
+        14
+      ],
+      [
+        19,
+        13
+      ],
+      [
+        20,
+        12
+      ],
+      [
+        23,
+        11
+      ],
+      [
+        27,
+        10
+      ]
+    ]
+  },
+  "two": {
+    "admissible_pairs": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "one_way_full_menu": [
+      false,
+      false
+    ],
+    "editor_valid_of_128": 16,
+    "simultaneous_valid_of_64": 8
+  },
+  "five_lower_arithmetic": {
+    "10": {
+      "lower": 27,
+      "case_counts": {
+        "27": 10
+      }
+    },
+    "11": {
+      "lower": 23,
+      "case_counts": {
+        "23": 100,
+        "26": 51
+      }
+    }
+  },
+  "checks": [
+    {
+      "k": 1,
+      "left": 1,
+      "right": 1,
+      "input_pairs": 1,
+      "used_message_pairs": 1
+    },
+    {
+      "k": 2,
+      "left": 2,
+      "right": 2,
+      "input_pairs": 7,
+      "used_message_pairs": 4
+    },
+    {
+      "k": 3,
+      "left": 3,
+      "right": 5,
+      "input_pairs": 37,
+      "used_message_pairs": 15
+    },
+    {
+      "k": 3,
+      "left": 5,
+      "right": 3,
+      "input_pairs": 37,
+      "used_message_pairs": 15
+    },
+    {
+      "k": 3,
+      "left": 4,
+      "right": 4,
+      "input_pairs": 37,
+      "used_message_pairs": 16
+    },
+    {
+      "k": 4,
+      "left": 6,
+      "right": 10,
+      "input_pairs": 175,
+      "used_message_pairs": 60
+    },
+    {
+      "k": 4,
+      "left": 10,
+      "right": 6,
+      "input_pairs": 175,
+      "used_message_pairs": 60
+    },
+    {
+      "k": 4,
+      "left": 7,
+      "right": 9,
+      "input_pairs": 175,
+      "used_message_pairs": 60
+    },
+    {
+      "k": 4,
+      "left": 9,
+      "right": 7,
+      "input_pairs": 175,
+      "used_message_pairs": 60
+    },
+    {
+      "k": 4,
+      "left": 8,
+      "right": 8,
+      "input_pairs": 175,
+      "used_message_pairs": 61
+    },
+    {
+      "k": 5,
+      "left": 10,
+      "right": 27,
+      "input_pairs": 781,
+      "used_message_pairs": 263
+    },
+    {
+      "k": 5,
+      "left": 27,
+      "right": 10,
+      "input_pairs": 781,
+      "used_message_pairs": 263
+    },
+    {
+      "k": 5,
+      "left": 11,
+      "right": 23,
+      "input_pairs": 781,
+      "used_message_pairs": 250
+    },
+    {
+      "k": 5,
+      "left": 23,
+      "right": 11,
+      "input_pairs": 781,
+      "used_message_pairs": 250
+    },
+    {
+      "k": 5,
+      "left": 12,
+      "right": 20,
+      "input_pairs": 781,
+      "used_message_pairs": 240
+    },
+    {
+      "k": 5,
+      "left": 20,
+      "right": 12,
+      "input_pairs": 781,
+      "used_message_pairs": 240
+    },
+    {
+      "k": 5,
+      "left": 13,
+      "right": 19,
+      "input_pairs": 781,
+      "used_message_pairs": 238
+    },
+    {
+      "k": 5,
+      "left": 19,
+      "right": 13,
+      "input_pairs": 781,
+      "used_message_pairs": 238
+    },
+    {
+      "k": 5,
+      "left": 14,
+      "right": 18,
+      "input_pairs": 781,
+      "used_message_pairs": 242
+    },
+    {
+      "k": 5,
+      "left": 18,
+      "right": 14,
+      "input_pairs": 781,
+      "used_message_pairs": 242
+    },
+    {
+      "k": 5,
+      "left": 15,
+      "right": 17,
+      "input_pairs": 781,
+      "used_message_pairs": 242
+    },
+    {
+      "k": 5,
+      "left": 17,
+      "right": 15,
+      "input_pairs": 781,
+      "used_message_pairs": 242
+    },
+    {
+      "k": 5,
+      "left": 16,
+      "right": 16,
+      "input_pairs": 781,
+      "used_message_pairs": 241
+    }
+  ],
+  "pairs_rechecked_with_orientations": 11147,
+  "scope": "Upper bounds by explicit decoding. General and k=5 lower bound arguments in method/37-exchange.md, not derived from a solver status."
+}

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this work by title, edition, date and the commit you used.
+  TP01 identifies the research archive for this required catalogue field.
+  No personal or institutional authorship has been supplied. Cite the public
+  proofs and scholarly publications separately when relying on them.
+title: "When Does a Machine-Checked Proof Answer the Original Question?"
+type: dataset
+authors:
+  - name: "TP01 research archive"
+version: "1.0.0"
+date-released: "2026-12-28"
+abstract: >-
+  English translation and Chinese archive of an AI-assisted study on
+  epistemic dependence in formal mathematics. A case study of Erdős
+  problem 741(i) distinguishes asserting the same verdict, reusing the
+  same witness and identifying that witness in different catalogues.
+  The archive contains the manuscript, research log, formal developments,
+  replay scripts, indexed evidence and proposed experimental materials.
+  It has not undergone external peer review.
+keywords:
+  - philosophy of technology
+  - philosophy of mathematics
+  - epistemic dependence
+  - formal verification
+  - AI-assisted mathematics
+  - co-reference
+  - Lean

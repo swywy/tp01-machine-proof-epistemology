@@ -1,0 +1,43 @@
+namespace TP01.Replay
+open Erdos12 Set Filter TP01.Thin TP01.Cubic TP01.Quadratic TP01.Effective
+
+theorem measured12 {a : ℕ} (g : 2 ≤ a) {p : ℕ → ℕ} (v : Dyadic p) (C : ℕ → ℕ) :
+    SizeFact a p C := by
+  intro n
+  have b : 4*radius a n ≥ P_n_def p n := by
+    change lengthN p n ≤ _
+    have t := enough g v n
+    omega
+  exact B_seq_ncard (radius a) p C n b (v.mod_pos n)
+
+theorem all_fixed12 {c : ℝ} (h : 0<c) {p : ℕ → ℕ} (v : Dyadic p) (C : ℕ → ℕ) :
+    exactClaims c (total (parameter c) p C) :=
+  specified h v (measured12 (by have := (integer_size h).1; omega) v C)
+
+theorem concrete_fixed12 (c : ℝ) (h : 0<c) :
+    ∃ p C : ℕ → ℕ, Dyadic p ∧
+      IsGood (total (parameter c) p C) ∧
+      exactClaims c (total (parameter c) p C) := by
+  obtain ⟨gt,dist,pr,smallp⟩ := TP01.Effective.primes available12
+  obtain ⟨C,cc⟩ := sarkozy_CRT topPrime pr dist
+  have v : Dyadic topPrime :=
+    ⟨fun n => (TP01.Effective.dyadic available12 n).2.1,smallp⟩
+  have e := all_fixed12 h v C
+  refine ⟨topPrime,C,v,?_,e⟩
+  let a := parameter c
+  have g : 2 ≤ a := le_trans (by decide : 2≤4) (integer_size h).1
+  have props := fun n => B_n_props topPrime C (radius a) n (cc n).1 (cc n).2
+  have r := sarkozy_seq_of_aux (block a topPrime C) topPrime (radius a) c
+    (fun n => (props n).1) gt (fun n m t => (props m).2.1 n t)
+    (fun n => (props n).2.2.1) (fun n => (props n).2.2.2)
+    (fun _ _ t => separation g t) (infinite root_grows e.2.2.1) e.1
+  exact sarkozy_implies_good r
+
+#print axioms measured12
+#print axioms TP01.Quadratic.exact_profile
+#print axioms TP01.Quadratic.no_pool
+#print axioms all_fixed12
+#print axioms concrete_fixed12
+#check all_fixed12
+#check concrete_fixed12
+end TP01.Replay

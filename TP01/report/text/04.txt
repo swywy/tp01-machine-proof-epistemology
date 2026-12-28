@@ -1,0 +1,51 @@
+@@ 04|二　读法与证据|一个没有写明的限定词|
+<p class="lede">若集合 A 的自和有正密度，是否总能把 A 分成不交的两部分，使每部分的自和也有正密度？</p>
+<p>[[erdos94|Erdős 1994 年原刊第 263 页 §1.5]]提到与 Burr 共同提出的这个问题。邻近的 §1.3 用严格递增整数序列说明求和，明确提及上密度。§1.5 的相应措辞没有明说是哪一种。最近的编辑可以规定题库如何用词，历史作者的原意还需另证。</p>
+<div class="formula">A + A = { a + b　|　a, b ∈ A }<br>ρ<sub>E</sub>(n) = |E ∩ [0, n)| / n　　(n &gt; 0)</div>
+<p>令 Q(P) 表示上述全称命题，两处“正密度”一律按 P 理解。允许 a、b 相同。从 0 起计自然数。原序列有下界，平移至非负区间使和集平移两倍常数。有限平移对前缀计数只造成有界误差，不影响这三种密度。</p>
+<table><thead><tr><th style="width:23%">读法 P</th><th style="width:40%">ρ<sub>E</sub>(n) 须满足</th><th>Q(P)</th><th>证明入口</th></tr></thead><tbody>
+<tr><td>N　自然</td><td>存在极限，且极限大于 0</td><td class="neg">否</td><td>[[APN741N#L1486-L1504|APN 第 1486 行]]</td></tr>
+<tr><td>L　下</td><td>下极限大于 0</td><td class="neg">否</td><td>[[Pauzner741#L932-L967|Pauzner 第 932 行]]</td></tr>
+<tr><td>U　上</td><td>上极限大于 0</td><td class="pos">是</td><td>[[FC741U#L228-L238|题库第 228 行]]</td></tr>
+</tbody></table>
+<div class="ask"><span class="label">不能用强弱关系替代查证</span>对一个集合，N 推出 L，L 推出 U。可在 Q(P) 里，放宽 P 既扩大须处理的母集范围，也放宽对分割后两色的要求。两种作用方向相反。</div>
+<p>[[fcAug|2026 年 8 月 7 日的修改]]把上密度版用作题库第一问，保留自然读法。[[fc741|10 月 29 日快照]]主条目答是，自然版答否，下密度版仍标为开放。此后另有已写出证明的材料，见第 12 页。</p>
+<p><b>原句要求分完 A。</b> 若允许舍去元素，第 9 页的 S 有两不交子集，自和的自然密度均为 1/4。分完时它却是 N 的反例。</p>
+<p class="small">自然读法和上密度读法另有历史与题库根据。下密度版是明确列出的变体，适合检验不同答案能否合用。本文没有把三者当作历史上同样可能的意思。</p>
+%% <b>版次</b>　<i>Mathematica Pannonica</i> 5(2), 1994, 261–269。扫描合订本第 117 页为印刷第 263 页。核对 [[APNDefs#L43-L102|密度定义第 43–102 行]]。原文、对象转换与全文链接见 <code>cases/741.md</code>。
+
+@@ 05|二　读法与证据|从预印本上的链接走到定理|
+<p class="lede">两版预印本都把读者从第 741(i) 题的上密度论证引向一份证明自然密度版为假的文件。两边各有数学依据，链接却不能承担读者交给它的工作。</p>
+<h3>逐个提取实际可点的注释对象</h3>
+<table class="tight"><thead><tr><th>论文段落</th><th>v1　标题 → 链接</th><th>v2　标题 → 链接</th><th style="width:37%">固定提交中的目标</th></tr></thead><tbody>
+<tr><td>12(i) ／ 12(ii)</td><td>30 → 33 ／ 31 → 33</td><td>31 → 34 ／ 32 → 34</td><td>各自的 12(i)、12(ii)</td></tr>
+<tr><td>125 ／ 138</td><td>34 → 35 ／ 35 → 35</td><td>34 → 35 ／ 35 → 36</td><td>各题所列变体</td></tr>
+<tr><td><b>741(i)</b></td><td>35 → 37</td><td>36 → 37</td><td><em>741(i) 的 N，非 U</em></td></tr>
+<tr><td><b>741(ii)</b></td><td>37 → 37</td><td>37 → 38</td><td><em>12(ii)</em>，实数指数与计数</td></tr>
+<tr><td>26 ／ 846</td><td>38 → 39 ／ 39 → 41</td><td>38 → 40 ／ 40 → 42</td><td>26 变体、846</td></tr>
+<tr><td>152</td><td>41 → 42</td><td>42 → 43</td><td>152</td></tr>
+</tbody></table>
+<p class="note">按 PDF 物理页计。[[v1#page=37|v1 共 59 页]]，[[v2#page=37|v2 共 60 页]]。每版在此目录均有 23 个可点区域。网址跨行时按页码与网址合并，剩九组，指向八个不同文件。</p>
+<p>[[v2#page=6|作者在 v2 第 6 页]]报告曾改变读法。第 36–37 页支持 U，并将解读意见归给 Thomas Bloom。同页链接的末条 Lean 声明形如 <code>answer(False) ↔ Q(N)</code>。另有[[apnletter|上密度的文字证明]]。第 38 页的另一处链接落在 [[APN12B#L762-L771|12(ii) 第 762 行]]。按题号另找的 [[APN741B#L625-L635|741(ii) 第 625 行]]确有相应存在定理。</p>
+<div class="box"><span class="label">判决所及的版本</span>原网址指向可变的 main。六次所查提交中，[[apndirectory|该目录]]的 Git 树标识相同。这里只判断该目录中两版链接与目标的关系。没有推断作者写作时实际所见、发现者身份、[[science26|期刊版]]的链接或 AI 出错率。</div>
+<p>形式上，若有 <code>False ↔ Q(N)</code>，假设 Q(N) 即得矛盾。该声明本身没有给出 Q(U)。若因上密度证书另在别处，就自动把它记在这个链接名下，日后原链接被纠正时，便分不清哪一项真的需要撤回。</p>
+<p class="small">[[toledo|Toledo 的复核]]与 Erdős Problems AI 读书卡已有相关记录。本轮另外提取 PDF 注释、固定提交并在本地核验目标。九个文件的形式核读深度不相同。</p>
+%% <b>复做</b>　APN 提交 <code>0647711a71183c1ea492ad60860776617ce1ea88</code>。参见 <code>cases/corpus.md</code> 与 <code>evidence/corpus.json</code>。以摘要段落判定读法是人工解释。
+
+@@ 06|二　读法与证据|为什么上密度能保住两种颜色|
+<p class="lede">把一长段全部交给红色，下一长段全部交给蓝色。只要每种颜色不断在自己擅长的尺度上取得正比例，上密度就有了保证。</p>
+<svg class="framed" viewBox="0 0 636 138" role="img" aria-label="分段交替着色示意，红蓝两色分别在不同前缀占优">
+<g font-size="14" fill="#34505b"><text x="22" y="26">成功前缀可以交替出现</text><text x="505" y="26">示意，非实测</text></g>
+<g fill="#ad5939"><rect x="24" y="49" width="30" height="35"/><rect x="113" y="49" width="93" height="35"/><rect x="366" y="49" width="245" height="35"/></g>
+<g fill="#14736e"><rect x="56" y="49" width="55" height="35"/><rect x="208" y="49" width="156" height="35"/></g>
+<g fill="white" font-size="15" text-anchor="middle"><text x="39" y="72">红</text><text x="83" y="72">蓝</text><text x="160" y="72">红</text><text x="286" y="72">蓝</text><text x="489" y="72">红</text></g>
+<path stroke="#79949a" d="M24 94H611M24 90V100M112 90V100M205 90V100M365 90V100M611 90V100"/>
+<g font-size="14" fill="#344f58"><text x="22" y="120">0</text><text x="322" y="120">前一端点 K</text><text x="538" y="120">本次终点 n</text></g></svg>
+<h3>若 A 本身有正上密度</h3>
+<p>设在任意大的 n 上，A 至少占前 n 个数的比例 c&gt;0。给定上一段终点 K，挑一次成功的 n，使 K≤cn/2。新段就至少有 cn/2 个元素。两色各接收无穷多次这样的新段。每色固定一个同色元素，把整色平移这一步，所得集合包含在该色自和里，上密度仍正。</p>
+<h3>若 A 很稀，而 A+A 有正上密度</h3>
+<p>令 a(n) 为 A 在 [0,n) 的计数。在自和计数至少为 cn 的尺度中，取 n 足够大，使 Ka(n)≤cn/2。这可以做到，因为 K 已固定，而 a(n)/n 趋于 0。小于 n 的和中，至少用一个旧加数的至多有 Ka(n) 种。至少 cn/2 个和可只用新段表示，故整段交给当次颜色就够了。</p>
+<div class="ask"><span class="label">论证停在上密度</span>两色不必在同一前缀占优，更不保证从某处起每个前缀都占优。不能把这段分块论证直接套到 L 或 N。</div>
+<h3>程序也查了对应的签名</h3>
+<p>在固定版本下，分别检查整份文件和所需片段。完整文件中另有三个声明使用占位证明。分离以后，<code>Erdos741.erdos_741.variants.upper</code> 与按前缀比例写出的重述 <code>TP01.Replay.checkedU</code> 都通过。文件仍有风格或弃用警告。</p>
+%% <b>来源</b>　按 [[v2#page=36|Tsoukalas 等 v2 第 36–37 页]]的论证改写，统一采用半开区间。本地另核对 [[FC741U#L228-L238|上密度声明]]。<code>evidence/public/FC741UOnly.json</code> 记录隔离核验。

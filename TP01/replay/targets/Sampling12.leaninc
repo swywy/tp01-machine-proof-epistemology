@@ -1,0 +1,38 @@
+namespace TP01.Replay
+open Erdos12 Set Filter TP01.Cubic TP01.Thin TP01.Inquiry TP01.Size
+open TP01.Sampling TP01.Effective
+noncomputable section
+open scoped Classical
+
+theorem sampling12 :
+    IsGood source ∧
+    (∀ S : Set ℝ, determines S source ↔ covers S) ∧
+    determines grid source ∧ ¬determines rare source ∧
+    (∀ b, exact_cost (TP01.Inquiry.test b) (label (U:=source)) 2) ∧
+    (∀ S b, exact_cost (more (transcript S) b) (label (U:=source))
+      (if covers S then 0 else 2)) ∧
+    ∀ m S b,
+    (exact_cost (Sheet.inspect S b) (Sheet.verdict (U:=source) (F:=source)
+      (m:=m) (L:=Sheet.leftOpen)) (if covers S then 0 else 2)) ∧
+    exact_cost (Sheet.inspect S b) (Sheet.verdict (U:=source) (F:=high source)
+      (m:=m) (L:=Sheet.leftClosed)) 3 := by
+  obtain ⟨p,v⟩ := concrete12
+  have a := (uniform_implies_good_size v).2.1
+  have h := TP01.Effective.complete source_pr p v
+  refine ⟨p,criterion p a Subset.rfl,(criterion p a Subset.rfl grid).mpr covers_grid,
+    fun t => misses_rare ((criterion p a Subset.rfl rare).mp t),raw_channels p a Subset.rfl,
+    level p a Subset.rfl,fun m S b => ?_⟩
+  exact ⟨Sheet.open_cost p a Subset.rfl m S b,
+    Sheet.closed_cost h.1 h.2.1 h.2.2.1 (TP01.Thin.subset _ _) m S b⟩
+
+#print axioms TP01.Sampling.transmit
+#print axioms TP01.Sampling.simulation
+#print axioms TP01.Sampling.level
+#print axioms TP01.Sampling.criterion
+#print axioms TP01.Sampling.Sheet.trichotomy
+#print axioms TP01.Sampling.Sheet.closed_cost
+#print axioms TP01.Sampling.Sheet.open_cost
+#print axioms sampling12
+#check sampling12
+end
+end TP01.Replay

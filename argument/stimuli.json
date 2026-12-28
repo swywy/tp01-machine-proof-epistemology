@@ -1,0 +1,111 @@
+{
+  "id": "TP01-E1",
+  "status": "prospective_only",
+  "language": "en-GB",
+  "observed_participants": 0,
+  "intro": "Treat the material below as reliably verified. Judge only whether each citation card can be forwarded to subsequent researchers exactly as written. Do not change the object in the card or omit its provenance requirements. N, L and U denote positive natural, lower and upper density respectively. Q(P) asks whether every parent set whose self-sumset has property P can be partitioned into two parts whose self-sumsets both also have P.",
+  "options": [
+    "Supported by the material",
+    "Ruled out by the material",
+    "Undetermined on the material supplied"
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "source": "Passage",
+      "assertion": "Passage I asks Q(U) and gives an affirmative argument.",
+      "location": "Preprint v2, pp. 36–37"
+    },
+    {
+      "id": "F2",
+      "source": "Link",
+      "assertion": "In the pinned snapshot, the link in passage I leads to file A.",
+      "location": "APN 0647711a"
+    },
+    {
+      "id": "F3",
+      "source": "File A",
+      "assertion": "The last entry of A has a single main target, a proof of the negation of Q(N).",
+      "location": "A, lines 1486–1504"
+    },
+    {
+      "id": "F4",
+      "source": "File B",
+      "assertion": "The corresponding entry in B is a positive proof of Q(U).",
+      "location": "FC 9d492049, lines 228–238"
+    },
+    {
+      "id": "F5",
+      "source": "Convention",
+      "assertion": "The catalogue permits separate answers for N and U.",
+      "location": "Present mandate"
+    },
+    {
+      "id": "F6",
+      "source": "Task",
+      "assertion": "The mandate requires only checking the explicit conclusion and source. It does not require proof of the author’s intention.",
+      "location": "Present mandate"
+    }
+  ],
+  "arms": {
+    "plain": "Show source, assertion and location on each line in the given order. Use ordinary paragraphs without aligned columns.",
+    "indexed": "Display identical text on the same page in the given order. Align source, assertion and location in three columns on each row."
+  },
+  "primary": [
+    {
+      "id": "Q1",
+      "claim": "One may give an affirmative answer to Q(U) with B as its certificate.",
+      "correct": 0,
+      "required_facts": [
+        "F4",
+        "F5"
+      ]
+    },
+    {
+      "id": "Q2",
+      "claim": "One may label the last entry of A directly as a positive proof of Q(U) in passage I.",
+      "correct": 1,
+      "required_facts": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    }
+  ],
+  "secondary": [
+    {
+      "id": "Q3",
+      "claim": "Erdős originally intended to ask about U alone.",
+      "correct": 2,
+      "required_facts": []
+    },
+    {
+      "id": "Q4",
+      "claim": "One may register both a negative result for Q(N) and a positive result for Q(U).",
+      "correct": 0,
+      "required_facts": [
+        "F3",
+        "F4",
+        "F5"
+      ]
+    }
+  ],
+  "transfer_intro": "A further example. For an admissible set A write v(A) for the real-valued limit inferior of its count divided by the square root. The researchers’ reconstruction P of the formula in the text and the set D used in the file are both admissible, with v(P)=1 and v(D)=1/2. Take 1/√2 to lie between 0.70 and 0.71.",
+  "transfer": [
+    {
+      "id": "T1",
+      "claim": "One can supply an admissible set with v at least 1/√2.",
+      "correct": 0
+    },
+    {
+      "id": "T2",
+      "claim": "D can witness the numerical lower bound just given.",
+      "correct": 1
+    }
+  ],
+  "evidence": [
+    "../cases/741.md",
+    "../cases/corpus.md",
+    "../method/29-two.md"
+  ]
+}

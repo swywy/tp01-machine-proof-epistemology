@@ -1,0 +1,23 @@
+{
+  "id": "Pauzner741L",
+  "part": "port",
+  "source": "https://raw.githubusercontent.com/ilpauzner/formal-conjectures/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean",
+  "source_sha256": "4b3740639627c2916bdd69be8e5a6961d6d1b480a05951cd2cbfb0cf46918027",
+  "test_sha256": "f40f01d8f7f8a23cee2317745a11c6bd7887ff6c5b40a6fbe15f2f0ebabe9d7b",
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "environment_manifest": "d5f3544a12eb2b6ae6913524e16b0e62cad4ca279d0cfa89e4d4bd5c467bffd5",
+  "warning_count": 74,
+  "sorry_warnings_in_entire_test_file": 0,
+  "target_axioms": {
+    "Erdos741.erdos_741.variants.lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.checkedL741": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

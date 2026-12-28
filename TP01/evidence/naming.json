@@ -1,0 +1,129 @@
+{
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "joint741_receipt_sha256": "39e59ffa6b1342a04c4a183928376beacb949e5024ec4ea75a675795732d699c",
+  "modules": {
+    "Naming": {
+      "source_sha256": "e16276fd6d6b52ccbb4187a4f5db279523dd50690f016683d18e635c9d61dc16",
+      "source": "verification/Naming.lean",
+      "targets": {
+        "TP01.Naming.refinements": [
+          "Quot.sound"
+        ],
+        "TP01.Naming.tests": [
+          "Quot.sound"
+        ],
+        "TP01.Naming.object_test": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Naming.choose_names": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Naming.forward": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Naming.reverse": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Naming.replacement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Naming.no_alias": [],
+        "TP01.Naming.no_alias_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "warnings": 0
+    },
+    "Commands741": {
+      "source_sha256": "b4a3a702e6b9aad034eee970fb52b1a72c76a507964e246acfd4722467f58737",
+      "source": "replay/Commands741.lean",
+      "targets": {
+        "TP01.Commands.onto": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.faithful": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.eligible": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.distinguish": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.involution": [],
+        "TP01.Commands.full_menu": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.distinct_slots": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.same_object": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.no_slots": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.hint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.stable_names": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.use_current": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.cannot_select": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.varying": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Commands.one_alias_enough_to_keep": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "warnings": 1
+    }
+  },
+  "inspections": 24
+}

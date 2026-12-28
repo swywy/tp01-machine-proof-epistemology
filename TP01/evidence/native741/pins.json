@@ -1,0 +1,47 @@
+{
+  "manifest_sha256": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+  "commits": {
+    "origin": {
+      "url": "https://github.com/ilpauzner/formal-conjectures",
+      "rev": "aa88a549a5c17fce7cc97aef62949ebab69e2fb9"
+    },
+    "registry": {
+      "url": "https://github.com/google-deepmind/formal-conjectures",
+      "rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    }
+  },
+  "project_objects": {
+    "origin": {
+      "FormalConjecturesForMathlib": "cb2813cef3f9b223903e255842702a5aadea35ea",
+      "FormalConjecturesForMathlib.lean": "3e307fc4f7e051943b7d7e807482937a188fabe0",
+      "FormalConjecturesUtil": "c5045ce8b22f31398dce0d57870ff91e91b8f1f8",
+      "FormalConjecturesUtil.lean": "3ef5aa095bc3148f063574f108e2d42f51513ff7"
+    },
+    "registry": {
+      "FormalConjecturesForMathlib": "c67eef7a85844a67fa7d988a82b583e31e422d81",
+      "FormalConjecturesForMathlib.lean": "9b401aa0e2220b89ba4c9ca9f0cf1ab4e8db72c0",
+      "FormalConjecturesUtil": "9658b10b46b11ee635048bb63d48924d4cbcc86f",
+      "FormalConjecturesUtil.lean": "3ef5aa095bc3148f063574f108e2d42f51513ff7"
+    }
+  },
+  "external_lean_packages": {
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+  },
+  "catalogue": {
+    "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "declaration": "Erdos741.erdos_741.variants.lower",
+    "line": 57,
+    "file": "FormalConjectures/ErdosProblems/741.lean",
+    "exact_statement_prefix": true,
+    "client_line": 43,
+    "warning": "Static task description, not the history or outcome of a checker."
+  }
+}

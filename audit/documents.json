@@ -1,0 +1,121 @@
+{
+  "html": {
+    "TP01/assets/TP01-lab.html": {
+      "sha256": "ac7157d8fc775d71ac4994b5dde0eb175ab8ce208f258f19c6cb0753dc97af33",
+      "links": {},
+      "reader_rows": 0
+    },
+    "TP01/assets/TP01-reader.html": {
+      "sha256": "97b334f621f4bb305172f25b00e5dc3c38bae21fbac760d545f7eb1e881a435e",
+      "links": {
+        "relative_file": 3399,
+        "record_link": 993,
+        "https": 546
+      },
+      "reader_rows": 3002
+    },
+    "TP01/report/TP01.html": {
+      "sha256": "a35244e6b9eb039e5b03a3fbbe71198c2dca69055dd5b24354f700f4861fca38",
+      "links": {
+        "anchor": 19,
+        "relative_file": 3,
+        "https": 102
+      },
+      "reader_rows": 0
+    },
+    "assets/TP01-lab.html": {
+      "sha256": "72630e5b0c220c68a0ad2cb2ae2dc5bae18d9271f043c62d5b16705e1d92dad6",
+      "links": {},
+      "reader_rows": 0
+    },
+    "assets/TP01-reader.html": {
+      "sha256": "24b482a3dbf21cea17d4efda64b766f5882e6fc101b46c76ef38d5c6b5844b7a",
+      "links": {
+        "relative_file": 3400,
+        "record_link": 993,
+        "https": 548
+      },
+      "reader_rows": 3002
+    },
+    "paper/TP01-en.html": {
+      "sha256": "c1b60894b24e291cf688a061e4dd9e411064b8c82adfa6a219d78762ffaa5e4f",
+      "links": {
+        "anchor": 19,
+        "relative_file": 3,
+        "https": 102
+      },
+      "reader_rows": 0
+    }
+  },
+  "distinct_external_destinations": 279,
+  "pdf": {
+    "English": {
+      "sha256": "c652f2c94aad6b5c950d50a9ba8ba35f618cbcc73832fdf3a044271dee0990a8",
+      "pages": 32,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "When Does a Machine-Checked Proof Answer the Original Question?",
+        "author": "",
+        "subject": "AI-generated proofs, the transmission of mathematical knowledge, and the identity of witnesses.",
+        "keywords": "philosophy of technology, mathematical practice, AI, machine checking, epistemology, TP01",
+        "creator": "TP01 research archive",
+        "producer": "Skia/PDF m156",
+        "creationDate": "D:20261228115603+00'00'",
+        "modDate": "D:20261228115603+00'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "external_and_internal_rectangles": 127,
+      "bookmarks": 32,
+      "font_names": [
+        "DejaVuSans",
+        "DejaVuSans-Bold",
+        "DejaVuSerif",
+        "LiberationMono",
+        "LiberationMono-Bold",
+        "LiberationSans",
+        "LiberationSans-Bold",
+        "LiberationSans-Italic",
+        "LiberationSerif",
+        "LiberationSerif-Bold",
+        "LiberationSerif-Italic",
+        "NotoSansMath-Regular"
+      ]
+    },
+    "Chinese": {
+      "sha256": "91447d99ae0616fbd9bb0cb3c273c61a1cced03bd2ac59cdd9f389b688f8a9b7",
+      "pages": 32,
+      "metadata": {
+        "format": "PDF 1.4",
+        "title": "机器证明何以支持对原题的回答",
+        "author": "",
+        "subject": "机器验证、解释与认识论依赖。Erdős 问题个案研究。",
+        "keywords": "技术哲学, 数学实践, 人工智能, 机器验证, 认识论, TP01",
+        "creator": "技术哲学研究档案 TP01",
+        "producer": "Skia/PDF m156",
+        "creationDate": "D:20261228064133+00'00'",
+        "modDate": "D:20261228064133+00'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "external_and_internal_rectangles": 130,
+      "bookmarks": 32,
+      "font_names": [
+        "",
+        "DejaVuSans",
+        "DejaVuSerif",
+        "LiberationMono",
+        "LiberationMono-Bold",
+        "LiberationSans",
+        "LiberationSans-Bold",
+        "LiberationSans-Italic",
+        "LiberationSerif",
+        "LiberationSerif-Bold",
+        "LiberationSerif-Italic",
+        "NotoSans-Regular",
+        "NotoSansMath-Regular"
+      ]
+    },
+    "same_destination_sets_on_each_page": true
+  }
+}

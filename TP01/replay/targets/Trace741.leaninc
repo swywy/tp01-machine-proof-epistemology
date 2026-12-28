@@ -1,0 +1,51 @@
+/-!
+# TP01. Read the concrete kernel declarations after an ordinary, non-module
+import. This does not invoke #print axioms and does not read the imported
+axiom cache. Compare the output against it in Python. Emit one row per Name.
+Columns: module, declaration, kind, type constants, value constants, constructors.
+-/
+open Lean in
+set_option maxHeartbeats 100000000 in
+run_cmd do
+  let env ← getEnv
+  let nk := env.checked.get
+  let mut todo : List Name := [`TRACE_ROOT]
+  let mut seen : NameSet := {}
+  let mut nRows := 0
+  let mut nAx := 0
+  let out ← IO.FS.Handle.mk "closure.jsonl" .write
+  while !todo.isEmpty do
+    let n := todo.head!
+    todo := todo.tail!
+    if seen.contains n then continue
+    seen := seen.insert n
+    let some idx := env.getModuleIdxFor? n | throwError "missing module {n}"
+    let m := env.header.moduleNames[idx.toNat]!
+    let some c := nk.find? n | throwError "missing constant {n}"
+    if c.isUnsafe then throwError "unsafe constant reached: {n}"
+    let kind : String := match c with
+      | .axiomInfo _ => "axiom"
+      | .defnInfo _ => "def"
+      | .thmInfo _ => "theorem"
+      | .opaqueInfo _ => "opaque"
+      | .inductInfo _ => "inductive"
+      | .ctorInfo _ => "constructor"
+      | .recInfo _ => "recursor"
+      | .quotInfo _ => "quotient"
+    let t := c.type.getUsedConstants.qsort Name.lt
+    let v := match c.value? true with
+      | some b => b.getUsedConstants.qsort Name.lt
+      | none => #[]
+    let ext := match c with
+      | .inductInfo i => i.ctors.toArray
+      | _ => #[]
+    let names := fun (a : Array Name) => toJson (a.map Name.toString)
+    let fields := #[toJson m.toString,toJson n.toString,toJson kind,names t,names v,names ext]
+    out.putStrLn (toJson fields).compress
+    todo := (t ++ v ++ ext).toList ++ todo
+    nRows := nRows + 1
+    if kind == "axiom" then
+      nAx := nAx + 1
+      IO.println s!"TP01_AXIOM {n}"
+  out.flush
+  IO.println s!"TP01_ROWS {nRows} {nAx}"

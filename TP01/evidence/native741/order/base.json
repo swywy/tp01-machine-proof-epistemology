@@ -1,0 +1,28 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "parent": "e1f34a4d088234da57b4f66500236cac1b8faa5f935e43cc84207d213e145afd",
+  "file_sha256": "53263db03a2bbdb4d9612deefdd372c1c0b83dbc604dfd7d932d47c7eefaab89",
+  "inspected_targets": {
+    "TP01.Citation.strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Citation.reversed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Citation.comparison": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Citation.no_readout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "log_sha256": "3429eafcd2766ab0423f47124e7584b59bbc4c29db0c95f3e1a098b1c6449e86"
+}

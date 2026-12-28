@@ -1,0 +1,241 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "project": "registry",
+  "mode": "module",
+  "file": "Identify741.lean",
+  "treatment_input_sha256": "fb09cd000935b8ee8337623f106dec1da00a7634977b82b7a004bbe438ee9d6d",
+  "file_sha256": "eceab264feb47579b3c9494697a3099b9a5726105574bceb8a9979b3813ab466",
+  "scope": {
+    "other_input": "Pauzner741",
+    "definition_ranges": [
+      {
+        "name": "digit",
+        "inclusive": [
+          79,
+          79
+        ]
+      },
+      {
+        "name": "boundedDigits",
+        "inclusive": [
+          112,
+          114
+        ]
+      },
+      {
+        "name": "qParam",
+        "inclusive": [
+          185,
+          185
+        ]
+      },
+      {
+        "name": "mParam",
+        "inclusive": [
+          186,
+          186
+        ]
+      },
+      {
+        "name": "d0Param",
+        "inclusive": [
+          187,
+          187
+        ]
+      },
+      {
+        "name": "dParam",
+        "inclusive": [
+          188,
+          188
+        ]
+      },
+      {
+        "name": "BParam",
+        "inclusive": [
+          189,
+          189
+        ]
+      },
+      {
+        "name": "QParam",
+        "inclusive": [
+          190,
+          190
+        ]
+      },
+      {
+        "name": "Cfg",
+        "inclusive": [
+          192,
+          193
+        ]
+      },
+      {
+        "name": "RParam",
+        "inclusive": [
+          195,
+          195
+        ]
+      },
+      {
+        "name": "getCfg",
+        "inclusive": [
+          196,
+          197
+        ]
+      },
+      {
+        "name": "stepScale",
+        "inclusive": [
+          210,
+          212
+        ]
+      },
+      {
+        "name": "M_end",
+        "inclusive": [
+          214,
+          219
+        ]
+      },
+      {
+        "name": "L0",
+        "inclusive": [
+          221,
+          221
+        ]
+      },
+      {
+        "name": "DHalf",
+        "inclusive": [
+          222,
+          222
+        ]
+      },
+      {
+        "name": "D0",
+        "inclusive": [
+          223,
+          223
+        ]
+      },
+      {
+        "name": "PParam",
+        "inclusive": [
+          224,
+          224
+        ]
+      },
+      {
+        "name": "N0",
+        "inclusive": [
+          225,
+          225
+        ]
+      },
+      {
+        "name": "NScale",
+        "inclusive": [
+          226,
+          226
+        ]
+      },
+      {
+        "name": "coordIdx",
+        "inclusive": [
+          306,
+          307
+        ]
+      },
+      {
+        "name": "coeffPair",
+        "inclusive": [
+          309,
+          313
+        ]
+      },
+      {
+        "name": "hiForm",
+        "inclusive": [
+          326,
+          328
+        ]
+      },
+      {
+        "name": "linForm",
+        "inclusive": [
+          330,
+          331
+        ]
+      },
+      {
+        "name": "Ik",
+        "inclusive": [
+          360,
+          360
+        ]
+      },
+      {
+        "name": "Jk",
+        "inclusive": [
+          361,
+          362
+        ]
+      },
+      {
+        "name": "hub",
+        "inclusive": [
+          363,
+          364
+        ]
+      },
+      {
+        "name": "Hk",
+        "inclusive": [
+          365,
+          365
+        ]
+      },
+      {
+        "name": "hubSet",
+        "inclusive": [
+          366,
+          367
+        ]
+      },
+      {
+        "name": "Wk",
+        "inclusive": [
+          368,
+          371
+        ]
+      },
+      {
+        "name": "GadgetK",
+        "inclusive": [
+          372,
+          373
+        ]
+      },
+      {
+        "name": "CounterexampleA",
+        "inclusive": [
+          374,
+          374
+        ]
+      }
+    ],
+    "recopied_into": "TP01.Compared",
+    "comparison_target": "Erdos741.LowerDensityCounterexample.CounterexampleA",
+    "meaning": "Equality checked under a common import context. This is not a theorem about proof discovery or transitive dependencies."
+  },
+  "inspected_targets": {
+    "TP01.Compared.equal_objects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "log_sha256": "c43c5f3b53f0651197e85d865645aaacae83f2d8e8702756b27647aad61f9250"
+}

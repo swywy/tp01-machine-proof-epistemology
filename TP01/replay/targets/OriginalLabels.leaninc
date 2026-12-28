@@ -1,0 +1,100 @@
+/-
+TP01. Reading an emitted sum within a *single* period. The first
+coordinate recovers the selected group, the linear form recovers the
+label, and the remaining addend recovers its Q-block and low digits.
+-/
+open Set
+open scoped Pointwise
+open SOURCE_NAMESPACE
+set_option autoImplicit false
+set_option maxHeartbeats 700000
+namespace TP01.Original
+noncomputable section
+
+variable {k t : ℕ}
+abbrev PairIdx (k : ℕ) := Fin (qParam k) × Fin (mParam k)
+abbrev Packet (k : ℕ) := PairIdx k × (ℕ × ℕ)
+
+def inputs (c : Cfg k) : Finset (Packet k) :=
+  Finset.univ ×ˢ (Finset.range (units k) ×ˢ baseWFinset k c)
+def localHub (c : Cfg k) (a : PairIdx k) := hub k (c.1 a.1) (c.2 a.1 a.2)
+def low (k : ℕ) (p : ℕ × ℕ) := p.1 * QParam k + p.2
+def entry (k t : ℕ) (p : ℕ × ℕ) := t * PParam k + low k p
+def emit (c : Cfg k) (t : ℕ) (s : Packet k) := localHub c s.1 + entry k t s.2
+
+lemma low_lt {c : Cfg k} {s : Packet k} (h : s ∈ inputs c) :
+    low k s.2 < DHalf k := by
+  have j := (Finset.mem_product.mp (Finset.mem_product.mp h).2)
+  have a := Nat.mul_le_mul_right (QParam k) (Finset.mem_range.mp j.1)
+  rw [Nat.succ_mul] at a
+  rw [units_eq]
+  have := (mem_baseWFinset j.2).1
+  unfold low
+  omega
+
+lemma local_code {c : Cfg k} (t : ℕ) {s : Packet k} (h : s ∈ inputs c) :
+    (∀ j < d0Param k, digit (BParam k) (entry k t s.2 / BParam k) j < BParam k-1) ∧
+    linForm k c (entry k t s.2) % mParam k = 0 := by
+  have j := (Finset.mem_product.mp (Finset.mem_product.mp h).2).2
+  have d : QParam k ∣ t*PParam k + s.2.1*QParam k :=
+    dvd_add (dvd_mul_of_dvd_right (dvd_mul_of_dvd_right (QParam_dvd_D0 k) _) _) (dvd_mul_left _ _)
+  unfold entry low
+  rw [← add_assoc,linForm_add_mul_QParam _ d]
+  refine ⟨fun i u => ?_,(mem_baseWFinset j).2.2⟩
+  rw [div_BParam_digit_add_mul_QParam d u]
+  exact (mem_baseWFinset j).2.1 i u
+
+lemma group_code {c : Cfg k} (t : ℕ) {s : Packet k} (h : s ∈ inputs c) :
+    (emit c t s - t*PParam k) / D0 k = (c.1 s.1.1).val + 1 ∧
+    t*PParam k ≤ emit c t s ∧ emit c t s < (t+1)*PParam k := by
+  let j := c.1 s.1.1
+  let v := c.2 s.1.1 s.1.2
+  let w := BParam k ^ coordIdx k j v + low k s.2
+  have sc := scale_chain k
+  have b := low_lt h
+  have l : w < D0 k := by
+    have := (hub_bounds k j v).1
+    unfold w
+    omega
+  have z := Nat.mul_le_mul_right (D0 k) (show j.val+2 ≤ mParam k+1 by omega)
+  rw [add_mul j.val] at z
+  have e : emit c t s = t*PParam k + ((j.val+1)*D0 k + w) := by
+    change (j.val+1)*D0 k + BParam k ^ coordIdx k j v + (t*PParam k + low k s.2) = _
+    unfold w;omega
+  rw [e,Nat.add_sub_cancel_left,(mul_add_div_mod _ l).1,add_mul t,one_mul]
+  rw [add_mul j.val]
+  exact ⟨rfl,by omega,by omega⟩
+
+lemma label_code {c : Cfg k} (t : ℕ) {s : Packet k} (h : s ∈ inputs c) :
+    linForm k c (emit c t s) % mParam k = s.1.2.val := by
+  have b := local_code t h
+  unfold emit localHub
+  rw [linForm_hub_add _ _ _ b.1,coeffPair_apply,Nat.add_mod,b.2,zero_add,Nat.mod_mod,
+    Nat.mod_eq_of_lt s.1.2.isLt]
+
+lemma unique_entry (c : Cfg k) (t : ℕ) : Set.InjOn (emit c t) (inputs c) := by
+  intro p hp q hq e
+  have g := (group_code t (s:=p) (c:=c) hp).1
+  have v := label_code t (s:=p) (c:=c) hp
+  rw [e,(group_code t (s:=q) (c:=c) hq).1] at g
+  rw [e,label_code t (s:=q) (c:=c) hq] at v
+  have a : p.1 = q.1 := Prod.ext (c.1.injective (Fin.ext (by omega))) (Fin.ext v.symm)
+  unfold emit entry low at e
+  rw [a] at e
+  have y := Nat.add_left_cancel (Nat.add_left_cancel e)
+  have lowq := (mem_baseWFinset (Finset.mem_product.mp (Finset.mem_product.mp
+    (show q ∈ inputs c from hq)).2).2).1
+  have lowp := (mem_baseWFinset (Finset.mem_product.mp (Finset.mem_product.mp
+    (show p ∈ inputs c from hp)).2).2).1
+  have f : p.2.1 = q.2.1 := by
+    rw [← (mul_add_div_mod p.2.1 lowp).1,y,(mul_add_div_mod q.2.1 lowq).1]
+  rw [f] at y
+  exact Prod.ext a (Prod.ext f (Nat.add_left_cancel y))
+
+#print axioms low_lt
+#print axioms local_code
+#print axioms group_code
+#print axioms label_code
+#print axioms unique_entry
+end
+end TP01.Original

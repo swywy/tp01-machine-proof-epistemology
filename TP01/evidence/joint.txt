@@ -1,0 +1,38 @@
+# Exchange
+'TP01.Exchange.swap' does not depend on any axioms
+'TP01.Exchange.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.unique_end' depends on axioms: [propext, Quot.sound]
+'TP01.Exchange.injection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.symbols' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Ends
+'TP01.Exchange.Five.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.comparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.equal_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.unique' depends on axioms: [propext, Quot.sound]
+'TP01.Exchange.Five.extends_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.one_less' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.pair_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.triple_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Five
+'TP01.Exchange.Five.count_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.count_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.small_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.possible_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.count_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.count_bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.ten_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.full_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.forces_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.one_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.inject_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.bound_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exchange.Five.bound_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]

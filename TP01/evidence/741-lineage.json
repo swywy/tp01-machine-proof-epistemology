@@ -1,0 +1,47 @@
+{
+  "input_manifest": "replay/lower-ledger.json",
+  "helper_code": {
+    "original": [
+      51,
+      924
+    ],
+    "credited_port": [
+      26,
+      858
+    ],
+    "retained_lines_per_file": 769,
+    "normalization": "Omit blank lines, -- line comments at column 1, and @[category ...] lines. Strip trailing spaces.",
+    "difference_blocks": {
+      "replace": 1
+    },
+    "different_lines": 2,
+    "different_declarations": [
+      "@[irreducible] noncomputable def RParam",
+      "@[irreducible] noncomputable def getCfg"
+    ],
+    "after_removing_two_irreducible_tags": "identical",
+    "normalized_sha256": "c448caa58bf97abb92ae86b36919ea2a50dab88f1ad79daa5e86ac13974e5bcf"
+  },
+  "concluding_proof_body": {
+    "original": [
+      936,
+      967
+    ],
+    "credited_port": [
+      865,
+      896
+    ],
+    "comparison": "identical lines including spaces",
+    "line_count": 32,
+    "sha256": "d766ff879936d07b87dea2260ae791aea90e354034616e5b4a8857d03a302b9e"
+  },
+  "density_definitions": {
+    "lines_both": [
+      42,
+      102
+    ],
+    "comparison": "identical lines including spaces",
+    "sha256": "be08dbd94f0d9402d9552875dfd71bc89185a2906bfbe6d226cd0567b3aea7d5"
+  },
+  "scope": "Textual comparison only. Does not type-check sources or authenticate authors."
+}

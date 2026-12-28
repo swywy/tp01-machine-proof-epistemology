@@ -1,0 +1,1248 @@
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:90:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:90:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:112:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:112:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:126:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:126:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:136:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:136:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:156:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:156:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:211:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:211:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:243:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:243:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:247:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:247:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:252:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:252:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:284:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:284:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:293:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:293:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:299:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:299:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:309:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:309:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:321:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:321:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:329:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:329:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:359:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:359:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:379:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:379:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:405:159: warning: `Nat.lt_succ` has been deprecated: Use `Nat.lt_succ_iff` instead
+
+Note: `Nat.lt_succ_iff` is protected. References to this constant must include its prefix `Nat` even when inside its namespace.
+APN12BUniformOnly.lean:394:63: warning: unused variable `hM_len`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+APN12BUniformOnly.lean:394:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+APN12BUniformOnly.lean:394:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+APN12BUniformOnly.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+'Erdos12.sarkozy_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos12.sarkozy_CRT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos12.P_n_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos12.B_seq_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos12.sarkozy_implies_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Cubic.from_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.simultaneous12' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Replay.simultaneous12 :
+  ∃ (A : Set ℕ),
+    Erdos12.IsGood A ∧
+      (∀ n ∈ A, 0 < n) ∧ ∀ c > 0, ∀ᶠ (n : ℕ) in Filter.atTop, (↑n : ℝ) ^ (1 - c) ≤ (↑(A ∩ Set.Icc 1 n).ncard : ℝ)
+'TP01.Replay.simultaneous12_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Replay.simultaneous12_strict :
+  ∃ (A : Set ℕ),
+    Erdos12.IsGood A ∧
+      (∀ n ∈ A, 0 < n) ∧
+        (∀ c > 0, ∀ᶠ (n : ℕ) in Filter.atTop, (↑n : ℝ) ^ (1 - c) ≤ (↑(A ∩ Set.Icc 1 n).ncard : ℝ)) ∧
+          Filter.liminf (fun (n : ℕ) => (↑(A ∩ Set.Icc 1 n).ncard : ℝ) / √(↑n : ℝ)) Filter.atTop = 0
+'TP01.Range.panel_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Range.indistinguishable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.actual_limit12' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Replay.actual_limit12 :
+  ∃ (A : Set ℕ),
+    Erdos12.IsGood A ∧
+      (∀ n ∈ A, 0 < n) ∧
+        TP01.Cubic.allExponents A ∧
+          (∀ (n : ℕ) (S : Finset ℝ),
+              ∃ B ⊆ A, Erdos12.IsGood B ∧ TP01.Range.compatible12 A B n S ∧ ¬TP01.Cubic.allExponents B) ∧
+            (∀ c > 0,
+                TP01.Range.reply A c ⊆ A ∧
+                  Erdos12.IsGood (TP01.Range.reply A c) ∧ TP01.Thin.largeFor c (TP01.Range.reply A c)) ∧
+              (∀ (S : Finset ℝ),
+                  S.Nonempty →
+                    (∀ c ∈ S, 0 < c) →
+                      Erdos12.IsGood (TP01.Range.panel A S) ∧ ∀ B ⊆ TP01.Range.panel A S, ¬TP01.Cubic.allExponents B) ∧
+                ⋃ (n : ℕ), TP01.Range.reply A ((↑n : ℝ) + 1)⁻¹ = A
+'TP01.Inquiry.exact_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Inquiry.complete_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.actual_heights12' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Replay.actual_heights12 :
+  TP01.Inquiry.ladder Set.univ ∧
+    ∃ (U : Set ℕ),
+      Erdos12.IsGood U ∧
+        (∀ n ∈ U, 0 < n) ∧ TP01.Cubic.allExponents U ∧ TP01.Inquiry.ladder U ∧ TP01.Inquiry.universality U
+'TP01.Size.global_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Size.Cell.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Size.Cell.nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Size.Cell.threshold_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Size.recode_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Size.no_raw_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.actual_difference12' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Replay.actual_difference12 :
+  TP01.Size.contrast Set.univ ∧
+    ∃ (U : Set ℕ),
+      Erdos12.IsGood U ∧
+        (∀ n ∈ U, 0 < n) ∧
+          TP01.Cubic.allExponents U ∧
+            TP01.Size.contrast U ∧
+              TP01.Size.reduction U ∧
+                ∃ (A : TP01.Inquiry.Domain U),
+                  ∀ (m : ℕ),
+                    TP01.Size.Cell.divided U (TP01.Size.table (↑A : Set ℕ)) (↑A : Set ℕ) m ∧
+                      TP01.Size.exact_cost TP01.Size.Cell.leaf TP01.Size.Cell.readout 3 ∧
+                        ∀ (p : ℝ),
+                          (∃ (B : TP01.Size.Cell U (TP01.Size.table (↑A : Set ℕ)) (↑A : Set ℕ) m),
+                              TP01.Size.value (↑B.obj : Set ℕ) = p) ↔
+                            p = 0 ∨ 1 ≤ p
+'TP01.Replay.available12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.concrete12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Effective.source_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Effective.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Effective.simple_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scripts.any_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scripts.one_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scripts.guess_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scripts.Frame.two_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scripts.Frame.membership_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.actual_codes12' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Replay.actual_codes12 :
+  Erdos12.IsGood (TP01.Effective.high TP01.Effective.source) ∧
+    (∀ n ∈ TP01.Effective.high TP01.Effective.source, 0 < n) ∧
+      TP01.Effective.challenge (TP01.Effective.high TP01.Effective.source) ∧
+        TP01.Effective.short (TP01.Size.table (TP01.Effective.high TP01.Effective.source)) ∧
+          TP01.Effective.simple (TP01.Size.table (TP01.Effective.high TP01.Effective.source))
+'TP01.Replay.measured12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Quadratic.exact_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Quadratic.no_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.all_fixed12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.concrete_fixed12' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Replay.all_fixed12 {c : ℝ} (h : 0 < c) {p : ℕ → ℕ} (v : TP01.Quadratic.Dyadic p) (C : ℕ → ℕ) :
+  TP01.Quadratic.exactClaims c (TP01.Quadratic.total (TP01.Quadratic.parameter c) p C)
+TP01.Replay.concrete_fixed12 (c : ℝ) (h : 0 < c) :
+  ∃ (p : ℕ → ℕ) (C : ℕ → ℕ),
+    TP01.Quadratic.Dyadic p ∧
+      Erdos12.IsGood (TP01.Quadratic.total (TP01.Quadratic.parameter c) p C) ∧
+        TP01.Quadratic.exactClaims c (TP01.Quadratic.total (TP01.Quadratic.parameter c) p C)
+'TP01.Sampling.transmit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sampling.simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sampling.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sampling.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sampling.Sheet.trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sampling.Sheet.closed_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sampling.Sheet.open_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.sampling12' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Replay.sampling12 :
+  Erdos12.IsGood TP01.Effective.source ∧
+    (∀ (S : Set ℝ), TP01.Sampling.determines S TP01.Effective.source ↔ TP01.Sampling.covers S) ∧
+      TP01.Sampling.determines TP01.Sampling.grid TP01.Effective.source ∧
+        ¬TP01.Sampling.determines TP01.Sampling.rare TP01.Effective.source ∧
+          (∀ (b : ℕ), TP01.Size.exact_cost (TP01.Inquiry.test b) TP01.Sampling.label 2) ∧
+            (∀ (S : Set ℝ) (b : ℕ),
+                TP01.Size.exact_cost (TP01.Size.more (TP01.Sampling.transcript S) b) TP01.Sampling.label
+                  (if TP01.Sampling.covers S then 0 else 2)) ∧
+              ∀ (m : ℕ) (S : Set ℝ) (b : ℕ),
+                TP01.Size.exact_cost (TP01.Sampling.Sheet.inspect S b) TP01.Sampling.Sheet.verdict
+                    (if TP01.Sampling.covers S then 0 else 2) ∧
+                  TP01.Size.exact_cost (TP01.Sampling.Sheet.inspect S b) TP01.Sampling.Sheet.verdict 3
+'TP01.Printed.fading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Printed.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Printed.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.strong_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.any_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.same_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.class_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.realize12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.allowed12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.conventions12' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Replay.conventions12 :
+  (¬∃ (c : ℝ), 0 < c ∧ ∀ (B : Set ℕ), TP01.Reading.input B → TP01.Reading.failsOften B c) ∧
+    (¬∀ (B : Set ℕ), TP01.Reading.input B → ∃ (c : ℝ), 0 < c ∧ TP01.Reading.failsOften B c) ∧
+      ∃ (A : Set ℕ),
+        TP01.Reading.input A ∧
+          TP01.Reading.allReal A ∧ ∀ (d : ℝ), 0 < d → ∃ B ⊆ A, B ≠ A ∧ TP01.Reading.input B ∧ TP01.Size.value B = d
+TP01.Replay.allowed12 :
+  ∃ (A : Set ℕ),
+    TP01.Reading.evidence A ∧
+      TP01.Reading.strict A ∧
+        (∀ (n : ℕ),
+            ∃ (B : Set ℕ),
+              TP01.Reading.evidence B ∧
+                TP01.Reading.panel B = TP01.Reading.panel A ∧ ¬TP01.Reading.strict B ∧ ∀ k ≤ n, k ∈ A ↔ k ∈ B) ∧
+          ∀ (n : ℕ), TP01.Size.exact_cost TP01.Reading.look TP01.Reading.ask 1

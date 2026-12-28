@@ -1,0 +1,58 @@
+Port741Analysis.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+Port741Analysis.lean:162:39: warning: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+'TP01.Original.hub_is_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.prior_or_current' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.unbounded_gaps (b : ℕ) : ∃ x, ∀ i ≤ b, x + i ∉ CounterexampleA + CounterexampleA
+'TP01.Original.unbounded_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.not_all : CounterexampleA + CounterexampleA ≠ univ
+'TP01.Original.not_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.sum_near' depends on axioms: [propext, Quot.sound]
+'TP01.Original.preserve_gaps' depends on axioms: [propext, Quot.sound]
+TP01.Original.robust {B : Set ℕ} {d : ℕ} (g : near B CounterexampleA d) : breaks (B + B)
+'TP01.Original.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.no_bound {B : Set ℕ} {d : ℕ} (g : near B CounterexampleA d) :
+  ¬∃ p, ∀ (n : ℕ), ((B + B) ∩ Icc n (n + p)).Nonempty
+'TP01.Original.no_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.finite_extras {B : Set ℕ} (h : (B \ CounterexampleA).Finite) : breaks (B + B)
+'TP01.Original.finite_extras' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.escape_needed {B : Set ℕ} (h : ∃ p, ∀ (n : ℕ), ((B + B) ∩ Icc n (n + p)).Nonempty) (d : ℕ) :
+  ∃ b ∈ B, ∀ a ∈ CounterexampleA, b + d < a ∨ a + d < b
+'TP01.Original.escape_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Port741Analysis.lean:406:30: warning: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+'TP01.Original.zone_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.zone_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.upper_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.base_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.high_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.units_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.yield_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.low_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.local_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.group_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.label_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.unique_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.count_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.run_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.next_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.one_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.end_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.uniform_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.low_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.density_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.lower_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.upper_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.exact_lower : (CounterexampleA + CounterexampleA).lowerDensity = 1 / 8
+'TP01.Original.exact_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.exact_upper : (CounterexampleA + CounterexampleA).upperDensity = 1
+'TP01.Original.exact_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.no_density (c : ℝ) : ¬(CounterexampleA + CounterexampleA).HasDensity c
+'TP01.Original.no_density' depends on axioms: [propext, Classical.choice, Quot.sound]

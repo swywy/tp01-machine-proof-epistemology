@@ -1,0 +1,927 @@
+{
+  "pages": 32,
+  "measurements": [
+    {
+      "id": "s01",
+      "gap": 170,
+      "left": 72,
+      "head": 0,
+      "bottom": 57,
+      "over": []
+    },
+    {
+      "id": "s02",
+      "gap": 52,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s03",
+      "gap": 122,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s04",
+      "gap": 30,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s05",
+      "gap": 45,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s06",
+      "gap": 106,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s07",
+      "gap": 153,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s08",
+      "gap": 115,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s09",
+      "gap": 162,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s10",
+      "gap": 108,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s11",
+      "gap": 148,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s12",
+      "gap": 125,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s13",
+      "gap": 140,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s14",
+      "gap": 209,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s15",
+      "gap": 157,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s16",
+      "gap": 163,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s17",
+      "gap": 200,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s18",
+      "gap": 253,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s19",
+      "gap": 270,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s20",
+      "gap": 250,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s21",
+      "gap": 145,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s22",
+      "gap": 198,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s23",
+      "gap": 75,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s24",
+      "gap": 127,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s25",
+      "gap": 211,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s26",
+      "gap": 68,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s27",
+      "gap": 260,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s28",
+      "gap": 157,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s29",
+      "gap": 33,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s30",
+      "gap": 104,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s31",
+      "gap": 174,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    },
+    {
+      "id": "s32",
+      "gap": 102,
+      "left": 69,
+      "head": 90,
+      "bottom": 48,
+      "over": []
+    }
+  ],
+  "screens": [
+    [
+      375,
+      0
+    ],
+    [
+      800,
+      0
+    ],
+    [
+      1280,
+      0
+    ]
+  ],
+  "links": [
+    [
+      2,
+      4,
+      2
+    ],
+    [
+      2,
+      4,
+      3
+    ],
+    [
+      2,
+      4,
+      6
+    ],
+    [
+      2,
+      4,
+      8
+    ],
+    [
+      2,
+      4,
+      11
+    ],
+    [
+      2,
+      4,
+      13
+    ],
+    [
+      2,
+      4,
+      15
+    ],
+    [
+      2,
+      4,
+      18
+    ],
+    [
+      2,
+      4,
+      22
+    ],
+    [
+      2,
+      4,
+      24
+    ],
+    [
+      2,
+      4,
+      26
+    ],
+    [
+      2,
+      4,
+      27
+    ],
+    [
+      2,
+      4,
+      28
+    ],
+    [
+      2,
+      4,
+      29
+    ],
+    [
+      2,
+      4,
+      30
+    ],
+    [
+      2,
+      4,
+      31
+    ],
+    [
+      3,
+      2,
+      "https://doi.org/10.2307/2025976"
+    ],
+    [
+      3,
+      2,
+      "https://doi.org/10.7146/brics.v4i18.18945"
+    ],
+    [
+      3,
+      2,
+      "https://doi.org/10.1017/psa.2025.10160"
+    ],
+    [
+      3,
+      2,
+      "https://doi.org/10.2307/2026523"
+    ],
+    [
+      3,
+      2,
+      "https://doi.org/10.1017/epi.2021.26"
+    ],
+    [
+      3,
+      2,
+      "https://doi.org/10.1093/bjps/axz035"
+    ],
+    [
+      3,
+      2,
+      "https://research.utwente.nl/en/publications/toward-a-theory-of-technological-mediation-a-program-for-postphen/"
+    ],
+    [
+      3,
+      2,
+      "https://research.utwente.nl/en/publications/toward-a-theory-of-technological-mediation-a-program-for-postphen/"
+    ],
+    [
+      4,
+      2,
+      "https://pea.lib.pte.hu/server/api/core/bitstreams/1976b9df-4842-4a0e-b726-fb8c3ebc599d/content#page=117"
+    ],
+    [
+      4,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean#L1486-L1504"
+    ],
+    [
+      4,
+      2,
+      "https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L932-L967"
+    ],
+    [
+      4,
+      2,
+      "https://github.com/google-deepmind/formal-conjectures/blob/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean#L228-L238"
+    ],
+    [
+      4,
+      2,
+      "https://github.com/google-deepmind/formal-conjectures/commit/82929dcea450c594e1e8b065447506b4391480b2"
+    ],
+    [
+      4,
+      2,
+      "https://github.com/google-deepmind/formal-conjectures/blob/d9f6ffa8dd7fc2b8b597dd1f7a824d27b12b88af/FormalConjectures/ErdosProblems/741.lean#L38-L80"
+    ],
+    [
+      4,
+      2,
+      "https://github.com/google-deepmind/formal-conjectures/blob/7862bf6a6976c26acb086b6b2cec12ad1d92ce5d/FormalConjecturesForMathlib/Data/Set/Density.lean#L43-L102"
+    ],
+    [
+      4,
+      2,
+      "https://github.com/google-deepmind/formal-conjectures/blob/7862bf6a6976c26acb086b6b2cec12ad1d92ce5d/FormalConjecturesForMathlib/Data/Set/Density.lean#L43-L102"
+    ],
+    [
+      5,
+      2,
+      "https://arxiv.org/pdf/2605.22763v1#page=37"
+    ],
+    [
+      5,
+      2,
+      "https://arxiv.org/pdf/2605.22763v2#page=37"
+    ],
+    [
+      5,
+      2,
+      "https://arxiv.org/pdf/2605.22763v2#page=6"
+    ],
+    [
+      5,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/NaturalLanguageProofs/ErdosProblems/erdos741i.pdf"
+    ],
+    [
+      5,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L762-L771"
+    ],
+    [
+      5,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.ii.lean#L625-L635"
+    ],
+    [
+      5,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems"
+    ],
+    [
+      5,
+      2,
+      "https://doi.org/10.1126/science.aej2213"
+    ],
+    [
+      5,
+      2,
+      "https://carlostoledo.co/reports/alphaproof-nexus.html"
+    ],
+    [
+      6,
+      2,
+      "https://arxiv.org/pdf/2605.22763v2#page=36"
+    ],
+    [
+      6,
+      2,
+      "https://github.com/google-deepmind/formal-conjectures/blob/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean#L228-L238"
+    ],
+    [
+      8,
+      2,
+      "https://doi.org/10.1093/019925656x.003.0012"
+    ],
+    [
+      8,
+      2,
+      "https://doi.org/10.1215/00318108-114-2-227"
+    ],
+    [
+      8,
+      2,
+      "https://philosophy.commons.gc.cuny.edu/wp-content/blogs.dir/1146/files/2017/11/Moran-Getting-Told-and-Being-Believed.pdf"
+    ],
+    [
+      8,
+      2,
+      "https://doi.org/10.3390/philosophies11060224"
+    ],
+    [
+      8,
+      2,
+      "https://arxiv.org/abs/2603.13680v2"
+    ],
+    [
+      8,
+      2,
+      "https://arxiv.org/abs/2603.13680v2"
+    ],
+    [
+      8,
+      2,
+      "https://arxiv.org/abs/2611.13042v1"
+    ],
+    [
+      8,
+      2,
+      "https://arxiv.org/abs/2612.29792v1"
+    ],
+    [
+      8,
+      2,
+      "https://doi.org/10.1093/philmat/nkaf019"
+    ],
+    [
+      8,
+      2,
+      "https://doi.org/10.18653/v1/2025.emnlp-main.907"
+    ],
+    [
+      8,
+      2,
+      "https://doi.org/10.18653/v1/2025.emnlp-main.907"
+    ],
+    [
+      9,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean#L79-L96"
+    ],
+    [
+      9,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean#L79-L96"
+    ],
+    [
+      9,
+      2,
+      "https://arxiv.org/abs/2603.29961v2"
+    ],
+    [
+      10,
+      2,
+      "https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L185-L415"
+    ],
+    [
+      10,
+      2,
+      "https://www.thomasbloom.org/notes/sumdifferences.html"
+    ],
+    [
+      11,
+      2,
+      "https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L360-L374"
+    ],
+    [
+      12,
+      2,
+      "https://github.com/google-deepmind/formal-conjectures/pull/7679"
+    ],
+    [
+      12,
+      2,
+      "https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L932-L967"
+    ],
+    [
+      12,
+      2,
+      "https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L932-L967"
+    ],
+    [
+      12,
+      2,
+      "https://github.com/lefttosolve2/open-math-agents/pull/5190"
+    ],
+    [
+      12,
+      2,
+      "https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean#L18-L20"
+    ],
+    [
+      12,
+      2,
+      "https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean#L840-L896"
+    ],
+    [
+      12,
+      2,
+      "https://proofxiv.org/problems/erdos-problem-741-erdos-741-variants-lower"
+    ],
+    [
+      12,
+      2,
+      "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/741.lean#L57-L60"
+    ],
+    [
+      12,
+      4,
+      28
+    ],
+    [
+      14,
+      4,
+      30
+    ],
+    [
+      14,
+      2,
+      "https://cs-web.bu.edu/faculty/gacs/papers/commoninf.pdf"
+    ],
+    [
+      14,
+      2,
+      "https://doi.org/10.1145/79147.79161"
+    ],
+    [
+      14,
+      2,
+      "https://doi.org/10.4204/eptcs.215.17"
+    ],
+    [
+      15,
+      2,
+      "https://doi.org/10.4086/cjtcs.2020.003"
+    ],
+    [
+      16,
+      2,
+      "https://doi.org/10.1016/0004-3702%2887%2990062-2"
+    ],
+    [
+      17,
+      2,
+      "https://doi.org/10.1016/j.disc.2016.05.007"
+    ],
+    [
+      17,
+      2,
+      "https://doi.org/10.1002/j.1538-7305.1950.tb00463.x"
+    ],
+    [
+      18,
+      2,
+      "https://proceedings.mlr.press/v98/kirkpatrick19a.html"
+    ],
+    [
+      18,
+      2,
+      "https://www.jmlr.org/papers/v25/23-1086.html"
+    ],
+    [
+      19,
+      2,
+      "https://doi.org/10.4064/aa-77-2-133-138"
+    ],
+    [
+      19,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_125.variants.positive_lower_density.lean#L342-L347"
+    ],
+    [
+      19,
+      2,
+      "https://github.com/mo271/formal-conjectures/blob/c27415379b5dbe34105d1fdd707994540c4c6fc7/FormalConjectures/ErdosProblems/125.lean"
+    ],
+    [
+      20,
+      2,
+      "https://www.numdam.org/item/AST_1975__24-25__295_0/#page=9"
+    ],
+    [
+      20,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.i.lean#L1228-L1236"
+    ],
+    [
+      20,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L762-L794"
+    ],
+    [
+      21,
+      2,
+      "https://arxiv.org/pdf/2605.22763v2#page=31"
+    ],
+    [
+      21,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.i.lean#L125"
+    ],
+    [
+      22,
+      2,
+      "https://revistas.usp.br/resenhasimeusp/en/article/view/74798#page=3"
+    ],
+    [
+      22,
+      2,
+      "https://github.com/google-deepmind/formal-conjectures/blob/a6479459a39c5981dcf72ed112219a752ac2678e/FormalConjectures/ErdosProblems/26.lean#L115-L118"
+    ],
+    [
+      22,
+      2,
+      "https://github.com/google-deepmind/formal-conjectures/blob/7862bf6a6976c26acb086b6b2cec12ad1d92ce5d/FormalConjectures/ErdosProblems/26.lean#L115-L118"
+    ],
+    [
+      22,
+      2,
+      "https://github.com/mo271/formal-conjectures/blob/09c54540aa51cb40dff73660c94a82e2631386f8/FormalConjectures/ErdosProblems/26.lean#L149-L162"
+    ],
+    [
+      22,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean#L1036-L1065"
+    ],
+    [
+      22,
+      2,
+      "https://arxiv.org/pdf/2605.22763v2#page=38"
+    ],
+    [
+      23,
+      2,
+      "https://doi.org/10.1002/%28sici%291097-0258%2819980430%2917%3A8%3C873%3A%3Aaid-sim779%3E3.0.co%3B2-i"
+    ],
+    [
+      23,
+      2,
+      "https://doi.org/10.1002/%28sici%291097-0258%2819980430%2917%3A8%3C873%3A%3Aaid-sim779%3E3.0.co%3B2-i"
+    ],
+    [
+      25,
+      2,
+      "https://pea.lib.pte.hu/server/api/core/bitstreams/1976b9df-4842-4a0e-b726-fb8c3ebc599d/content#page=117"
+    ],
+    [
+      25,
+      2,
+      "https://github.com/google-deepmind/formal-conjectures/blob/d9f6ffa8dd7fc2b8b597dd1f7a824d27b12b88af/FormalConjectures/ErdosProblems/741.lean#L38-L80"
+    ],
+    [
+      25,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean#L1486-L1504"
+    ],
+    [
+      25,
+      2,
+      "https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L932-L967"
+    ],
+    [
+      25,
+      2,
+      "https://github.com/google-deepmind/formal-conjectures/blob/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean#L228-L238"
+    ],
+    [
+      25,
+      2,
+      "https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean#L864-L896"
+    ],
+    [
+      27,
+      2,
+      "https://doi.org/10.2307/2025976"
+    ],
+    [
+      27,
+      2,
+      "https://doi.org/10.2307/2026523"
+    ],
+    [
+      27,
+      2,
+      "https://doi.org/10.1093/philmat/nkn032"
+    ],
+    [
+      27,
+      2,
+      "https://doi.org/10.1093/bjps/axz035"
+    ],
+    [
+      27,
+      2,
+      "https://doi.org/10.1017/psa.2025.10160"
+    ],
+    [
+      27,
+      2,
+      "https://doi.org/10.3390/philosophies11060224"
+    ],
+    [
+      27,
+      2,
+      "https://doi.org/10.1007/978-3-642-31374-5_1"
+    ],
+    [
+      27,
+      2,
+      "https://proceedings.mlr.press/v235/blaauwbroek24a.html"
+    ],
+    [
+      27,
+      2,
+      "https://proceedings.mlr.press/v235/blaauwbroek24a.html"
+    ],
+    [
+      27,
+      2,
+      "https://doi.org/10.18653/v1/2025.emnlp-main.907"
+    ],
+    [
+      27,
+      2,
+      "https://pea.lib.pte.hu/server/api/core/bitstreams/1976b9df-4842-4a0e-b726-fb8c3ebc599d/content#page=117"
+    ],
+    [
+      27,
+      2,
+      "https://doi.org/10.4064/aa-77-2-133-138"
+    ],
+    [
+      27,
+      2,
+      "https://doi.org/10.7146/brics.v4i18.18945"
+    ],
+    [
+      27,
+      2,
+      "https://doi.org/10.7146/brics.v4i18.18945"
+    ],
+    [
+      27,
+      2,
+      "https://arxiv.org/pdf/2605.22763v1"
+    ],
+    [
+      27,
+      2,
+      "https://arxiv.org/pdf/2605.22763v2"
+    ],
+    [
+      27,
+      2,
+      "https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems"
+    ],
+    [
+      27,
+      2,
+      "https://doi.org/10.1126/science.aej2213"
+    ],
+    [
+      27,
+      2,
+      "https://arxiv.org/abs/2603.13680v2"
+    ],
+    [
+      27,
+      2,
+      "https://arxiv.org/abs/2611.13042v1"
+    ],
+    [
+      27,
+      2,
+      "https://arxiv.org/abs/2611.13042v1"
+    ],
+    [
+      27,
+      2,
+      "https://arxiv.org/abs/2612.29792v1"
+    ],
+    [
+      29,
+      2,
+      "https://lean-lang.org/doc/reference/latest/Source-Files-and-Modules/"
+    ],
+    [
+      29,
+      2,
+      "https://github.com/leanprover/lean4/blob/819816b2e0a3bf405af45ae5c7af2491d8f5bee6/src/Lean/Util/CollectAxioms.lean"
+    ],
+    [
+      29,
+      2,
+      "https://doi.org/10.1007/978-3-642-31374-5_1"
+    ],
+    [
+      30,
+      2,
+      "https://arxiv.org/abs/2401.02950v2"
+    ],
+    [
+      31,
+      2,
+      "https://arxiv.org/abs/1608.06661v1"
+    ],
+    [
+      32,
+      2,
+      "https://arxiv.org/abs/1805.03852v2"
+    ],
+    [
+      32,
+      2,
+      "https://doi.org/10.1007/s10992-026-09866-2"
+    ]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "FC125L",
+  "part": "whole",
+  "source": "https://raw.githubusercontent.com/mo271/formal-conjectures/c27415379b5dbe34105d1fdd707994540c4c6fc7/FormalConjectures/ErdosProblems/125.lean",
+  "source_sha256": "371f4e6441a6ceb203c90eafbdd6eb358049f081948b16078e97cc17619084a6",
+  "test_sha256": "f19e93e3a1595dfe41883645a5d543e99ae85fb2c68046c435b471f982db73b1",
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "environment_manifest": "d5f3544a12eb2b6ae6913524e16b0e62cad4ca279d0cfa89e4d4bd5c467bffd5",
+  "warning_count": 87,
+  "sorry_warnings_in_entire_test_file": 2,
+  "target_axioms": {
+    "Erdos125.erdos_125.variants.positive_lower_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.checkedL": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.zeroL": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

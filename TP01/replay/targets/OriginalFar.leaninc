@@ -1,0 +1,34 @@
+/-
+TP01. Compare two *named* sets in a single environment.
+The new complete basis cannot be a bounded perturbation of the
+public lower-density example, even in the one-sided sense below.
+-/
+open Set
+open scoped Pointwise
+open SOURCE_NAMESPACE
+set_option autoImplicit false
+namespace TP01.Original
+
+theorem X_far (d : ℕ) : ∃ x ∈ Interfaces.X,
+    ∀ a ∈ CounterexampleA, x+d < a ∨ a+d < x := by
+  apply escape_needed (B:=Interfaces.X)
+  refine ⟨0,fun n => ⟨n,?_,le_rfl,by omega⟩⟩
+  rw [Interfaces.X_selfsum]
+  exact Set.mem_univ n
+
+theorem X_fresh : (Interfaces.X \ CounterexampleA).Infinite := by
+  intro h
+  obtain ⟨t,ht⟩ := finite_extras h 0
+  exact ht 0 le_rfl (by rw [Interfaces.X_selfsum];exact Set.mem_univ _)
+
+theorem distinct_sets : Interfaces.X ≠ CounterexampleA := by
+  intro e
+  exact not_all (by rw [←e,Interfaces.X_selfsum])
+
+#check X_far
+#print axioms X_far
+#check X_fresh
+#print axioms X_fresh
+#check distinct_sets
+#print axioms distinct_sets
+end TP01.Original

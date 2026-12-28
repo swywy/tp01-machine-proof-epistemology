@@ -1,0 +1,11 @@
+open Erdos12 Set Filter
+namespace TP01.Replay
+theorem checked12A :
+    ∃ A : Set ℕ, IsGood A ∧ 0 < liminf
+      (fun n : ℕ => ((A ∩ Icc 1 n).ncard : ℝ) / Real.sqrt n) atTop :=
+  UPSTREAM_TARGET.mp True.intro
+#print axioms UPSTREAM_TARGET
+#check UPSTREAM_TARGET
+#print axioms checked12A
+#check checked12A
+end TP01.Replay

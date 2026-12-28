@@ -1,0 +1,330 @@
+{
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "project": "april",
+  "revision": "09c54540aa51cb40dff73660c94a82e2631386f8",
+  "modules": {
+    "April26": {
+      "source_sha256": "3163ec4c79a27706a444a636f92a0d6efae44c5d5611ea425080a6e65b3e847e",
+      "local_imports": [],
+      "warnings": 110,
+      "original_placeholders": 2,
+      "targets": {}
+    },
+    "Triple26": {
+      "source_sha256": "0b33103e2ba6fef0bf7adf4ebcf11d928738e82e011b0ee3dbc1c33eafe478e7",
+      "local_imports": [],
+      "warnings": 0,
+      "original_placeholders": 0,
+      "targets": {
+        "TP01.Text26.Formula.index": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Formula.unit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Formula.adjacent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Formula.width": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Apart26": {
+      "source_sha256": "4b4c71507fcfd71e19bdfe0d069115a7eee2e642bc0659503474254ff27daaa9",
+      "local_imports": [
+        "Triple26"
+      ],
+      "warnings": 0,
+      "original_placeholders": 0,
+      "targets": {
+        "TP01.Text26.huge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.apart": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.not_tail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.share": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "BlockPath26": {
+      "source_sha256": "1d35fdaf21da1a3f5454e82ed37c8c6285c63a74126ac8a45bee7c69216fa6f6",
+      "local_imports": [
+        "Triple26"
+      ],
+      "warnings": 0,
+      "original_placeholders": 0,
+      "targets": {
+        "TP01.Text26.Ready.start": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Ready.next": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Ready.end_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Ready.pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Ready.advance": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Ready.goes": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Ready.slot": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Ready.formula": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ExactText26": {
+      "source_sha256": "283292cafb61903366848aec8d65820958374b5d3ab99577328a00d3ecf9cd4b",
+      "local_imports": [
+        "BlockPath26"
+      ],
+      "warnings": 0,
+      "original_placeholders": 0,
+      "targets": {
+        "TP01.Text26.Ready.ending": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Ready.previous": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Ready.ordered": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Ready.total": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Ready.printed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "TwoRoutes26": {
+      "source_sha256": "077cc5964e0b1124ed3944fc913632fa1278a5f509e1ff12254ac8b31bd8fe5f",
+      "local_imports": [
+        "April26",
+        "ExactText26",
+        "Apart26"
+      ],
+      "warnings": 1,
+      "original_placeholders": 0,
+      "targets": {
+        "TP01.Text26.common": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.april_breaks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.april_distinct": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.step_pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.piece": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.populated": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.actual_disagreement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.exact_positive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.exact_thick": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.exact_mod": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ThreeParts26": {
+      "source_sha256": "6ab130d08a8b6924c9c6c7152c06cce63a994231a4182aae0958866f9bb6096a",
+      "local_imports": [
+        "TwoRoutes26"
+      ],
+      "warnings": 1,
+      "original_placeholders": 0,
+      "targets": {
+        "TP01.Text26.to_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.tail_single": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.first_part": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.middle_part": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.written": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.april_density": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.april_thick": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.same_answer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.read_target": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos26.erdos_26.variants.tenenbaum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos26.elementary_thick_sequence_exists": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos26.multiples_density_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos26.upperDensity_multiples_le_sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos26.seq_A_mod": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos26.exists_R_P": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos26.exists_L": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos26.counterexample_exists": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  },
+  "repair": {
+    "input_sha256": "d73523e80012aab575b713103a3bf6030028bdf87c1918a8c33532b741ada77c",
+    "output_sha256": "3163ec4c79a27706a444a636f92a0d6efae44c5d5611ea425080a6e65b3e847e",
+    "edit": "Insert 'open scoped Classical in' and a line feed before original line 149, once.",
+    "scope": "Repaired April file, same lemma statements, NOT a pristine April replay."
+  },
+  "inspections": 50
+}

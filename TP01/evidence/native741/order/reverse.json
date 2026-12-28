@@ -1,0 +1,46 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "module": "Report741",
+  "root": "TP01.Citation.answer",
+  "arguments": "true false",
+  "file_sha256": "817bf5ecfa6cfc32585fe47584d314d1344e870bd20363c2dd29bcc18e4baaf0",
+  "source": "import Order741\n/-! # TP01. A signed answer with ordered arguments. -/\nnamespace TP01.Citation\ntheorem answer : verdict true false ↔ smaller true false := comparison true false\n#print answer\n#print axioms answer\nend TP01.Citation\n",
+  "inspected_targets": {
+    "TP01.Citation.answer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "trace": "TP01_AXIOM propext\nTP01_AXIOM Quot.sound\nTP01_AXIOM Classical.choice\nTP01_ROWS 7345 3\n",
+  "trace_source_sha256": "2648de8e21129f6552853f7361480064ebab622c456810761f34d70e3a47fa03",
+  "profile": {
+    "raw_sha256": "1c6164da8dbb8f498b45d2fa4c0b86cdd48a7eae34896eeae2d13cf46af3cf73",
+    "root_row": [
+      "Report741",
+      "theorem",
+      [
+        "Iff",
+        "Bool.false",
+        "Bool.true",
+        "TP01.Citation.smaller",
+        "TP01.Citation.verdict"
+      ],
+      [
+        "Bool.false",
+        "Bool.true",
+        "TP01.Citation.comparison"
+      ],
+      []
+    ],
+    "n_names": 7345,
+    "n_modules": 315,
+    "tagged_edges": 134904,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "log_sha256": "23118e2aaded05926b3657afbf340736d72ff05fa8692b1d04afc17d71196690"
+}

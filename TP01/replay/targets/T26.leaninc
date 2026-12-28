@@ -1,0 +1,58 @@
+TP01_COUNTS_BRIDGE
+open scoped Classical
+open Erdos26
+namespace TP01.Replay
+
+theorem checked26 :
+    ¬(∀ A : ℕ → ℕ, StrictMono A → IsThick A →
+        ∀ ε > (0:ℝ), ∃ k : ℕ, 1 - ε ≤ (MultiplesOf (fun i => A i+k)).lowerDensity) :=
+  UPSTREAM_TARGET.mpr
+
+theorem all_shifts_upper (k : ℕ) :
+    (MultiplesOf (fun n => seqA n+k)).upperDensity ≤ 37/90 := by
+  let S := MultiplesOf (fun n => seqA n+k)
+  have q := from_all_counts S (37/90) (multiples_card_bound k)
+  change S.upperDensity ≤ 37/90
+  simpa only [Set.upperDensity,Set.partialDensity,Set.inter_univ,Set.univ_inter,Nat.ncard_Iio] using q
+
+theorem written26 :
+    ∃ A : ℕ → ℕ, StrictMono A ∧ (¬Summable (fun i => (1:ℝ) / A i)) ∧
+    ∀ k : ℕ, 1 ≤ k → (MultiplesOf (fun n => A n+k)).upperDensity < 1 - 1/4 := by
+  refine ⟨seqA,seqA_strict_mono,seqA_thick,fun k _ => ?_⟩
+  exact lt_of_le_of_lt (all_shifts_upper k) (by norm_num)
+
+/- The two additional lemmas in the following slot are constructed at replay
+time from lines in the pinned APN file. They use a different name and a
+tighter conclusion. They do not replace any original declaration. -/
+end TP01.Replay
+TP01_TIGHTER_BLOCKS
+namespace TP01.Replay
+
+theorem sharper26 (k : ℕ) :
+    (MultiplesOf (fun n => seqA n+k)).upperDensity ≤ 14/45 := by
+  let S := MultiplesOf (fun n => seqA n+k)
+  have b : ∀ X : ℕ, (((Finset.Icc 1 X).filter (· ∈ S)).card : ℝ) ≤ X * (14/45) := by
+    intro X
+    rcases eq_zero_or_pos k with h|h
+    · subst k
+      simpa only [S] using Erdos26.tp01_zero X
+    · exact Erdos26.tp01_pos k X h
+  have q := from_all_counts S (14/45) b
+  change S.upperDensity ≤ 14/45
+  simpa only [Set.upperDensity,Set.partialDensity,Set.inter_univ,Set.univ_inter,Nat.ncard_Iio] using q
+
+#print axioms UPSTREAM_TARGET
+#check UPSTREAM_TARGET
+#print axioms checked26
+#check checked26
+#print axioms TP01.Replay.from_all_counts
+#print axioms Erdos26.multiples_card_bound
+#print axioms all_shifts_upper
+#check all_shifts_upper
+#print axioms written26
+#check written26
+#print axioms Erdos26.tp01_zero
+#print axioms Erdos26.tp01_pos
+#print axioms sharper26
+#check sharper26
+end TP01.Replay

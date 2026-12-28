@@ -1,0 +1,13 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "project": "registry",
+  "file": "Attempt741.lean",
+  "exit_code": 1,
+  "edited_file_sha256": "24a3927a35708e2afc6560227731c526b5186fa3fb5b184a7920f713dd7edfb9",
+  "statement_sha256": "95cfc513c782cce4f469596af55ed131b82a85993d57b567398cb262fac268ee",
+  "proof_body_sha256": "d766ff879936d07b87dea2260ae791aea90e354034616e5b4a8857d03a302b9e",
+  "compared_without_query_sha256": "24a3927a35708e2afc6560227731c526b5186fa3fb5b184a7920f713dd7edfb9",
+  "baseline": "483824b02300304c7599a453ba9bfe41f7a055b579a95d1907fbca25e54cdc6b",
+  "expected_failure": "Changed only three density occurrences in the variable type before the same proof. The matching run includes a trailing successful axiom query.",
+  "log_sha256": "815bc7bd032d0dbd07e56fc18ace9a24c6b9fb0903b5653ef8653dfc33ccaf39"
+}

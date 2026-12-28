@@ -1,0 +1,25 @@
+{
+  "command": [
+    "lake",
+    "build",
+    "FormalConjectures.ErdosProblems.«26»"
+  ],
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "lake_options": {
+    "warn.sorry": false,
+    "relaxedAutoImplicit": false,
+    "pp.unicode.fun": true,
+    "autoImplicit": false
+  },
+  "april_source_sha256": "d73523e80012aab575b713103a3bf6030028bdf87c1918a8c33532b741ada77c",
+  "source": "https://github.com/mo271/formal-conjectures/blob/09c54540aa51cb40dff73660c94a82e2631386f8/FormalConjectures/ErdosProblems/26.lean",
+  "diagnostic": [
+    "error: FormalConjectures/ErdosProblems/26.lean:155:113: typeclass instance problem is stuck",
+    "  DecidablePred fun a ↦ a ∈ {s | ?m.137 x R M a s}",
+    "",
+    "Note: Lean will not try to resolve this typeclass instance problem because the first and second type arguments to `DecidablePred` contain metavariables. These arguments must be fully determined before Lean will try to resolve the typeclass."
+  ],
+  "reported_lean_exit": 1,
+  "other_file_errors": 0,
+  "scope": "Native Lake diagnostic for the unmodified April file. Warnings omitted. Lack of replay in this environment is not disproof of the proposition."
+}

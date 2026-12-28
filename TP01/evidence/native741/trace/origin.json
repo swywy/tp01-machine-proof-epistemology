@@ -1,0 +1,114 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "probe_sha256": "09e6c5e6e0c24e655ee8efee43505ddeba2fa9cea21660b0b0e504085733aa9b",
+  "assembled_sha256": "dd76f3a512d5b569027b21724c97271c5093577e88b94056a9afa16834a818e0",
+  "scope": "Legacy import. Direct constants of types, bodies incl. opaque, and inductive constructors. No expression order, multiplicities, or generation history.",
+  "stdout": "TP01_AXIOM propext\nTP01_AXIOM Quot.sound\nTP01_AXIOM Classical.choice\nTP01_ROWS 12647 3\n",
+  "root": "Erdos741.erdos_741.variants.lower",
+  "project": "origin",
+  "names": 12647,
+  "modules": 490,
+  "local": 196,
+  "direct_import_names": 786,
+  "kinds": {
+    "axiom": 3,
+    "constructor": 495,
+    "def": 3666,
+    "inductive": 427,
+    "opaque": 12,
+    "quotient": 4,
+    "recursor": 97,
+    "theorem": 7943
+  },
+  "tagged_occurrence_edges": 275631,
+  "axioms_via_reachable_declarations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "control_not_reached": "Erdos741.erdos_741.parts.i",
+  "sample_shortest_paths": {
+    "Erdos741.CounterexampleA": [
+      [
+        "Erdos741.erdos_741.variants.lower",
+        "body",
+        "Erdos741.CounterexampleA"
+      ]
+    ],
+    "Erdos741.lowerDensity_CounterexampleA_add_pos": [
+      [
+        "Erdos741.erdos_741.variants.lower",
+        "body",
+        "Erdos741.lowerDensity_CounterexampleA_add_pos"
+      ]
+    ],
+    "Erdos741.exists_cfg_of_partition": [
+      [
+        "Erdos741.erdos_741.variants.lower",
+        "body",
+        "Erdos741.exists_cfg_of_partition"
+      ]
+    ],
+    "Erdos741.target_sumset_ncard_bound": [
+      [
+        "Erdos741.erdos_741.variants.lower",
+        "body",
+        "Erdos741.target_sumset_ncard_bound"
+      ]
+    ],
+    "Set.lowerDensity": [
+      [
+        "Erdos741.erdos_741.variants.lower",
+        "type",
+        "Set.lowerDensity"
+      ]
+    ],
+    "Classical.choice": [
+      [
+        "Erdos741.erdos_741.variants.lower",
+        "body",
+        "Erdos741.exists_cfg_of_partition"
+      ],
+      [
+        "Erdos741.exists_cfg_of_partition",
+        "body",
+        "Classical.propDecidable"
+      ],
+      [
+        "Classical.propDecidable",
+        "body",
+        "Classical.choice"
+      ]
+    ],
+    "Quot.sound": [
+      [
+        "Erdos741.erdos_741.variants.lower",
+        "body",
+        "StrictMono.id_le"
+      ],
+      [
+        "StrictMono.id_le",
+        "body",
+        "funext"
+      ],
+      [
+        "funext",
+        "body",
+        "Quot.sound"
+      ]
+    ],
+    "propext": [
+      [
+        "Erdos741.erdos_741.variants.lower",
+        "body",
+        "Erdos741.exists_eventually_ge_of_lowerDensity_pos"
+      ],
+      [
+        "Erdos741.exists_eventually_ge_of_lowerDensity_pos",
+        "body",
+        "propext"
+      ]
+    ]
+  },
+  "sha256_raw_graph": "d3f736de27164bfd705ca91db385c2a6faf28e91c5c9c16017286b6a7dbd8d27"
+}

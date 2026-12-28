@@ -1,0 +1,17 @@
+open scoped Pointwise Topology
+namespace TP01.Replay
+
+def expectedN (T : Set ℕ) : Prop :=
+  ∃ z : ℝ, 0 < z ∧
+    Filter.Tendsto (fun n : ℕ => Set.partialDensity T Set.univ n) Filter.atTop (𝓝 z)
+
+theorem checkedN :
+    ¬ (∀ S : Set ℕ, expectedN (S + S) → ∃ S₁ S₂ : Set ℕ, S = S₁ ∪ S₂ ∧
+        Disjoint S₁ S₂ ∧ expectedN (S₁ + S₁) ∧ expectedN (S₂ + S₂)) :=
+  UPSTREAM_TARGET.mpr
+
+#check UPSTREAM_TARGET
+#print axioms UPSTREAM_TARGET
+#check checkedN
+#print axioms checkedN
+end TP01.Replay

@@ -1,0 +1,430 @@
+{
+  "counterexamples": {
+    "parity": [
+      [
+        0,
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "all_except_111": [
+      [
+        3,
+        3,
+        2
+      ],
+      null
+    ]
+  },
+  "signed741": {
+    "columns": [
+      "U",
+      "N",
+      "G",
+      "L"
+    ],
+    "rows": {
+      "1": "all",
+      "3": "S",
+      "5": "Z",
+      "7": "B+",
+      "15": "X"
+    },
+    "thresholds": [
+      {
+        "t": 0,
+        "valid": 52,
+        "coarsest": [
+          [
+            "all",
+            "S",
+            "Z",
+            "B+",
+            "X"
+          ]
+        ],
+        "mandatory_columns": 0,
+        "criterion": true,
+        "minimum": 1,
+        "optimal": [
+          [
+            [
+              "all",
+              "S",
+              "Z",
+              "B+",
+              "X"
+            ]
+          ]
+        ],
+        "best_projection": 1
+      },
+      {
+        "t": 1,
+        "valid": 34,
+        "coarsest": null,
+        "mandatory_columns": 0,
+        "criterion": false,
+        "minimum": 2,
+        "optimal": [
+          [
+            [
+              "all",
+              "S"
+            ],
+            [
+              "Z",
+              "B+",
+              "X"
+            ]
+          ],
+          [
+            [
+              "all",
+              "Z"
+            ],
+            [
+              "S",
+              "B+",
+              "X"
+            ]
+          ],
+          [
+            [
+              "all",
+              "S",
+              "Z"
+            ],
+            [
+              "B+",
+              "X"
+            ]
+          ],
+          [
+            [
+              "all",
+              "S",
+              "B+"
+            ],
+            [
+              "Z",
+              "X"
+            ]
+          ],
+          [
+            [
+              "all",
+              "Z",
+              "B+"
+            ],
+            [
+              "S",
+              "X"
+            ]
+          ],
+          [
+            [
+              "all",
+              "S",
+              "Z",
+              "B+"
+            ],
+            [
+              "X"
+            ]
+          ]
+        ],
+        "best_projection": 2
+      },
+      {
+        "t": 2,
+        "valid": 10,
+        "coarsest": null,
+        "mandatory_columns": 0,
+        "criterion": false,
+        "minimum": 3,
+        "optimal": [
+          [
+            [
+              "S"
+            ],
+            [
+              "all",
+              "Z"
+            ],
+            [
+              "B+",
+              "X"
+            ]
+          ],
+          [
+            [
+              "all",
+              "S"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "B+",
+              "X"
+            ]
+          ],
+          [
+            [
+              "all",
+              "S"
+            ],
+            [
+              "Z",
+              "B+"
+            ],
+            [
+              "X"
+            ]
+          ],
+          [
+            [
+              "all",
+              "Z"
+            ],
+            [
+              "S",
+              "B+"
+            ],
+            [
+              "X"
+            ]
+          ]
+        ],
+        "best_projection": 3
+      },
+      {
+        "t": 3,
+        "valid": 1,
+        "coarsest": [
+          [
+            "all"
+          ],
+          [
+            "S"
+          ],
+          [
+            "Z"
+          ],
+          [
+            "B+"
+          ],
+          [
+            "X"
+          ]
+        ],
+        "mandatory_columns": 15,
+        "criterion": true,
+        "minimum": 5,
+        "optimal": [
+          [
+            [
+              "all"
+            ],
+            [
+              "S"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "B+"
+            ],
+            [
+              "X"
+            ]
+          ]
+        ],
+        "best_projection": 5
+      },
+      {
+        "t": 4,
+        "valid": 1,
+        "coarsest": [
+          [
+            "all"
+          ],
+          [
+            "S"
+          ],
+          [
+            "Z"
+          ],
+          [
+            "B+"
+          ],
+          [
+            "X"
+          ]
+        ],
+        "mandatory_columns": 15,
+        "criterion": true,
+        "minimum": 5,
+        "optimal": [
+          [
+            [
+              "all"
+            ],
+            [
+              "S"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "B+"
+            ],
+            [
+              "X"
+            ]
+          ]
+        ],
+        "best_projection": 5
+      }
+    ],
+    "all_policies": 32768,
+    "no_coarsest": 9984,
+    "extra_projection_cost": 0,
+    "max_difference": 0,
+    "example": null
+  },
+  "exhaustive": [
+    {
+      "width": 1,
+      "tables": 3,
+      "policy_tables": 6,
+      "partition_tests": 8,
+      "majority_policy_tables": 6,
+      "no_coarsest": 0,
+      "majority_projection_costlier": 0,
+      "first_cost_gap": null,
+      "outside_majority_criterion_not_necessary": 0,
+      "first_failure_of_necessity": null
+    },
+    {
+      "width": 2,
+      "tables": 15,
+      "policy_tables": 120,
+      "partition_tests": 408,
+      "majority_policy_tables": 120,
+      "no_coarsest": 5,
+      "majority_projection_costlier": 0,
+      "first_cost_gap": null,
+      "outside_majority_criterion_not_necessary": 0,
+      "first_failure_of_necessity": null
+    },
+    {
+      "width": 3,
+      "tables": 255,
+      "policy_tables": 32640,
+      "partition_tests": 2706688,
+      "majority_policy_tables": 21120,
+      "no_coarsest": 5947,
+      "majority_projection_costlier": 0,
+      "first_cost_gap": null,
+      "outside_majority_criterion_not_necessary": 752,
+      "first_failure_of_necessity": [
+        [
+          1,
+          2,
+          4
+        ],
+        12
+      ]
+    }
+  ],
+  "single": [
+    {
+      "width": 1,
+      "tables": 3,
+      "majority_and_pointwise": 3,
+      "all_menus_factor": 3,
+      "global_but_not_local": 0,
+      "first_global_but_not_local": null,
+      "first_failure": null
+    },
+    {
+      "width": 2,
+      "tables": 15,
+      "majority_and_pointwise": 15,
+      "all_menus_factor": 15,
+      "global_but_not_local": 0,
+      "first_global_but_not_local": null,
+      "first_failure": null
+    },
+    {
+      "width": 3,
+      "tables": 255,
+      "majority_and_pointwise": 165,
+      "all_menus_factor": 221,
+      "global_but_not_local": 56,
+      "first_global_but_not_local": [
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "first_failure": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "width": 4,
+      "tables": 65535,
+      "majority_and_pointwise": 4169,
+      "all_menus_factor": 48125,
+      "global_but_not_local": 43956,
+      "first_global_but_not_local": [
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "first_failure": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "observed_date_utc": "2026-12-28",
+  "provenance": "GitHub PR metadata, raw pinned GitHub sources, ProofXiv problem page. Partial records. States can change.",
+  "reference_proposal": {
+    "url": "https://github.com/google-deepmind/formal-conjectures/pull/7679",
+    "number": 7679,
+    "state": "open",
+    "merged": false,
+    "title": "feat(ErdosProblems/741): link formal refutation of `variants.lower`",
+    "created_at": "2026-10-29T17:40:29Z",
+    "updated_at": "2026-12-01T21:49:17Z",
+    "head_sha": "18ad83915ee25c212149910cb332f3b43e6ae3fa",
+    "proof_commit": "aa88a549a5c17fce7cc97aef62949ebab69e2fb9",
+    "proof_lines": [
+      932,
+      967
+    ],
+    "scope": "Proposal updates a catalogue and links a proof. The pinned proof commit differs from the PR head."
+  },
+  "credited_port": {
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/5190",
+    "number": 5190,
+    "state": "closed",
+    "merged": true,
+    "title": "Erdos741.erdos_741.variants.lower",
+    "created_at": "2026-11-27T10:24:51Z",
+    "updated_at": "2026-11-29T18:09:57Z",
+    "merged_at": "2026-11-27T10:56:40Z",
+    "head_sha": "05fac13983f9e4277b76431e084db78b2e52ffa3",
+    "merge_commit_sha": "4cf3c8a08f12430426461790190c76627c007abd",
+    "declaration": "OMA.disproof",
+    "source_lines": [
+      864,
+      896
+    ],
+    "acknowledgment_lines": [
+      18,
+      20
+    ],
+    "upstream_at_merge": {
+      "upstream": "https://github.com/google-deepmind/formal-conjectures",
+      "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    },
+    "catalog": "https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/data/catalog.json",
+    "reference_tool": "https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/tools/oma.sh"
+  },
+  "index": {
+    "url": "https://proofxiv.org/problems/erdos-problem-741-erdos-741-variants-lower",
+    "event_date": "2026-12-10",
+    "refers_to": "https://lefttosolve.com/p/Erdos741.erdos_741.variants.lower",
+    "status_as_reported": "Uses a Left to Solve record. Notes that statements can differ."
+  }
+}

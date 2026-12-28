@@ -1,0 +1,226 @@
+{
+  "test": {
+    "valid_multiline_apostrophe": 1,
+    "rejected": 5
+  },
+  "scope": "4.27 saved stdout only, repeat inspections included",
+  "reports": [
+    {
+      "log": "evidence/public/APN125L.txt",
+      "sha256": "633eb95505a2c9b458f684090cda6f40ab72e8025526bc161c7fd64bc0737ca1",
+      "groups": 1,
+      "queries": 3
+    },
+    {
+      "log": "evidence/public/APN12A.txt",
+      "sha256": "89556d1f036354d00f8786169b4cd1aa8180c707a57954d1aa16397c241cd211",
+      "groups": 1,
+      "queries": 2
+    },
+    {
+      "log": "evidence/public/APN12B.txt",
+      "sha256": "75dc32e22cf087c6a79ecc871ab5f5cdda13851dcde18da495601365ef0d93ff",
+      "groups": 1,
+      "queries": 7
+    },
+    {
+      "log": "evidence/public/APN12BUniformOnly.txt",
+      "sha256": "d2ca28e5f67fbed65c03ffc73e4beab77fa9f3247f6b3670217f0a4505918012",
+      "groups": 1,
+      "queries": 57
+    },
+    {
+      "log": "evidence/public/APN138D.txt",
+      "sha256": "7c573e29e16cead5fe756755c28ba04a10fa438b320fe34771a5e717d1c3fb45",
+      "groups": 1,
+      "queries": 2
+    },
+    {
+      "log": "evidence/public/APN152.txt",
+      "sha256": "d44b84d058d6851e41c2a3969c7fac854a41fc31632ae8b1cfbe82d57d658875",
+      "groups": 1,
+      "queries": 2
+    },
+    {
+      "log": "evidence/public/APN26T.txt",
+      "sha256": "43690d2f400d37097dc1c73043b67f6efcd3083d1144d7f4c285d4c3cdf5fc96",
+      "groups": 1,
+      "queries": 9
+    },
+    {
+      "log": "evidence/public/APN741B.txt",
+      "sha256": "2b40f985cbfcf94aa7b2f1ae5ad6eb2c45ba3f3580b1659c142aeafa38b6403c",
+      "groups": 1,
+      "queries": 2
+    },
+    {
+      "log": "evidence/public/APN741N.txt",
+      "sha256": "9664bbdef0a5c27d4664de2e7de078ddf150ed699addceff343a4b54c35dc3e0",
+      "groups": 1,
+      "queries": 2
+    },
+    {
+      "log": "evidence/public/APN846.txt",
+      "sha256": "779c7c31994835585e0244f2a04ce6525c4eaa08e45ef9145d4f41308c84eb6f",
+      "groups": 1,
+      "queries": 2
+    },
+    {
+      "log": "evidence/public/FC125L.txt",
+      "sha256": "4568d752a1c8c1fd75555eb6501c6048ce5bfe8bc81d3fac9249b49104c33847",
+      "groups": 1,
+      "queries": 3
+    },
+    {
+      "log": "evidence/public/FC125LOnly.txt",
+      "sha256": "0924584792369f9da93ec6a5050b2a2223b604049fb80defd8275d82e509a20c",
+      "groups": 1,
+      "queries": 3
+    },
+    {
+      "log": "evidence/public/FC741N.txt",
+      "sha256": "628008a24f0be53456109b674c6df1e1c9aab4ccbe9fa9356b74deac33a6114a",
+      "groups": 1,
+      "queries": 7
+    },
+    {
+      "log": "evidence/public/FC741U.txt",
+      "sha256": "a177e2fa6353686057ff0894dc10ccd7f164fc41bd05970f1685f9b595b93f99",
+      "groups": 1,
+      "queries": 2
+    },
+    {
+      "log": "evidence/public/FC741UOnly.txt",
+      "sha256": "e4cb82c1414f29711a8c2010b40e6fe4b9286e3da1876dc4b7dd93f5f1c61345",
+      "groups": 1,
+      "queries": 2
+    },
+    {
+      "log": "evidence/public/Pauzner741L.txt",
+      "sha256": "9fd3b091e89e34f688ef4483f00abb6a6f4e6fb5e7d62e54fb431e0a194e919d",
+      "groups": 1,
+      "queries": 2
+    },
+    {
+      "log": "evidence/lean-axioms.txt",
+      "sha256": "a0495920007ea0fc804fa8ba0966e30f99c9944c32473013d17d263f98e8c6f3",
+      "groups": 30,
+      "queries": 204
+    },
+    {
+      "log": "evidence/extensions-core.txt",
+      "sha256": "1b50985045060d9338bc414cc942cf975ca2cce16b9373824a52cbf652659bdb",
+      "groups": 84,
+      "queries": 473
+    },
+    {
+      "log": "evidence/extensions.txt",
+      "sha256": "2d6476e5d2958a9f6a3e75b247891e4b0da173ec9072ca04722cf74607207f3b",
+      "groups": 159,
+      "queries": 908
+    },
+    {
+      "log": "evidence/741-objects.txt",
+      "sha256": "91cc10557c2784a97ed454970613cdf0180175ba4db3ec899056cdd6f8522ef1",
+      "groups": 11,
+      "queries": 47
+    },
+    {
+      "log": "evidence/741-alignment427.txt",
+      "sha256": "ba302e6bdf0bb95453fd8bfc9368bb972d429c41e1577fd87f7a00eb77d0b40f",
+      "groups": 1,
+      "queries": 1
+    },
+    {
+      "log": "evidence/edge.txt",
+      "sha256": "065f8e3f5ad5d9e16027f7873cc44afdb369d40384b2570038b3e75fc95adf2d",
+      "groups": 15,
+      "queries": 95
+    },
+    {
+      "log": "evidence/finite.txt",
+      "sha256": "5109726de555ecb2fc9edf42de01edf17ac12a7be5e26fb5489b2c93c5716aee",
+      "groups": 10,
+      "queries": 53
+    },
+    {
+      "log": "evidence/specific.txt",
+      "sha256": "4c677d1ec5e8643ffa209461d2ec6a5226c809c5e5cd17d8622205122316d57c",
+      "groups": 19,
+      "queries": 123
+    },
+    {
+      "log": "evidence/printed.txt",
+      "sha256": "9450fc92867bf495d9ebf068811c0de008c9cad68f4a82e5935b444507a7ec7c",
+      "groups": 8,
+      "queries": 73
+    },
+    {
+      "log": "evidence/sphere.txt",
+      "sha256": "5d7f67166788a97da631330c6e8aa1a3ee909a8f0b8b425e2fc8184d5987986f",
+      "groups": 12,
+      "queries": 62
+    },
+    {
+      "log": "evidence/shifts.txt",
+      "sha256": "537ad913de324f743baaae5d4b308f2162ff2e301bb001fecc6e436732500ce2",
+      "groups": 9,
+      "queries": 58
+    },
+    {
+      "log": "evidence/literal-apn.txt",
+      "sha256": "2970bea0b0e1f5ebd673cd6ccb2e5efb9a88abb460f10e6b4ae8adb35beda251",
+      "groups": 3,
+      "queries": 14
+    },
+    {
+      "log": "evidence/literal-april.txt",
+      "sha256": "e9917e92c2dc6265d0c92de1e3420a58fdf12234b087ad8802a44dc433cc8629",
+      "groups": 7,
+      "queries": 50
+    },
+    {
+      "log": "evidence/review.txt",
+      "sha256": "42199365586ef0adb09cb1757c05c0630205b272a7044ab93fde8da00031f65e",
+      "groups": 2,
+      "queries": 13
+    },
+    {
+      "log": "evidence/consult.txt",
+      "sha256": "bb73beb0131e5817b991a4f50a6f1f479a5b463f02bb36913db506793a3813d3",
+      "groups": 8,
+      "queries": 40
+    },
+    {
+      "log": "evidence/disclosure.txt",
+      "sha256": "b3f4eb573e2da7b2db009f40456eaabbd3af0dc1d91ccd0a9692ffbe5cbf20ea",
+      "groups": 4,
+      "queries": 20
+    },
+    {
+      "log": "evidence/disclosure741.txt",
+      "sha256": "0bad09c5786a8f1d6e81ddcf8482e06519d5fb27079b8f2fbcd96df390628b95",
+      "groups": 2,
+      "queries": 13
+    },
+    {
+      "log": "evidence/joint741.txt",
+      "sha256": "b505a2f6b33d77c597ff0e4b61209d6499180049e21d1cbbd74795b4d2f30918",
+      "groups": 2,
+      "queries": 21
+    },
+    {
+      "log": "evidence/joint.txt",
+      "sha256": "81e4c62deb0ae5ebed92dceef0237ddbbddbb6bd589109afe26e32fa3e807e16",
+      "groups": 3,
+      "queries": 33
+    },
+    {
+      "log": "evidence/naming.txt",
+      "sha256": "ba2026b3b8504ac40a8294419f42e5e216224132d10033717698108ef4cd5f38",
+      "groups": 2,
+      "queries": 24
+    }
+  ],
+  "queries": 2432
+}

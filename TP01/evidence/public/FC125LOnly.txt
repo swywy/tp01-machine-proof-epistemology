@@ -1,0 +1,323 @@
+FC125LOnly.lean:31:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:31:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:44:43: warning: `Int.ediv_add_emod` has been deprecated: Use `Int.mul_ediv_add_emod` instead
+FC125LOnly.lean:50:71: warning: `Int.cast_natAbs` has been deprecated: Use `Nat.cast_natAbs` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.cast_natAbs` to `cast_natAbs x`).
+FC125LOnly.lean:50:24: warning: This simp argument is unused:
+  sub_mul
+
+Hint: Omit it from the simp argument list.
+  simp_all ̲[mul_assoc, s̵u̵b̵_̵mul,̵m̵u̵l̵_comm (A : ℝ), ̲Q.cast_add_one_pos, A.cast_natAbs, sub_lt_iff_lt_add',
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲abs_of_nonneg, ̲nonneg_of_mul_nonneg_right (B.subst (by positivity)), ̲div_mul_eq_mul_div,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Int.floor_eq_iff, ̲Real.log_pos, ̲le_div_iff₀]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:50:84: warning: This simp argument is unused:
+  sub_lt_iff_lt_add'
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵_̵a̵l̵l̵[̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵ ̵s̵u̵b̵_̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵s̲i̲m̲p̲_̲a̲l̲l̲ ̲[̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲ ̲s̲u̲b̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲ (A : ℝ̵)̵,̵Q̵.̵c̵a̵s̵t̵_̵a̵d̵d̵_̵o̵n̵e̵_̵p̵o̵s̵,̵ℝ̲)̲,̲ ̲Q̲.̲c̲a̲s̲t̲_̲a̲d̲d̲_̲o̲n̲e̲_̲p̲o̲s̲,̲ A.cast_natAbs,
+  ̲  ̲ ̲ ̲ ̲ ̲s̵u̵b̵_̵l̵t̵_̵i̵f̵f̵_̵l̵t̵_̵a̵d̵d̵'̵,̵a̵b̵s̵_̵o̵f̵_̵n̵o̵n̵n̵e̵g̵,̵n̵o̵n̵n̵e̵g̵_̵o̵f̵_̵m̵u̵l̵_̵n̵o̵n̵n̵e̵g̵_̵r̵i̵g̵h̵t̵a̲b̲s̲_̲o̲f̲_̲n̲o̲n̲n̲e̲g̲,̲ ̲n̲o̲n̲n̲e̲g̲_̲o̲f̲_̲m̲u̲l̲_̲n̲o̲n̲n̲e̲g̲_̲r̲i̲g̲h̲t̲ (B.subst (by p̵o̵s̵i̵t̵i̵v̵i̵t̵y̵)̵)̵,̵d̵i̵v̵_̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵_̵d̵i̵v̵,̵I̵n̵t̵.̵f̵l̵o̵o̵r̵_̵e̵q̵_̵i̵f̵f̵,̵R̵e̵a̵l̵.̵l̵o̵g̵_̵p̵o̵s̵,̵l̵e̵_̵d̵i̵v̵_̵i̵f̵f̵₀̵]̵p̲o̲s̲i̲t̲i̲v̲i̲t̲y̲)̲)̲,̲ ̲d̲i̲v̲_̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲_̲d̲i̲v̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲I̲n̲t̲.̲f̲l̲o̲o̲r̲_̲e̲q̲_̲i̲f̲f̲,̲ ̲R̲e̲a̲l̲.̲l̲o̲g̲_̲p̲o̲s̲,̲ ̲l̲e̲_̲d̲i̲v̲_̲i̲f̲f̲₀̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:36:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:36:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:80:18: warning: This simp argument is unused:
+  Fin
+
+Hint: Omit it from the simp argument list.
+  simp_all ̲[ ̵F̵i̵n̵,̵ ̵max_eq_right S.le, sub_add, sub_le_comm.1, abs_of_pos (sub_pos.mpr S),
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Real.exp_log, Real.exp_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:80:51: warning: This simp argument is unused:
+  sub_le_comm.1
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵_̵a̵l̵l̵[̵ ̵F̵i̵n̵,̵s̲i̲m̲p̲_̲a̲l̲l̲ ̲[̲F̲i̲n̲,̲ max_eq_right S.le, sub_add, s̵u̵b̵_̵l̵e̵_̵c̵o̵m̵m̵.̵1̵,̵ ̵abs_of_pos (sub_pos.mpr S), Real.exp_log,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Real.exp_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:80:94: warning: This simp argument is unused:
+  Real.exp_log
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵_̵a̵l̵l̵[̵ ̵F̵i̵n̵,̵s̲i̲m̲p̲_̲a̲l̲l̲ ̲[̲F̲i̲n̲,̲ max_eq_right S.le, sub_add, sub_le_comm.1, abs_of_pos (sub_pos.mpr S),
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲R̵e̵a̵l̵.̵e̵x̵p̵_̵l̵o̵g̵,̵ ̵Real.exp_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:64:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:64:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:83:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:83:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:90:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:90:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:97:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:97:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:102:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:102:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:107:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:107:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:116:35: warning: `Nat.lt_succ` has been deprecated: Use `Nat.lt_succ_iff` instead
+
+Note: `Nat.lt_succ_iff` is protected. References to this constant must include its prefix `Nat` even when inside its namespace.
+FC125LOnly.lean:116:22: warning: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  simp_all ̲-contextual[̵m̵u̵l̵_̵a̵d̵d̵,̵ [̲S ̲|>.lt_succ, ̲B.mod_lt, ̲B.pos_of_ne_zero (a.comp (by rw [.̵·̲])),
+  ̲  ̲Finset.insert_subset_iff, ̲Nat.add_mul_div_left, ̲pos_iff_ne_zero.eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:116:31: warning: This simp argument is unused:
+  S |>.lt_succ
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵_̵a̵l̵l̵-̵c̵o̵n̵t̵e̵x̵t̵u̵a̵l̵[̵m̵u̵l̵_̵a̵d̵d̵,̵ ̵S̵|̵>̵.̵l̵t̵_̵s̵u̵c̵c̵,̵B̵.̵m̵o̵d̵_̵l̵t̵,̵B̵.̵p̵o̵s̵_̵o̵f̵_̵n̵e̵_̵z̵e̵r̵o̵s̲i̲m̲p̲_̲a̲l̲l̲ ̲-̲c̲o̲n̲t̲e̲x̲t̲u̲a̲l̲ ̲[̲m̲u̲l̲_̲a̲d̲d̲,̲ ̲B̲.̲m̲o̲d̲_̲l̲t̲,̲ ̲B̲.̲p̲o̲s̲_̲o̲f̲_̲n̲e̲_̲z̲e̲r̲o̲ (a.comp (by rw [̵.̵]̵)̵)̵,̵ ̵F̵i̵n̵s̵e̵t̵.̵i̵n̵s̵e̵r̵t̵_̵s̵u̵b̵s̵e̵t̵_̵i̵f̵f̵,̵N̵a̵t̵.̵a̵d̵d̵_̵m̵u̵l̵_̵d̵i̵v̵_̵l̵e̵f̵t̵,̵p̵o̵s̵_̵i̵f̵f̵_̵n̵e̵_̵z̵e̵r̵o̵.̵e̵q̵]̵[̲·̲]̲)̲)̲,̲
+  ̲ ̲ ̲F̲i̲n̲s̲e̲t̲.̲i̲n̲s̲e̲r̲t̲_̲s̲u̲b̲s̲e̲t̲_̲i̲f̲f̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲m̲u̲l̲_̲d̲i̲v̲_̲l̲e̲f̲t̲,̲ ̲p̲o̲s̲_̲i̲f̲f̲_̲n̲e̲_̲z̲e̲r̲o̲.̲e̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:116:43: warning: This simp argument is unused:
+  B.mod_lt
+
+Hint: Omit it from the simp argument list.
+  simp_all ̲-contextual ̲[mul_add, S ̲|>.lt_succ, ̲B.m̵o̵d̵_̵l̵t̵,̵B̵.̵pos_of_ne_zero (a.comp (by rw [.̵·̲])),
+  ̲  ̲Finset.insert_subset_iff, ̲Nat.add_mul_div_left, ̲pos_iff_ne_zero.eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:111:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:111:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:117:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:117:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:125:24: warning: This simp argument is unused:
+  B.mod_lt
+
+Hint: Omit it from the simp argument list.
+  simp_all ̲-contextual ̲[B.m̵o̵d̵_̵l̵t̵,̵B̵.̵pos_of_ne_zero (a.comp (by rw [.̵·̲])), Finset.insert_subset_iff,
+  ̲ ̲ ̲ ̲ ̲Nat.add_mul_div_left _̵,̵_̲,̲ ̲pos_iff_ne_zero.eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:120:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:120:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:133:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:133:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:159:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:159:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:164:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:164:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:169:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:169:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:176:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:176:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:202:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:202:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:224:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:224:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:244:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:244:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:272:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:272:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:301:87: warning: This simp argument is unused:
+  add_pos _
+
+Hint: Omit it from the simp argument list.
+  simp_all ̲[abs_sub_lt_iff, ̲← ̲Real.rpow_natCast, sub_lt_iff_lt_add', ̲Real.rpow_def_of_pos,
+  ̲ a̵d̵d̵_̵p̵o̵s̵ _̵,̵ ̲ ̲← Real.exp_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:298:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:298:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:314:139: warning: `Nat.succ_le` has been deprecated: Use `Nat.succ_le_iff` instead
+FC125LOnly.lean:305:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:305:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:329:13: warning: This simp argument is unused:
+  abs_sub_comm (3 ^ k : ℝ)
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵_̵a̵l̵l̵[̵a̵b̵s̵_̵s̵u̵b̵_̵c̵o̵m̵m̵ ̵(̵3̵^̵k̵s̲i̲m̲p̲_̲a̲l̲l̲ ̲[̲a̲b̲s̲_̲d̲i̲v̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲n̲o̲n̲n̲e̲g̲,̲ ̲(̲k̲.̲r̲e̲c̲ ̲_̲ ̲(̲b̲y̲ ̲v̲a̲l̲i̲d̲)̲ : ℝ̵)̵,̵a̵b̵s̵_̵d̵i̵v̵,̵a̵b̵s̵_̵o̵f̵_̵n̵o̵n̵n̵e̵g̵,̵(̵k̵.̵r̵e̵c̵ ̵_̵ ̵(̵b̵y̵ ̵v̵a̵l̵i̵d̵)̵:̵2̵ ̵∣̵3̵^̵k̵-̵1̵)̵,̵(̵m̵.̵r̵e̵c̵ ̵_̵ ̵(̵b̵y̵ ̵v̵a̵l̵i̵d̵)̵:̵3̵ ̵∣̵4̵^̵m̵-̵1̵)̵,̵d̵i̵v̵_̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵_̵d̵i̵v̵,̵d̵i̵v̵_̵l̵t̵_̵o̵n̵e̵]̵2̲ ̲∣̲ ̲3̲ ̲^̲ ̲k̲ ̲-̲ ̲1̲)̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲(̲m̲.̲r̲e̲c̲ ̲_̲ ̲(̲b̲y̲ ̲v̲a̲l̲i̲d̲)̲ ̲:̲ ̲3̲ ̲∣̲ ̲4̲ ̲^̲ ̲m̲ ̲-̲ ̲1̲)̲,̲ ̲d̲i̲v̲_̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲_̲d̲i̲v̲,̲ ̲d̲i̲v̲_̲l̲t̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:331:13: warning: This simp argument is unused:
+  Int.subNatNat_of_lt
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵_̵a̵l̵l̵[̵I̵n̵t̵.̵s̵u̵b̵N̵a̵t̵N̵a̵t̵_̵o̵f̵_̵l̵t̵,̵h̵_̵M̵.̵t̵r̵a̵n̵s̵'̵,̵h̵_̵M̵4̵.̵t̵r̵a̵n̵s̵'̵]̵s̲i̲m̲p̲_̲a̲l̲l̲ ̲[̲h̲_̲M̲.̲t̲r̲a̲n̲s̲'̲,̲ ̲h̲_̲M̲4̲.̲t̲r̲a̲n̲s̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:336:34: warning: This simp argument is unused:
+  show ((3 ^ k - 1) / 2 + (4 ^ m - 1) / 3 + (3 ^ k - 4 ^ m) * N_0 + 1 : ℝ) * 15 ≤ 4 ^ m * 14 from _
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵_̵a̵l̵l̵[̵a̵b̵s̵_̵s̵u̵b̵_̵c̵o̵m̵m̵,̵a̵b̵s̵_̵d̵i̵v̵,̵s̵h̵o̵w̵(̵(̵3̵^̵k̵-̵1̵)̵/̵2̵+̵ ̵(̵4̵^̵m̵-̵1̵)̵/̵3̵+̵ ̵(̵3̵^̵k̵-̵4̵^̵m̵)̵ ̵*̵N̵_̵0̵+̵1̵:̵ ̵ℝ̵)̵*̵1̵5̵≤̵4̵^̵m̵*̵1̵4̵ ̵f̵r̵o̵m̵ ̵_̵,̵]̵s̲i̲m̲p̲_̲a̲l̲l̲ ̲[̲a̲b̲s̲_̲s̲u̲b̲_̲c̲o̲m̲m̲,̲ ̲a̲b̲s̲_̲d̲i̲v̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:322:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:322:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:342:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:342:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:350:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:350:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:353:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:353:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:380:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:380:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:397:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:397:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:418:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:418:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:425:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:425:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:443:27: warning: This simp argument is unused:
+  Real.zero_lt_one
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵_̵a̵l̵l̵[̵d̵i̵v̵_̵e̵q̵_̵i̵n̵v̵_̵m̵u̵l̵,̵ ̵R̵e̵a̵l̵.̵z̵e̵r̵o̵_̵l̵t̵_̵o̵n̵e̵,̵S̵e̵t̵.̵l̵o̵w̵e̵r̵D̵e̵n̵s̵i̵t̵y̵,̵S̵e̵t̵.̵i̵n̵t̵e̵r̵_̵c̵o̵m̵m̵]̵s̲i̲m̲p̲_̲a̲l̲l̲ ̲[̲d̲i̲v̲_̲e̲q̲_̲i̲n̲v̲_̲m̲u̲l̲,̲ ̲S̲e̲t̲.̲l̲o̲w̲e̲r̲D̲e̲n̲s̲i̲t̲y̲,̲ ̲S̲e̲t̲.̲i̲n̲t̲e̲r̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC125LOnly.lean:441:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:441:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:478:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:478:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC125LOnly.lean:482:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC125LOnly.lean:482:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+Erdos125.erdos_125.variants.positive_lower_density :
+  False ↔ 0 < ({x | (digits 3 x).toFinset ⊆ {0, 1}} + {x | (digits 4 x).toFinset ⊆ {0, 1}}).lowerDensity
+'Erdos125.erdos_125.variants.positive_lower_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Replay.checkedL : ¬0 < Filter.liminf (fun n => sumset.partialDensity Set.univ n) Filter.atTop
+'TP01.Replay.checkedL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Replay.zeroL' depends on axioms: [propext, Classical.choice, Quot.sound]

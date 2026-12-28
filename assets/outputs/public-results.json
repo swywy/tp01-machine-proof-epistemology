@@ -1,0 +1,185 @@
+{
+  "Single policy": [
+    {
+      "Number of readings": 1,
+      "Arbitrary row sets including the empty set": 4,
+      "Classes when consistency is reported": 4,
+      "Uniform conclusion with up to t opposite or supporting assignments in total, from 0": [
+        3,
+        4
+      ],
+      "Uniform conclusion with arbitrary predicates allowed": 4
+    },
+    {
+      "Number of readings": 2,
+      "Arbitrary row sets including the empty set": 16,
+      "Classes when consistency is reported": 16,
+      "Uniform conclusion with up to t opposite or supporting assignments in total, from 0": [
+        3,
+        10,
+        13
+      ],
+      "Uniform conclusion with arbitrary predicates allowed": 13
+    },
+    {
+      "Number of readings": 3,
+      "Arbitrary row sets including the empty set": 256,
+      "Classes when consistency is reported": 256,
+      "Uniform conclusion with up to t opposite or supporting assignments in total, from 0": [
+        3,
+        28,
+        84,
+        101
+      ],
+      "Uniform conclusion with arbitrary predicates allowed": 193
+    },
+    {
+      "Number of readings": 4,
+      "Arbitrary row sets including the empty set": 65536,
+      "Classes when consistency is reported": 65536,
+      "Uniform conclusion with up to t opposite or supporting assignments in total, from 0": [
+        3,
+        82,
+        1110,
+        3711,
+        3938
+      ],
+      "Uniform conclusion with arbitrary predicates allowed": "Not enumerated"
+    }
+  ],
+  "Normalised multiple policies": [
+    {
+      "Number of readings": 2,
+      "Number of sources": 2,
+      "Total normalised row tables": 64,
+      "Order of policy groups": [
+        "No fault",
+        "Anonymous count",
+        "All individually named",
+        "All policies"
+      ],
+      "Uniform answer with t extra entries fixed, starting at 0": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          7,
+          8
+        ],
+        [
+          4,
+          49,
+          64
+        ],
+        [
+          4,
+          49,
+          64
+        ]
+      ],
+      "Uniform answer with confirmation alone": [
+        1,
+        5,
+        25,
+        25
+      ]
+    },
+    {
+      "Number of readings": 2,
+      "Number of sources": 3,
+      "Total normalised row tables": 5832,
+      "Order of policy groups": [
+        "No fault",
+        "Anonymous count",
+        "All individually named",
+        "All policies"
+      ],
+      "Uniform answer with t extra entries fixed, starting at 0": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          22,
+          27
+        ],
+        [
+          18,
+          3529,
+          5832
+        ],
+        [
+          18,
+          3529,
+          5832
+        ]
+      ],
+      "Uniform answer with confirmation alone": [
+        1,
+        14,
+        1331,
+        1331
+      ]
+    },
+    {
+      "Number of readings": 3,
+      "Number of sources": 2,
+      "Total normalised row tables": 16384,
+      "Order of policy groups": [
+        "No fault",
+        "Anonymous count",
+        "All individually named",
+        "All policies"
+      ],
+      "Uniform answer with t extra entries fixed, starting at 0": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          24,
+          74,
+          82
+        ],
+        [
+          4,
+          576,
+          5476,
+          6724
+        ],
+        [
+          4,
+          714,
+          7652,
+          8900
+        ]
+      ],
+      "Uniform answer with confirmation alone": [
+        1,
+        19,
+        361,
+        361
+      ]
+    }
+  ],
+  "Merger counterexample": {
+    "Same answers to all coordinate assignments in the four situations considered separately": true,
+    "At most one failure and the second bit revised to no": [
+      [
+        "000"
+      ],
+      [
+        "000",
+        "100"
+      ]
+    ]
+  }
+}

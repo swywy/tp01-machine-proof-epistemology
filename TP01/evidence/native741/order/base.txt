@@ -1,0 +1,4 @@
+'TP01.Citation.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Citation.reversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Citation.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Citation.no_readout' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,38 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "file": "Variant741.lean",
+  "project": "registry",
+  "mode": "all",
+  "edited_file_sha256": "d29644d22791a35479d3989ef08c715d14edc097f8ed820e7480dcd04e87ed98",
+  "assembly": {
+    "header_sha256": "abaadd37782a91b1d71d2eb45c99bcec08cffad3ddacc12fd5b88b00e71ae0e7",
+    "unchanged_between_cells_sha256": "e1224787f1571fdd591bd534c6ad00357dc9d66a057380118e28476131a79315",
+    "lower_proposition_sha256": "db729b90689b19e2a4000658cb095eed69b0da8400ed54141a58e49d5a7336c0",
+    "proof_body_sha256": "d766ff879936d07b87dea2260ae791aea90e354034616e5b4a8857d03a302b9e",
+    "source_body_lines": [
+      865,
+      896
+    ]
+  },
+  "inspected_targets": {
+    "OMA.disproof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Scoped.direct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "graph": {
+    "target": "OMA.disproof",
+    "excluded_control": "Erdos741.erdos_741.variants.lower",
+    "local_declarations": 196,
+    "immediate_imports": 790,
+    "immediate_import_modules": 158
+  },
+  "frontier_uncompressed_sha256": "2788426680b7ad011ef7a72b9253ef52ddc03c38b36aec10dfb2335e8ffcee97",
+  "log_sha256": "236d564893d5089eb4a5a04f83022611b75d8e2449ea39fc201131a8e3160395"
+}

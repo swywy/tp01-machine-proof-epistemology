@@ -1,0 +1,24 @@
+Attempt741.lean:13:25: error: Application type mismatch: The argument
+  lowerDensity_CounterexampleA_add_pos
+has type
+  0 < (CounterexampleA + CounterexampleA).lowerDensity
+but is expected to have type
+  0 < (CounterexampleA + CounterexampleA).upperDensity
+in the application
+  hall CounterexampleA lowerDensity_CounterexampleA_add_pos
+Attempt741.lean:14:67: error: Application type mismatch: The argument
+  hlow₁
+has type
+  0 < (A₁ + A₁).upperDensity
+but is expected to have type
+  0 < lowerDensity ?m.86
+in the application
+  exists_eventually_ge_of_lowerDensity_pos hlow₁
+Attempt741.lean:15:67: error: Application type mismatch: The argument
+  hlow₂
+has type
+  0 < (A₂ + A₂).upperDensity
+but is expected to have type
+  0 < lowerDensity ?m.104
+in the application
+  exists_eventually_ge_of_lowerDensity_pos hlow₂

@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>When Does a Machine-Checked Proof Answer the Original Question?</title><style>@page{size:A4;margin:0}
+:root{--ink:#173440;--deep:#123e48;--sea:#006a65;--soft:#edf6f2;--light:#f1f5f6;--rus:#a14b30;--sand:#fbf3ea;--dim:#4e656d;--line:#c3d2d2;
+ --serif:"Liberation Serif","DejaVu Serif","Noto Sans Math",serif;
+ --sans:"Liberation Sans","DejaVu Sans",sans-serif;
+ --code:"Liberation Mono","DejaVu Sans Mono",monospace}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{background:#dde4e4;color:var(--ink);font:12pt/1.76 var(--serif);-webkit-print-color-adjust:exact;print-color-adjust:exact;text-rendering:optimizeLegibility;font-kerning:normal}
+.sheet{width:210mm;height:296.8mm;position:relative;background:white;margin:12mm auto;break-after:page;padding:14mm 18.3mm 0;box-shadow:0 1mm 4mm #19303a24}
+.sheet:last-child{break-after:auto}
+.top,.bottom,.label,.small,table,.lede,.sub,.deck,.coverfoot,.k,.badge,nav,.guide,.note{font-family:var(--sans)}
+.top{display:flex;align-items:center;justify-content:space-between;font-size:9.2pt;letter-spacing:.04em;color:var(--dim);
+ border-bottom:.4mm solid var(--deep);height:10mm;line-height:1.2;padding:0 0 3mm}
+.top b{font-size:10pt;color:var(--sea);letter-spacing:.05em}
+.top b::before{content:"";background:var(--sea);display:inline-block;width:2mm;height:2mm;margin-right:2.4mm;vertical-align:.5mm}
+.top .right{display:flex;gap:3.2mm;align-items:center}
+.top .n{font:bold 13pt var(--serif);letter-spacing:0;color:var(--ink)}
+h1,h2,h3,p,ol,ul,figure,blockquote{margin:0}
+h2{font:bold 22pt/1.38 var(--serif);letter-spacing:.02em;padding:7.5mm 0 5.5mm;color:var(--deep);text-wrap:balance}
+h3{font:bold 12.4pt/1.43 var(--sans);color:var(--sea);margin:5mm 0 1.7mm;break-after:avoid}
+h3:first-child{margin-top:0}
+p{line-break:auto;overflow-wrap:anywhere;margin:0 0 3.25mm}
+p:last-child{margin-bottom:0}
+a{color:#006564;text-decoration:none;border-bottom:.22mm solid #81aeaa}
+b,strong{font-weight:700;color:var(--deep)}
+i{font-style:italic}
+em{font-style:normal;color:var(--rus);font-weight:700}
+code{font: .91em/1.35 var(--code);overflow-wrap:anywhere;color:#154d56}
+ul,ol{padding:0 0 0 1.44em;margin-bottom:3mm}
+li{padding-left:.18em;line-height:1.63;margin-bottom:2.2mm}
+li::marker{color:var(--sea);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:10.1pt;line-height:1.48;margin:3.8mm 0 4.1mm;text-align:left;font-variant-numeric:tabular-nums}
+thead th{background:var(--deep);color:#fff;font-weight:500}
+th,td{padding:2.65mm 2.7mm;vertical-align:top;overflow-wrap:anywhere}
+th:first-child,td:first-child{padding-left:3.4mm}
+td{border-bottom:.22mm solid var(--line)}
+tbody tr:nth-child(even){background:var(--light)}
+td b,td strong{color:var(--deep)}
+td.pos,.pos{color:var(--sea);font-weight:bold}
+td.neg,.neg{color:var(--rus);font-weight:bold}
+.center th:not(:first-child),.center td:not(:first-child){text-align:center}
+.tight th,.tight td{padding:1.85mm 2.5mm}
+.tight{font-size:9.6pt;margin:3mm 0}
+.box,.ask,blockquote{margin:4.7mm 0;padding:3.9mm 4.6mm;border-left:1.05mm solid var(--sea);background:var(--soft)}
+.box:last-child,.ask:last-child,blockquote:last-child{margin-bottom:0}
+.ask{border-color:var(--rus);background:var(--sand)}
+blockquote{font-size:12.4pt;line-height:1.66;font-weight:600}
+.formula{font:13pt/1.64 "DejaVu Serif","Noto Sans Math","DejaVu Serif",serif;text-align:center;background:var(--light);padding:3.5mm 2mm;margin:3.5mm 0;letter-spacing:.008em}
+sub,sup{line-height:0;font-size:70%}
+.lede,.deck{font-size:12pt;color:var(--deep);line-height:1.62}
+.label{display:block;color:var(--sea);font-size:9.2pt;line-height:1.4;font-weight:bold;letter-spacing:.055em;margin-bottom:1.55mm}
+.ask .label{color:var(--rus)}
+.small,.note{font-size:9.65pt;line-height:1.55;color:var(--dim)}
+.note{margin:2mm 0 3.6mm}
+.bottom{position:absolute;left:18.3mm;right:18.3mm;bottom:12.7mm;border-top:.24mm solid var(--line);padding-top:2.6mm;color:var(--dim);font-size:9.15pt;line-height:1.55}
+.bottom b{font-weight:bold;color:var(--sea)}
+.bottom code{font-size:.98em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:5.6mm;margin:4.5mm 0}
+.grid>div{border-top:.54mm solid var(--sea);background:var(--light);padding:4mm}
+.grid h3{margin-bottom:2mm}
+.grid p{font-size:10.7pt;line-height:1.58}
+.big{font:bold 22pt/1.22 var(--serif);color:var(--sea);margin:0 0 1.6mm;display:block}
+.toc{font-family:var(--sans);display:grid;grid-template-columns:1fr 1fr;gap:0 6mm;margin-top:3mm}
+.toc a{color:var(--ink);border:0;border-top:.25mm solid var(--line);padding:3mm 0;font-size:10.5pt}
+.toc a b{font:700 11pt var(--sans);color:var(--sea);padding-right:2.5mm}
+.cover{background:var(--deep);color:#fff;padding:17.8mm 19mm 0}
+.cover .sign{display:flex;justify-content:space-between;align-items:center;border-top:.72mm solid #99cdc4;padding-top:4.5mm;font:600 10.4pt var(--sans);letter-spacing:.09em;color:#d1eae5}
+.cover h1{font:700 35pt/1.48 var(--serif);color:white;letter-spacing:.045em;margin:23mm 0 6.7mm}
+.cover .sub{font-size:15.2pt;line-height:1.68;color:#c4e6df;letter-spacing:.02em;max-width:150mm}
+.cover .answer{color:white;font-size:15.2pt;max-width:147mm;line-height:1.83;margin-top:15mm}
+.cover .coverfoot{position:absolute;left:19mm;right:19mm;bottom:15mm;border-top:.28mm solid #7da9a9;display:flex;justify-content:space-between;font-size:9.55pt;letter-spacing:.02em;padding-top:3.8mm;color:#d1eae5}
+.cover svg{width:100%;display:block;margin-top:20mm;font-family:var(--sans)}
+.strip{padding:3.6mm 0;border-top:.28mm solid var(--line);display:flex;gap:5mm;align-items:flex-start}
+.strip .k{flex:0 0 28mm;font-size:11pt;font-weight:bold;color:var(--sea)}
+.strip p{margin:0;font-size:11.45pt;line-height:1.68}
+.flow{display:grid;gap:3mm;grid-template-columns:repeat(3,1fr);margin:5.5mm 0}
+.flow>div{background:var(--light);padding:3.5mm 3.7mm;font-size:10.3pt;line-height:1.58;border-top:.7mm solid var(--sea)}
+.flow .label{font-size:10.4pt}
+.guide{padding:3.7mm 0;border-bottom:.2mm solid var(--line);font-size:10.25pt;line-height:1.5}
+.guide b{margin-right:2.2mm}
+.guide:last-child{border:none}
+.guide i{color:var(--dim)}
+.dense{font-size:10.95pt;line-height:1.6}
+.dense h3{margin-top:4.2mm}
+.dense .box,.dense .ask{margin:3mm 0}
+.dense p{margin-bottom:2.65mm}
+.dense p:last-child{margin-bottom:0}
+.framed{margin:4.3mm 0 2.4mm;border:.25mm solid var(--line);display:block;width:100%;font-family:var(--sans)}
+.jumpbar{max-width:210mm;display:flex;align-items:center;gap:12px 21px;flex-wrap:wrap;margin:0 auto;padding:16px 22px;background:white;font-size:10.5pt}
+.jumpbar span{font-weight:700;color:var(--deep);margin-right:auto}
+@media print{.jumpbar{display:none}html,body{background:white}.sheet{margin:0;box-shadow:none}}
+@media screen and (max-width:800px){body{background:white}.sheet{width:auto;min-height:0;height:auto;padding:7vw 5vw;box-shadow:none;margin:0 auto 9mm}.cover h1{font-size:clamp(19pt,6.6vw,31pt)}.cover .sub,.cover .answer{font-size:12pt}.cover .coverfoot,.bottom{position:static;margin-top:9mm;font-size:8.6pt}.sheet h2{font-size:18pt}.grid,.flow,.toc{grid-template-columns:1fr}.grid{gap:3mm}.top{font-size:8pt}.top b{font-size:8.8pt}th,td{padding:1.8mm 1.3mm;font-size:9pt}.top .right{gap:2mm}.formula{font-size:10pt;overflow-wrap:anywhere}.strip .k{flex-basis:21mm}.strip{gap:3mm}.strip p{font-size:10.3pt}.cover .sign{font-size:9pt}}
+body{font-size:12.3pt;line-height:1.48}
+h2{font-size:22.5pt;line-height:1.13;letter-spacing:-.012em;padding:7mm 0 5.5mm}
+h3{font-size:11.7pt;line-height:1.25;margin:4.6mm 0 2mm}
+p{margin:0 0 3.15mm}
+.cover h1{font-size:35pt;line-height:1.12;letter-spacing:-.018em;margin:19mm 0 6.5mm;text-wrap:balance}
+.cover .sub{font-size:14.2pt;line-height:1.42;max-width:154mm;letter-spacing:0}
+.cover .answer{line-height:1.5;font-size:16.2pt;margin-top:14mm;max-width:153mm}
+.cover svg{margin-top:16mm}
+.cover .coverfoot{font-size:9pt;letter-spacing:0;line-height:1.3;align-items:flex-start;gap:6mm}
+.coverfoot span:last-child{text-align:right}
+.top,.top b,.cover .sign{font-size:8.5pt;letter-spacing:.065em}
+.top .right{letter-spacing:.025em}
+.lede{font:italic 13.6pt/1.33 var(--serif)}
+.label{font-size:9.5pt;letter-spacing:.02em;line-height:1.22}
+table{font-size:10pt;line-height:1.38}
+th,td{overflow-wrap:anywhere;hyphens:auto}
+.tight{font-size:9.5pt;line-height:1.4}
+.toc a,.toc a b{font-size:9.7pt;line-height:1.2;padding:2.3mm 0}
+.toc a b{display:inline-block;min-width:7mm;padding:0}
+.toc{gap:0 3mm}
+.bottom{font-size:9pt;line-height:1.42}
+blockquote{font-size:12.3pt;line-height:1.4}
+.formula{font:12pt/1.52 "DejaVu Serif","Noto Sans Math",serif}
+.strip .k{flex:0 0 31mm;font-size:10.5pt;line-height:1.32}
+.strip{gap:4mm}
+.strip p{font-size:12pt;line-height:1.45}
+.grid p{font-size:11.8pt;line-height:1.42}
+code{font-size:.84em}
+@media screen and (max-width:800px){
+.sheet{padding:6vw 4.2vw}
+.cover h1{font-size:clamp(24pt,6.4vw,36pt)}.cover .sub,.cover .answer{font-size:13pt}
+.cover .sign{font-size:7pt;gap:14px}.cover .sign span:last-child{min-width:max-content}
+.cover .coverfoot{font-size:8pt;gap:8px}
+.top,.top b{font-size:7pt;letter-spacing:.005em}.top .right{text-align:right}
+.strip{display:block}.strip .k{margin-bottom:6px}.strip p{font-size:11.8pt}
+.grid>div{min-width:0}.toc{grid-template-columns:1fr}
+table{width:100%;table-layout:fixed}.tight th,.tight td,th,td{font-size:8.4pt;padding:1.45mm 1.1mm}
+.formula{font-size:10pt}.box{overflow-wrap:anywhere}.bottom{overflow-wrap:anywhere}.tight{font-size:8.5pt}
+}
+@media print, screen and (min-width:801px){
+:is(#s04,#s05,#s07,#s08,#s10,#s13,#s21,#s23,#s24,#s26,#s28,#s29,#s30,#s32){font-size:11.95pt;line-height:1.42}
+:is(#s04,#s05,#s07,#s08,#s10,#s13,#s21,#s23,#s24,#s26,#s28,#s29,#s30,#s32) :is(.strip p,.grid p){font-size:11.8pt;line-height:1.38}
+:is(#s04,#s05,#s07,#s08,#s10,#s13,#s21,#s23,#s24,#s26,#s28,#s29,#s30,#s32) :is(.box,.ask,blockquote){padding:3.15mm 4.2mm;margin:3.3mm 0}
+:is(#s04,#s05,#s07,#s08,#s10,#s13,#s21,#s23,#s24,#s26,#s28,#s29,#s30,#s32) .strip{padding:2.9mm 0}
+:is(#s04,#s05,#s07,#s08,#s10,#s13,#s21,#s23,#s24,#s26,#s28,#s29,#s30,#s32) p:not(:last-child){margin-bottom:2.85mm}
+:is(#s07,#s21,#s23,#s29) h2{font-size:21pt;padding-bottom:4.5mm}
+:is(#s04,#s23,#s26) th,:is(#s04,#s23,#s26) td{padding:1.85mm 2mm}
+#s32 blockquote{font-size:12pt;line-height:1.35}
+}
+@media print, screen and (min-width:801px){
+.cover h1 span{white-space:nowrap}
+.cover h1{font-size:33.3pt;line-height:1.17;letter-spacing:-.016em}
+:is(#s26,#s32) .grid{margin-block:3mm}
+#s26 .grid>div{padding-block:2.7mm}
+#s32 .strip .k{flex-basis:27mm}
+#s32 .strip p{font-size:11.65pt;line-height:1.36}
+}
+
+.terminal{display:block;margin:1.6mm 0;padding:1.7mm 2mm;border-left:.6mm solid var(--sea);background:var(--soft);line-height:1.12}
+.terminal code{font-size:9pt;line-height:1.16}
+</style></head><body>
+<nav class="jumpbar" aria-label="Research package"><span>TP01 &nbsp; English edition</span><a href="#s02">Contents</a><a href="../assets/TP01-reader.html">Evidence reader</a><a href="../assets/TP01-lab.html">Interactive lab</a><a href="../REPRODUCE.md">Reproduction</a></nav>
+<main><section class="sheet cover" id="s01" lang="en-GB"><div class="content"><div class="sign"><span>PHILOSOPHY OF TECHNOLOGY &nbsp; / &nbsp; TP01</span><span>28 DECEMBER 2026</span></div>
+<h1>When Does a <span>Machine-Checked</span> Proof Answer the Original Question?</h1>
+<div class="sub">AI-generated proofs, the transmission of mathematical knowledge, and the identity of witnesses</div>
+<svg viewBox="0 0 650 223" role="img" aria-label="Three interpretations of positive density give different answers to Erdős 741(i).">
+<rect width="650" height="223" fill="#194c56"/>
+<g fill="#d3ebe6" font-size="14"><text x="22" y="36">Principal case</text><text x="243" y="36">Reading of “positive density”</text><text x="548" y="36">Answer</text></g>
+<path d="M22 51H627" stroke="#72a9a7"/>
+<g stroke="#87c5b6" stroke-width="1.7" fill="none"><path d="M140 130H183V81H225M183 130H225M183 130V179H225"/><path d="M411 81H531M411 130H531M411 179H531" stroke-dasharray="3 6"/></g>
+<g fill="#f8fffd" font-size="19"><text x="22" y="118">Erdős</text><text x="22" y="150" font-size="25" font-weight="600">741 (i)</text><text x="243" y="88">Natural density</text><text x="243" y="137">Lower density</text><text x="243" y="186">Upper density</text></g>
+<g fill="#ffccad" font-size="22" font-weight="700"><text x="553" y="88">No</text><text x="553" y="137">No</text><text x="553" y="186" fill="#aaebcc">Yes</text></g>
+</svg>
+<p class="answer">Two proofs may entitle two groups of readers to the same answer, “no”, without entitling them to reuse the same counterexample. A catalogue entry that also promises the latter incurs a further obligation to check it.</p></div><div class="coverfoot"><span>Research paper with checkable arguments and counterexamples</span><span>AI-assisted study and translation<br>No external peer review</span></div></section>
+<section class="sheet " id="s02" aria-labelledby="h02">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">Abstract and guide<span class="n">02</span></span></header>
+<h2 id="h02">What may a reader do once a problem is marked “solved”?</h2><div class="content"><p class="lede">A checker has accepted a proof. May an editor now mark the original problem “solved” and license readers to use the attached example directly in their next paper?</p>
+<blockquote>I argue that we should first specify the inference that readers are licensed to make. Every reader entitled to act on that assurance must have grounds for doing so. If readers must also identify an object jointly, we must check that they can do so under the actual division of labour.</blockquote>
+<p>I compare the original publications of Erdős problems treated by AlphaProof Nexus (APN) with two preprint versions, their actual hyperlinks and Lean declarations. The answer to 741(i) is yes for upper density and no for the other two readings. The Nexus counterexample for natural density and Pauzner’s for lower density cannot be interchanged.</p>
+<p>To test whether this discrepancy can be remedied, I construct a set <b>X</b> whose sumset with itself covers all natural numbers. For any two disjoint subsets of X, at least one has a self-sumset of lower density zero. I then distinguish preserving an object, reporting its provenance and giving separate sign-offs, and determine what information each task requires. Machine checking supports the formal conclusions. The normative case depends in addition on an argument about delegation and responsibility.</p>
+<h3>Reading paths</h3>
+<nav class="toc">
+<a href="#s03"><b>03</b> The debate and the question</a>
+<a href="#s04"><b>04</b> Texts, links and three answers</a>
+<a href="#s07"><b>07</b> The argument and objections</a>
+<a href="#s09"><b>09</b> Five sets and the construction of X</a>
+<a href="#s12"><b>12</b> Provenance and proof identity</a>
+<a href="#s14"><b>14</b> Joint identification of a witness</a>
+<a href="#s16"><b>16</b> Retraction, queries and evidence</a>
+<a href="#s19"><b>19</b> Problems 125, 12 and 26</a>
+<a href="#s23"><b>23</b> Predictions and limits</a>
+<a href="#s25"><b>25</b> A specimen entry and audit totals</a>
+<a href="#s27"><b>27</b> Principal sources</a>
+<a href="#s28"><b>28</b> How to reproduce a judgement</a>
+<a href="#s29"><b>29</b> Appendix A · One import keyword</a>
+<a href="#s30"><b>30</b> Appendix B · Two arguments swapped</a>
+<a href="#s31"><b>31</b> Appendix C · Names and choices</a>
+<a href="#s32"><b>32</b> When the two tasks are equivalent</a>
+</nav></div>
+<footer class="bottom"><b>Navigation.</b> Underlined text links to sources or pages. Paths locate material in the research package. In this edition, evidence, replay and verification paths start under <code>TP01/</code>. Page 4 defines N, L and U. From p. 9, the N, L and G columns record uses of a fixed set as a witness.</footer></section>
+<section class="sheet " id="s03" aria-labelledby="h03">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">I &nbsp; The question<span class="n">03</span></span></header>
+<h2 id="h03">Whose work has the checker done?</h2><div class="content"><p class="lede">I may have excellent grounds for believing a checked theorem without knowing how the model found the proof. Does it follow that I am entitled to assure others that the original question has been answered?</p>
+<h3>Two disputes to keep apart</h3>
+<p>In discussing the four-colour problem, <a href="https://doi.org/10.2307/2025976">Tymoczko (1979)</a> questioned the surveyability of computer-assisted proofs and asked whether they change the character of mathematical knowledge. <a href="https://doi.org/10.7146/brics.v4i18.18945">Pollack (1997)</a> foregrounded a different risk. Even if the checker deserves our trust, we must still determine whether the proposition checked was the one the reader took it to be. Generative AI adds a further division of labour. Different people and systems may generate, translate and recheck the proof, and issue the catalogue entry.</p>
+<p><a href="https://doi.org/10.1017/psa.2025.10160">Duede and Davey (2025)</a> offer a strong affirmative account. When a mathematically opaque program leaves a proof, a mathematically transparent checker can afford us indirect access to a priori mathematical knowledge. I grant this account the most favourable conditions, assume that verification succeeds completely, and ask how far the resulting warrant extends.</p>
+<p><a href="https://doi.org/10.2307/2026523">Hardwig (1985)</a> argued for the importance of acquiring grounds through reliance on experts. In their study of the classification of finite simple groups, <a href="https://doi.org/10.1017/epi.2021.26">Habgood-Coote and Tanswell (2023)</a> show why, when different people check different parts, someone must also grasp the connections. A reader may rely on one party for the derivation and another for the statement of the problem. Does that division of labour cover the very object the next reader wants to reuse?</p>
+<div class="box"><span class="label">The particular entitlement at issue</span>A catalogue supplies grounds to communities whose terminology differs. While more than one reading remains live, when may the catalogue give these readers the same answer without qualification and vouch for their further inferences within the stated remit?</div>
+<h3>Relating interpretability to the task</h3>
+<p><a href="https://doi.org/10.1093/bjps/axz035">Sullivan (2022)</a> distinguishes the opacity of a model from the adequacy of its link to the target of inquiry. <a href="https://research.utwente.nl/en/publications/toward-a-theory-of-technological-mediation-a-program-for-postphen/">Verbeek (2016)</a> studies how technology shapes human relations to the world. I propose a testable extension. Hold the generator, derivation and mathematical facts fixed. Vary only what the next participant receives. Is an answer to the same follow-up question still assured? Page 13 gives two concrete witnesses that work in opposite directions.</p></div>
+<footer class="bottom"><b>Sources and attribution.</b> See <code>argument/dispute.md</code> §§1–4, 8–12 for the passages paraphrased. The inferences about the duties of a catalogue and subsequent use are mine. I do not settle whether a machine can be an epistemic subject.</footer></section>
+<section class="sheet " id="s04" aria-labelledby="h04">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">II &nbsp; Readings and evidence<span class="n">04</span></span></header>
+<h2 id="h04">The missing qualifier</h2><div class="content"><p class="lede">Suppose that A + A has positive density. Can A always be partitioned into two disjoint parts such that the sumset of each part with itself also has positive density?</p>
+<p><a href="https://pea.lib.pte.hu/server/api/core/bitstreams/1976b9df-4842-4a0e-b726-fb8c3ebc599d/content#page=117">Erdős (1994, p. 263, §1.5)</a> mentions this joint problem with Burr. Nearby, §1.3 presents addition in terms of strictly increasing integer sequences and explicitly mentions upper density. The corresponding wording in §1.5 leaves the kind of density unspecified. A present-day editor can stipulate a convention for a database. The historical author’s intention requires separate evidence.</p>
+<div class="formula">A + A = { a + b &nbsp;|&nbsp; a, b ∈ A }<br>ρ<sub>E</sub>(n) = |E ∩ [0, n)| / n &nbsp;&nbsp; (n &gt; 0)</div>
+<p>Write Q(P) for the universal claim above, with P interpreting both occurrences of “positive density”. Allow a = b and count the natural numbers from 0. The original sequence is bounded below. Translating it into the nonnegative integers translates its sumset by twice the constant. A fixed shift affects prefix counts by a bounded amount and preserves all three densities.</p>
+<table><thead><tr><th style="width:23%">Reading P</th><th style="width:37%">Requirement on ρ<sub>E</sub>(n)</th><th>Q(P)</th><th>Proof</th></tr></thead><tbody>
+<tr><td>N &nbsp; Natural</td><td>Limit exists and is positive</td><td class="neg">No</td><td><a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean#L1486-L1504">APN, l. 1486</a></td></tr>
+<tr><td>L &nbsp; Lower</td><td>Positive limit inferior</td><td class="neg">No</td><td><a href="https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L932-L967">Pauzner, l. 932</a></td></tr>
+<tr><td>U &nbsp; Upper</td><td>Positive limit superior</td><td class="pos">Yes</td><td><a href="https://github.com/google-deepmind/formal-conjectures/blob/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean#L228-L238">Database, l. 228</a></td></tr>
+</tbody></table>
+<div class="ask"><span class="label">Why strength alone cannot decide the issue</span>For one set, N implies L and L implies U. In Q(P), weakening P enlarges the class of sets to be partitioned and relaxes the demands on the two colour classes. These effects pull in opposite directions.</div>
+<p><a href="https://github.com/google-deepmind/formal-conjectures/commit/82929dcea450c594e1e8b065447506b4391480b2">A revision on 7 August 2026</a> made upper density the primary reading of part (i) and retained the natural-density variant. The <a href="https://github.com/google-deepmind/formal-conjectures/blob/d9f6ffa8dd7fc2b8b597dd1f7a824d27b12b88af/FormalConjectures/ErdosProblems/741.lean#L38-L80">29 October snapshot</a> gives yes for the main entry, no for natural density and still lists lower density as open. Further proofs are now available (p. 12).</p>
+<p><b>The wording requires a partition of all of A.</b> If elements may be discarded, the set S on p. 9 has two disjoint subsets whose self-sumsets both have natural density 1/4. With an exhaustive partition, S is a counterexample for N.</p>
+<p class="small">Historical and database evidence also bears on N and U. The explicitly listed variant L tests whether the answers can be used together. I do not assign the three equal historical plausibility.</p></div>
+<footer class="bottom"><b>Edition.</b> <i>Mathematica Pannonica</i> 5(2), 1994, 261–269. Printed p. 263 is p. 117 of the bound scan. Compare the <a href="https://github.com/google-deepmind/formal-conjectures/blob/7862bf6a6976c26acb086b6b2cec12ad1d92ce5d/FormalConjecturesForMathlib/Data/Set/Density.lean#L43-L102">density definitions, ll. 43–102</a>. For the text, conversion of objects and full-text links, see <code>cases/741.md</code>.</footer></section>
+<section class="sheet " id="s05" aria-labelledby="h05">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">II &nbsp; Readings and evidence<span class="n">05</span></span></header>
+<h2 id="h05">Following a preprint link to its theorem</h2><div class="content"><p class="lede">Both versions of the preprint take the reader from an upper-density argument for 741(i) to a file refuting the natural-density variant. Both mathematical results have support. The link fails to do the job a reader entrusts to it.</p>
+<h3>Extracting the clickable annotations one by one</h3>
+<table class="tight"><thead><tr><th>Section</th><th>v1 &nbsp; Heading → link</th><th>v2 &nbsp; Heading → link</th><th style="width:36%">Target at the pinned revision</th></tr></thead><tbody>
+<tr><td>12(i) / 12(ii)</td><td>30 → 33 / 31 → 33</td><td>31 → 34 / 32 → 34</td><td>12(i) and 12(ii), respectively</td></tr>
+<tr><td>125 / 138</td><td>34 → 35 / 35 → 35</td><td>34 → 35 / 35 → 36</td><td>The listed variants</td></tr>
+<tr><td><b>741(i)</b></td><td>35 → 37</td><td>36 → 37</td><td><em>N for 741(i)</em> instead of U</td></tr>
+<tr><td><b>741(ii)</b></td><td>37 → 37</td><td>37 → 38</td><td><em>12(ii)</em>, real exponent and counts</td></tr>
+<tr><td>26 / 846</td><td>38 → 39 / 39 → 41</td><td>38 → 40 / 40 → 42</td><td>Variant of 26 and problem 846</td></tr>
+<tr><td>152</td><td>41 → 42</td><td>42 → 43</td><td>152</td></tr>
+</tbody></table>
+<p class="note">Physical PDF pages. <a href="https://arxiv.org/pdf/2605.22763v1#page=37">Version 1 has 59 pages</a>, <a href="https://arxiv.org/pdf/2605.22763v2#page=37">version 2 has 60</a>. Each version has 23 clickable regions for this directory. Grouping wrapped URLs by page and address leaves nine groups pointing to eight distinct files.</p>
+<p><a href="https://arxiv.org/pdf/2605.22763v2#page=6">On p. 6 of v2</a> the authors report a change of reading. Pages 36–37 support U and credit an interpretive judgement to Thomas Bloom. The linked Lean file ends with a declaration of the form <code>answer(False) ↔ Q(N)</code>. A <a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/NaturalLanguageProofs/ErdosProblems/erdos741i.pdf">prose proof for upper density</a> is available separately. A further link on p. 38 leads to <a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L762-L771">12(ii), l. 762</a>. A separate search by number does locate the relevant existence theorem for <a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.ii.lean#L625-L635">741(ii), l. 625</a>.</p>
+<div class="box"><span class="label">Scope of the finding</span>The original URLs refer to a mutable main branch. The Git tree identifier of <a href="https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems">this directory</a> was the same at six inspected commits. The finding concerns the links in these two versions and their targets there. I infer nothing about what the authors saw when writing, who made the discovery, links in the <a href="https://doi.org/10.1126/science.aej2213">journal version</a> or AI error rates.</div>
+<p>Given <code>False ↔ Q(N)</code>, assuming Q(N) yields a contradiction. This declaration alone supplies no proof of Q(U). If we credit this link with an upper-density certificate available elsewhere, we lose track of which claim to retract when the link is corrected.</p>
+<p class="small"><a href="https://carlostoledo.co/reports/alphaproof-nexus.html">Toledo’s review</a> and the Erdős Problems AI reading notes already record related observations. Here I also extracted the annotations, pinned the revisions and checked targets locally. The depth of formal inspection varies across the nine files.</p></div>
+<footer class="bottom"><b>Reproduction.</b> APN commit <code>0647711a71183c1ea492ad60860776617ce1ea88</code>. See <code>cases/corpus.md</code> and <code>evidence/corpus.json</code>. Classifying a reading from a proof sketch requires interpretation.</footer></section>
+<section class="sheet " id="s06" aria-labelledby="h06">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">II &nbsp; Readings and evidence<span class="n">06</span></span></header>
+<h2 id="h06">Why upper density permits both colours</h2><div class="content"><p class="lede">Give one long block to red and the next to blue. Each colour can secure positive upper density by repeatedly attaining a positive proportion at scales of its own.</p>
+<svg class="framed" viewBox="0 0 636 138" role="img" aria-label="Alternating blocks allow red and blue to predominate in different prefixes.">
+<g font-size="14" fill="#34505b"><text x="22" y="26">Successful prefixes can alternate</text><text x="425" y="26">Schematic illustration only</text></g>
+<g fill="#ad5939"><rect x="24" y="49" width="30" height="35"/><rect x="113" y="49" width="93" height="35"/><rect x="366" y="49" width="245" height="35"/></g>
+<g fill="#14736e"><rect x="56" y="49" width="55" height="35"/><rect x="208" y="49" width="156" height="35"/></g>
+<g fill="white" font-size="14" text-anchor="middle"><text x="39" y="72">R</text><text x="83" y="72">B</text><text x="160" y="72">Red</text><text x="286" y="72">Blue</text><text x="489" y="72">Red</text></g>
+<path stroke="#79949a" d="M24 94H611M24 90V100M112 90V100M205 90V100M365 90V100M611 90V100"/>
+<g font-size="14" fill="#344f58"><text x="22" y="120">0</text><text x="283" y="120">Previous endpoint K</text><text x="480" y="120">Current endpoint n</text></g></svg>
+<h3>When A itself has positive upper density</h3>
+<p>Suppose that for arbitrarily large n, A occupies at least a fraction c &gt; 0 of the first n numbers. Given the preceding endpoint K, choose a successful n with K ≤ cn/2. The new block then contains at least cn/2 elements of A. Each colour receives infinitely many such blocks. Fix one element of each colour. Translating the entire colour class by this element gives a subset of its self-sumset that still has positive upper density.</p>
+<h3>When A is sparse but A + A has positive upper density</h3>
+<p>Let a(n) count the members of A in [0,n). Among the scales at which the self-sumset count is at least cn, take n so large that Ka(n) ≤ cn/2. This is possible because K is fixed and a(n)/n tends to zero. At most Ka(n) distinct sums below n use at least one old summand. At least cn/2 sums can be represented entirely within the new block. Assign the whole block to the current colour.</p>
+<div class="ask"><span class="label">Where the argument stops</span>The two colours need never predominate in the same prefix. Still less need they do so in every sufficiently long prefix. The block argument cannot be applied directly to L or N.</div>
+<h3>Checking the corresponding signature</h3>
+<p>I checked both the full file and the requisite fragment at a fixed revision. Three other declarations in the full file use placeholders. In isolation, both <code>Erdos741.erdos_741.variants.upper</code> and its restatement in terms of prefix proportions, <code>TP01.Replay.checkedU</code>, passed. Style or deprecation warnings remain.</p></div>
+<footer class="bottom"><b>Sources.</b> Adapted from <a href="https://arxiv.org/pdf/2605.22763v2#page=36">Tsoukalas et al., v2, pp. 36–37</a>, with half-open intervals throughout. I separately checked the <a href="https://github.com/google-deepmind/formal-conjectures/blob/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean#L228-L238">upper-density declaration</a> locally. See <code>evidence/public/FC741UOnly.json</code> for the isolated check.</footer></section>
+<section class="sheet " id="s07" aria-labelledby="h07">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">III &nbsp; Unqualified answers<span class="n">07</span></span></header>
+<h2 id="h07">What has been promised, and is the evidence enough?</h2><div class="content"><p class="lede">When a catalogue lets readers omit a check, it assumes responsibility for that check. Within the range of objections it undertakes to guard against, it cannot silently shift the burden of choosing a reading back to the reader.</p>
+<h3>Three independently contestable grounds</h3>
+<ol>
+<li><b>Prevent foreseeable misuse.</b> Suppose two groups are known to be authorised to use an answer directly. Letting one of them strike a true theorem from its list breaks a commitment to that group. A one-line qualification would avert the error.</li>
+<li><b>Allow different grounds.</b> When two groups are to do the same thing and each has sufficient, mutually compatible grounds, inability to recover the historical author’s intention alone should not prevent them from doing it. An archive devoted to establishing original intent has a different task.</li>
+<li><b>Require grounds for attributions too.</b> If one party checks F and another proves that F implies G, the editor may accept G. Yet “the first party checked G” may be false. If the second party issues a correction, a mistaken attribution directs the recheck to the wrong material.</li>
+</ol>
+<div class="box"><span class="label">A conditional criterion for a single issuing authority</span>Assume the issuer can inspect all relevant relations. Let Ω comprise the situations against which the visible record still requires protection, and J(ω) the actions for which compatible grounds are available in situation ω. Issuing an unqualified authorisation for a is permissible if and only if</div>
+<div class="formula">Ω ≠ ∅ &nbsp;&nbsp; and &nbsp;&nbsp; a ∈ ⋂<sub>ω ∈ Ω</sub> J(ω).</div>
+<p>If one situation disallows a but readers would proceed, the first consideration requires qualification. If all permit a and no unresolved defeater cuts across branches, the second permits a common answer. The third makes “on the strength of this attachment” a further condition. If no situation is compatible, report the conflict first.</p>
+<p>If only N and L readers may remove the respective universal claims, “no” belongs to the intersection. “Use the attached S” does not. Adding a U reader rules out even the common negative answer.</p>
+<p class="small">The text, its context, institutional conventions or actual use must justify the readings. Each must have an applicable situation. With distributed sign-off, pooled permission may be infeasible (p. 14).</p></div>
+<footer class="bottom"><b>Levels of argument.</b> See <code>argument/answer.md</code> §§2–3, <code>method/01-warrant.md</code> and <code>09-use.md</code>. Lean checks implications within the stipulated model. The case for adopting the norms remains philosophical.</footer></section>
+<section class="sheet " id="s08" aria-labelledby="h08">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">III &nbsp; Unqualified answers<span class="n">08</span></span></header>
+<h2 id="h08">What are the strongest objections?</h2><div class="content"><div class="strip"><div class="k">Truth suffices</div><p><a href="https://doi.org/10.1093/019925656x.003.0012">Williamson</a> constrains assertion by knowledge. <a href="https://doi.org/10.1215/00318108-114-2-227">Weiner</a> contests the universality of that constraint and defends a truth norm. Even on the more permissive account we must first identify the assertion. “The U variant is true” and “this attachment proves U” can differ in truth value. The duty to supply the material entrusted to one’s care may also exceed the demands of a single assertion.</p></div>
+<div class="strip"><div class="k">Reliability suffices</div><p>If readers accept a recommendation of the most likely interpretation within an error budget, we should estimate losses and errors. The service at issue licenses direct use and undertakes to guard against specified objections. When a group of authorised readers would predictably draw a false inference, we need a separate reason to assume they accept that cost for the sake of high aggregate accuracy.</p></div>
+<div class="strip"><div class="k">Let experts vouch for it</div><p>They can. <a href="https://philosophy.commons.gc.cuny.edu/wp-content/blogs.dir/1146/files/2017/11/Moran-Getting-Told-and-Being-Believed.pdf">Moran (2005)</a> reminds us to distinguish assurance from a bystander’s use of signs. If experts have checked the statement and its use and accept responsibility, we have further grounds. Faced with a green tick alone, we must establish what it vouches for. Separately checked parts may still lack a reliable correspondence.</p></div>
+<div class="strip"><div class="k">Existing accounts suffice</div><p><a href="https://doi.org/10.3390/philosophies11060224">Vallverdú (2026)</a> already asks for specifications, a basis for trust and paths for checking and rechecking. <a href="https://arxiv.org/abs/2603.13680v2">DeDeo and Duede’s preprint</a> distinguishes correctly stating the theorem from tracking the argument. <a href="https://arxiv.org/abs/2611.13042v1">Eigner et al.</a> explicitly separate readings. We can write a specification for each subsequent action. I agree.</p></div>
+<div class="box"><span class="label">What remains to be argued</span>Which specifications are owed to readers? Why can we sometimes leave the reading open and yet be unable to reuse an existing counterexample when the answers agree? Anyone who regards this as merely relabelling specifications must explain why changing the form of delivery changes which mathematical queries can be answered. The next five pages offer a test open to challenge at each step.</div>
+<p>Newer testing methods also deserve separate consideration. <a href="https://arxiv.org/abs/2612.29792v1">He et al.’s Refuto preprint</a> tests particular interpretations. A counterexample can rule one out. Failure to find one cannot guarantee fidelity. Here I also consider two correct proofs with different ranges of subsequent use.</p>
+<p class="small">The papers by DeDeo and Duede, Eigner et al. and He et al. are preprints. I do not treat their conclusions as peer reviewed. For Williamson and Weiner I use only publisher or author abstracts to locate the dispute, without attributing stronger claims to either side.</p></div>
+<footer class="bottom"><b>Comparisons.</b> See <code>argument/dispute.md</code> §§4, 6, 10–12, <a href="https://doi.org/10.1093/philmat/nkaf019">De Toffoli and Tanswell (2026)</a> on trust in mathematics and <a href="https://doi.org/10.18653/v1/2025.emnlp-main.907">Poiroux et al. (2025)</a> on evaluating autoformalisation.</footer></section>
+<section class="sheet " id="s09" aria-labelledby="h09">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">IV &nbsp; Uses of a witness<span class="n">09</span></span></header>
+<h2 id="h09">Five sets realise exactly five patterns of use</h2><div class="content"><p>From here on, the table columns <b>N, L and G say whether a particular set poses an obstruction</b>. Fix A + A = ℕ. Enter “yes” if no partition makes both colour classes’ self-sumsets satisfy the property in that column. The properties are positive natural density, positive lower density and bounded gaps. A set has bounded gaps if some p makes every [n,n+p] meet it.</p>
+<table><thead><tr><th style="width:14%">Set A</th><th style="width:10%">N</th><th style="width:10%">L</th><th style="width:10%">G</th><th>Checkable distinction</th></tr></thead><tbody>
+<tr><td>ℕ</td><td>No</td><td>No</td><td>No</td><td>Both self-sumsets can contain every integer from 8 onwards.</td></tr>
+<tr><td>S</td><td class="pos">Yes</td><td>No</td><td>No</td><td>APN’s SandorA. Each self-sumset can contain an entire residue class modulo 4.</td></tr>
+<tr><td>Z</td><td>No</td><td>No</td><td class="pos">Yes</td><td>Reconstructed from the preprint. Both self-sumsets can have natural density 1.</td></tr>
+<tr><td>B⁺</td><td class="pos">Yes</td><td>No</td><td class="pos">Yes</td><td>A finite enlargement of the set of Alexeev et al. Both self-sumsets can have positive lower density.</td></tr>
+<tr><td><b>X</b></td><td class="pos">Yes</td><td class="pos">Yes</td><td class="pos">Yes</td><td>Constructed here. Of any two disjoint subsets, at least one has a self-sumset of lower density zero.</td></tr>
+</tbody></table>
+<h3>Why there is no sixth row</h3>
+<p>Positive natural density implies positive lower density. Bounded gaps do too, since every interval of length p+1 contributes at least one point. An obstruction to L must therefore obstruct N and G. If L is unobstructed, the other two columns admit four combinations, all realised above. There is no upper-density obstruction column. The general theorem on p. 6 rules one out.</p>
+<div class="ask"><span class="label">The polarity reverses for part (ii)</span>Problem 741(i) asks whether a suitable partition always exists. Problem 741(ii) asks whether there exists a basis with no such good partition. The same X therefore supports no for both N and L in part (i), and yes for part (ii).</div></div>
+<footer class="bottom"><b>Machine check.</b> <code>TP01.Witness.five_FC</code> connects to the database definitions. See <code>cases/741-five.md</code> and <code>replay/Classification.lean</code>. The <a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean#L79-L96">original definition of S</a>, <a href="https://arxiv.org/abs/2603.29961v2">source of B</a> and subsequent changes are recorded separately.</footer></section>
+<section class="sheet " id="s10" aria-labelledby="h10">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">IV &nbsp; Uses of a witness<span class="n">10</span></span></header>
+<h2 id="h10">A new set X that can be reused</h2><div class="content"><p>The two earlier negative theorems do not entail the existence of a common counterexample. I specify one directly. Its name is <code>TP01.Interfaces.X</code>, an abbreviation for <code>TP01.Exact.CounterexampleA</code>.</p>
+<div class="formula">X = [0,16) ∪ ⋃<sub>k≥1</sub> (I<sub>k</sub> ∪ J<sub>k</sub> ∪ H<sub>k</sub> ∪ ⋃<sub>i&lt;R</sub> W<sub>k,i</sub>).</div>
+<p><b>Build one stage.</b> Start with M = 16. At stage k let r = 6k and m = 7<sup>r</sup>. Let U consist of the r-digit base-7 numbers using only 0, 1 and 3, allowing leading zeros. Put d = 2m², B = 8m³, Q = B<sup>d+1</sup>, L₀ = 4MQ, D = 4mL₀, P = mD and S₀ = 10mP.</p>
+<p>Take I = [M,L₀) and let J consist of the multiples of Q in [M,S₀). H has m groups, each with 2m special numbers (m+j)D+B<sup>τ</sup>. Group indices j begin at 0. The map τ numbers the individual positions bijectively from 1 to d.</p>
+<p><b>Enumerate configurations.</b> Choose groups whose indices, added to U modulo m, cover all residues. In each chosen group select m special numbers and give them distinct labels modulo m. Enumerate all R configurations. Block i is [S,T), where S = S<sub>i</sub> and T = S<sub>i+1</sub> = 4mS. The last endpoint becomes M for the next stage. Let φ be the least significant base-B digit plus the sum of the higher digits times their labels, modulo m. Unselected higher positions have coefficient zero.</p>
+<p><b>Cover every number.</b> Include in W the natural numbers w satisfying S ≤ w+2P and w &lt; T for which some 0 ≤ b,x &lt; D and u ∈ U give (w+b) mod P = uD+x. If none of the digits in positions 1 through d equals B−1, also require φ(w) = 0. For n in the block, choose a group by residue. Subtract the special number in that group labelled φ(n). The remainder belongs to W. The exception for maximal digits protects coverage against carries.</p>
+<p><b>Prevent simultaneous density.</b> U−U covers all residues modulo m, while |U+U| ≤ 6<sup>r</sup>. Every partition matches a configuration in which all selected special numbers have one colour. For the other colour E, at n = T/2 we have ρ<sub>E+E</sub>(n) ≤ 5/(2m)+4(6/7)<sup>6k</sup> ≤ 7/k. One fixed colour satisfies this at infinitely many stages.</p>
+<div class="box"><span class="label">In the namespace TP01.Interfaces</span><code>X_selfsum</code> proves X+X = ℕ. <code>X_forces_zero</code> proves that for any two disjoint subsets, at least one self-sumset has lower density zero. <code>X_partition</code> specialises this to partitions covering X.</div>
+<p class="small">The single theorem <code>TP01.Pair741.named_separation</code> also names both X and A₀ (p. 11). It passed kernel checking in both 4.33.1 environments.</p></div>
+<footer class="bottom"><b>Construction and attribution.</b> See <code>cases/741-exact.md</code> §§2–5 for the recursion, transition intervals and four counts. Code numbers the stages from zero. I use <a href="https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L185-L415">Pauzner’s configuration method</a> and <a href="https://www.thomasbloom.org/notes/sumdifferences.html">Bloom’s digit seed</a>. I make no priority claim for this witness.</footer></section>
+<section class="sheet " id="s11" aria-labelledby="h11">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">IV &nbsp; Uses of a witness<span class="n">11</span></span></header>
+<h2 id="h11">Why finite repairs to the original set cannot replace X</h2><div class="content"><p>Write A₀ for <a href="https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L360-L374">Pauzner’s set at line 374</a>, <code>Erdos741.CounterexampleA</code>. The original proof gives a positive lower bound of 3/256 for the lower density of A₀+A₀. That suffices for the premise of L. The bound by itself establishes neither the existence of a natural density nor complete coverage.</p>
+<div class="grid"><div><span class="label">Lower density proved here</span><b class="big">1 / 8</b><p><code>TP01.Original.exact_lower</code></p></div><div><span class="label">Upper density proved here</span><b class="big">1</b><p><code>TP01.Original.exact_upper</code></p></div></div>
+<p>These values differ, so A₀+A₀ has no natural density. Write c for its prefix count. At the right endpoints T of the original configurations, 8m c(T) ≤ (m+21)T. Counting distinct sums in each complete period and controlling the remainder gives a limit inferior of at least 1/8. Long consecutive intervals within stages give limit superior 1. The proof controls all sufficiently long prefixes where required. It does not infer the limits from isolated observations.</p>
+<h3>Gaps give a stronger separation</h3>
+<p>In the original construction P = 2mD. Let S be the start of a configuration. The following m−1 consecutive numbers are all missing from the self-sumset, with m arbitrarily large.</p>
+<div class="formula">2S + (m+2)D + u, &nbsp;&nbsp; 1 ≤ u &lt; m.</div>
+<p>In any representation one summand would have to come from this configuration. A case split on the other summand shows that either the residue modulo P misses the required interval or a digit linear form that must vanish evaluates to u. If every point of B is within d of A₀, each point of B+B lies within 2d of A₀+A₀. Trimming 2d points from either end of a long gap still leaves its middle empty.</p>
+<div class="ask"><b>Consequence.</b> Neither finite additions nor bounded displacements suffice. I also prove that X has points arbitrarily far from A₀. This leaves open modifications of unbounded size. The construction of X itself shows that a different design can give full coverage.</div></div>
+<footer class="bottom"><b>Checks.</b> See <code>cases/741-separation.md</code> and <code>evidence/741-objects.json</code>, in particular <code>no_density</code>, <code>unbounded_gaps</code>, <code>robust</code> and <code>X_far</code>. The stage parameters of A₀ and X are different.</footer></section>
+<section class="sheet " id="s12" aria-labelledby="h12">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">V &nbsp; Identifying the source<span class="n">12</span></span></header>
+<h2 id="h12">Two checkable files, one shared line of proof</h2><div class="content"><div class="strip"><div class="k">Original source</div><p><a href="https://github.com/google-deepmind/formal-conjectures/pull/7679">Formal Conjectures #7679</a> proposes a change to the catalogue. It was open when checked. At <a href="https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L932-L967">line 932 of pinned source aa88a549…</a>, <code>Erdos741.erdos_741.variants.lower</code> refutes L. The revision of this file differs from the head of the proposal branch observed at inspection.</p></div>
+<div class="strip"><div class="k">Attributed port</div><p><a href="https://github.com/lefttosolve2/open-math-agents/pull/5190">Left to Solve #5190</a> merged on 27 November 2026. <a href="https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean#L18-L20">Lines 18–20 of the port</a> acknowledge its source. <a href="https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean#L840-L896">Line 840</a> belongs to an auxiliary argument. The final declaration <code>OMA.disproof</code> at lines 864–896 targets the type supplied by the catalogue entry. <a href="https://proofxiv.org/problems/erdos-problem-741-erdos-741-variants-lower">ProofXiv</a> points here and cannot count as a third proof.</p></div>
+<h3>Three comparisons with different evidential force</h3>
+<p><b>Line comparison.</b> The auxiliary sections retain 769 lines each. Removing the specified comments, classification attributes, blank lines and trailing spaces leaves just two differences in irreducibility markers. The last proof bodies share 32 lines identical down to whitespace. Together with the explicit attribution this warrants recording reuse.</p>
+<p><b>Object comparison.</b> I placed the 31 definitions from the other file, up to and including the set, in a separate namespace. The check <code>TP01.Compared.equal_objects</code> in a common library verifies that the two files pick out the same A₀. The check does not rely on visual similarity of notation.</p>
+<p><b>Replay with the original toolchain.</b> Under Lean 4.33.1 I kept the bytes of each complete file as a prefix and appended restatements and queries. Both negative targets passed, as did 42 further checks on the original set on each side. The <a href="https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/741.lean#L57-L60">catalogue entry at line 57</a> used by the port is also called <code>variants.lower</code>, but states the positive claim with a placeholder proof. The port takes its type and proves its negation. The disproof survives <a href="#s29">a check without the catalogue entry</a>.</p>
+<div class="box"><span class="label">What the trace covers</span>Following names in types, values and constructors recursively through imports reaches 12,647 names for the original and 12,630 for the port, across 490 modules in each case. The tables differ. Even identical tables would not establish the identity of proofs or discovery processes.</div></div>
+<footer class="bottom"><b>Evidence.</b> See <code>cases/741-provenance.md</code>, <code>evidence/741-records.json</code> and <code>evidence/741-lineage.json</code>. File fingerprints, module replays and declaration graphs for both sides are under <code>evidence/native741</code>.</footer></section>
+<section class="sheet " id="s13" aria-labelledby="h13">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">V &nbsp; Identifying the source<span class="n">13</span></span></header>
+<h2 id="h13">What can be lost even when the theorem is the same?</h2><div class="content"><p class="lede">Two records both prove the existence of a complete basis of order two for which the two colour classes’ self-sumsets cannot both have bounded gaps. Now ask just one question. Can the original example also refute the positive-natural-density variant?</p>
+<table><thead><tr><th style="width:26%">Record passed on</th><th style="width:21%">Existence claim</th><th>Can we reuse the original to refute N?</th></tr></thead><tbody>
+<tr><td>Data carrying Z</td><td>True</td><td><em>No.</em> Both self-sumsets can have natural density 1.</td></tr>
+<tr><td>Data carrying X</td><td>True</td><td><b>Yes.</b> In every partition at least one self-sumset has lower density zero.</td></tr>
+</tbody></table>
+<h3>Replace the input by a proof of existence</h3>
+<p>In Lean let <code>Required A</code> mean A+A = ℕ together with G(A). Use Z and X to form proofs <code>hZ</code> and <code>hX</code> of the same existential statement. By proof irrelevance, these proofs of a common proposition are definitionally equal. Here is the actual check.</p>
+<div class="box"><code>theorem checked_equality : hZ = hX := rfl</code></div>
+<p>An ordinary function receiving just that proof value must give the same result on both inputs. Yet the two answers in the table have opposite truth values. No such function can always return a proposition equivalent to the N-use of the original witness. When the record carries the object, one can project it out and ask about N.</p>
+<div class="ask"><b>Objection.</b> A reader could print the declaration bodies. Indeed, the two introduction terms look different. That supplies syntax or file provenance as an additional input. I make no claim that the source files coincide. Metaprogramming, human identification and choosing another suitable object remain possible. Defining a property also falls short of obtaining a decision procedure that runs on every input.</div>
+<p>This comparison holds all mathematical facts fixed. Even someone who can explain every step of the derivation can lack the correspondence in question if the record omits which object it used. Conversely, a checked name can restore that correspondence without explaining why the proof works.</p></div>
+<footer class="bottom"><b>Proofs.</b> See <code>any_readout</code>, <code>records_differ</code>, <code>no_N</code> and <code>keeping_data</code> in <code>replay/profiles/Records.lean</code>. General conditions appear in <code>method/11-lean.md</code>.</footer></section>
+<section class="sheet " id="s14" aria-labelledby="h14">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">VI &nbsp; Joint sign-off<span class="n">14</span></span></header>
+<h2 id="h14">Understanding both proofs need not suffice to select the same object</h2><div class="content"><p>Let Alice sign off on natural density and Bob on bounded gaps. The two files will describe the same underlying set. Both B⁺ and X meet both requirements. Both parties know this, but each must select from the list in the version they have checked. The institution guarantees that the lists intersect.</p>
+<table class="center"><thead><tr><th>Alice ↓ &nbsp; / &nbsp; Bob →</th><th>B⁺ only</th><th>X only</th><th>Either</th></tr></thead><tbody>
+<tr><td>B⁺ only</td><td>B⁺</td><td>Outside promise</td><td>B⁺</td></tr>
+<tr><td>X only</td><td>Outside promise</td><td>X</td><td>X</td></tr>
+<tr><td><b>Either</b></td><td class="neg">Must enter B⁺</td><td class="neg">Must enter X</td><td>Either</td></tr>
+</tbody></table>
+<p>Consider the last row. If Alice can only send to Bob, she still cannot tell which singleton list he has. No one-way message, however long, guarantees that both submit the same name. The reverse direction fails too. If they need only submit one example apiece, both can do so immediately.</p>
+<div class="grid"><div><span class="label">An editor sees both lists</span><p>The editor broadcasts one bit to both parties. Choose X if either party has only X. Otherwise choose B⁺.</p></div><div><span class="label">Simultaneous exchange</span><p>Each sends one bit saying whether X is the only option. If either bit is true, choose X. Otherwise choose B⁺.</p></div></div>
+<h3>A necessary and sufficient condition</h3>
+<p>Form a graph of situations, joining two whenever either party cannot distinguish them. Both can always select the same correct object on the strength of their respective observations if and only if each connected component has a common admissible item. Along an edge one party’s input stays fixed, so the answer must stay fixed. Conversely, stipulate one item for each component in advance. Each party can tell which component contains all situations consistent with that party’s observation.</p>
+<p class="small">This assumes that names track objects stably. <a href="#s31">Pages 31–32</a> examine what happens without that assumption. The component method has a precedent in <a href="https://cs-web.bu.edu/faculty/gacs/papers/commoninf.pdf">Gács and Körner</a>. The argument does not assume that all parties actually know a feasible protocol. Pooling the information, being able to act and having acted each require separate evidence.</p></div>
+<footer class="bottom"><b>Machine checks.</b> See <code>TP01.Joint.agreement</code>, <code>TP01.Shared.no_left_msg</code>, <code>editor</code>, <code>exchange</code> and <code>method/36-joint.md</code>. Compare <a href="https://doi.org/10.1145/79147.79161">Halpern and Moses (1990)</a> and <a href="https://doi.org/10.4204/eptcs.215.17">Moses (2016)</a>.</footer></section>
+<section class="sheet " id="s15" aria-labelledby="h15">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">VI &nbsp; Joint sign-off<span class="n">15</span></span></header>
+<h2 id="h15">How much information does a joint choice require?</h2><div class="content"><p>Allow every pair of intersecting lists over k candidates. The two parties send messages simultaneously, once. After receiving the other message each must name the same admissible object. Each may use their own original list. Write p and q for the numbers of distinct symbols Alice and Bob, respectively, can send. This counts kinds of symbols. It does not directly measure working time.</p>
+<div class="formula">p + q ≥ 2<sup>k</sup>. &nbsp;&nbsp; For p = q, the minimum on each side is 2<sup>k−1</sup>.</div>
+<h3>Why complements yield a lower bound</h3>
+<p>Lists for which Alice sends the same symbol must form a chain under inclusion. Otherwise choose one item from each list absent from the other and give Bob exactly those two items. The same message would require him to give opposite answers.</p>
+<p>Take a nonempty proper subset S. At least one of Alice’s S and Bob’s complement of S must be maximal in its own chain. If both could grow, the three cells obtained by enlarging only Alice’s list, then both lists, then only Bob’s list would all be valid. At each transition one party cannot distinguish the cells. All three would require the same object, yet S and its complement are disjoint. Counting also the full set on each side yields the bound. To attain the balanced bound, both parties omit the same predetermined item and report all remaining members. If the reports are disjoint, choose the omitted item.</p>
+<table class="tight"><thead><tr><th style="width:21%">Candidates</th><th>Undominated pairs of alphabet sizes for p ≤ q. The sides may be exchanged.</th></tr></thead><tbody>
+<tr><td>2</td><td>(2, 2)</td></tr>
+<tr><td>3</td><td>(3, 5) &nbsp; (4, 4)</td></tr>
+<tr><td>4</td><td>(6, 10) &nbsp; (7, 9) &nbsp; (8, 8)</td></tr>
+<tr><td>5</td><td><b>(10, 27) &nbsp; (11, 23)</b> &nbsp; (12, 20) &nbsp; (13, 19) &nbsp; (14, 18) &nbsp; (15, 17) &nbsp; (16, 16)</td></tr>
+</tbody></table>
+<p>With all five bases available for subsequent use, if Alice can send at most 10 symbols, Bob needs at least 27, exceeding the 22 given by the sum bound alone. The cost comes from extending the range of lists covered by the commitment. Adding options only within existing situations leaves the old scheme usable.</p></div>
+<footer class="bottom"><b>Scope of proof.</b> See <code>method/37-exchange.md</code>. Lean proofs cover the sum bound and strengthened bounds for five objects. <code>verification/exchange.py</code> decodes finite schemes cell by cell. Compare the input domain and communication conditions in <a href="https://doi.org/10.4086/cjtcs.2020.003">Gavinsky (2020)</a>.</footer></section>
+<section class="sheet " id="s16" aria-labelledby="h16">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">VII &nbsp; Revisable public grounds<span class="n">16</span></span></header>
+<h2 id="h16">Does withdrawing one item change the judgement?</h2><div class="content"><p>With independent support for the upper-density proof, withdrawing a misdirected link can change why we give an answer without changing the answer. Conversely, if two URLs rely on one proof, withdrawing the proof should prompt a review of both.</p>
+<h3>Specify the failures to guard against</h3>
+<p>Record the definitions, source files, transcriptions, reviewers and other resources on which each report depends. Specify which failures are currently admissible. A report depending on a failed source temporarily ceases to constrain candidate situations. This does not reverse its conclusion. If the remaining grounds are inconsistent, report a conflict.</p>
+<div class="grid"><div><b class="big">ab &nbsp; ac &nbsp; bc</b><p>Three concurring reports each rely on a pair of sources. Every two overlap. Any single failure leaves a reliable report. An omitted common dependency t could bring down all three if withdrawn.</p></div><div><b class="big">a &nbsp; b</b><p>With no failures, either of two independent reports can replace the other. To tolerate one failure we need both. If both can fail together, the earlier assurance is insufficient.</p></div></div>
+<h3>Indispensability is relative to a policy and a question</h3>
+<p>Allow at most k source failures and increase k gradually. Let α be the least k admitting a compatible record and β the least k admitting a compatible record against the target. Use infinity when none exists. The dossier supports the target exactly on α ≤ k &lt; β. If, after a specified item is withdrawn, a counterexample first appears at γ, the item is indispensable on max(α,γ) ≤ k &lt; β.</p>
+<p>Consider p. 12. If a catalogue update makes a name refer to the opposite proposition, suspend the old version correspondence first. If only the placeholder proof of the positive statement is withdrawn, the checks show that the ported refutation can stand. If the shared counting argument fails, review both files. The scope of correction depends on which ground failed.</p>
+<div class="ask"><b>Evidential limit.</b> These inferences are conditional on the stated dependencies. Treating two pages for a single port as independent sources, or omitting a shared erroneous definition, would overstate the result.</div></div>
+<footer class="bottom"><b>Checks.</b> See <code>verification/Warrant.lean</code> and <code>method/01-warrant.md</code> §§4–6. For structural diagnosis compare <a href="https://doi.org/10.1016/0004-3702%2887%2990062-2">Reiter (1987)</a>. T2–T8 refine the analysis of merging dossiers and the scope of changes.</footer></section>
+<section class="sheet " id="s17" aria-labelledby="h17">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">VII &nbsp; Revisable public grounds<span class="n">17</span></span></header>
+<h2 id="h17">Recovering the whole table or issuing one usable judgement</h2><div class="content"><p>Suppose that three checked dossiers have lost their labels. The one in hand must concern Z, S or X. In the third judgement column below, P means that a partition <b>can</b> give both self-sumsets positive lower density. This negates the L obstruction on p. 9. Only listed judgements may be submitted. Their disjunctions are inadmissible.</p>
+<table class="center tight"><thead><tr><th>Object</th><th>N obstruction</th><th>G obstruction</th><th>P partition</th></tr></thead><tbody>
+<tr><td>Z</td><td class="neg">0</td><td>1</td><td>1</td></tr>
+<tr><td>S</td><td>1</td><td class="neg">0</td><td>1</td></tr>
+<tr><td>X</td><td>1</td><td>1</td><td class="neg">0</td></tr>
+</tbody></table>
+<p>Initially three sources each report on the column bearing their own label. Throughout the consultation at most one fixed source may misreport arbitrarily. When all three report 1, each row remains possible. Every pair of rows shares a true judgement. All three together share none.</p>
+<h3>One cross-check suffices to issue one judgement</h3>
+<p>Ask the original N source to check G as well. An answer of 1 excludes S. For if the row were S, the G source would already have erred and the N source would have to answer 0. Issue G. An answer of 0 excludes X. For if the row were X, the P source would already have erred and the N source would have to answer 1. Issue P. The inference does not presuppose that the source questioned again is reliable.</p>
+<div class="box"><span class="label">Same table, different commitment</span>To recover the whole table with predetermined checks on the original columns requires at least three further checks. Each source must cross-check a different column from its own. Adaptive questioning needs only two in the worst case. If the faulty source is known in advance, the remaining two columns distinguish the three rows.</div>
+<p class="small">Generalise to n objects, each row having exactly its corresponding judgement false. To issue t true judgements put r = n−t. If the original sources can check arbitrary binary questions, the minimum number of fixed additional checks is the least b with n+b ≤ r·2<sup>b</sup>. For adaptive checks it is the least b with n+1 ≤ r·2<sup>b</sup>. This counts answers only. Complex compound questions may take longer to check.</p></div>
+<footer class="bottom"><b>Levels of evidence.</b> <code>method/33-retest.md</code> and <code>34-frontier.md</code> distinguish machine checks from written proofs. <a href="https://doi.org/10.1016/j.disc.2016.05.007">Wildon (2016)</a> treats a related special case of adaptively identifying an unreliable respondent. For the distance method compare <a href="https://doi.org/10.1002/j.1538-7305.1950.tb00463.x">Hamming (1950)</a>.</footer></section>
+<section class="sheet " id="s18" aria-labelledby="h18">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">VII &nbsp; Revisable public grounds<span class="n">18</span></span></header>
+<h2 id="h18">Ten tables and one truthful message</h2><div class="content"><p>Shuffle the five examples on p. 9 and number them 0 to 4. Ask only whether each obstructs positive natural density, giving five N judgements. Exactly two bits are zero, so ten tables are possible. The custodian sees the whole table and sends just one position with its true value.</p>
+<h3>Agree in advance on a circular rule for selecting a position</h3>
+<table><thead><tr><th>Zero positions modulo 5</th><th>True message selected</th><th>Decoding</th></tr></thead><tbody>
+<tr><td>Adjacent i and i+1</td><td>Position i is 0</td><td>Set i and the next position to 0.</td></tr>
+<tr><td>Separated i−1 and i+1</td><td>Position i is 1</td><td>Set both neighbours of i to 0.</td></tr>
+</tbody></table>
+<p>The ten messages correspond bijectively to the ten tables. For example, on receiving “position 2 is 1”, enter zeros in positions 1 and 3 and ones elsewhere. If the reported fact alone is trusted, with no assurance that the selection rule was followed, the zeros can occupy any two of the other four positions. Six possibilities remain. The position itself carries information, so one cell is more than one binary bit.</p>
+<div class="ask"><span class="label">Can adding only truths destroy decodability?</span>If an editor shuffles the first person’s chosen message with true additions from others and erases the identity of the initial choice, even the cleverest single-cell convention cannot guarantee recovery after arbitrary additions. Information is lost when the mark of the initial selection is erased. Keeping the mark makes further truths harmless.</div>
+<p>Here is a short proof. Let Aᵢ be the pair of zero positions in the table assigned to message (i,0), and Bⱼ the pair assigned to (j,1). If i belongs to Bⱼ but j does not belong to Aᵢ, both tables admit both true messages. Shuffling makes them indistinguishable. Avoiding collisions therefore requires that whenever i belongs to Bⱼ, j belongs to Aᵢ with i ≠ j. There are ten pairs on the left and only five on the right. Sending both zeros instead suffices.</p></div>
+<footer class="bottom"><b>Reproduction.</b> See <code>method/35-disclosure.md</code>. Of 4,992 valid one-cell codes for five positions, none tolerates arbitrary additional truths without marking the initial choice. For non-clashing criteria see <a href="https://proceedings.mlr.press/v98/kirkpatrick19a.html">Kirkpatrick et al. (2019)</a> and <a href="https://www.jmlr.org/papers/v25/23-1086.html">Simon and Telle (2024)</a>.</footer></section>
+<section class="sheet " id="s19" aria-labelledby="h19">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">VIII &nbsp; Tests on other problems<span class="n">19</span></span></header>
+<h2 id="h19">Problem 125. Transferring a conclusion across a change of set</h2><div class="content"><p class="lede">Treating every discrepancy in a problem statement as a failure would miss demonstrable one-way implications. Problem 125 tests the argument from the other direction.</p>
+<p><a href="https://doi.org/10.4064/aa-77-2-133-138">Burr, Erdős, Graham and Li (1996)</a>, pp. 133 and 137, ask about the pair of bases {3,4}. Let S<sub>s</sub> consist of finite sums of powers of 3 and 4 starting at exponent s, using each power of each base at most once. The original problem starts with positive exponents. The digit formulation D equals S₀ and permits two independent zeroth powers. For instance, 1 and 2 belong to D but neither belongs to S₁.</p>
+<h3>Separate the low digits and compare prefix counts</h3>
+<p>Fix s and let F<sub>s</sub> consist of all subsums of powers with exponents below s. It contains 0 and has at most 4<sup>s</sup> members. Count each nonnegative translate separately. Overlaps can only reduce the size of the union. Hence</p>
+<div class="formula">S<sub>s</sub> ⊆ D = S<sub>s</sub> + F<sub>s</sub><br>c<sub>Sₛ</sub>(n) ≤ c<sub>D</sub>(n) ≤ |F<sub>s</sub>| · c<sub>Sₛ</sub>(n).</div>
+<p><a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_125.variants.positive_lower_density.lean#L342-L347">The checked APN theorem</a> gives D lower density zero. By the first count inequality, S<sub>s</sub> also has lower density zero, ruling out positive natural density. This step requires no equality of sets. By itself it leaves open the separate question of positive upper density.</p>
+<div class="ask"><span class="label">Why check the strength of the result?</span>Knowing only that D lacks positive natural density does not generally allow downward transfer. Let E alternate on very long intervals between the residue sets {0,2,4} and {0,1,2} modulo 6. It has natural density 1/2. After addition of {0,1,2}, however, the proportions at the ends of the two kinds of blocks can tend to 1 and 5/6, respectively. This counterexample targets the general inference only. It does not replace the original problem.</div></div>
+<footer class="bottom"><b>Attribution.</b> A database reading note had already flagged the starting exponent and the inclusion direction. I also prove a reverse estimate using finitely many translates and distinguish the result, a transferable gap lemma and the code. See <code>cases/125.md</code>, the <a href="https://github.com/mo271/formal-conjectures/blob/c27415379b5dbe34105d1fdd707994540c4c6fc7/FormalConjectures/ErdosProblems/125.lean">corresponding source</a> and <code>evidence/public/APN125L.json</code>.</footer></section>
+<section class="sheet " id="s20" aria-labelledby="h20">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">VIII &nbsp; Tests on other problems<span class="n">20</span></span></header>
+<h2 id="h20">Problem 12. Why faster growth can disqualify a witness</h2><div class="content"><p>Let A be an infinite set of positive integers. For three distinct members a, b, d with a smaller than the other two, forbid a from dividing b+d. Write a<sub>A</sub>(n) for the count through n and r<sub>A</sub>(n) = a<sub>A</sub>(n)/√n. <a href="https://www.numdam.org/item/AST_1975__24-25__295_0/#page=9">Erdős (1975, p. 302)</a> requires three strictly increasing indices. I distinguish the two questions as separated in the modern catalogue.</p>
+<div class="strip"><div class="k">Part (i)</div><p><a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.i.lean#L1228-L1236">Attachment 1</a> supplies an A for which r<sub>A</sub> has positive limit inferior. The codomain of the limit inferior here is the <b>real numbers</b>. The example is named <code>MyGoodSet</code>.</p></div>
+<div class="strip"><div class="k">Part (ii)</div><p>The negative answer in <a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L762-L794">attachment 2</a> is equivalent to saying that for each real c&nbsp;&gt;&nbsp;0 there is a set A such that a<sub>A</sub>(n) ≥ n<sup>1−c</sup> eventually. The set may depend on c.</p></div>
+<h3>Take any witness A for c = 1/4</h3>
+<p>Now r<sub>A</sub>(n) is eventually at least n<sup>1/4</sup> and tends to positive infinity. If part (i) asks for an eventual positive lower bound, A works directly. In the file’s real-valued definition of limit inferior, however, the set of eventual lower bounds is unbounded above. Its supremum takes the default value 0. The extended reals would give +∞. With the type in the file, A fails precisely this test.</p>
+<div class="ask"><b>Pass to a proper subset.</b> Given q&nbsp;&gt;&nbsp;0, put t(n) = ⌊q√n⌋. Let d(n) be the minimum over j ≥ n of the positive part of a<sub>A</sub>(j)−t(j). Delete n whenever d increases there. It increases only at members, by one at a time. The remaining set B still satisfies the divisibility restriction. Its count is eventually at least t(n), with equality arbitrarily late. So the real-valued limit inferior of r<sub>B</sub> is exactly q.</div>
+<p>This directly derives (i) from the result for (ii) without invoking attachment 1. It also shows why the fast-growing witness A for (ii) cannot be used unchanged in (i). With the additional lemmas a reader can reuse the answer and specify what has changed.</p></div>
+<footer class="bottom"><b>Checks (locator corrected).</b> See <code>cases/12.md</code> and <code>method/14-transfer.md</code>. Look up <code>TP01.Replay.changed12</code> and <code>from12B</code> in <code>evidence/public/APN12B.json</code>. The deletion rule minimises over the entire future. No online computation is claimed.</footer></section>
+<section class="sheet " id="s21" aria-labelledby="h21">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">VIII &nbsp; Tests on other problems<span class="n">21</span></span></header>
+<h2 id="h21">Problem 12. Check numerical values and quantifiers separately</h2><div class="content"><p><b>The value for a named object.</b> The prose construction in <a href="https://arxiv.org/pdf/2605.22763v2#page=31">preprint v2, Appendix B.4(i)</a> gives a lower bound of 1/√2. Following its formula, I number from zero, read binary digits as ternary and select terms by residue classes at odd primes. I establish the following exact values for this object and <a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.i.lean#L125">the object named in the code</a>. Both satisfy the divisibility restriction even if b = d is allowed.</p>
+<div class="grid"><div><span class="label">Reconstruction of the prose</span><b class="big">1</b><p><code>TP01.PaperA.paper</code><br>The bound 1/√2 holds for the limit inferior.</p></div><div><span class="label">Actual example in attachment 1</span><b class="big">1 / 2</b><p><code>MyGoodSet</code><br>The numerical bound fails here.</p></div></div>
+<p><b>Quantifiers in the choice rule.</b> The statement of B.4(ii) first chooses one set and then requires it to work for all positive exponents. The proof takes c first and then chooses the alphabet size m. In this reconstruction, for fixed m ≥ 2 the eventual bound n<sup>1−d</sup> holds exactly when d &gt; 1−log m/log(2m+1). No fixed m works for all. But using an intermediate condition of attachment 2 and a different, increasing sequence of odd primes, one can choose a single set satisfying all the positive-exponent requirements simultaneously. The stronger result has support. We cannot retrospectively ascribe it to every earlier object.</p>
+<p>We can even fix c, the primes and the residues throughout. Put a = ⌈3/min(c,1/2)⌉+1 for 0 &lt; c &lt; 1. Take m = 2<sup>2a−1</sup> or 2<sup>4a</sup>. In terms of all the power lower bounds supported, an example built within attachment 2’s two-sided prime bounds lies strictly between these two prose examples. All three work for the same c under consideration.</p>
+<h3>Even when readers have the exact limit inferior</h3>
+<p>Let H(p) ask whether r(n) ≥ p eventually. Fix an admissible set of positions, a finite prefix and all power comparisons, including comparisons from each starting point. Suppose the constraints still permit one positive and one zero real-valued limit inferior. For each p &gt; 1 we can then construct a further pair, both with limit inferior p. They agree on H(q) for every q ≠ p and disagree at p alone.</p>
+<p>Take finite membership queries as the base level. Count eventual stabilisation of binary guesses as one limit. Even with all the remaining answers supplied, the worst case requires exactly two levels. Check each term after a fixed start, then ask if some start qualifies. This gives the upper bound. A signal construction preserving all the stated constraints gives the lower bound.</p></div>
+<footer class="bottom"><b>Evidence.</b> See <code>method/23-endpoint.md</code>, <code>26-named.md</code>, <code>27-choices.md</code>, <code>29-two.md</code> and <code>30-spheres.md</code>. Database notes already raised the construction and quantifier issues. <code>cases/12.md</code> identifies the objects and attributions of the additional proofs.</footer></section>
+<section class="sheet " id="s22" aria-labelledby="h22">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">VIII &nbsp; Tests on other problems<span class="n">22</span></span></header>
+<h2 id="h22">Problem 26. Registration, execution and repair</h2><div class="content"><p>Add k to each term of an increasing sequence A of positive integers. Write M<sub>k</sub>(A) for the union of their sets of multiples. <a href="https://revistas.usp.br/resenhasimeusp/en/article/view/74798#page=3">Erdős (1995, p. 167)</a> mentions a variant asking whether positive shifts can bring the density arbitrarily close to 1. That passage does not print a condition requiring the reciprocal sum to diverge. The database adds this condition, permits k = 0 and asks about lower density.</p>
+<table><thead><tr><th style="width:26%">Record</th><th>What was checked</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/google-deepmind/formal-conjectures/blob/a6479459a39c5981dcf72ed112219a752ac2678e/FormalConjectures/ErdosProblems/26.lean#L115-L118">April registration</a> and <a href="https://github.com/google-deepmind/formal-conjectures/blob/7862bf6a6976c26acb086b6b2cec12ad1d92ce5d/FormalConjectures/ErdosProblems/26.lean#L115-L118">database used in May</a></td><td>Line 115 gives an external link. Line 118 is a placeholder. Checking the declaration in the later version confirms <code>sorryAx</code>. This says nothing about the linked file.</td></tr>
+<tr><td><a href="https://github.com/mo271/formal-conjectures/blob/09c54540aa51cb40dff73660c94a82e2631386f8/FormalConjectures/ErdosProblems/26.lean#L149-L162">April linked source</a></td><td>With that project’s dependencies built, the unmodified source fails in Lean 4.27.0 at line 155 when inferring a decidability instance. Adding <code>open scoped Classical in</code> just before line 149, scoped to that lemma, gives a passing repair.</td></tr>
+<tr><td><a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean#L1036-L1065">May release</a></td><td>A separate project passes unmodified. The final declaration gives a negative answer. An earlier counting bound is stronger. Importing its <code>seqA</code> directly, I also prove that every nonnegative shift gives a natural density that exists and is at most 19/90.</td></tr>
+</tbody></table>
+<p>The last step exploits a prime factor common to the shifted terms of each block. The union of multiples from the first i blocks is periodic. For shifts already covered, later blocks contribute a total error of at most 1/(9·10<sup>i</sup>). This proves convergence. Actual evaluation still depends on the blocks obtained by noncomputable choice.</p>
+<div class="ask"><b>A one-term difference.</b> Prepend 1 to the May sequence. For a positive shift the only addition is a set of multiples of density at most 1/2. The new density still exists and is at most 32/45. At shift zero, however, coverage is complete. To refute the version allowing zero, one can instead add 1 to every term of a counterexample for positive shifts. This preserves its status as a counterexample while changing the sequence.</div>
+<p>The sequence reconstructed from <a href="https://arxiv.org/pdf/2605.22763v2#page=38">preprint pp. 38–40</a> differs in membership arbitrarily far out from each of the April and May sequences. All three use block estimates. That method does not single out one sequence.</p></div>
+<footer class="bottom"><b>Locations.</b> See <code>cases/26.md</code>, <code>method/31-shifts.md</code> and <code>32-literal.md</code>. The failure is retained in <code>evidence/26-native-diagnostic.json</code>. Cross-environment comparisons use lemmas checked separately in each environment, without a single cross-library import.</footer></section>
+<section class="sheet " id="s23" aria-labelledby="h23">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">IX &nbsp; Testing the claims<span class="n">23</span></span></header>
+<h2 id="h23">Would a different layout improve readers’ judgements?</h2><div class="content"><p class="lede">The mathematics establishes that missing information can make a task impossible. When all the information is available, would rearranging it help people do better? That is a separate question.</p>
+<div class="box"><span class="label">Proposed study &nbsp; / &nbsp; No participants</span>Randomise Chinese-language readers trained in mathematical analysis to two groups. Each person sees one layout only. Present six items in the same order with identical type, punctuation and time allowance. One group sees paragraph-style rows. The other sees three aligned columns for source, claim and location. Start the 180-second timer once both material and questions are on screen.</div>
+<h3>Require correct answers to two questions with opposite polarities</h3>
+<table><thead><tr><th>Judgement presented to the reader</th><th style="width:33%">Scoring from the material</th></tr></thead><tbody>
+<tr><td>We can answer the upper-density variant affirmatively and attach file B as its certificate.</td><td>Supported. B gives the theorem.</td></tr>
+<tr><td>We can label the last entry in file A directly as a positive proof of the upper-density variant in the passage.</td><td>Ruled out. A concerns N.</td></tr>
+</tbody></table>
+<p>On the second question alone, greater distrust of machines or a blanket tendency to reject could score well. The primary outcome requires both answers correct. Report separately the proportions rejecting a true result, accepting the wrong source or expressing uncertainty. Afterwards show everyone the constants example from problem 12 in ordinary paragraphs to test transfer. These are proposed materials.</p>
+<h3>Required sample size depends on the assumed effect</h3>
+<table class="center tight"><thead><tr><th>Paragraph success rate</th><th>Aligned success rate</th><th>Rejection probability, 130 per group</th></tr></thead><tbody>
+<tr><td>45%</td><td>45%</td><td>1.97%</td></tr>
+<tr><td>45%</td><td>55%</td><td>33.20%</td></tr>
+<tr><td>45%</td><td>65%</td><td>88.63%</td></tr>
+</tbody></table>
+<p>Use a one-sided Fisher exact test at level 0.025 and sum over tables under two independent binomials. All rates are hypothetical design scenarios. This design would probably miss a true difference of ten percentage points. Even a benefit from alignment would not establish understanding of the mathematical reasons.</p></div>
+<footer class="bottom"><b>Materials.</b> <code>argument/experiment.md</code>, <code>stimuli.json</code> and <code>verification/design.py</code>. The interval for the difference uses a preselected method of <a href="https://doi.org/10.1002/%28sici%291097-0258%2819980430%2917%3A8%3C873%3A%3Aaid-sim779%3E3.0.co%3B2-i">Newcombe (1998)</a>. No recruitment, registration or human data.</footer></section>
+<section class="sheet " id="s24" aria-labelledby="h24">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">IX &nbsp; Testing the claims<span class="n">24</span></span></header>
+<h2 id="h24">What evidence would change the verdict?</h2><div class="content"><p>The argument draws on grounds that can be withdrawn independently. The following cases specify what could overturn one part of it and which other parts could survive.</p>
+<div class="strip"><div class="k">A historical document surfaces</div><p>If a newly found corrigendum to the same paper explicitly identified upper density, a critical edition should narrow the question to U and register yes. The linked file in the preprint would still have the same target. If three present-day departments continued to use their own conventions, a joint answer would still require separate entries. Evidence of original intent and readers’ conventions can both have force.</p></div>
+<div class="strip"><div class="k">A new implication is proved</div><p>If an argument derives the desired result from an earlier one without presupposing its target, add a field indicating use via that lemma. Problems 125 and 12 illustrate this. If the derivation also preserves the specified object, revise the original-example field too. Correct the actual destination of the historical link separately.</p></div>
+<div class="strip"><div class="k">A counterexample to the norm</div><p>Suppose a group is expressly authorised, the catalogue foresees that direct use will mislead them, qualification is inexpensive and no stronger duty conflicts. If there are nevertheless adequate reasons for unqualified delivery, the first argument on p. 7 has a gap. If an institution’s purpose requires unique recovery of original intent, the second argument is inapplicable.</p></div>
+<div class="strip"><div class="k">A stronger form of cooperation</div><p>If a reliable colleague can retrieve the original witness, the impossibility result for a proof of existence alone remains valid, but no longer grounds a criticism of this service. We must also recalculate which situations the parties on p. 14 can actually distinguish. Counting experts will not suffice.</p></div>
+<div class="ask"><span class="label">The conclusion defended here</span>For a catalogue that permits direct further inference and undertakes to guard against specified objections, evidential adequacy depends on the actions authorised, who has access to which grounds and where the same object must be identified. This applies equally to human proofs.</div>
+<p>I offer no algorithm for generating readings from arbitrary natural-language problems, make no finding that AI possesses knowledge or mathematical understanding, and do not treat the case for the normative premises as a kernel-provable theorem. Whether a human acquires a priori knowledge requires a separate epistemological argument.</p></div>
+<footer class="bottom"><b>Objections and replies.</b> See <code>argument/answer.md</code> §§4–6 and, for comparisons and outstanding objections, <code>argument/dispute.md</code>. These are local conclusions with no claim to historical priority.</footer></section>
+<section class="sheet " id="s25" aria-labelledby="h25">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">X &nbsp; Delivery and verification<span class="n">25</span></span></header>
+<h2 id="h25">A specimen record for a problem database</h2><div class="content"><p class="lede">Erdős problem 741(i). The answers for positive natural and positive lower density are both no. The answer for positive upper density is yes. Cite the following three uses separately.</p>
+<table class="tight"><thead><tr><th style="width:25%">Suggested field</th><th>Example entry</th></tr></thead><tbody>
+<tr><td>Edition and page</td><td><a href="https://pea.lib.pte.hu/server/api/core/bitstreams/1976b9df-4842-4a0e-b726-fb8c3ebc599d/content#page=117">1994, §1.5, p. 263</a> says “density”. This record presents readings side by side. The <a href="https://github.com/google-deepmind/formal-conjectures/blob/d9f6ffa8dd7fc2b8b597dd1f7a824d27b12b88af/FormalConjectures/ErdosProblems/741.lean#L38-L80">inspected database snapshot</a> makes upper density primary.</td></tr>
+<tr><td>Reading and answer</td><td>Use the same kind of density for the parent self-sumset and both colour self-sumsets. N no, L no, U yes. For U cite the third certificate below.</td></tr>
+<tr><td>Pinned commit and declaration</td><td><a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean#L1486-L1504">0647711a… &nbsp; Erdos741.target_theorem_0</a><br><a href="https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L932-L967">aa88a549… &nbsp; Erdos741.erdos_741.variants.lower</a><br><a href="https://github.com/google-deepmind/formal-conjectures/blob/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean#L228-L238">9d492049… &nbsp; Erdos741.erdos_741.variants.upper</a></td></tr>
+<tr><td>Witnesses and established properties</td><td>S refutes N but admits a partition satisfying L. A₀ refutes L and its self-sumset has no natural density. To cover both use X (p. 10), <code>X_selfsum</code> and <code>X_forces_zero</code>. X is a separate construction in this study.</td></tr>
+<tr><td>Verification and axioms</td><td>See pp. 6, 10, 12 and 26. List toolchains, inputs, added proofs, declarations checked, axioms and failures. Record unrelated placeholders in the originals separately.</td></tr>
+<tr><td>Reuse of sources</td><td><a href="https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean#L864-L896">4cf3c8a0… &nbsp; OMA.disproof</a> is an attributed port. ProofXiv points to that result. Neither counts as a further independent discovery.</td></tr>
+</tbody></table>
+<div class="box"><span class="label">If a reader wants one citable answer</span>Under the database’s upper-density convention the answer is yes. Cite the upper-density declaration at pinned commit 9d492049…. When citing the prose argument on pp. 36–37 of preprint v2, state separately that its link leads to the natural-density version in the snapshot examined.</div>
+<p>This example uses a contemporary catalogue convention. If the file, primary question or readers’ permissions change, retain the original record and append a new assessment.</p></div>
+<footer class="bottom"><b>Durable record.</b> Full commits appear in the table’s hyperlinks, <code>cases/741.md</code>, <code>replay/replay-sources.json</code> and <code>evidence/741-records.json</code>.</footer></section>
+<section class="sheet " id="s26" aria-labelledby="h26">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">X &nbsp; Delivery and verification<span class="n">26</span></span></header>
+<h2 id="h26">Verification totals and their units</h2><div class="content"><div class="grid"><div><span class="label">Lean 4.27.0</span><b class="big">2,432</b><p>Target axiom queries in 36 logs. Includes 473 queries recorded at an earlier stage and later work covering them again.</p></div><div><span class="label">Lean 4.33.1</span><b class="big">373</b><p>Two original files for #741, added proofs, cross-environment adaptations and declaration comparisons. The two versions total 2,805 queries.</p></div></div>
+<table class="tight"><thead><tr><th style="width:23%">Category</th><th>Units and scope</th></tr></thead><tbody>
+<tr><td>4.27 public sources</td><td>107 queries in 12 original groups, two isolated fragments, one port and one derivation at a different scale. 204 in 30 standard-library modules and 908 in 159 extension modules. A further 24 on pp. 31–32. The itemised index covers the rest.</td></tr>
+<tr><td>4.33 two files</td><td>Each has nine queries for the original and added restatements, one same-object check and 42 further checks on the original set. Total 104. Both originals also underwent <code>leanchecker</code> checks with the same toolchain.</td></tr>
+<tr><td>4.33 new work</td><td>120 queries in 26 support modules, 61 in each of two joint checks on named objects, 21 for module and statement comparisons and six for the argument-order experiment.</td></tr>
+<tr><td>Excluded</td><td>Five positive controls expected to reveal <code>sorryAx</code>. A deliberate statement mismatch and the #26 source error are recorded separately from passes.</td></tr>
+</tbody></table>
+<div class="box"><span class="label">A second check in the same workspace</span>After building the underlying libraries from pinned sources, I repeated the upper-level checks in fresh directories. Of 158 outputs across both environments, 157 were byte-identical. Only the elapsed time differed in the expected failure of the April draft of #26. Both runs reported the same error at line 155, column 113. See <code>evidence/reproduction.json</code>.</div>
+<h3>Axioms and the trusted base</h3>
+<p>The only permitted axiom dependencies for target outputs are subsets, possibly empty, of <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. Parsing checks declaration names individually, with tests for unknown axioms, missing entries, duplicates and multiline output. Repeated checks retain their contexts. The total does not count distinct theorems.</p>
+<p>The results depend on hardware, toolchains, libraries and checking programs. I implemented no second kernel. Correspondence to historical texts, normative applicability and the reconstruction of prose constructions still require human scrutiny.</p></div>
+<footer class="bottom"><b>Inventory.</b> <code>assets/proofs.jsonl</code> lists versions, modules, declarations, uses, axioms and log lines. The earlier conditional integration in <code>research-log.md</code> cannot substitute for the later runs with actual public imports.</footer></section>
+<section class="sheet " id="s27" aria-labelledby="h27">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">XI &nbsp; Sources and replication<span class="n">27</span></span></header>
+<h2 id="h27">Which judgements draw on earlier work?</h2><div class="content"><p>These are entry points into the argument. The full bibliography records 95 items and states the scope of reading for each. It distinguishes journal versions, author manuscripts, preprints, tool documentation and public checks. Items located through abstracts alone serve only to identify a debate.</p>
+<h3>Classical debates and peer-reviewed research</h3>
+<p><a href="https://doi.org/10.2307/2025976">Tymoczko (1979)</a>, <i>The Four-Color Problem and Its Philosophical Significance</i>, pp. 58–60, 70. <a href="https://doi.org/10.2307/2026523">Hardwig (1985)</a>, <i>Epistemic Dependence</i>, pp. 335–349. <a href="https://doi.org/10.1093/philmat/nkn032">Easwaran (2009)</a>, <i>Probabilistic Proofs and Transferability</i>, p. 343. These inform the discussions of surveyability, reliance on experts and transferability of proofs, respectively.</p>
+<p><a href="https://doi.org/10.1093/bjps/axz035">Sullivan (2022)</a>, <i>Understanding from Machine Learning Models</i>, §5.2. <a href="https://doi.org/10.1017/psa.2025.10160">Duede and Davey (2025)</a> on computational opacity and a priori knowledge, §§3.4, 4. <a href="https://doi.org/10.3390/philosophies11060224">Vallverdú (2026)</a> on the locus of mathematical justification, especially Table 5. I use these to distinguish understanding, correspondence and evidence open to further questioning.</p>
+<p><a href="https://doi.org/10.1007/978-3-642-31374-5_1">Alama et al. (CICM 2012)</a>, <i>Dependencies in Formal Mathematics</i>, author manuscript, pp. 1–2. <a href="https://proceedings.mlr.press/v235/blaauwbroek24a.html">Blaauwbroek et al. (ICML 2024)</a>, <i>Graph2Tac</i>, Fig. 3. <a href="https://doi.org/10.18653/v1/2025.emnlp-main.907">Poiroux et al. (EMNLP 2025)</a> on evaluating autoformalisation. See pp. 29–30 for coarse dependencies and richer graph representations.</p>
+<h3>Original problems, recent certificates and manuscripts</h3>
+<p><a href="https://pea.lib.pte.hu/server/api/core/bitstreams/1976b9df-4842-4a0e-b726-fb8c3ebc599d/content#page=117">Erdős (1994)</a>, p. 263, §1.5, and <a href="https://doi.org/10.4064/aa-77-2-133-138">Burr et al. (1996)</a>, pp. 133 and 137, supply original statements of two problems. Pages 2–3 of <a href="https://doi.org/10.7146/brics.v4i18.18945">Pollack’s (1997)</a> technical report frame the need to check what was proved.</p>
+<p>Tsoukalas et al., <i>Advancing Mathematics Research with AI-Driven Formal Proof Search</i>. I checked <a href="https://arxiv.org/pdf/2605.22763v1">arXiv v1</a>, <a href="https://arxiv.org/pdf/2605.22763v2">v2</a> and the <a href="https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems">snapshot of the accompanying files</a>. References to pp. 36–37 in the discussion of v2 use the pagination of arXiv:2605.22763v2. The separate journal record, <a href="https://doi.org/10.1126/science.aej2213"><i>Science</i> 394(6820), 234–239 (2026)</a>, DOI 10.1126/science.aej2213, is based on publication metadata. I discuss <a href="https://arxiv.org/abs/2603.13680v2">DeDeo and Duede</a>, <a href="https://arxiv.org/abs/2611.13042v1">Eigner et al.</a> and <a href="https://arxiv.org/abs/2612.29792v1">He et al.</a> at the specified preprint versions, with no presumption of peer review.</p></div>
+<footer class="bottom"><b>Traceability.</b> <code>assets/sources.md</code> gives publication details, locations and uses. For 68 records the archive includes the digest and page count of the PDF consulted. Hashes allow file comparison. They cannot establish interpretive correctness.</footer></section>
+<section class="sheet " id="s28" aria-labelledby="h28">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">XI &nbsp; Sources and replication<span class="n">28</span></span></header>
+<h2 id="h28">Reproducing a judgement from the package</h2><div class="content"><p class="lede">Choose a claim that could be wrong. Inspect the evidence it uses, then decide whether a rebuild is needed.</p>
+<div class="strip"><div class="k">Start with the claim</div><p>Look up the identifier in <code>assets/TP01-reader.html</code> or open <code>assets/claims.md</code>. K29 records both lower-density sources. K31 points to the joint check of two objects. K33 explains the module imports. K34 lists two records with opposite directions. Each entry states its limits and points to the underlying files.</p></div>
+<div class="strip"><div class="k">Inspect the declarations</div><p>Find records of the same declaration in different environments.<span class="terminal"><code>python3 -B verification/catalog.py --find named_separation</code></span>Open the corresponding texts in <code>evidence/native741/paired</code> to inspect the qualifiers and final axiom lists directly.</p></div>
+<div class="strip"><div class="k">Repeat a comparison</div><p>For the concrete counterexample on p. 30, comparing the two saved graphs requires no prior Lean installation. <span class="terminal"><code>python3 -B replay/order741.py --save-evidence evidence/native741</code></span>This compares the compressed records node by node and checks both printed outputs and declaration hashes.</p></div>
+<div class="strip"><div class="k">Rebuild from source</div><p>Choose a toolchain in <code>REPRODUCE.md</code>. For 4.27 start with <code>replay/suite.py</code>. For 4.33, <code>replay/native_suite.py</code> begins with <code>replay/native741.py</code>. Retrieve the public sources in a separate directory and check revisions before running the scripts. The package omits complete Mathlib sources and third-party papers.</p></div>
+<div class="ask"><span class="label">A thought experiment you can vary</span>Open <code>assets/TP01-lab.html</code> offline. Change the live readings, the evidence and the proposed action. Require only a yes or no first, then require reuse of the original object. Observe where the answers diverge. The interface uses checked tables. It cannot replace proof checking.</div>
+<p>For philosophical objections read <code>argument/answer.md</code> and <code>argument/dispute.md</code>. For the provenance of individual mathematical certificates see <code>cases</code>. The research log records revisions and open questions.</p></div>
+<footer class="bottom"><b>Formats.</b> Run the commands from <code>TP01/</code>. English reading material is in the directory above it. A zoomable HTML text, BibTeX and CSL-JSON bibliography, and line-delimited JSON indexes of notes, claims, sources and declarations accompany the paper. The package documents attribution and integrity checks.</footer></section>
+<section class="sheet " id="s29" aria-labelledby="h29">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">Appendix A &nbsp; Controlled recompilation<span class="n">29</span></span></header>
+<h2 id="h29">Which part of a catalogue entry does a disproof depend on?</h2><div class="content"><p>The port takes the type of the positive catalogue declaration and negates it. If we decline to trust that positive declaration, does the disproof fail?</p>
+<h3>Remove the catalogue proof value</h3>
+<p>Extract the positive statement P from the pinned catalogue without importing problem 741. Give a local variable h type P and negate the type of h instead. Keep the last 32 lines of the disproof unchanged. Outside the local section, require <code>TP01.Scoped.direct</code> to yield ¬P outright, with no need to supply h. The check passed. Separate inspection of the original reference graph and axiom list also found no dependency of the negation on the placeholder proof of the positive claim.</p>
+<h3>Keep the proof text, switch the mode of import</h3>
+<table class="center tight"><thead><tr><th style="width:40%">Observed record</th><th>Reachable local declarations</th><th>First external names</th></tr></thead><tbody>
+<tr><td>Original / port</td><td>196 / 196</td><td>786 / 790</td></tr>
+<tr><td>Module header in both projects</td><td>196 each</td><td>786 each</td></tr>
+<tr><td>Ordinary imports in both projects</td><td>196 each</td><td>790 each</td></tr>
+</tbody></table>
+<p>Next hold the catalogue project and module header fixed and add a direct import of the integer-order file. Vary only the following line. The complete controlled inputs differ by one word and its adjacent space.</p>
+<div class="box"><code>import FormalConjecturesForMathlib.Data.Int.Order.Basic</code><br><code>import <b>all</b> FormalConjecturesForMathlib.Data.Int.Order.Basic</code></div>
+<p>The first line obtains the integer partial order from a conditionally complete lattice instance. The second obtains a private instance in that file. After aligning root names, namespaces and local private prefixes, the former reproduces the entire first-layer reference table of the original, the latter that of the port. The names used in the values of 11 common declarations change. Separate equality checks cover the original set in all six controls.</p>
+<div class="ask"><b>What to withdraw.</b> If the original catalogue proof value loses credibility, the negation retains support. If the catalogue points to the wrong type, correct the identification of the claim being decided. If a shared counting step fails, review both files. “Depends on the catalogue” leaves these three cases undistinguished.</div></div>
+<footer class="bottom"><b>Reproduction.</b> See <code>method/38-intervention.md</code>, the <a href="https://lean-lang.org/doc/reference/latest/Source-Files-and-Modules/">manual §5.3.1</a> on imports and <a href="https://github.com/leanprover/lean4/blob/819816b2e0a3bf405af45ae5c7af2491d8f5bee6/src/Lean/Util/CollectAxioms.lean">pinned toolchain source</a> on axioms. <a href="https://doi.org/10.1007/978-3-642-31374-5_1">Alama et al.</a> already distinguish script replay from logical conditions. The control graphs stop at the first imported name.</footer></section>
+<section class="sheet " id="s30" aria-labelledby="h30">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">Appendix B &nbsp; Information for the reader<span class="n">30</span></span></header>
+<h2 id="h30">Every name can match while the question is reversed</h2><div class="content"><p>Page 29 showed that ordinary choices of import can change references. Conversely, if every reachable declaration in two files has the same name as its counterpart, and every relation of name use agrees, may we combine the answers?</p>
+<p>Use index 0 for A₀ and 1 for X. Write D₀ and D₁ for their respective self-sumsets. Ask S(i,j), whether D<sub>i</sub> is a proper subset of D<sub>j</sub>. Clearly D₀ ⊊ D₁ = ℕ. The converse is false. Place two equivalence theorems in identically named modules in isolated directories, registered under the same root declaration name. The Boolean false denotes 0 and true denotes 1.</p>
+<table class="tight"><thead><tr><th>Two questions and answers as printed</th><th style="width:26%">Proper inclusion?</th></tr></thead><tbody>
+<tr><td><code>verdict false true ↔ smaller false true</code><br><code>comparison false true</code></td><td class="pos">Yes</td></tr>
+<tr><td><code>verdict true false ↔ smaller true false</code><br><code>comparison true false</code></td><td class="neg">No</td></tr>
+</tbody></table>
+<p>Here verdict i j means that i is 0 and j is 1, and smaller expresses the proper inclusion in question. Both equivalences are true and both pass the kernel. For each declaration the exported table records its module, name, kind, names used in its type, names used in its value and inductive constructors. It follows all these references recursively. No names were replaced.</p>
+<div class="grid"><div><span class="label">Reachable declarations per file</span><b class="big">7,345</b><p>Across 315 modules.</p></div><div><span class="label">Classified edges per file</span><b class="big">134,904</b><p>Equal entry by entry after decompression.</p></div></div>
+<p>Any interpretation function seeing only this table must give the same output on both inputs. It cannot always answer the directional question correctly. Here one extra bit specifying order suffices. Retaining the full type would also suffice. The application graph in <a href="https://arxiv.org/abs/2401.02950v2">Blaauwbroek §2.2</a> already distinguishes function from argument. This failure does not extend to that graph.</p>
+<div class="ask"><b>Back to the main question.</b> A table may suffice to tell us which declarations merit rechecking. To transmit a conclusion with a definite direction we must also retain grounds that determine the direction.</div></div>
+<footer class="bottom"><b>Reproduction.</b> See <code>method/39-order.md</code> and <code>evidence/native741/order</code>. Both controls were constructed here. Loss on exporting sets of names differs from proof irrelevance on p. 13.</footer></section>
+<section class="sheet " id="s31" aria-labelledby="h31">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">Appendix C &nbsp; Co-reference<span class="n">31</span></span></header>
+<h2 id="h31">Entering a name and choosing an object can fail separately</h2><div class="content"><p class="lede">Page 14 assumes that two parties can select sets using fixed names. Does this still hold when one party can enter only a menu position or write only “take the current attachment”?</p>
+<p>Let 0 denote B⁺ and 1 denote X. Both meet the N and G requirements. Only X also meets L. The next two examples retain these checked sets and introduce two hypothetical systems of catalogues.</p>
+<h3>Case 1. The object can be chosen, but correct entries are not assured</h3>
+<p>Both catalogues have two slots and both objects are authorised. Alice sees only the row and Bob only the column. Alice’s slots list B⁺ and X in that order. Bob’s catalogue reverses them only in the bottom right cell. All four cells are possible.</p>
+<table class="center"><thead><tr><th>To denote the same object</th><th>Bob sees 0</th><th>Bob sees 1</th></tr></thead><tbody>
+<tr><td>Alice sees 0</td><td>Same slot</td><td>Same slot</td></tr>
+<tr><td>Alice sees 1</td><td>Same slot</td><td class="neg">Different slots</td></tr>
+</tbody></table>
+<p>Choosing objects directly, both can select X. Entering slots separately, the first three cells already force all four local choices to agree, contradicting the last cell. If Alice can send Bob the row number, he knows when to swap.</p>
+<h3>Case 2. Correct entries are possible, but fixing an object is not assured</h3>
+<p>Neither party can distinguish the current version. Each has three instructions, selecting B⁺, X or the current attachment. The contract allows only the current attachment. Both can comply by choosing the third instruction. If required to specify an object directly, they must select B⁺ in one version and X in the other. Their observations are identical, so success cannot be guaranteed.</p>
+<div class="ask"><b>Practical consequence.</b> Being able to pass on the current attachment as agreed gives no assurance that its set can be reused for L. A correct annotation about L in the previous version may have the opposite truth value after an update.</div></div>
+<footer class="bottom"><b>Motivation.</b> Page 12 documents different names for one object and one name with different meanings. Menus and version switches are thought experiments. <code>TP01.Commands.no_slots</code>, <code>use_current</code> and <code>cannot_select</code> check the examples. The four-cell constraint has a precedent in the <a href="https://arxiv.org/abs/1608.06661v1">literature on permutation graphs</a>.</footer></section>
+<section class="sheet " id="s32" aria-labelledby="h32">
+<header class="top"><b>TP01 &nbsp; PHILOSOPHY OF TECHNOLOGY</b><span class="right">Appendix C &nbsp; Co-reference<span class="n">32</span></span></header>
+<h2 id="h32">When can the two tasks be exchanged?</h2><div class="content"><p>Suppose each situation has a list of authorised objects. Two officers decide on their local observations, without conferring at decision time. One task requires them to choose the same authorised object. The other requires each to enter an instruction whose lookup yields the same authorised object as the other’s.</p>
+<blockquote>The two tasks are interchangeable for every assignment of authorised lists exactly when both conditions below hold. Each governs one direction of implication.</blockquote>
+<div class="strip"><div class="k">Designation</div><p><b>From successful choice to successful entry.</b> For each fixed object, the officers must be able to agree in advance on two rules for entering instructions, each using local observations, that designate it in all situations. A contract authorising only that object proves necessity. Conversely, first choose the object and then apply the rules prepared for it.</p></div>
+<div class="strip"><div class="k">Constancy</div><p><b>From successful entry to successful choice.</b> Consider any pair of rules that always co-refer successfully. Whenever either officer cannot distinguish two situations, the object obtained must be the same. Otherwise, authorise only the object obtained in each situation. The resulting contract permits entry but defeats selection. If constancy holds, each officer can take the object determined by their observation.</p></div>
+<h3>Must we then eliminate every variable name?</h3>
+<p>No. In the second example remove “take the current attachment” from Bob’s options alone. Alice retains it. Every successful common designation is constrained by Bob’s fixed choice. Both conditions hold. Alice’s variable alias is compatible with identical feasibility judgements for the two tasks across all lists.</p>
+<p><a href="https://arxiv.org/abs/1805.03852v2">Wang and Seligman</a> already distinguish situation-dependent names from fixed variables. <a href="https://doi.org/10.1007/s10992-026-09866-2">Naumov and Zhang</a> discuss de re and de dicto trust. I ask when two forms of accountable delivery have the same range of feasibility. That two parties could fulfil a contract must still be distinguished from their knowing how to use the rules and having grounds to trust them.</p>
+<div class="box"><span class="label">Back to the catalogue</span>When promising to preserve a result, specify which object readers may continue to use. If the service guarantees only delivery of the current version, list separately the properties to recheck on update.</div></div>
+<footer class="bottom"><b>Verification.</b> See <code>method/40-naming.md</code>, <code>TP01.Naming.replacement</code> and <code>evidence/naming.txt</code>. There were 24 axiom queries. An additional enumeration tested 747,584 contracts across 42,884 small catalogue systems. For the trust paper only metadata and abstract were consulted.</footer></section></main></body></html>

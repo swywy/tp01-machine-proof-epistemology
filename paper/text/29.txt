@@ -1,0 +1,28 @@
+@@ 29|Appendix A &nbsp; Controlled recompilation|Which part of a catalogue entry does a disproof depend on?|
+<p>The port takes the type of the positive catalogue declaration and negates it. If we decline to trust that positive declaration, does the disproof fail?</p>
+<h3>Remove the catalogue proof value</h3>
+<p>Extract the positive statement P from the pinned catalogue without importing problem 741. Give a local variable h type P and negate the type of h instead. Keep the last 32 lines of the disproof unchanged. Outside the local section, require <code>TP01.Scoped.direct</code> to yield ¬P outright, with no need to supply h. The check passed. Separate inspection of the original reference graph and axiom list also found no dependency of the negation on the placeholder proof of the positive claim.</p>
+<h3>Keep the proof text, switch the mode of import</h3>
+<table class="center tight"><thead><tr><th style="width:40%">Observed record</th><th>Reachable local declarations</th><th>First external names</th></tr></thead><tbody>
+<tr><td>Original / port</td><td>196 / 196</td><td>786 / 790</td></tr>
+<tr><td>Module header in both projects</td><td>196 each</td><td>786 each</td></tr>
+<tr><td>Ordinary imports in both projects</td><td>196 each</td><td>790 each</td></tr>
+</tbody></table>
+<p>Next hold the catalogue project and module header fixed and add a direct import of the integer-order file. Vary only the following line. The complete controlled inputs differ by one word and its adjacent space.</p>
+<div class="box"><code>import FormalConjecturesForMathlib.Data.Int.Order.Basic</code><br><code>import <b>all</b> FormalConjecturesForMathlib.Data.Int.Order.Basic</code></div>
+<p>The first line obtains the integer partial order from a conditionally complete lattice instance. The second obtains a private instance in that file. After aligning root names, namespaces and local private prefixes, the former reproduces the entire first-layer reference table of the original, the latter that of the port. The names used in the values of 11 common declarations change. Separate equality checks cover the original set in all six controls.</p>
+<div class="ask"><b>What to withdraw.</b> If the original catalogue proof value loses credibility, the negation retains support. If the catalogue points to the wrong type, correct the identification of the claim being decided. If a shared counting step fails, review both files. “Depends on the catalogue” leaves these three cases undistinguished.</div>
+%% <b>Reproduction.</b> See <code>method/38-intervention.md</code>, the [[leanmods|manual §5.3.1]] on imports and [[leanax|pinned toolchain source]] on axioms. [[alama12|Alama et al.]] already distinguish script replay from logical conditions. The control graphs stop at the first imported name.
+
+@@ 30|Appendix B &nbsp; Information for the reader|Every name can match while the question is reversed|
+<p>Page 29 showed that ordinary choices of import can change references. Conversely, if every reachable declaration in two files has the same name as its counterpart, and every relation of name use agrees, may we combine the answers?</p>
+<p>Use index 0 for A₀ and 1 for X. Write D₀ and D₁ for their respective self-sumsets. Ask S(i,j), whether D<sub>i</sub> is a proper subset of D<sub>j</sub>. Clearly D₀ ⊊ D₁ = ℕ. The converse is false. Place two equivalence theorems in identically named modules in isolated directories, registered under the same root declaration name. The Boolean false denotes 0 and true denotes 1.</p>
+<table class="tight"><thead><tr><th>Two questions and answers as printed</th><th style="width:26%">Proper inclusion?</th></tr></thead><tbody>
+<tr><td><code>verdict false true ↔ smaller false true</code><br><code>comparison false true</code></td><td class="pos">Yes</td></tr>
+<tr><td><code>verdict true false ↔ smaller true false</code><br><code>comparison true false</code></td><td class="neg">No</td></tr>
+</tbody></table>
+<p>Here verdict i j means that i is 0 and j is 1, and smaller expresses the proper inclusion in question. Both equivalences are true and both pass the kernel. For each declaration the exported table records its module, name, kind, names used in its type, names used in its value and inductive constructors. It follows all these references recursively. No names were replaced.</p>
+<div class="grid"><div><span class="label">Reachable declarations per file</span><b class="big">7,345</b><p>Across 315 modules.</p></div><div><span class="label">Classified edges per file</span><b class="big">134,904</b><p>Equal entry by entry after decompression.</p></div></div>
+<p>Any interpretation function seeing only this table must give the same output on both inputs. It cannot always answer the directional question correctly. Here one extra bit specifying order suffices. Retaining the full type would also suffice. The application graph in [[tw24|Blaauwbroek §2.2]] already distinguishes function from argument. This failure does not extend to that graph.</p>
+<div class="ask"><b>Back to the main question.</b> A table may suffice to tell us which declarations merit rechecking. To transmit a conclusion with a definite direction we must also retain grounds that determine the direction.</div>
+%% <b>Reproduction.</b> See <code>method/39-order.md</code> and <code>evidence/native741/order</code>. Both controls were constructed here. Loss on exporting sets of names differs from proof irrelevance on p. 13.

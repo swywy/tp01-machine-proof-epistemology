@@ -1,0 +1,118 @@
+@[reducible] def TP01.Interfaces.X : Set ℕ :=
+Exact.CounterexampleA
+'TP01.Interfaces.X' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Interfaces.X_selfsum : X + X = univ
+'TP01.Interfaces.X_selfsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Interfaces.X_forces_zero (T O : Set ℕ) (t : T ⊆ X) (o : O ⊆ X) (d : Disjoint T O) :
+  (T + T).lowerDensity = 0 ∨ (O + O).lowerDensity = 0
+'TP01.Interfaces.X_forces_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Interfaces.X_partition (T O : Set ℕ) (e : X = T ∪ O) (d : Disjoint T O) :
+  (T + T).lowerDensity = 0 ∨ (O + O).lowerDensity = 0
+'TP01.Interfaces.X_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Interfaces.X_oscillates : Both X
+'TP01.Interfaces.X_oscillates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Interfaces.partial_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Interfaces.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Interfaces.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Interfaces.natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Interfaces.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Interfaces.common_X :
+  ∃ A T O,
+    A + A = univ ∧
+      Both A ∧
+        A = T ∪ O ∧
+          Disjoint T O ∧
+            Both (T + T) ∧
+              Both (O + O) ∧
+                ∀ (U V : Set ℕ), U ⊆ A → V ⊆ A → Disjoint U V → (U + U).lowerDensity = 0 ∨ (V + V).lowerDensity = 0
+'TP01.Interfaces.common_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Interfaces.versions_X :
+  ∃ A,
+    A + A = univ ∧
+      (A + A).HasPosDensity ∧
+        0 < (A + A).lowerDensity ∧
+          (A ∪ {0}).IsAddBasisOfOrder 2 ∧
+            ∀ (T O : Set ℕ),
+              A = T ∪ O →
+                Disjoint T O →
+                  ¬((T + T).HasPosDensity ∧ (O + O).HasPosDensity) ∧
+                    ¬(0 < (T + T).lowerDensity ∧ 0 < (O + O).lowerDensity) ∧ ¬(IsSyndetic (T + T) ∧ IsSyndetic (O + O))
+'TP01.Interfaces.versions_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pair741.lean:140:39: warning: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+'TP01.Original.hub_is_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.prior_or_current' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.unbounded_gaps (b : ℕ) : ∃ x, ∀ i ≤ b, x + i ∉ CounterexampleA + CounterexampleA
+'TP01.Original.unbounded_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.not_all : CounterexampleA + CounterexampleA ≠ univ
+'TP01.Original.not_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.sum_near' depends on axioms: [propext, Quot.sound]
+'TP01.Original.preserve_gaps' depends on axioms: [propext, Quot.sound]
+TP01.Original.robust {B : Set ℕ} {d : ℕ} (g : near B CounterexampleA d) : breaks (B + B)
+'TP01.Original.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.no_bound {B : Set ℕ} {d : ℕ} (g : near B CounterexampleA d) :
+  ¬∃ p, ∀ (n : ℕ), ((B + B) ∩ Icc n (n + p)).Nonempty
+'TP01.Original.no_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.finite_extras {B : Set ℕ} (h : (B \ CounterexampleA).Finite) : breaks (B + B)
+'TP01.Original.finite_extras' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.escape_needed {B : Set ℕ} (h : ∃ p, ∀ (n : ℕ), ((B + B) ∩ Icc n (n + p)).Nonempty) (d : ℕ) :
+  ∃ b ∈ B, ∀ a ∈ CounterexampleA, b + d < a ∨ a + d < b
+'TP01.Original.escape_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pair741.lean:384:30: warning: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+'TP01.Original.zone_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.zone_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.upper_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.base_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.high_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.units_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.yield_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.low_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.local_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.group_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.label_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.unique_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.count_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.run_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.next_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.one_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.end_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.uniform_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.low_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.density_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.lower_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Original.upper_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.exact_lower : (CounterexampleA + CounterexampleA).lowerDensity = 1 / 8
+'TP01.Original.exact_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.exact_upper : (CounterexampleA + CounterexampleA).upperDensity = 1
+'TP01.Original.exact_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.no_density (c : ℝ) : ¬(CounterexampleA + CounterexampleA).HasDensity c
+'TP01.Original.no_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.X_far (d : ℕ) : ∃ x ∈ Interfaces.X, ∀ a ∈ CounterexampleA, x + d < a ∨ a + d < x
+'TP01.Original.X_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.X_fresh : (Interfaces.X \ CounterexampleA).Infinite
+'TP01.Original.X_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Original.distinct_sets : Interfaces.X ≠ CounterexampleA
+'TP01.Original.distinct_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Pair741.A₀ : Set ℕ
+'TP01.Pair741.A₀' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Pair741.origin_blocks : blocks A₀
+'TP01.Pair741.origin_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Pair741.X_blocks : blocks X
+'TP01.Pair741.X_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Pair741.named_separation :
+  (A₀ + A₀).lowerDensity = 1 / 8 ∧
+    (A₀ + A₀).upperDensity = 1 ∧
+      (∀ (v : ℝ), ¬(A₀ + A₀).HasDensity v) ∧
+        blocks A₀ ∧
+          (∀ (B : Set ℕ) (d : ℕ), Original.near B A₀ d → Original.breaks (B + B)) ∧
+            X + X = univ ∧
+              blocks X ∧
+                (∀ (U V : Set ℕ), U ⊆ X → V ⊆ X → Disjoint U V → (U + U).lowerDensity = 0 ∨ (V + V).lowerDensity = 0) ∧
+                  (∀ (d : ℕ), ∃ x ∈ X, ∀ a ∈ A₀, x + d < a ∨ a + d < x) ∧ (X \ A₀).Infinite ∧ X ≠ A₀
+'TP01.Pair741.named_separation' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,76 @@
+/-
+TP01. The exact lower density of this fixed public sumset is 1/8.
+Its upper density is 1. Check the new result under the same formal
+density functions that the public target uses.
+-/
+open Set Filter
+open scoped Pointwise Topology
+open SOURCE_NAMESPACE
+set_option autoImplicit false
+set_option maxHeartbeats 900000
+namespace TP01.Original
+noncomputable section
+
+abbrev Y := CounterexampleA + CounterexampleA
+
+theorem lower_side : (1:ℝ)/8 ≤ liminf (Common.ratio Y) atTop := by
+  apply le_of_forall_lt_imp_le_of_dense
+  intro c h
+  have v : 0 < 1-8*c := by linarith
+  obtain ⟨K,k⟩ := exists_nat_gt (2/(1-8*c))
+  have kp : 0 < (K:ℝ) := (by positivity : (0:ℝ)<2/(1-8*c)).trans k
+  have z := (div_lt_iff₀ v).mp k
+  apply Common.floor_ratio
+  refine eventually_atTop.mpr ⟨M_end (K+1),fun n hn => ?_⟩
+  have np : 0 < (n:ℝ) := Nat.cast_pos.mpr (by have := M_end_ge_16 (K+1);omega)
+  have b : (K:ℝ)*n ≤ 8*K*(count n:ℝ) + 2*n := by exact_mod_cast uniform_lower K hn
+  change c ≤ (count n : ℝ)/n
+  rw [le_div_iff₀ np]
+  apply le_of_mul_le_mul_left _ (show 0 < 8*(K:ℝ) by positivity)
+  linarith only [b,mul_lt_mul_of_pos_right z np]
+
+theorem upper_side : liminf (Common.ratio Y) atTop ≤ (1:ℝ)/8 := by
+  by_contra! h
+  obtain ⟨c,hc,ce⟩ := exists_between h
+  have v : 0 < 8*c-1 := by linarith
+  obtain ⟨K,k⟩ := exists_nat_gt (21/(8*c-1))
+  have below : IsBoundedUnder (· ≥ ·) atTop (Common.ratio Y) :=
+    ⟨0,eventually_map.mpr (Eventually.of_forall (Common.ratio_nn Y))⟩
+  obtain ⟨N,w⟩ := eventually_atTop.mp (eventually_lt_of_lt_liminf ce below)
+  obtain ⟨m,n,p,q,t⟩ := low_subsequence K (N+1)
+  have am : 21/(8*c-1) < (m:ℝ) := k.trans_le (by exact_mod_cast p)
+  have mp : 0 < (m:ℝ) := (by positivity : (0:ℝ)<21/(8*c-1)).trans am
+  have np : 0 < (n:ℝ) := Nat.cast_pos.mpr (by omega)
+  have b : 8*(m:ℝ)*(count n:ℝ) ≤ m*(n:ℝ) + 21*n := by exact_mod_cast t
+  have l : c < (count n:ℝ)/n := w n (by omega)
+  have g := mul_lt_mul_of_pos_right ((div_lt_iff₀ v).mp am) np
+  have a := mul_lt_mul_of_pos_left ((lt_div_iff₀ np).mp l) mp
+  linarith only [b,g,a]
+
+theorem exact_lower : (CounterexampleA + CounterexampleA).lowerDensity = (1:ℝ)/8 := by
+  rw [Interfaces.lower]
+  exact le_antisymm upper_side lower_side
+
+theorem exact_upper : (CounterexampleA + CounterexampleA).upperDensity = (1:ℝ) := by
+  rw [Interfaces.upper]
+  exact Common.peak_one density_peaks
+
+theorem no_density (c : ℝ) : ¬(CounterexampleA + CounterexampleA).HasDensity c := by
+  intro h
+  have d := (Interfaces.natural _ _).mp h
+  have u := exact_upper
+  have l := exact_lower
+  rw [Interfaces.upper,d.limsup_eq] at u
+  rw [Interfaces.lower,d.liminf_eq] at l
+  linarith
+
+#print axioms lower_side
+#print axioms upper_side
+#check exact_lower
+#print axioms exact_lower
+#check exact_upper
+#print axioms exact_upper
+#check no_density
+#print axioms no_density
+end
+end TP01.Original

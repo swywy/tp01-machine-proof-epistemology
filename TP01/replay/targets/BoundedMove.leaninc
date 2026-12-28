@@ -1,0 +1,73 @@
+/-
+TP01. Strong transfer failure even if a fixed bounded error is allowed
+for each summand. The predicate "near" requires just one direction.
+-/
+open Set
+open scoped Pointwise
+open SOURCE_NAMESPACE
+set_option autoImplicit false
+namespace TP01.Original
+
+def near (B A : Set ℕ) (d : ℕ) : Prop :=
+  ∀ b ∈ B, ∃ a ∈ A, a ≤ b+d ∧ b ≤ a+d
+
+def breaks (A : Set ℕ) : Prop :=
+  ∀ m : ℕ, ∃ t : ℕ, ∀ j ≤ m, t+j ∉ A
+
+theorem sum_near {A B : Set ℕ} {d : ℕ} (g : near B A d) :
+    near (B+B) (A+A) (d+d) := by
+  intro z hz
+  obtain ⟨u,hu,v,hv,rfl⟩ := Set.mem_add.mp hz
+  obtain ⟨x,hx,lo,hi⟩ := g u hu
+  obtain ⟨y,hy,la,ha⟩ := g v hv
+  exact ⟨x+y,Set.mem_add.mpr ⟨_,hx,_,hy,rfl⟩,by omega,by omega⟩
+
+theorem preserve_gaps {A B : Set ℕ} {d : ℕ} (g : near B A d) (h : breaks A) :
+    breaks B := by
+  intro m
+  obtain ⟨t,q⟩ := h (m+d+d)
+  refine ⟨t+d,fun j hj b => ?_⟩
+  obtain ⟨a,ha,lo,hi⟩ := g _ b
+  exact q (a-t) (by omega) (by rwa [show t+(a-t)=a by omega])
+
+theorem robust {B : Set ℕ} {d : ℕ} (g : near B CounterexampleA d) :
+    breaks (B+B) := preserve_gaps (sum_near g) unbounded_gaps
+
+theorem no_bound {B : Set ℕ} {d : ℕ} (g : near B CounterexampleA d) :
+    ¬ ∃ p : ℕ, ∀ n : ℕ, ((B+B) ∩ Icc n (n+p)).Nonempty := by
+  rintro ⟨p,e⟩
+  obtain ⟨t,h⟩ := robust g p
+  obtain ⟨z,hz,l,u⟩ := e t
+  exact h (z-t) (by omega) (by rwa [show t+(z-t)=z by omega])
+
+theorem finite_extras {B : Set ℕ} (h : (B \ CounterexampleA).Finite) :
+    breaks (B+B) := by
+  obtain ⟨d,hd⟩ := h.bddAbove
+  apply robust (d:=d)
+  intro b hb
+  by_cases a : b ∈ CounterexampleA
+  · exact ⟨b,a,by omega,by omega⟩
+  · have l := hd (show b ∈ B \ CounterexampleA from ⟨hb,a⟩)
+    exact ⟨0,Or.inl (show (0:ℕ)<16 by decide),by omega,by omega⟩
+
+theorem escape_needed {B : Set ℕ} (h : ∃ p : ℕ, ∀ n : ℕ, ((B+B) ∩ Icc n (n+p)).Nonempty)
+    (d : ℕ) : ∃ b ∈ B, ∀ a ∈ CounterexampleA, b+d < a ∨ a+d < b := by
+  by_contra h'
+  push Not at h'
+  have g : near B CounterexampleA d := by
+    intro b hb
+    obtain ⟨a,ha,i,j⟩ := h' b hb
+    exact ⟨a,ha,i,j⟩
+  exact no_bound g h
+
+#print axioms sum_near
+#print axioms preserve_gaps
+#check robust
+#print axioms robust
+#check no_bound
+#print axioms no_bound
+#check finite_extras
+#print axioms finite_extras
+#check escape_needed
+#print axioms escape_needed
+end TP01.Original

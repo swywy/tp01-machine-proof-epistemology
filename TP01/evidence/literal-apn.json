@@ -1,0 +1,106 @@
+{
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "project": "apn",
+  "revision": "0647711a71183c1ea492ad60860776617ce1ea88",
+  "modules": {
+    "Triple26": {
+      "source_sha256": "0b33103e2ba6fef0bf7adf4ebcf11d928738e82e011b0ee3dbc1c33eafe478e7",
+      "local_imports": [],
+      "warnings": 0,
+      "original_placeholders": 0,
+      "targets": {
+        "TP01.Text26.Formula.index": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Formula.unit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Formula.adjacent": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.Formula.width": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Apart26": {
+      "source_sha256": "4b4c71507fcfd71e19bdfe0d069115a7eee2e642bc0659503474254ff27daaa9",
+      "local_imports": [
+        "Triple26"
+      ],
+      "warnings": 0,
+      "original_placeholders": 0,
+      "targets": {
+        "TP01.Text26.huge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.apart": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.not_tail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.share": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "APNDisjoint26": {
+      "source_sha256": "f65a1589bf7e581f2f4aaaa3e43868f58fdd1ec1d66bc8d661ce51120a71f59e",
+      "local_imports": [
+        "Apart26",
+        "ShiftedBlocks"
+      ],
+      "warnings": 1,
+      "original_placeholders": 0,
+      "targets": {
+        "TP01.Text26.another": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.interval_closed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.together": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.no_three": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Text26.release_distinct": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  },
+  "inspections": 14
+}

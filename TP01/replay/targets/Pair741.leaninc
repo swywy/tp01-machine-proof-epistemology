@@ -1,0 +1,52 @@
+/-
+TP01. In one environment, check both the public lower-density example and
+the changed construction. TP01_IMPORTED_END is an identified part of the
+public lower-density argument. Its use is disclosed in the generator.
+-/
+open Set
+open scoped Pointwise
+open SOURCE_NAMESPACE
+namespace TP01.Pair741
+open TP01.Interfaces
+
+abbrev A₀ : Set ℕ := SOURCE_NAMESPACE.CounterexampleA
+
+def blocks (A : Set ℕ) : Prop := ¬ ∃ U V : Set ℕ,
+    A = U ∪ V ∧ Disjoint U V ∧ 0 < (U+U).lowerDensity ∧ 0 < (V+V).lowerDensity
+
+set_option maxHeartbeats 1200000 in
+theorem origin_blocks : blocks A₀ := by
+  change ¬ ∃ U V : Set ℕ, CounterexampleA = U ∪ V ∧ Disjoint U V ∧
+      0 < (U+U).lowerDensity ∧ 0 < (V+V).lowerDensity
+  rintro ⟨A₁, A₂, hcov, hdisj, hlow₁, hlow₂⟩
+TP01_IMPORTED_END
+
+theorem X_blocks : blocks X := by
+  rintro ⟨U,V,e,h,a,b⟩
+  rcases X_partition U V e h with j|j
+  · exact (ne_of_gt a) j
+  · exact (ne_of_gt b) j
+
+theorem named_separation :
+    (A₀+A₀).lowerDensity = (1:ℝ)/8 ∧ (A₀+A₀).upperDensity = 1 ∧
+    (∀ v : ℝ, ¬ (A₀+A₀).HasDensity v) ∧
+    blocks A₀ ∧
+    (∀ B : Set ℕ, ∀ d : ℕ, Original.near B A₀ d → Original.breaks (B+B)) ∧
+    X+X = univ ∧ blocks X ∧
+    (∀ U V : Set ℕ, U ⊆ X → V ⊆ X → Disjoint U V →
+      (U+U).lowerDensity=0 ∨ (V+V).lowerDensity=0) ∧
+    (∀ d : ℕ, ∃ x ∈ X, ∀ a ∈ A₀, x+d<a ∨ a+d<x) ∧
+    (X \ A₀).Infinite ∧ X ≠ A₀ := by
+  exact ⟨Original.exact_lower, Original.exact_upper, Original.no_density,
+    origin_blocks, fun _ _ h => Original.robust h, X_selfsum, X_blocks,
+    X_forces_zero, Original.X_far, Original.X_fresh, Original.distinct_sets⟩
+
+#check A₀
+#print axioms A₀
+#check origin_blocks
+#print axioms origin_blocks
+#check X_blocks
+#print axioms X_blocks
+#check named_separation
+#print axioms named_separation
+end TP01.Pair741

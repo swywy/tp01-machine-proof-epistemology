@@ -1,0 +1,12 @@
+open Erdos846
+open scoped EuclideanGeometry
+namespace TP01.Replay
+theorem checked846 :
+    ¬(∀ A : Set ℝ², ∀ ε > (0 : ℝ), A.Infinite →
+      NonTrilinearFor A ε → WeaklyNonTrilinear A) :=
+  UPSTREAM_TARGET.mpr
+#print axioms UPSTREAM_TARGET
+#check UPSTREAM_TARGET
+#print axioms checked846
+#check checked846
+end TP01.Replay

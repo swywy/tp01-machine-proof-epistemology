@@ -1,0 +1,34 @@
+@@ 26|十　交付与复核|核验总账，读一个数字前先看计数单位|
+<div class="grid"><div><span class="label">Lean 4.27.0</span><b class="big">2,432</b><p>36 份日志中的目标公理查询。含早期 473 次阶段记录和后来覆盖它们的工作。</p></div><div><span class="label">Lean 4.33.1</span><b class="big">373</b><p>两份 #741 原件、追加证明、跨环境适配和声明对照。两版本合计 2,805 次查询。</p></div></div>
+<table class="tight"><thead><tr><th style="width:25%">分项</th><th>单位与范围</th></tr></thead><tbody>
+<tr><td>4.27 公开材料</td><td>12 组原件、2 组隔离片段、1 组移植和 1 组换尺度推导，共 107 次。标准库 30 个模块 204 次，扩展 159 个模块 908 次。第 31–32 页另有 24 次。其余见逐项索引。</td></tr>
+<tr><td>4.33 两份文件</td><td>各有原件与附加重述 9 次、同对象检查 1 次、原集合的另证 42 次。共 104 次。原件两边另运行了同一工具链的 <code>leanchecker</code>。</td></tr>
+<tr><td>4.33 新工作</td><td>26 个支持模块 120 次，两份具名联合检查各 61 次，模块与题型对照 21 次，参数次序实验 6 次。</td></tr>
+<tr><td>排除在外</td><td>5 次预期检出 <code>sorryAx</code> 的阳性对照。故意换错题型的失败及 #26 原件错误另记，不能计入通过项。</td></tr>
+</tbody></table>
+<div class="box"><span class="label">同一工作区的第二次核验</span>按固定源码构建底层库后，另在新目录复做上层核验。两套环境共比对 158 份输出，157 份逐字节相同。余下 1 份是第 26 题四月稿的预期失败，只有耗时不同。两次都在第 155 行报告相同错误。详见 <code>evidence/reproduction.json</code>。</div>
+<h3>公理边界与可信部分</h3>
+<p>目标输出只允许 <code>propext</code>、<code>Classical.choice</code>、<code>Quot.sound</code> 的子集，或无公理依赖。日志解析逐项核对声明名，另测未知公理、漏项、重项和多行输出。对同一声明的多次检查保留各自上下文，不把总数解释为不同定理数。</p>
+<p>这些结果仍依赖硬件、工具链、库与核验程序。本文没有自行实现第二个内核。公式和历史题面之间的对应、规范适用与文字构造的选择仍需人审。</p>
+%% <b>清单</b>　<code>assets/proofs.jsonl</code> 逐项给出版本、模块、声明、用途、公理及日志行号。旧式条件接合的历史停点见 <code>research-log.md</code>，不能替代后来真正带公开导入的运行。
+
+@@ 27|十一　核读文献|哪些判断来自前人|
+<p>下列为论证入口。完整书目收录 95 项，逐条注明阅读范围。期刊版、作者稿、预印本、工具文档和公开核查记录分别标记。按摘要定位的文献只用于指出争论所在。</p>
+<h3>经典争论与同行评议研究</h3>
+<p>[[tymo79|Tymoczko（1979）]]，<i>The Four-Color Problem and Its Philosophical Significance</i>，第 58–60、70 页。[[hardwig85|Hardwig（1985）]]，<i>Epistemic Dependence</i>，第 335–349 页。[[easwaran09|Easwaran（2009）]]，<i>Probabilistic Proofs and Transferability</i>，第 343 页。分别用于讨论可巡视性、专家依赖和证明的可传递性。</p>
+<p>[[sullivan22|Sullivan（2022）]]，<i>Understanding from Machine Learning Models</i>，§5.2。[[duede25|Duede 与 Davey（2025）]]论计算不透明性与先验知识，§§3.4、4。[[vall26|Vallverdú（2026）]]论数学证成的所在，尤其表 5。三者用于区分理解、对应和可追问的证据。</p>
+<p>[[alama12|Alama 等（CICM 2012）]]，<i>Dependencies in Formal Mathematics</i>，作者稿第 1–2 页。[[g2t24|Blaauwbroek 等（ICML 2024）]]，<i>Graph2Tac</i>，图 3。[[poiroux25|Poiroux 等（EMNLP 2025）]]论自动形式化的评估。粗粒度依赖与更丰富的图表示见第 29–30 页。</p>
+<h3>原题、近期证书与稿本</h3>
+<p>[[erdos94|Erdős（1994）]]第 263 页 §1.5 和 [[burr96|Burr 等（1996）]]第 133、137 页是两项原题依据。[[pollack97|Pollack（1997）]]技术报告第 2–3 页用于定位为何必须检查证明了什么。</p>
+<p>Tsoukalas 等，<i>Advancing Mathematics Research with AI-Driven Formal Proof Search</i>。本文核对的是 [[v1|arXiv v1]]、[[v2|v2]]，及[[apndirectory|附件快照]]。[[science26|Science 期刊版]]据出版题录另列。[[corr26|DeDeo 与 Duede]]、[[eigner26|Eigner 等]]、[[refuto26|He 等]]均按预印本所列版本讨论，不假定已经同行评审。</p>
+%% <b>追溯方式</b>　<code>assets/sources.md</code> 列出版信息、定位和本项目用途。68 条含所读 PDF 副本的散列和页数。哈希证明文件可比对，不能证明解读正确。
+
+@@ 28|十一　核读文献|在研究包里复做一次判断|
+<p class="lede">先选一项能被否定的判断，查它用了哪些证据，再决定是否需要重新构建。</p>
+<div class="strip"><div class="k">先看<br>断言</div><p>用 <code>assets/TP01-reader.html</code> 按编号查阅，或打开 <code>assets/claims.md</code>。K29 记录两份下密度原件，K31 指向两个对象的联合检查，K33 解释模块导入，K34 列出方向相反的两份记录。每条都有适用边界和原始文件。</p></div>
+<div class="strip"><div class="k">逐处查<br>声明</div><p>用 <code>python3 verification/catalog.py --find named_separation</code> 查找相同声明在不同环境的记录。再打开 <code>evidence/native741/paired</code> 中相应的文本，能直接看到限定词和最后的公理清单。</p></div>
+<div class="strip"><div class="k">复查<br>实验</div><p>第 30 页的明确反例无需先安装 Lean 才能比较两个已保存的图。用 <code>python3 replay/order741.py --save-evidence evidence/native741</code> 逐节点比较压缩记录，核对两段打印输出和声明散列。</p></div>
+<div class="strip"><div class="k">从源头<br>重编</div><p>在 <code>REPRODUCE.md</code> 选择工具链。4.27 的入口为 <code>replay/suite.py</code>。4.33 从 <code>replay/native741.py</code> 开始。使用单独目录取得公开源，核对提交再执行脚本。研究包不内嵌完整 Mathlib 或第三方论文。</p></div>
+<div class="ask"><span class="label">可亲手改动的思想实验</span>打开离线文件 <code>assets/TP01-lab.html</code>，变更适用读法、证据以及准备交付的动作。先只要求给出肯否，再要求重用原件。留意哪里出现了不同的答复。界面用的是已核表格，不能替代证明检查。</div>
+<p>若关心哲学异议，先读 <code>argument/answer.md</code> 与 <code>argument/dispute.md</code>。若关心每份数学证书怎么来的，读 <code>cases</code>。每次改判和未解决问题见长期日志。</p>
+%% <b>资料格式</b>　正文另有可缩放的 HTML。书目提供 BibTeX 和 CSL-JSON。笔记、论证、来源与声明提供逐行 JSON 索引。源码归属与文件完整性校验见包内说明。

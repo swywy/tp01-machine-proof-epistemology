@@ -1,0 +1,263 @@
+# Warrant.lean
+'TP01.live_iff_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.uniform_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.opposed_no_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.threshold_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.threshold_unique' does not depend on any axioms
+'TP01.warrant_window' depends on axioms: [propext]
+'TP01.dependence_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.repair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.redundant_add' does not depend on any axioms
+'TP01.indistinguishable' does not depend on any axioms
+
+# Profiles.lean
+'TP01.Profiles.table_up' does not depend on any axioms
+'TP01.Profiles.contains_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Profiles.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Profiles.same_front_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Profiles.point_probe' does not depend on any axioms
+'TP01.Profiles.joint_sufficient_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Profiles.marginal_sufficient_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Profiles.realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Support.lean
+'TP01.Support.compiled_deletion' does not depend on any axioms
+'TP01.Support.coherence_sub' does not depend on any axioms
+'TP01.Support.warrant_grows' does not depend on any axioms
+'TP01.Support.support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Support.loss_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Support.minimal_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Support.group_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Support.participates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Arity.lean
+'TP01.Profiles.arity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Profiles.strict_up' does not depend on any axioms
+'TP01.Profiles.loose_up' does not depend on any axioms
+'TP01.Profiles.proper_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Profiles.full_separates' depends on axioms: [propext]
+
+# Confirm.lean
+'TP01.Confirm.meet_iff' does not depend on any axioms
+'TP01.Confirm.meet_theory' depends on axioms: [propext]
+'TP01.Confirm.confirm_possible' does not depend on any axioms
+'TP01.Confirm.confirmation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Confirm.bounded_iff' depends on axioms: [propext]
+
+# Tests.lean
+'TP01.Tests.observe_as_replies' depends on axioms: [propext]
+'TP01.Tests.covered_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Tests.coverage_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Tests.coverage_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Tests.everything_as_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Tests.isolate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Disjunctions.lean
+'TP01.Alternatives.top_exists' does not depend on any axioms
+'TP01.Alternatives.covers_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Alternatives.units_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Alternatives.extra_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Alternatives.covers_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Alternatives.covers_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Alternatives.singleton_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Public.lean
+'TP01.Public.safe_iff' depends on axioms: [Classical.choice]
+'TP01.Public.exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Public.abstain' does not depend on any axioms
+'TP01.Public.signed_iff' depends on axioms: [propext]
+'TP01.Public.grant_up' does not depend on any axioms
+'TP01.Public.rival_up' does not depend on any axioms
+'TP01.Public.grant_rival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Public.hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Public.restricted_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Public.public_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Public.predicate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Context.lean
+'TP01.Context.rival_merge' does not depend on any axioms
+'TP01.Context.merge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Context.self_probe' depends on axioms: [propext, Quot.sound]
+'TP01.Context.competitor_probe' depends on axioms: [propext]
+'TP01.Context.exposure_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Context.exposure_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Context.exposure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Context.pin_bool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Context.binary_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# VersionPolicy.lean
+'TP01.VersionPolicy.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.VersionPolicy.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.VersionPolicy.strict_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.VersionPolicy.loose_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.VersionPolicy.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.VersionPolicy.version_policy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Scopes.lean
+'TP01.Scopes.monochrome_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scopes.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scopes.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scopes.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scopes.one_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scopes.fresh_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# ScopeMerge.lean
+'TP01.ScopeMerge.single' does not depend on any axioms
+'TP01.ScopeMerge.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.ScopeMerge.view_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.ScopeMerge.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.ScopeMerge.test_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.ScopeMerge.merge_complete_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Gap.lean
+'TP01.Gap.geom' depends on axioms: [propext, Quot.sound]
+'TP01.Gap.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Gap.gaps_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Gap.gaps_subset' does not depend on any axioms
+'TP01.Gap.all_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Gap.count_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Gap.band_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Gap.no_band_for_any_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Lower125.lean
+'TP01.Lower125.pigeon' depends on axioms: [propext, Quot.sound]
+'TP01.Lower125.near_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Lower125.split_digits' depends on axioms: [propext, Quot.sound]
+'TP01.Lower125.scale_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Lower125.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Lower125.count_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Lower125.count_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Lower125.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Lower125.sparse_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Lower125.lower_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Lower125.lower_zero_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Lower125.lower_zero_every_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Zone.lean
+'TP01.Zone.special_bad' depends on axioms: [propext, Quot.sound]
+'TP01.Zone.halves_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.exact_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.exact_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.recorded_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.midpoint_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# ZoneRatio.lean
+'TP01.Zone.worst_scales' depends on axioms: [propext, Quot.sound]
+'TP01.Zone.uniform_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.centered_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.forced' depends on axioms: [propext, Quot.sound]
+'TP01.Zone.obstruction' depends on axioms: [propext, Quot.sound]
+
+# Rank.lean
+'TP01.Rank.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Rank.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Rank.two_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Rank.run_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Rank.block_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Bases.lean
+'TP01.Bases.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Bases.excludes_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Bases.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Bases.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Bases.lower_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Bases.lower_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Bases.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# FiniteTransfer.lean
+'TP01.FiniteTransfer.transfer' depends on axioms: [propext, Quot.sound]
+'TP01.FiniteTransfer.extend_gap' depends on axioms: [propext, Quot.sound]
+'TP01.FiniteTransfer.pad_gap' depends on axioms: [propext, Quot.sound]
+'TP01.FiniteTransfer.pad_exact' depends on axioms: [propext, Quot.sound]
+'TP01.FiniteTransfer.eventual_iff' depends on axioms: [propext, Quot.sound]
+'TP01.FiniteTransfer.zero_iff' depends on axioms: [propext, Quot.sound]
+'TP01.FiniteTransfer.two_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Eight.lean
+'TP01.Eight.table' depends on axioms: [propext, Quot.sound]
+'TP01.Eight.short' depends on axioms: [propext, Quot.sound]
+'TP01.Eight.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Eight.filled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Eight.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# GapB.lean
+'TP01.GapB.force_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.GapB.many_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.GapB.gap_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Decision.lean
+'TP01.Decision.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Decision.menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Decision.coarser' does not depend on any axioms
+'TP01.Decision.each' depends on axioms: [Classical.choice]
+'TP01.Decision.unobserved' does not depend on any axioms
+'TP01.Decision.three' depends on axioms: [propext, Quot.sound]
+
+# Menus.lean
+'TP01.Menus.identical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Menus.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Menus.restrict' does not depend on any axioms
+'TP01.Menus.pair_of' does not depend on any axioms
+'TP01.Menus.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Menus.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Menus.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Menus.coarsest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Erasure.lean
+'TP01.Erasure.same' does not depend on any axioms
+'TP01.Erasure.same_output' does not depend on any axioms
+'TP01.Erasure.choice_ok' depends on axioms: [Classical.choice]
+'TP01.Erasure.accessible_iff' depends on axioms: [Classical.choice]
+'TP01.Erasure.recover_iff' depends on axioms: [propext, Classical.choice]
+'TP01.Erasure.usable_iff' depends on axioms: [Classical.choice]
+'TP01.Erasure.projection' does not depend on any axioms
+
+# Signed.lean
+'TP01.Signed.extend' depends on axioms: [propext]
+'TP01.Signed.helly' depends on axioms: [propext, Classical.choice]
+'TP01.Signed.move' does not depend on any axioms
+'TP01.Signed.free_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Signed.only_value' does not depend on any axioms
+'TP01.Signed.all_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Signed.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Signed.one_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Signed.med_of_majority' does not depend on any axioms
+
+# LocalSigned.lean
+'TP01.Signed.local_of_med' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Signed.binary_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Signed.majority_of_binary' depends on axioms: [Classical.choice]
+'TP01.Signed.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Signed.binary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# SignedThemes.lean
+'TP01.Signed.eq_equiv' does not depend on any axioms
+'TP01.Signed.needs' does not depend on any axioms
+'TP01.Signed.glue_pair' does not depend on any axioms
+'TP01.Signed.glue_in' does not depend on any axioms
+'TP01.Signed.split_or_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Signed.count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Signed.count_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Signed.compelled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Signed.exact_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Signed.coarsest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Scales.lean
+'TP01.Scales.basis_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scales.obstruction_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scales.untouched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scales.step_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Scales.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Retest.lean
+'TP01.Retest.uniform' depends on axioms: [Classical.choice]
+'TP01.Retest.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Retest.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Retest.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Crosscheck.lean
+'TP01.Crosscheck.diagnostic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Crosscheck.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Crosscheck.one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Crosscheck.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

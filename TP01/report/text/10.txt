@@ -1,0 +1,46 @@
+@@ 10|四　同一个见证能做什么|一个可沿用的新集合 X|
+<p>先前的两个否定定理并不推出有同一个反例。下面直接指定一例，记作 <code>TP01.Interfaces.X</code>，它是 <code>TP01.Exact.CounterexampleA</code> 的缩写。</p>
+<div class="formula">X = [0,16) ∪ ⋃<sub>k≥1</sub> (I<sub>k</sub> ∪ J<sub>k</sub> ∪ H<sub>k</sub> ∪ ⋃<sub>i&lt;R</sub> W<sub>k,i</sub>)</div>
+<p><b>造一层。</b> 以 M=16 起步。第 k 层令 r=6k，m=7<sup>r</sup>。U 取所有仅用 0、1、3 写成的 r 位七进制数，容许前导零。令 d=2m²，B=8m³，Q=B<sup>d+1</sup>，L₀=4MQ，D=4mL₀，P=mD，S₀=10mP。</p>
+<p>I 是 [M,L₀)，J 是 [M,S₀) 内所有 Q 的倍数。H 有 m 组，每组 2m 个特殊数 (m+j)D+B<sup>τ</sup>，j 从 0 起，τ 将各个特殊数的位置一一编号为 1 到 d。</p>
+<p><b>枚举配置。</b> 选一批组，使组号与 U 的和模 m 覆盖全部余数。每个入选组取 m 个特殊数，各给一个不同的模 m 标号。枚举全部 R 种配置，第 i 段为 [S,T)，其中 S=S<sub>i</sub>，T=S<sub>i+1</sub>=4mS。最后的终点作为下一层起点 M。令 φ 为 B 进制最低位加各高位乘对应标号之和模 m，未选的高位系数为零。</p>
+<p><b>补齐每个数。</b> W 收入满足 S≤w+2P、w&lt;T，且存在 0≤b,x&lt;D 和 u∈U 使 (w+b) mod P=uD+x 的自然数 w。若第 1 至 d 位均未满 B−1，还须 φ(w)=0。对段中 n，按余数选一组，再减去组内标号 φ(n) 的特殊数。余项即落在 W，满位例外防止进位破坏覆盖。</p>
+<p><b>阻止两色一起稠密。</b> U−U 模 m 覆盖，而 |U+U|≤6<sup>r</sup>。任一二分必命中某配置，入选的特殊数全属同色。对另一色 E，在 n=T/2 有 ρ<sub>E+E</sub>(n)≤5/(2m)+4(6/7)<sup>6k</sup>≤7/k。固定一色在无穷多层满足它。</p>
+<div class="box"><span class="label">同一命名空间 TP01.Interfaces</span><code>X_selfsum</code> 证明 X+X=ℕ。<code>X_forces_zero</code> 证明任意两个不交子集至少一方自和下密度为零。<code>X_partition</code> 给出覆盖 X 的二分特例。</div>
+<p class="small">另在两套 4.33.1 环境中，把 X 与下一页的 A₀ 写进同一条 <code>TP01.Pair741.named_separation</code>。两次都通过了内核检查。</p>
+%% <b>构造与归属</b>　<code>cases/741-exact.md</code> §§2–5 给出递推、过渡段及四项计数。程序层号从 0 起。沿用 [[Pauzner741#L185-L415|Pauzner 的配置方法]]与 [[bloom|Bloom 的数位种子]]。本轮的对象没有主张世界优先权。
+
+@@ 11|四　同一个见证能做什么|原集合为何不能靠有限修补取代 X|
+<p>称 [[Pauzner741#L360-L374|Pauzner 第 374 行的集合]]为 A₀。其名字是 <code>Erdos741.CounterexampleA</code>。原证明为 A₀+A₀ 给出 3/256 的正下界，这足以满足 L 问的前提。下界本身没有证明这个自和有自然密度，也没有给出全覆盖。</p>
+<div class="grid"><div><span class="label">本轮另证的下密度</span><b class="big">1 / 8</b><p><code>TP01.Original.exact_lower</code></p></div><div><span class="label">本轮另证的上密度</span><b class="big">1</b><p><code>TP01.Original.exact_upper</code></p></div></div>
+<p>两值不相等，故 A₀+A₀ 没有自然密度。记其前缀计数为 c。沿原配置右端 T，得 8m c(T)≤(m+21)T。另在每个完整周期计入互不重复的和，控制残段得下极限至少 1/8。阶段里的长连续段又使上极限达到 1。证明的量词覆盖所有足够大前缀，未以孤立数值猜测极限。</p>
+<h3>更强的分离来自空档</h3>
+<p>沿原构造的参数，P=2mD，配置起点为 S。以下 m−1 个连续数在自和中全部缺席，且 m 可任意大。</p>
+<div class="formula">2S + (m+2)D + u，　1 ≤ u &lt; m</div>
+<p>若能表示，其中一个加数须来自该配置。对另一个加数分类，要么模 P 余数达不到所需区间，要么数位线性式必须为 0，却算出 u。因而若 B 中每项距 A₀ 至多 d，则 B+B 中每点距 A₀+A₀ 至多 2d。把长空档两头各缩去 2d 项，中间仍为空。</p>
+<div class="ask"><b>结论。</b> 有限增补或有界挪移均无济于事。另证 X 中有点离 A₀ 任意远。这没有排除所有无界改动，X 本身就是换构造后取得完整覆盖的证据。</div>
+%% <b>复核</b>　<code>cases/741-separation.md</code>、<code>evidence/741-objects.json</code>。另查 <code>no_density</code>、<code>unbounded_gaps</code>、<code>robust</code> 和 <code>X_far</code>。A₀ 与 X 的阶段参数不能混用。
+
+@@ 12|五　源码的身份|两处可查，一条共享的证明路线|
+<div class="strip"><div class="k">原始材料</div><p>[[pr7679|Formal Conjectures #7679]] 是目录修改提案。核查时仍开放。[[Pauzner741#L932-L967|固定源文件 aa88a549… 第 932 行]]的 <code>Erdos741.erdos_741.variants.lower</code> 给出 L 版否定。该文件的提交与提案当前分支头不同。</p></div>
+<div class="strip"><div class="k">署明来源<br>的移植</div><p>[[pr5190|Left to Solve #5190]] 于 2026 年 11 月 27 日合并。[[OMA741#L18-L20|移植文件第 18–20 行]]标明依据。[[OMA741#L840-L896|第 840 行]]是辅助论证。最终声明 <code>OMA.disproof</code> 在第 864–896 行，以题录声明的类型为目标。[[px741|ProofXiv]] 指向这里，不能再计作第三份证明。</p></div>
+<h3>三种比较有不同的证明力</h3>
+<p><b>逐行比较。</b> 两端辅助部分各保留 769 行。去掉指定注释、分类属性、空行和尾部空格后仅余两处不可约标记差异。末尾证明体有 32 行连空格也相同。结合明确的来源说明，有理由记录复用关系。</p>
+<p><b>对象比较。</b> 把对方截至集合处的 31 项定义放进单独命名空间，在共同库内用 <code>TP01.Compared.equal_objects</code> 核验。两份材料指认的确为同一集合 A₀。该检查不以符号长得相同为依据。</p>
+<p><b>原工具链重放。</b> 在 Lean 4.33.1 下，完整文件字节各自保持为前缀，追加重述和查询。两边的否定目标均通过。每边还核对了 42 项原集合的结论。移植所依赖的[[https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/741.lean#L57-L60|题录第 57 行]]也叫 <code>variants.lower</code>，却是带占位证明的正句。移植取其类型，证明其否定。[[@29|去掉题录再查]]，反驳仍然成立。</p>
+<div class="box"><span class="label">实际追踪的范围</span>沿类型、值和构造子的用名递归到导入项，原稿可达 12,647 个名字，移植稿 12,630 个，均涉及 490 个模块。两张表有实际差异。即使相同，也不能由此断定证明或发现过程相同。</div>
+%% <b>证据</b>　<code>cases/741-provenance.md</code>、<code>evidence/741-records.json</code>、<code>evidence/741-lineage.json</code>。<code>evidence/native741</code> 另存两边的源文件指纹、模块重放及声明图。
+
+@@ 13|五　源码的身份|即使定理相同，哪一项仍会丢失|
+<p class="lede">两份记录都证明“存在一个完全二阶加法基，使两色自和不能同时有界间隙”。接下来只问一句，原例是否也能反驳正自然密度版？</p>
+<table><thead><tr><th style="width:29%">送给后续步骤的记录</th><th style="width:25%">存在命题</th><th>能否沿用原件去反驳 N 版</th></tr></thead><tbody>
+<tr><td>带有 Z 的数据</td><td>成立</td><td><em>不能。</em> 两色自和可以都有自然密度 1。</td></tr>
+<tr><td>带有 X 的数据</td><td>成立</td><td><b>能。</b> 每种二分至少一色自和下密度为 0。</td></tr>
+</tbody></table>
+<h3>把输入改成一个存在证明值</h3>
+<p>在 Lean 内令 <code>Required A</code> 表示 A+A=ℕ 且 G(A)。以 Z 和 X 分别构成该存在命题的证明 <code>hZ</code>、<code>hX</code>。在证明无关性下，它们作为同一命题的证明值定义相等。实际检查如下。</p>
+<div class="box"><code>theorem checked_equality : hZ = hX := rfl</code></div>
+<p>只接收这个证明值的普通函数，在两项输入上须给相同结果。但表中所问的两项真值相反。因此不存在一个这样的函数总能给出与原见证的 N 用途等价的命题。若交付带有对象的记录，投影与询问 N 就有定义。</p>
+<div class="ask"><b>异议。</b> 读者可以直接打印声明体。确实可以，两个引入项也看得出不同。此时多了语法或文件来源这一项输入。本文没有说源码相同，也没有排除元程序、人工识别或重新选一个合格对象。可定义某项性质还不等于已有对任意输入都能运行的判定器。</div>
+<p>这一对照固定了所有数学事实。它也说明，哪怕有人能够解释每一步推导，只要不保留这份记录用了哪个对象，就仍然缺少所问的一项对应。反过来，一个经过核对的名字可以补足它，却未必让读者理解证明为何奏效。</p>
+%% <b>证明</b>　<code>replay/profiles/Records.lean</code> 中的 <code>any_readout</code>、<code>records_differ</code>、<code>no_N</code>、<code>keeping_data</code>。一般化条件见 <code>method/11-lean.md</code>。

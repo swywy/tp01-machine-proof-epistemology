@@ -1,0 +1,12 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "command": [
+    "leanchecker",
+    "--verbose",
+    "Source741"
+  ],
+  "tested_input": "25545da400003c3589b4b251f6358f430c5b9ce011cbe94934613496d0518bb3",
+  "exit_code": 0,
+  "stdout": "replaying Source741\n",
+  "scope": "Replay local declarations in the same kernel against the project's existing imported environment."
+}

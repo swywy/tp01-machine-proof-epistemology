@@ -1,0 +1,58 @@
+{
+  "id": "APN26T",
+  "part": "whole",
+  "source": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean",
+  "source_sha256": "5c48abbba23217e2f5426cb43c3efbf9ab8e6e1a1fa7fde8103a7956c5939afe",
+  "test_sha256": "539b96b824004c7beb7e79058188d8ca70ceb83a1416fe3fbb8237f754b95fdc",
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "environment_manifest": "d5f3544a12eb2b6ae6913524e16b0e62cad4ca279d0cfa89e4d4bd5c467bffd5",
+  "warning_count": 262,
+  "sorry_warnings_in_entire_test_file": 0,
+  "target_axioms": {
+    "Erdos26.target_theorem_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.checked26": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.from_all_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos26.multiples_card_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.all_shifts_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.written26": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos26.tp01_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos26.tp01_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.sharper26": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

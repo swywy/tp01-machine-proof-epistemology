@@ -1,0 +1,337 @@
+✖ [7980/7980] Building FormalConjectures.ErdosProblems.«26» (29s)
+[absolute build paths elided]
+warning: FormalConjectures/ErdosProblems/26.lean:109:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:109:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:114:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:114:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:121:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:121:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:127:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:127:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:137:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:137:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:143:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:143:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+error: FormalConjectures/ErdosProblems/26.lean:155:113: typeclass instance problem is stuck
+  DecidablePred fun a ↦ a ∈ {s | ?m.137 x R M a s}
+
+Note: Lean will not try to resolve this typeclass instance problem because the first and second type arguments to `DecidablePred` contain metavariables. These arguments must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+warning: FormalConjectures/ErdosProblems/26.lean:149:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:149:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:164:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:164:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:179:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:179:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:193:90: This simp argument is unused:
+  Set.range_subset_iff
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵_̵a̵l̵l̵(̵c̵o̵n̵f̵i̵g̵s̲i̲m̲p̲_̲a̲l̲l̲ ̲(̲c̲o̲n̲f̲i̲g̲ := {̵s̵i̵n̵g̵l̵e̵P̵a̵s̵s̵:̵=̵1̵}̵)̵-̵c̵o̵n̵t̵e̵x̵t̵u̵a̵l̵[̵S̵e̵t̵.̵r̵a̵n̵g̵e̵_̵s̵u̵b̵s̵e̵t̵_̵i̵f̵f̵]̵{̲ ̲s̲i̲n̲g̲l̲e̲P̲a̲s̲s̲ ̲:̲=̲ ̲1̲ ̲}̲)̲ ̲-̲c̲o̲n̲t̲e̲x̲t̲u̲a̲l̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FormalConjectures/ErdosProblems/26.lean:187:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:187:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:199:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:199:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:202:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:202:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:205:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:205:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:210:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:210:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:278:32: unused variable `hJ0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FormalConjectures/ErdosProblems/26.lean:279:5: unused variable `hA_pos`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FormalConjectures/ErdosProblems/26.lean:278:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:278:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:285:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:285:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:289:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:289:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:293:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:293:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:296:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:296:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:298:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:298:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:323:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:323:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:336:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:336:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:342:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:342:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:345:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:345:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:361:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:361:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:377:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:377:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:381:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:381:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:384:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:384:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:389:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:389:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:403:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:403:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:429:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:429:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:431:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:431:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:433:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:433:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:438:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:438:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:443:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:443:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:450:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:450:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:464:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:464:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:467:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:467:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:471:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:471:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:475:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:475:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:515:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:515:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:517:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:517:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:525:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:525:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:546:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:546:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:550:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:550:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:555:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:555:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:559:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:559:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:563:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:563:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:569:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:569:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:578:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:578:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:600:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:600:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:610:0: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+warning: FormalConjectures/ErdosProblems/26.lean:610:0: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+error: Lean exited with code 1
+Some required targets logged failures:
+- FormalConjectures.ErdosProblems.«26»
+error: build failed

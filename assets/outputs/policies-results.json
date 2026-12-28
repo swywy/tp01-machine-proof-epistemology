@@ -1,0 +1,65 @@
+[
+  {
+    "Failure domains": 2,
+    "Readings": 2,
+    "Nonempty downward-closed policies": 5,
+    "Nonempty menus": 31,
+    "Method of verification": "All admissible archives and all menus",
+    "Admissible archives": 94,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      19,
+      12
+    ],
+    "Constructed witnesses checked by literal bound, starting at 1": [
+      4
+    ]
+  },
+  {
+    "Failure domains": 2,
+    "Readings": 3,
+    "Nonempty downward-closed policies": 5,
+    "Nonempty menus": 31,
+    "Method of verification": "All admissible archives and all menus",
+    "Admissible archives": 16425,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      19,
+      12,
+      0
+    ],
+    "Constructed witnesses checked by literal bound, starting at 1": [
+      12,
+      0
+    ]
+  },
+  {
+    "Failure domains": 3,
+    "Readings": 2,
+    "Nonempty downward-closed policies": 19,
+    "Nonempty menus": 524287,
+    "Method of verification": "All admissible archives and all menus",
+    "Admissible archives": 4232,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      12907,
+      511380
+    ],
+    "Constructed witnesses checked by literal bound, starting at 1": [
+      72
+    ]
+  },
+  {
+    "Failure domains": 3,
+    "Readings": 3,
+    "Nonempty downward-closed policies": 19,
+    "Nonempty menus": 524287,
+    "Method of verification": "All menus and constructive witnesses, without exhaustive enumeration of archives",
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      12907,
+      396496,
+      114884
+    ],
+    "Constructed witnesses checked by literal bound, starting at 1": [
+      252,
+      36
+    ]
+  }
+]

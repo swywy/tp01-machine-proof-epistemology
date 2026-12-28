@@ -1,0 +1,9 @@
+namespace TP01.Replay
+theorem checked138 :
+    Filter.Tendsto (fun k : ℕ => Erdos138.W (k+1) - Erdos138.W k) Filter.atTop Filter.atTop :=
+  UPSTREAM_TARGET.mp True.intro
+#print axioms UPSTREAM_TARGET
+#check UPSTREAM_TARGET
+#print axioms checked138
+#check checked138
+end TP01.Replay

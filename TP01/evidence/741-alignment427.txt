@@ -1,0 +1,2 @@
+TP01.Compared.equal_objects : TP01.Compared.CounterexampleA = Erdos741.CounterexampleA
+'TP01.Compared.equal_objects' depends on axioms: [propext, Classical.choice, Quot.sound]

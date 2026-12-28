@@ -1,0 +1,15 @@
+namespace TP01.Replay
+open Erdos12 Set Filter TP01.Cubic TP01.Thin TP01.Inquiry
+
+theorem actual_heights12 :
+    ladder (Set.univ : Set ℕ) ∧
+    ∃ U : Set ℕ, IsGood U ∧ (∀ n ∈ U, 0<n) ∧ allExponents U ∧
+      ladder U ∧ universality U := by
+  obtain ⟨U,p,g,h⟩ := simultaneous12
+  exact ⟨global_height p h,U,p,g,h,inside_height p h,complete_levels p h⟩
+
+#print axioms TP01.Inquiry.exact_heights
+#print axioms TP01.Inquiry.complete_levels
+#print axioms actual_heights12
+#check actual_heights12
+end TP01.Replay

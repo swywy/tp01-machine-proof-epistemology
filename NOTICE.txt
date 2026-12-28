@@ -1,0 +1,52 @@
+TP01   Sources and conditions of use
+28 December 2026   English translation of the Chinese research manuscript
+
+This package is a public edition of the original research archive. At completion the
+manuscript was unpublished and had no external review. Internal operational and coordination details have been omitted without altering the research, and the corresponding indexes rebuilt.
+Third-party materials retain their attribution, copyrights and licensing conditions. Summaries of source papers,
+interpretations and the project’s judgements are distinguished. External links imply no participation or endorsement by the cited authors.
+No external papers, complete Git repositories, third-party dependency libraries, Lean distributions or compiled outputs are redistributed here.
+See assets/sources.jsonl and assets/sources.md for the bibliography, versions consulted, locations checked and source limitations.
+
+The source materials identified below carry the Apache License, Version 2.0. The full text is in
+TP01/LICENSE-Apache-2.0.txt. Applicable source excerpts, quotations and adaptations retain the original terms.
+
+Copyright 2025 Google LLC
+Copyright 2025 The Formal Conjectures Authors.
+Copyright 2026 The Formal Conjectures Authors.
+
+Sources and modifications (code and evidence paths relative to TP01/)
+
+1. Google DeepMind, AlphaProof Nexus Results
+   https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88
+   Reacquired sources were checked against pinned commits. Some replays append only restatements and checks.
+   Others isolate auxiliary passages or supply new work at different scales. An early trial for Problem 12 treated auxiliary lemmas as parameters.
+   That historical text is retained as evidence in evidence/history/conditional.lean.txt.
+   See replay/public_check.py, replay/targets and the individual JSON files for inputs, replacements and interfaces.
+
+2. Formal Conjectures
+   https://github.com/google-deepmind/formal-conjectures
+   The files and revisions are pinned in replay/replay-sources.json, replay/lower-ledger.json
+   and replay/native741-sources.json. Replays include queries appended to originals, isolation of excerpts, renaming,
+   adaptation to a different library version and separate control files. See the scripts and the corresponding case notes.
+
+3. Ilia Pauzner’s lower-density counterexample and the attributed port
+   https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean
+   https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean
+   Lines 18–20 of the second file credit the original counterexample to Ilia Pauzner and the adaptation to @marcusbuffett.
+   This attribution rests on the public file’s own statement. The port is no second independent discovery.
+   Comparisons change namespaces, header imports, attributes, local hypotheses and the final signature.
+   The new witness X draws on the earlier configuration idea and changes the design, counting and coverage arguments.
+   replay/common/assemble.py, assemble_thin.py, the generators in replay/exact,
+   replay/paired741.py and related scripts read the pinned sources during reproduction.
+   See cases/741-exact.md, 741-provenance.md, 741-separation.md
+   and replay/targets/Pair741.leaninc for explicit reliance on prior reasoning and the exact bounds proved separately here.
+
+4. April branch for Problem 26
+   https://github.com/mo271/formal-conjectures/blob/09c54540aa51cb40dff73660c94a82e2631386f8/FormalConjectures/ErdosProblems/26.lean
+   Lake output from the failed original and the later check with a local addition of open scoped Classical in are stored separately.
+   The repair was attempted in this study. It should not be attributed to the original author. See cases/26.md.
+
+Outputs reproduce software diagnostics, suggested copyright headers, axiom names, types and declaration names.
+A tool’s suggested copyright header does not attribute the project’s separate proofs to third parties.
+The records document checks under particular tools, projects, commits and inputs. They carry no warranty.

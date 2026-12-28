@@ -1,0 +1,16 @@
+open scoped Pointwise
+namespace TP01.Replay
+
+def expectedU (T : Set ℕ) : Prop :=
+  0 < Filter.limsup (fun n : ℕ => Set.partialDensity T Set.univ n) Filter.atTop
+
+theorem checkedU :
+    ∀ S : Set ℕ, expectedU (S + S) → ∃ S₁ S₂ : Set ℕ, S = S₁ ∪ S₂ ∧
+        Disjoint S₁ S₂ ∧ expectedU (S₁ + S₁) ∧ expectedU (S₂ + S₂) :=
+  UPSTREAM_TARGET.mp True.intro
+
+#check UPSTREAM_TARGET
+#print axioms UPSTREAM_TARGET
+#check checkedU
+#print axioms checkedU
+end TP01.Replay

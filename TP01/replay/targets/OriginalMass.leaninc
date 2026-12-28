@@ -1,0 +1,84 @@
+/-
+TP01. Quantify the loss in one Q-period. This uses the published
+boundedDigits and mkW maps, with a sharper finite estimate.
+-/
+open Set
+open scoped Pointwise
+open SOURCE_NAMESPACE
+set_option autoImplicit false
+set_option maxHeartbeats 800000
+namespace TP01.Original
+noncomputable section
+
+theorem base_count {k : ℕ} (c : Cfg k) :
+    (baseWFinset k c).card = (BParam k-1)^(d0Param k) * (8*(mParam k)^2) := by
+  let S := (boundedDigits (BParam k) (BParam k-1) (d0Param k)) ×ˢ
+    Finset.range (8*(mParam k)^2)
+  have inj : Set.InjOn (mkW k c) S := by
+    rintro ⟨x,y⟩ u ⟨z,w⟩ v e
+    have hy : y < 8*(mParam k)^2 := Finset.mem_range.mp (Finset.mem_product.mp u).2
+    have hw : w < 8*(mParam k)^2 := Finset.mem_range.mp (Finset.mem_product.mp v).2
+    have eq : x=z := ((mkW_props c (p:=(x,y)) hy).1.symm.trans
+       (congrArg (fun n => n/BParam k) e)).trans (mkW_props c (p:=(z,w)) hw).1
+    subst z
+    simp only [mkW, Nat.add_right_cancel_iff,Nat.add_left_cancel_iff] at e
+    have := Nat.eq_of_mul_eq_mul_right (by have := mParam_ge_four k;omega : 0 < mParam k) e
+    rw [this]
+  change (S.image (mkW k c)).card = _
+  rw [Finset.card_image_of_injOn inj]
+  dsimp [S]
+  rw [Finset.card_product,Finset.card_range,boundedDigits_card (Nat.sub_le _ _)]
+
+lemma high_mass (k : ℕ) :
+    mParam k * (BParam k)^d0Param k ≤
+      mParam k * (BParam k - 1)^d0Param k + (BParam k)^d0Param k := by
+  have a := Nat.mul_le_mul_left (mParam k)
+    (pow_le_pred_pow_add (BParam_pos k) (d0Param k))
+  rw [mul_add] at a
+  refine a.trans (Nat.add_le_add_left ?_ _)
+  have x : mParam k*d0Param k ≤ BParam k := by
+    have g : 4*(mParam k*d0Param k)=BParam k := by unfold d0Param BParam;ring
+    omega
+  rw [←mul_assoc]
+  apply (Nat.mul_le_mul_right _ x).trans_eq
+  have t : 1≤d0Param k := by have := mParam_ge_four k; unfold d0Param; nlinarith
+  rw [←_root_.pow_succ',Nat.sub_add_cancel t]
+
+theorem mass {k : ℕ} (c : Cfg k) :
+    mParam k * QParam k ≤
+      mParam k * mParam k * (baseWFinset k c).card + QParam k := by
+  rw [base_count]
+  have eq : QParam k = (BParam k)^(d0Param k) * BParam k := by
+    unfold QParam dParam
+    rw [pow_succ]
+  rw [eq,←mul_assoc]
+  apply (Nat.mul_le_mul_right _ (high_mass k)).trans_eq
+  unfold BParam
+  ring
+
+def units (k : ℕ) : ℕ := 8*mParam k*M_end k
+
+theorem units_eq (k : ℕ) : DHalf k = units k*QParam k := by
+  unfold units DHalf L0
+  ring
+
+theorem yield_estimate {k : ℕ} (c : Cfg k) :
+    mParam k * PParam k ≤
+      8*mParam k * ((qParam k * mParam k)*(units k*(baseWFinset k c).card)) + PParam k := by
+  have eq : PParam k = 4*mParam k*(units k*QParam k) := by
+    unfold PParam D0
+    rw [units_eq];ring
+  rw [eq]
+  have g := Nat.mul_le_mul_left (4*mParam k * units k) (mass c)
+  unfold mParam at *
+  apply le_trans _ (le_trans g _)
+  · exact le_of_eq (by ring)
+  · exact le_of_eq (by ring)
+
+#print axioms base_count
+#print axioms high_mass
+#print axioms mass
+#print axioms units_eq
+#print axioms yield_estimate
+end
+end TP01.Original

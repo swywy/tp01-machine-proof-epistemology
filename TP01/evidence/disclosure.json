@@ -1,0 +1,141 @@
+{
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "manifest": "d5f3544a12eb2b6ae6913524e16b0e62cad4ca279d0cfa89e4d4bd5c467bffd5",
+  "modules": {
+    "Selection": {
+      "source": "replay/disclosure/Selection.lean",
+      "source_sha256": "e50ee691d477e5fd3c691b099bfc3066d22ccdd7bb829456791b757702d38309",
+      "local_imports": [],
+      "targets": {
+        "TP01.Disclose.deg_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.column": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.sameRow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.rowBound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.rowsFit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.code_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Delegation": {
+      "source": "replay/disclosure/Delegation.lean",
+      "source_sha256": "2e9004856ee7bb862c75191635b0e20f7226fa726b71cf02f29d5f062acb5d79",
+      "local_imports": [
+        "Selection"
+      ],
+      "targets": {
+        "TP01.Disclose.list_plan": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.cloneMov": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.plan_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.anonymous_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Profiles35": {
+      "source": "replay/disclosure/Profiles35.lean",
+      "source_sha256": "aaacea082d4dafeeeaf7d4c7bfa5838ed7b6aa03ae8a14fb6064f05c77fe7da4",
+      "local_imports": [
+        "Delegation"
+      ],
+      "targets": {
+        "TP01.Disclose.reorder": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.keep": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.histogramRotate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.agreesRotate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.move": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.stabilize": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Licence": {
+      "source": "replay/disclosure/Licence.lean",
+      "source_sha256": "084682bf7e2b47a137f24b3ff4889203a186e3f714dd112972abf455b84518b1",
+      "local_imports": [
+        "Profiles35"
+      ],
+      "targets": {
+        "TP01.Disclose.stable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.neutral": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Disclose.threshold": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  },
+  "inspections": 20
+}

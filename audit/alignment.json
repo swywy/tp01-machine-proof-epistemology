@@ -1,0 +1,1178 @@
+{
+  "scope": "Structural alignment only. Natural language and normative inferences require review.",
+  "records": {
+    "notes": 61,
+    "claims": 36,
+    "sources": 95,
+    "proofs": 2810
+  },
+  "mathml": {
+    "expressions": 3291,
+    "blocks": 873,
+    "translated_text_items": 21,
+    "by_document": [
+      {
+        "id": "TP-01",
+        "blocks": 15,
+        "expressions": 33,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-A1",
+        "blocks": 5,
+        "expressions": 8,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-A2",
+        "blocks": 4,
+        "expressions": 8,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-C12",
+        "blocks": 17,
+        "expressions": 45,
+        "reordered_blocks": 2
+      },
+      {
+        "id": "TP01-C26",
+        "blocks": 10,
+        "expressions": 19,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-C125",
+        "blocks": 28,
+        "expressions": 138,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-C741",
+        "blocks": 20,
+        "expressions": 69,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-C741-B",
+        "blocks": 22,
+        "expressions": 78,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-C741-DFA",
+        "blocks": 13,
+        "expressions": 27,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-C741-FIVE",
+        "blocks": 10,
+        "expressions": 54,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-C741-L",
+        "blocks": 33,
+        "expressions": 128,
+        "reordered_blocks": 2
+      },
+      {
+        "id": "TP01-C741-P",
+        "blocks": 5,
+        "expressions": 6,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-C741-R",
+        "blocks": 16,
+        "expressions": 78,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-C741-S",
+        "blocks": 42,
+        "expressions": 233,
+        "reordered_blocks": 7
+      },
+      {
+        "id": "TP01-C741-W",
+        "blocks": 26,
+        "expressions": 114,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-C741-X",
+        "blocks": 37,
+        "expressions": 128,
+        "reordered_blocks": 2
+      },
+      {
+        "id": "TP01-E1",
+        "blocks": 2,
+        "expressions": 3,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-START",
+        "blocks": 1,
+        "expressions": 1,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T1",
+        "blocks": 19,
+        "expressions": 59,
+        "reordered_blocks": 2
+      },
+      {
+        "id": "TP01-T2",
+        "blocks": 18,
+        "expressions": 68,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T3",
+        "blocks": 19,
+        "expressions": 132,
+        "reordered_blocks": 3
+      },
+      {
+        "id": "TP01-T4",
+        "blocks": 17,
+        "expressions": 92,
+        "reordered_blocks": 3
+      },
+      {
+        "id": "TP01-T5",
+        "blocks": 10,
+        "expressions": 45,
+        "reordered_blocks": 2
+      },
+      {
+        "id": "TP01-T6",
+        "blocks": 16,
+        "expressions": 61,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T7",
+        "blocks": 28,
+        "expressions": 149,
+        "reordered_blocks": 7
+      },
+      {
+        "id": "TP01-T8",
+        "blocks": 22,
+        "expressions": 54,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T9",
+        "blocks": 7,
+        "expressions": 17,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T10",
+        "blocks": 10,
+        "expressions": 20,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T11",
+        "blocks": 7,
+        "expressions": 15,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T12",
+        "blocks": 10,
+        "expressions": 18,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T13",
+        "blocks": 19,
+        "expressions": 51,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T14",
+        "blocks": 30,
+        "expressions": 97,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T15",
+        "blocks": 16,
+        "expressions": 44,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T16",
+        "blocks": 13,
+        "expressions": 30,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T17",
+        "blocks": 10,
+        "expressions": 34,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T18",
+        "blocks": 8,
+        "expressions": 27,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T19",
+        "blocks": 15,
+        "expressions": 79,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T20",
+        "blocks": 13,
+        "expressions": 47,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T21",
+        "blocks": 21,
+        "expressions": 88,
+        "reordered_blocks": 2
+      },
+      {
+        "id": "TP01-T22",
+        "blocks": 14,
+        "expressions": 81,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T23",
+        "blocks": 15,
+        "expressions": 75,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T24",
+        "blocks": 19,
+        "expressions": 71,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T25",
+        "blocks": 13,
+        "expressions": 50,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T26",
+        "blocks": 11,
+        "expressions": 58,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T27",
+        "blocks": 14,
+        "expressions": 70,
+        "reordered_blocks": 2
+      },
+      {
+        "id": "TP01-T28",
+        "blocks": 13,
+        "expressions": 50,
+        "reordered_blocks": 2
+      },
+      {
+        "id": "TP01-T29",
+        "blocks": 13,
+        "expressions": 58,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T30",
+        "blocks": 16,
+        "expressions": 88,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T31",
+        "blocks": 17,
+        "expressions": 68,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T32",
+        "blocks": 17,
+        "expressions": 37,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T33",
+        "blocks": 6,
+        "expressions": 15,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T34",
+        "blocks": 22,
+        "expressions": 53,
+        "reordered_blocks": 2
+      },
+      {
+        "id": "TP01-T35",
+        "blocks": 12,
+        "expressions": 36,
+        "reordered_blocks": 1
+      },
+      {
+        "id": "TP01-T36",
+        "blocks": 5,
+        "expressions": 10,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T37",
+        "blocks": 14,
+        "expressions": 32,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T39",
+        "blocks": 5,
+        "expressions": 15,
+        "reordered_blocks": 0
+      },
+      {
+        "id": "TP01-T40",
+        "blocks": 13,
+        "expressions": 27,
+        "reordered_blocks": 0
+      }
+    ]
+  },
+  "manuscript": [
+    {
+      "page": 1,
+      "citation_and_navigation_keys": [],
+      "code_spans_en": 0,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        1,
+        1
+      ]
+    },
+    {
+      "page": 2,
+      "citation_and_navigation_keys": [
+        "@03",
+        "@04",
+        "@07",
+        "@09",
+        "@12",
+        "@14",
+        "@16",
+        "@19",
+        "@23",
+        "@25",
+        "@27",
+        "@28",
+        "@29",
+        "@30",
+        "@31",
+        "@32"
+      ],
+      "code_spans_en": 1,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 3,
+      "citation_and_navigation_keys": [
+        "tymo79",
+        "pollack97",
+        "duede25",
+        "hardwig85",
+        "group23",
+        "sullivan22",
+        "verbeek16"
+      ],
+      "code_spans_en": 1,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 4,
+      "citation_and_navigation_keys": [
+        "erdos94",
+        "APN741N#L1486-L1504",
+        "Pauzner741#L932-L967",
+        "FC741U#L228-L238",
+        "fcAug",
+        "fc741",
+        "APNDefs#L43-L102"
+      ],
+      "code_spans_en": 1,
+      "formula_boxes_zh_en": [
+        1,
+        1
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        4,
+        4
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 5,
+      "citation_and_navigation_keys": [
+        "v1#page=37",
+        "v2#page=37",
+        "v2#page=6",
+        "apnletter",
+        "APN12B#L762-L771",
+        "APN741B#L625-L635",
+        "apndirectory",
+        "science26",
+        "toledo"
+      ],
+      "code_spans_en": 5,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        7,
+        7
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 6,
+      "citation_and_navigation_keys": [
+        "v2#page=36",
+        "FC741U#L228-L238"
+      ],
+      "code_spans_en": 3,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        1,
+        1
+      ]
+    },
+    {
+      "page": 7,
+      "citation_and_navigation_keys": [],
+      "code_spans_en": 3,
+      "formula_boxes_zh_en": [
+        1,
+        1
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 8,
+      "citation_and_navigation_keys": [
+        "williamson02",
+        "weiner05",
+        "moran05",
+        "vall26",
+        "corr26",
+        "eigner26",
+        "refuto26",
+        "trust26",
+        "poiroux25"
+      ],
+      "code_spans_en": 1,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 9,
+      "citation_and_navigation_keys": [
+        "APN741N#L79-L96",
+        "apssv26"
+      ],
+      "code_spans_en": 3,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        6,
+        6
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 10,
+      "citation_and_navigation_keys": [
+        "Pauzner741#L185-L415",
+        "bloom"
+      ],
+      "code_spans_en": 7,
+      "formula_boxes_zh_en": [
+        1,
+        1
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 11,
+      "citation_and_navigation_keys": [
+        "Pauzner741#L360-L374"
+      ],
+      "code_spans_en": 9,
+      "formula_boxes_zh_en": [
+        1,
+        1
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 12,
+      "citation_and_navigation_keys": [
+        "pr7679",
+        "Pauzner741#L932-L967",
+        "pr5190",
+        "OMA741#L18-L20",
+        "OMA741#L840-L896",
+        "px741",
+        "https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/741.lean#L57-L60",
+        "@29"
+      ],
+      "code_spans_en": 8,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 13,
+      "citation_and_navigation_keys": [],
+      "code_spans_en": 10,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        3,
+        3
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 14,
+      "citation_and_navigation_keys": [
+        "@31",
+        "gk73",
+        "hm90",
+        "moses16"
+      ],
+      "code_spans_en": 5,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        4,
+        4
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 15,
+      "citation_and_navigation_keys": [
+        "gav20"
+      ],
+      "code_spans_en": 2,
+      "formula_boxes_zh_en": [
+        1,
+        1
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        5,
+        5
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 16,
+      "citation_and_navigation_keys": [
+        "reiter87"
+      ],
+      "code_spans_en": 2,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 17,
+      "citation_and_navigation_keys": [
+        "wildon16",
+        "hamming50"
+      ],
+      "code_spans_en": 2,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        4,
+        4
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 18,
+      "citation_and_navigation_keys": [
+        "kirk19",
+        "simon24"
+      ],
+      "code_spans_en": 1,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        3,
+        3
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 19,
+      "citation_and_navigation_keys": [
+        "burr96",
+        "APN125L#L342-L347",
+        "FC125L"
+      ],
+      "code_spans_en": 2,
+      "formula_boxes_zh_en": [
+        1,
+        1
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 20,
+      "citation_and_navigation_keys": [
+        "erdos75#page=9",
+        "APN12A#L1228-L1236",
+        "APN12B#L762-L794"
+      ],
+      "code_spans_en": 6,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 21,
+      "citation_and_navigation_keys": [
+        "v2#page=31",
+        "APN12A#L125"
+      ],
+      "code_spans_en": 8,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 22,
+      "citation_and_navigation_keys": [
+        "erdos95#page=3",
+        "pre26",
+        "fc26",
+        "april26#L149-L162",
+        "APN26T#L1036-L1065",
+        "v2#page=38"
+      ],
+      "code_spans_en": 7,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        4,
+        4
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 23,
+      "citation_and_navigation_keys": [
+        "newcombe98"
+      ],
+      "code_spans_en": 3,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        2,
+        2
+      ],
+      "table_rows_zh_en": [
+        7,
+        7
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 24,
+      "citation_and_navigation_keys": [],
+      "code_spans_en": 2,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 25,
+      "citation_and_navigation_keys": [
+        "erdos94",
+        "fc741",
+        "APN741N#L1486-L1504",
+        "Pauzner741#L932-L967",
+        "FC741U#L228-L238",
+        "OMA741#L864-L896"
+      ],
+      "code_spans_en": 5,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        7,
+        7
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 26,
+      "citation_and_navigation_keys": [],
+      "code_spans_en": 8,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        5,
+        5
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 27,
+      "citation_and_navigation_keys": [
+        "tymo79",
+        "hardwig85",
+        "easwaran09",
+        "sullivan22",
+        "duede25",
+        "vall26",
+        "alama12",
+        "g2t24",
+        "poiroux25",
+        "erdos94",
+        "burr96",
+        "pollack97",
+        "v1",
+        "v2",
+        "apndirectory",
+        "science26",
+        "corr26",
+        "eigner26",
+        "refuto26"
+      ],
+      "code_spans_en": 1,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 28,
+      "citation_and_navigation_keys": [],
+      "code_spans_en": 14,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 29,
+      "citation_and_navigation_keys": [
+        "leanmods",
+        "leanax",
+        "alama12"
+      ],
+      "code_spans_en": 4,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        4,
+        4
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 30,
+      "citation_and_navigation_keys": [
+        "tw24"
+      ],
+      "code_spans_en": 6,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        3,
+        3
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 31,
+      "citation_and_navigation_keys": [
+        "perm16"
+      ],
+      "code_spans_en": 3,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        1,
+        1
+      ],
+      "table_rows_zh_en": [
+        3,
+        3
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    },
+    {
+      "page": 32,
+      "citation_and_navigation_keys": [
+        "names18",
+        "nzt26"
+      ],
+      "code_spans_en": 3,
+      "formula_boxes_zh_en": [
+        0,
+        0
+      ],
+      "tables_zh_en": [
+        0,
+        0
+      ],
+      "table_rows_zh_en": [
+        0,
+        0
+      ],
+      "svg_zh_en": [
+        0,
+        0
+      ]
+    }
+  ]
+}

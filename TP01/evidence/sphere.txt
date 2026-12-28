@@ -1,0 +1,121 @@
+# Numerals
+'TP01.Sphere.written' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.low_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Shell
+'TP01.Sphere.sq_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.exists_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# SphereData
+'TP01.Sphere.possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.run_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.run_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.inc_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# SpherePieces
+'TP01.Sphere.subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.upos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# SphereLegal
+'TP01.Sphere.Plan.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.filled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.rival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# FourthMargin
+'TP01.Sphere.dim_eq' depends on axioms: [propext, Quot.sound]
+'TP01.Sphere.Plan.toll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# SphereEdge
+'TP01.Sphere.Plan.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.loses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.Plan.unified' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# IrrationalCut
+'TP01.Sphere.irrational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.unequal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.freedom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.logarithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# RankLoss
+'TP01.Sphere.two' depends on axioms: [propext]
+'TP01.Sphere.twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# CompareGrowth
+'TP01.Sphere.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.compare_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# SharedModuli
+SharedModuli.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+'TP01.Sphere.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.synchronized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.claim_text' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.claim_public' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# PairedB
+PairedB.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+'TP01.Sphere.read_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.bracketed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Sphere.no_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

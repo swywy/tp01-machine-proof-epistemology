@@ -1,0 +1,139 @@
+{
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "prerequisites": {
+    "APNSandor": "8fe7985c6643d992c5b0f183943c12755317a59a0124ce10d6f2dd34c39bc3f2",
+    "Seven": "e46f157108301a9a6abf4b0e10e3acc1128c102014c24146d0e30e547f48a4ed",
+    "Design": "877ba832fdd08c4bbc5a4150a24dafa5a6bf425dc21d627c5278f4a5c48bc01d",
+    "BaseCount": "b0d1a1114a3d3a9c2505469746d76137469f6abf23c36859521490d7ba642ad1",
+    "StageX": "857de85c899bfc3d332235883e87682190d3dd28964606bded6f3d7830915877",
+    "AllX": "66d5b8e253b7c953c8b01eda13bab30e0363074aa329cc109c82e5b7b55c649c",
+    "LightX": "ae0c662418ceec81ca394ee159c29edf59ebd86bd7f0e7c161b853ecc25f0843",
+    "ClassifyX": "65fac377c81718f4a848d8e81f9a89deccba11d9df1a926918dfc01ad38698c8",
+    "DigitX": "6b367c0996157062abf1ced78401a6f5da749be395ecd7e72303343c9f0e6504",
+    "CountX": "874097bc82fa6ecddb4f38b4a35c424e656c83cafcf74b9efae00df7174f94d8",
+    "FiberX": "c0ea42745e1786844a16b26237d1fdbee6c79c6de840ad45845e4c737d1ddad4",
+    "EstimateX": "3e34784ccf781e9df11661abe0654c662a9017a6c499742eb27b68aa4dfbe43c",
+    "Frequency": "e97c0e0a0503239ab691ae6940ad7f67bafdcc4731df18e8f6c06fd3b88ccc23",
+    "ExactX": "a45c36dd97f93714733a1dd5dee4c8157da5d814212793de1b83ff5e396e2633",
+    "SignTransfer": "7159f23fcd599d7963bf36ece94d5a9277a647912ee696e3b8fff08958e65f2a",
+    "Peak": "e5aba6c70668d56a451308a06bb5336fac20cd38d76b1beb8cf3b0171e93cb2c",
+    "OscillateX": "2a110458530a21d502097995194c7316880267075e0ffbbc9d47f81b2a82126f",
+    "Gap": "7907075390420230ea19da4690cf434eaa29dd6cefbb293bf10f70b5735f1688",
+    "PredicateCount": "0cd4f5e06f9f136b5e11fc5e7c83f96b9b672c173f05b01f8e290b884f724a5d",
+    "Rank": "6c90f6e6cf16a84dfd77afc995bfcc00531804ceda2fe1fa7207ec2b8105aebd",
+    "Zone": "7a42940855de80713a2ad6031fef1148a9b3f91d4101da9ed6a7dbc5db0da6e5",
+    "ZoneRatio": "ca88c948a6089cefb34a9b72d7ba8ad213109e58f12b943eacca23d906fb034d",
+    "Bases": "920c4b324e2fa3fc5418b5a56d38ee7a8064de616932dd0305c528bd963f7930",
+    "FiniteTransfer": "47df8c0fdd137fd83459d42311fcbbf0d499145eb616f682be64db4c383d0830",
+    "RankAPI": "724be648c71cef92ee32648a129e464605bbca62bc41bdad508be6ebf5fcad9c",
+    "ConsequencesX": "4dbaf61117ae9feefab30ed9b1ebd35430d87c35a599865aefcdca7450d86aac",
+    "ProfileX": "0e6867e8599a290daa6da80ccd220f17ec7a4c3cae7bf6a81c7f290f09da0c05",
+    "CubeBase": "5b232eebe553ea907cbc0e5a7fb4ea09bebf809c5c0f02cb40c3ed2f9bd2a994",
+    "CubeMass": "c59a91e0d20e9d26dcf6c34ccc2283bd78850da5204b5dd013d0819dbc234869",
+    "CubeShift": "279181c137abf5fd0ee77489c9f109248a577e4798b03b5cf3168c8aa0e00ea1",
+    "Cube": "fcb1dd6b923f88d3a6db68a46a305fa1a5f83f42f0f845383e60b3c10c90e2ec",
+    "DonorW": "257e46b1fc17884b152432415bb1e62aaf8d5cc140db4330c0642fbcf4a4633c",
+    "Window": "c5a69ab94193bd88f59207edffa1934eda4644df3e39a25ff44e6311357299b4",
+    "InitialW": "ea31bc556125e33a4b983e96887cef3480ee272cbd2840ec54a7a9cbdc5bf64b",
+    "RowsW": "dfed0e738ce01d4c0171446d48f5c4a34decf622855da63e424358f6b7195008",
+    "EmitW": "a3ff3ba73653ffee6122057781a59d89511b3b13f948b7de42fc82abb929d871",
+    "CoverW": "388df2a6d76d05a297468ee955cb4e2714270d1d914872cfa78fe48b4b3c3747",
+    "BucketW": "6955740f7d09de7c62b409d6b0e6af79cdfe426a9a5f38555b2688300cbd90d4",
+    "DonorThin": "f82e6b1915d57733f9f187e16081465fd4bb6649fcc7f363a87b5c5ff76a76cb",
+    "CommonW": "1cc0123c29b2a518b0c51c1873f31c28c1c116e5ab014045e975c38a07354e5f",
+    "AnalyticW": "4ca85010886ab9ad8e7c6a862d8e7747e938a375a8521a1d411e61194d965ad3",
+    "Lower125": "c2e58d18eb33ff8f4fba9e66eb3b59213c6cfe5959593f51e42413cfeccfbb6c",
+    "Powers125": "01c5d213cec0d9f70573acab29de1c2042e002c1baf6ecdee17bc877bef8fa78",
+    "Band125": "280fccc694ad99090c4bd51035e972cb029da1201c91fbeadeaeed3145643618",
+    "Translate125": "74fae9f754f33f70ee5f447b1eabb599ccd10e55d0f5a3801548a10b9ef9c97d",
+    "Analytic125": "2731f19d2b2897fb3af15d2733e2521fbb56d53a7cc6be12bdd4c876b550be86",
+    "FCAPI": "8d11892c5ceb019153fcacff857996cb70255a9372941e0a2c8189697308ce4a",
+    "Quarter": "fc3129b4b3f02aef1bdb83a1f0c2f2c4491bedb59ea42e346ebe32909bbbcb49",
+    "Eight": "237eda42320ab7cf2f9f209d40b90bdb293de3777ec219b3dfe24dd292204f44",
+    "FullZ": "f9df47e78114c368e8791b12e6735a30fca968ef4312f268ade764d359205f7c",
+    "GapB": "5ec08148eedc8e0366ec0200bd02cff63603a7f5dbde044eb20ef6514c9016b2",
+    "Roles": "9409bd291c77dfad0d825ec78a565d62c46cbde222af8f89dd209bf6fd9942e3",
+    "Patterns": "967d18fc1212a2669e7b3ebf3be6ad08ed72564fa63504b789d2ac6c5da6e0f2",
+    "Discard": "3a840f6085778293fd6352949d5704d458b9a13b1235b2f13aaf70e4ff8ec17c",
+    "Classification": "3f4b3b2e2f1d9ed0b9af46d9d0c367c4c5e0c6dac3c96fe4d62e9c702e0d321f"
+  },
+  "modules": {
+    "Crosscheck": {
+      "source_sha256": "f0f2cdd927c30afe4a13c202896b506d3a868a8c7d2b421f8bb5f93c1285841e",
+      "source": "verification/Crosscheck.lean",
+      "targets": {
+        "TP01.Crosscheck.diagnostic": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Crosscheck.forced": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Crosscheck.one_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Crosscheck.full_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "warnings": 0
+    },
+    "Review741": {
+      "source_sha256": "48bb982d25da7481303f27079afc5602358c785bdd715911f2473fdc15e183cd",
+      "source": "replay/Review741.lean",
+      "targets": {
+        "TP01.Review741.complete": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Review741.table": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Review741.enough": [],
+        "TP01.Review741.pairs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Review741.collective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Review741.fits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Review741.answer_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Review741.identify": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.Review741.all_sources": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "warnings": 1
+    }
+  },
+  "inspections": 13,
+  "repeated_std": 4
+}

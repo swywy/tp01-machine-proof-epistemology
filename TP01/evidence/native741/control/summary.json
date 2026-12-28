@@ -1,0 +1,376 @@
+{
+  "scope": "Normalize the goal and its generated suffixes to $ROOT, the module name to $FILE and the local namespace to Erdos741. Remove a single leading _private.<MODULE>.0. only from a local name. Refuse collisions. Each role stores a set of immediate names. No comparison of full terms, elaborator traces, or complete infrastructure dependencies.",
+  "originals_closure": {
+    "same": false,
+    "common_names": 12628,
+    "only_left": [
+      "Int.instConditionallyCompleteLinearOrder",
+      "Int.instConditionallyCompleteLinearOrder._proof_1",
+      "Int.instConditionallyCompleteLinearOrder._proof_10",
+      "Int.instConditionallyCompleteLinearOrder._proof_11",
+      "Int.instConditionallyCompleteLinearOrder._proof_12",
+      "Int.instConditionallyCompleteLinearOrder._proof_13",
+      "Int.instConditionallyCompleteLinearOrder._proof_2",
+      "Int.instConditionallyCompleteLinearOrder._proof_3",
+      "Int.instConditionallyCompleteLinearOrder._proof_4",
+      "Int.instConditionallyCompleteLinearOrder._proof_5",
+      "Int.instConditionallyCompleteLinearOrder._proof_6",
+      "Int.instConditionallyCompleteLinearOrder._proof_7",
+      "Int.instConditionallyCompleteLinearOrder._proof_8",
+      "Int.instConditionallyCompleteLinearOrder._proof_9",
+      "Int.instInhabited",
+      "Int.isGreatest_coe_greatestOfBdd",
+      "Int.isLeast_coe_leastOfBdd",
+      "bddBelow_empty",
+      "bddBelow_empty._simp_1"
+    ],
+    "only_right": [
+      "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPartialOrderInt_formalConjecturesForMathlib",
+      "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPreorderInt_formalConjecturesForMathlib"
+    ],
+    "changed": {
+      "module": [],
+      "kind": [],
+      "type": [],
+      "body": [
+        "Erdos741.M_end_ge_16._f",
+        "Erdos741.NScale_strictMono",
+        "Erdos741.baseWFinset_card_bound",
+        "Erdos741.boundedDigits_spec._f",
+        "Erdos741.hub_bounds",
+        "Erdos741.lowerDensity_CounterexampleA_add_pos",
+        "Erdos741.mParam_lt_BParam",
+        "Erdos741.scale_chain",
+        "Erdos741.sumset_bridge_J_I_bound",
+        "Erdos741.sumset_scale_bound",
+        "Erdos741.target_sumset_ncard_bound"
+      ],
+      "constructors": []
+    }
+  },
+  "originals_until_import": {
+    "same": false,
+    "common_names": 977,
+    "only_left": [
+      "AddCancelMonoid.toAddRightCancelMonoid",
+      "AddGroup.toAddCancelMonoid",
+      "AddRightCancelMonoid.toAddRightCancelSemigroup",
+      "AddRightCancelSemigroup.toIsRightCancelAdd",
+      "Int.instConditionallyCompleteLinearOrder"
+    ],
+    "only_right": [
+      "AddCancelCommMonoid.toAddLeftCancelMonoid",
+      "AddCommGroup.toAddCancelCommMonoid",
+      "AddLeftCancelMonoid.toAddLeftCancelSemigroup",
+      "AddLeftCancelSemigroup.toIsLeftCancelAdd",
+      "IsLeftCancelAdd.addLeftReflectLE_of_addLeftReflectLT",
+      "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPartialOrderInt_formalConjecturesForMathlib",
+      "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPreorderInt_formalConjecturesForMathlib",
+      "addRightReflectLE_of_addLeftReflectLE",
+      "instIsRightCancelAddOfAddRightReflectLE"
+    ],
+    "changed": {
+      "module": [],
+      "kind": [],
+      "type": [],
+      "body": [
+        "Erdos741.M_end_ge_16._f",
+        "Erdos741.NScale_strictMono",
+        "Erdos741.baseWFinset_card_bound",
+        "Erdos741.boundedDigits_spec._f",
+        "Erdos741.hub_bounds",
+        "Erdos741.lowerDensity_CounterexampleA_add_pos",
+        "Erdos741.mParam_lt_BParam",
+        "Erdos741.scale_chain",
+        "Erdos741.sumset_bridge_J_I_bound",
+        "Erdos741.sumset_scale_bound",
+        "Erdos741.target_sumset_ncard_bound"
+      ],
+      "constructors": []
+    }
+  },
+  "cells": {
+    "origin": {
+      "sha256": "173a51c29c85dbced20593ada04fd53adf4525ea00f00c6ed8ee4c79a9277e3f",
+      "local": 196,
+      "imported": 786,
+      "M_end_ge_16_f_hits": [
+        "Int.instConditionallyCompleteLinearOrder"
+      ]
+    },
+    "port": {
+      "sha256": "1db8e8777c84a3b92bbb6e669dc32456dccc4c088e41d18f67c11612eb5fa6d5",
+      "local": 196,
+      "imported": 790,
+      "M_end_ge_16_f_hits": [
+        "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPartialOrderInt_formalConjecturesForMathlib",
+        "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPreorderInt_formalConjecturesForMathlib"
+      ]
+    },
+    "origin-module": {
+      "sha256": "173a51c29c85dbced20593ada04fd53adf4525ea00f00c6ed8ee4c79a9277e3f",
+      "local": 196,
+      "imported": 786,
+      "M_end_ge_16_f_hits": [
+        "Int.instConditionallyCompleteLinearOrder"
+      ]
+    },
+    "origin-legacy": {
+      "sha256": "1db8e8777c84a3b92bbb6e669dc32456dccc4c088e41d18f67c11612eb5fa6d5",
+      "local": 196,
+      "imported": 790,
+      "M_end_ge_16_f_hits": [
+        "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPartialOrderInt_formalConjecturesForMathlib",
+        "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPreorderInt_formalConjecturesForMathlib"
+      ]
+    },
+    "port-module": {
+      "sha256": "173a51c29c85dbced20593ada04fd53adf4525ea00f00c6ed8ee4c79a9277e3f",
+      "local": 196,
+      "imported": 786,
+      "M_end_ge_16_f_hits": [
+        "Int.instConditionallyCompleteLinearOrder"
+      ]
+    },
+    "port-legacy": {
+      "sha256": "1db8e8777c84a3b92bbb6e669dc32456dccc4c088e41d18f67c11612eb5fa6d5",
+      "local": 196,
+      "imported": 790,
+      "M_end_ge_16_f_hits": [
+        "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPartialOrderInt_formalConjecturesForMathlib",
+        "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPreorderInt_formalConjecturesForMathlib"
+      ]
+    },
+    "port-regular": {
+      "sha256": "173a51c29c85dbced20593ada04fd53adf4525ea00f00c6ed8ee4c79a9277e3f",
+      "local": 196,
+      "imported": 786,
+      "M_end_ge_16_f_hits": [
+        "Int.instConditionallyCompleteLinearOrder"
+      ]
+    },
+    "port-all": {
+      "sha256": "1db8e8777c84a3b92bbb6e669dc32456dccc4c088e41d18f67c11612eb5fa6d5",
+      "local": 196,
+      "imported": 790,
+      "M_end_ge_16_f_hits": [
+        "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPartialOrderInt_formalConjecturesForMathlib",
+        "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPreorderInt_formalConjecturesForMathlib"
+      ]
+    }
+  },
+  "fixed_part_sha256": "e1224787f1571fdd591bd534c6ad00357dc9d66a057380118e28476131a79315",
+  "lower_statement_sha256": "db729b90689b19e2a4000658cb095eed69b0da8400ed54141a58e49d5a7336c0",
+  "same_final_32_lines_sha256": "d766ff879936d07b87dea2260ae791aea90e354034616e5b4a8857d03a302b9e",
+  "all_pairwise_frontier_equalities": {
+    "origin": [
+      "origin",
+      "origin-module",
+      "port-module",
+      "port-regular"
+    ],
+    "port": [
+      "port",
+      "origin-legacy",
+      "port-legacy",
+      "port-all"
+    ],
+    "origin-module": [
+      "origin",
+      "origin-module",
+      "port-module",
+      "port-regular"
+    ],
+    "origin-legacy": [
+      "port",
+      "origin-legacy",
+      "port-legacy",
+      "port-all"
+    ],
+    "port-module": [
+      "origin",
+      "origin-module",
+      "port-module",
+      "port-regular"
+    ],
+    "port-legacy": [
+      "port",
+      "origin-legacy",
+      "port-legacy",
+      "port-all"
+    ],
+    "port-regular": [
+      "origin",
+      "origin-module",
+      "port-module",
+      "port-regular"
+    ],
+    "port-all": [
+      "port",
+      "origin-legacy",
+      "port-legacy",
+      "port-all"
+    ]
+  },
+  "same_header_between_projects": {
+    "module": {
+      "same": true,
+      "common_names": 982,
+      "only_left": [],
+      "only_right": [],
+      "changed": {
+        "module": [],
+        "kind": [],
+        "type": [],
+        "body": [],
+        "constructors": []
+      }
+    },
+    "legacy": {
+      "same": true,
+      "common_names": 986,
+      "only_left": [],
+      "only_right": [],
+      "changed": {
+        "module": [],
+        "kind": [],
+        "type": [],
+        "body": [],
+        "constructors": []
+      }
+    }
+  },
+  "header_contrast_in_each_project": {
+    "origin": {
+      "same": false,
+      "common_names": 977,
+      "only_left": [
+        "AddCancelMonoid.toAddRightCancelMonoid",
+        "AddGroup.toAddCancelMonoid",
+        "AddRightCancelMonoid.toAddRightCancelSemigroup",
+        "AddRightCancelSemigroup.toIsRightCancelAdd",
+        "Int.instConditionallyCompleteLinearOrder"
+      ],
+      "only_right": [
+        "AddCancelCommMonoid.toAddLeftCancelMonoid",
+        "AddCommGroup.toAddCancelCommMonoid",
+        "AddLeftCancelMonoid.toAddLeftCancelSemigroup",
+        "AddLeftCancelSemigroup.toIsLeftCancelAdd",
+        "IsLeftCancelAdd.addLeftReflectLE_of_addLeftReflectLT",
+        "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPartialOrderInt_formalConjecturesForMathlib",
+        "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPreorderInt_formalConjecturesForMathlib",
+        "addRightReflectLE_of_addLeftReflectLE",
+        "instIsRightCancelAddOfAddRightReflectLE"
+      ],
+      "changed": {
+        "module": [],
+        "kind": [],
+        "type": [],
+        "body": [
+          "Erdos741.M_end_ge_16._f",
+          "Erdos741.NScale_strictMono",
+          "Erdos741.baseWFinset_card_bound",
+          "Erdos741.boundedDigits_spec._f",
+          "Erdos741.hub_bounds",
+          "Erdos741.lowerDensity_CounterexampleA_add_pos",
+          "Erdos741.mParam_lt_BParam",
+          "Erdos741.scale_chain",
+          "Erdos741.sumset_bridge_J_I_bound",
+          "Erdos741.sumset_scale_bound",
+          "Erdos741.target_sumset_ncard_bound"
+        ],
+        "constructors": []
+      }
+    },
+    "port": {
+      "same": false,
+      "common_names": 977,
+      "only_left": [
+        "AddCancelMonoid.toAddRightCancelMonoid",
+        "AddGroup.toAddCancelMonoid",
+        "AddRightCancelMonoid.toAddRightCancelSemigroup",
+        "AddRightCancelSemigroup.toIsRightCancelAdd",
+        "Int.instConditionallyCompleteLinearOrder"
+      ],
+      "only_right": [
+        "AddCancelCommMonoid.toAddLeftCancelMonoid",
+        "AddCommGroup.toAddCancelCommMonoid",
+        "AddLeftCancelMonoid.toAddLeftCancelSemigroup",
+        "AddLeftCancelSemigroup.toIsLeftCancelAdd",
+        "IsLeftCancelAdd.addLeftReflectLE_of_addLeftReflectLT",
+        "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPartialOrderInt_formalConjecturesForMathlib",
+        "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPreorderInt_formalConjecturesForMathlib",
+        "addRightReflectLE_of_addLeftReflectLE",
+        "instIsRightCancelAddOfAddRightReflectLE"
+      ],
+      "changed": {
+        "module": [],
+        "kind": [],
+        "type": [],
+        "body": [
+          "Erdos741.M_end_ge_16._f",
+          "Erdos741.NScale_strictMono",
+          "Erdos741.baseWFinset_card_bound",
+          "Erdos741.boundedDigits_spec._f",
+          "Erdos741.hub_bounds",
+          "Erdos741.lowerDensity_CounterexampleA_add_pos",
+          "Erdos741.mParam_lt_BParam",
+          "Erdos741.scale_chain",
+          "Erdos741.sumset_bridge_J_I_bound",
+          "Erdos741.sumset_scale_bound",
+          "Erdos741.target_sumset_ncard_bound"
+        ],
+        "constructors": []
+      }
+    }
+  },
+  "object_comparison": {
+    "origin-module": "eceab264feb47579b3c9494697a3099b9a5726105574bceb8a9979b3813ab466",
+    "origin-legacy": "eceab264feb47579b3c9494697a3099b9a5726105574bceb8a9979b3813ab466",
+    "port-module": "eceab264feb47579b3c9494697a3099b9a5726105574bceb8a9979b3813ab466",
+    "port-legacy": "eceab264feb47579b3c9494697a3099b9a5726105574bceb8a9979b3813ab466",
+    "port-regular": "eceab264feb47579b3c9494697a3099b9a5726105574bceb8a9979b3813ab466",
+    "port-all": "eceab264feb47579b3c9494697a3099b9a5726105574bceb8a9979b3813ab466"
+  },
+  "single_all_keyword_contrast": {
+    "same": false,
+    "common_names": 977,
+    "only_left": [
+      "AddCancelMonoid.toAddRightCancelMonoid",
+      "AddGroup.toAddCancelMonoid",
+      "AddRightCancelMonoid.toAddRightCancelSemigroup",
+      "AddRightCancelSemigroup.toIsRightCancelAdd",
+      "Int.instConditionallyCompleteLinearOrder"
+    ],
+    "only_right": [
+      "AddCancelCommMonoid.toAddLeftCancelMonoid",
+      "AddCommGroup.toAddCancelCommMonoid",
+      "AddLeftCancelMonoid.toAddLeftCancelSemigroup",
+      "AddLeftCancelSemigroup.toIsLeftCancelAdd",
+      "IsLeftCancelAdd.addLeftReflectLE_of_addLeftReflectLT",
+      "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPartialOrderInt_formalConjecturesForMathlib",
+      "_private.FormalConjecturesForMathlib.Data.Int.Order.Basic.0.instPreorderInt_formalConjecturesForMathlib",
+      "addRightReflectLE_of_addLeftReflectLE",
+      "instIsRightCancelAddOfAddRightReflectLE"
+    ],
+    "changed": {
+      "module": [],
+      "kind": [],
+      "type": [],
+      "body": [
+        "Erdos741.M_end_ge_16._f",
+        "Erdos741.NScale_strictMono",
+        "Erdos741.baseWFinset_card_bound",
+        "Erdos741.boundedDigits_spec._f",
+        "Erdos741.hub_bounds",
+        "Erdos741.lowerDensity_CounterexampleA_add_pos",
+        "Erdos741.mParam_lt_BParam",
+        "Erdos741.scale_chain",
+        "Erdos741.sumset_bridge_J_I_bound",
+        "Erdos741.sumset_scale_bound",
+        "Erdos741.target_sumset_ncard_bound"
+      ],
+      "constructors": []
+    }
+  }
+}

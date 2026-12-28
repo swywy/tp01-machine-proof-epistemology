@@ -1,0 +1,27 @@
+{
+  "april": {
+    "commit": "09c54540aa51cb40dff73660c94a82e2631386f8",
+    "density": "444245ebcd2def6eec68d34d9a525cec781b09d484f21587737fe7cff58041a0",
+    "project_sources": {
+      "FormalConjectures/Util": "9785d65be6f230b8333e608e6be0437fb70e24a0",
+      "FormalConjecturesForMathlib": "12507cdd2f129d45f3714793a4307e4a0ed9b7c9",
+      "FormalConjecturesForMathlib.lean": "418d477af4922459c404dd5430b13f42cfa06da5"
+    }
+  },
+  "apn_project": {
+    "commit": "7862bf6a6976c26acb086b6b2cec12ad1d92ce5d",
+    "density": "ec15df51f6094464961c20dab4fad4dfb592520ea2b033ec783a44d0c6a9e867",
+    "project_sources": {
+      "FormalConjectures/Util": "4d08a6f10a921b810c201c22406b42b50c7e7064",
+      "FormalConjecturesForMathlib": "6d4b5f5147111c3f7eecac54ed43e3901690abab",
+      "FormalConjecturesForMathlib.lean": "90886e5b9a4035ccc5877ea21677cfdddc9a99de"
+    }
+  },
+  "manifest_sha256": "5b99b5f4f807cbba67bbcd22e5e486c17d6a8d970ea218de08d05830ab350c26",
+  "toolchain": "v4.27.0",
+  "april_source": "https://github.com/mo271/formal-conjectures/blob/09c54540aa51cb40dff73660c94a82e2631386f8/FormalConjectures/ErdosProblems/26.lean",
+  "source_sha256": "d73523e80012aab575b713103a3bf6030028bdf87c1918a8c33532b741ada77c",
+  "source_git_blob": "3a57953bf52d5dbf18fd5b7b17f5fffb0e65a256",
+  "apn_source": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean",
+  "apn_sha256": "5c48abbba23217e2f5426cb43c3efbf9ab8e6e1a1fa7fde8103a7956c5939afe"
+}

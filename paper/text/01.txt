@@ -1,0 +1,51 @@
+@@ 01|Philosophy of technology|When Does a Machine-Checked Proof Answer the Original Question?|
+<div class="sign"><span>PHILOSOPHY OF TECHNOLOGY &nbsp; / &nbsp; TP01</span><span>28 DECEMBER 2026</span></div>
+<h1>When Does a <span>Machine-Checked</span> Proof Answer the Original Question?</h1>
+<div class="sub">AI-generated proofs, the transmission of mathematical knowledge, and the identity of witnesses</div>
+<svg viewBox="0 0 650 223" role="img" aria-label="Three interpretations of positive density give different answers to Erdős 741(i).">
+<rect width="650" height="223" fill="#194c56"/>
+<g fill="#d3ebe6" font-size="14"><text x="22" y="36">Principal case</text><text x="243" y="36">Reading of “positive density”</text><text x="548" y="36">Answer</text></g>
+<path d="M22 51H627" stroke="#72a9a7"/>
+<g stroke="#87c5b6" stroke-width="1.7" fill="none"><path d="M140 130H183V81H225M183 130H225M183 130V179H225"/><path d="M411 81H531M411 130H531M411 179H531" stroke-dasharray="3 6"/></g>
+<g fill="#f8fffd" font-size="19"><text x="22" y="118">Erdős</text><text x="22" y="150" font-size="25" font-weight="600">741 (i)</text><text x="243" y="88">Natural density</text><text x="243" y="137">Lower density</text><text x="243" y="186">Upper density</text></g>
+<g fill="#ffccad" font-size="22" font-weight="700"><text x="553" y="88">No</text><text x="553" y="137">No</text><text x="553" y="186" fill="#aaebcc">Yes</text></g>
+</svg>
+<p class="answer">Two proofs may entitle two groups of readers to the same answer, “no”, without entitling them to reuse the same counterexample. A catalogue entry that also promises the latter incurs a further obligation to check it.</p>
+%% <span>Research paper with checkable arguments and counterexamples</span><span>AI-assisted study and translation<br>No external peer review</span>
+
+@@ 02|Abstract and guide|What may a reader do once a problem is marked “solved”?|
+<p class="lede">A checker has accepted a proof. May an editor now mark the original problem “solved” and license readers to use the attached example directly in their next paper?</p>
+<blockquote>I argue that we should first specify the inference that readers are licensed to make. Every reader entitled to act on that assurance must have grounds for doing so. If readers must also identify an object jointly, we must check that they can do so under the actual division of labour.</blockquote>
+<p>I compare the original publications of Erdős problems treated by AlphaProof Nexus (APN) with two preprint versions, their actual hyperlinks and Lean declarations. The answer to 741(i) is yes for upper density and no for the other two readings. The Nexus counterexample for natural density and Pauzner’s for lower density cannot be interchanged.</p>
+<p>To test whether this discrepancy can be remedied, I construct a set <b>X</b> whose sumset with itself covers all natural numbers. For any two disjoint subsets of X, at least one has a self-sumset of lower density zero. I then distinguish preserving an object, reporting its provenance and giving separate sign-offs, and determine what information each task requires. Machine checking supports the formal conclusions. The normative case depends in addition on an argument about delegation and responsibility.</p>
+<h3>Reading paths</h3>
+<nav class="toc">
+[[@03|<b>03</b> The debate and the question]]
+[[@04|<b>04</b> Texts, links and three answers]]
+[[@07|<b>07</b> The argument and objections]]
+[[@09|<b>09</b> Five sets and the construction of X]]
+[[@12|<b>12</b> Provenance and proof identity]]
+[[@14|<b>14</b> Joint identification of a witness]]
+[[@16|<b>16</b> Retraction, queries and evidence]]
+[[@19|<b>19</b> Problems 125, 12 and 26]]
+[[@23|<b>23</b> Predictions and limits]]
+[[@25|<b>25</b> A specimen entry and audit totals]]
+[[@27|<b>27</b> Principal sources]]
+[[@28|<b>28</b> How to reproduce a judgement]]
+[[@29|<b>29</b> Appendix A · One import keyword]]
+[[@30|<b>30</b> Appendix B · Two arguments swapped]]
+[[@31|<b>31</b> Appendix C · Names and choices]]
+[[@32|<b>32</b> When the two tasks are equivalent]]
+</nav>
+%% <b>Navigation.</b> Underlined text links to sources or pages. Paths locate material in the research package. In this edition, evidence, replay and verification paths start under <code>TP01/</code>. Page 4 defines N, L and U. From p. 9, the N, L and G columns record uses of a fixed set as a witness.
+
+@@ 03|I &nbsp; The question|Whose work has the checker done?|
+<p class="lede">I may have excellent grounds for believing a checked theorem without knowing how the model found the proof. Does it follow that I am entitled to assure others that the original question has been answered?</p>
+<h3>Two disputes to keep apart</h3>
+<p>In discussing the four-colour problem, [[tymo79|Tymoczko (1979)]] questioned the surveyability of computer-assisted proofs and asked whether they change the character of mathematical knowledge. [[pollack97|Pollack (1997)]] foregrounded a different risk. Even if the checker deserves our trust, we must still determine whether the proposition checked was the one the reader took it to be. Generative AI adds a further division of labour. Different people and systems may generate, translate and recheck the proof, and issue the catalogue entry.</p>
+<p>[[duede25|Duede and Davey (2025)]] offer a strong affirmative account. When a mathematically opaque program leaves a proof, a mathematically transparent checker can afford us indirect access to a priori mathematical knowledge. I grant this account the most favourable conditions, assume that verification succeeds completely, and ask how far the resulting warrant extends.</p>
+<p>[[hardwig85|Hardwig (1985)]] argued for the importance of acquiring grounds through reliance on experts. In their study of the classification of finite simple groups, [[group23|Habgood-Coote and Tanswell (2023)]] show why, when different people check different parts, someone must also grasp the connections. A reader may rely on one party for the derivation and another for the statement of the problem. Does that division of labour cover the very object the next reader wants to reuse?</p>
+<div class="box"><span class="label">The particular entitlement at issue</span>A catalogue supplies grounds to communities whose terminology differs. While more than one reading remains live, when may the catalogue give these readers the same answer without qualification and vouch for their further inferences within the stated remit?</div>
+<h3>Relating interpretability to the task</h3>
+<p>[[sullivan22|Sullivan (2022)]] distinguishes the opacity of a model from the adequacy of its link to the target of inquiry. [[verbeek16|Verbeek (2016)]] studies how technology shapes human relations to the world. I propose a testable extension. Hold the generator, derivation and mathematical facts fixed. Vary only what the next participant receives. Is an answer to the same follow-up question still assured? Page 13 gives two concrete witnesses that work in opposite directions.</p>
+%% <b>Sources and attribution.</b> See <code>argument/dispute.md</code> §§1–4, 8–12 for the passages paraphrased. The inferences about the duties of a catalogue and subsequent use are mine. I do not settle whether a machine can be an epistemic subject.

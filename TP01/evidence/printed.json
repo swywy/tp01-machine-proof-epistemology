@@ -1,0 +1,612 @@
+{
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "manifest": "d5f3544a12eb2b6ae6913524e16b0e62cad4ca279d0cfa89e4d4bd5c467bffd5",
+  "articles": {
+    "v1": {
+      "url": "https://arxiv.org/pdf/2605.22763v1",
+      "pdf_sha256": "1fe6b92bb5eb0b454cd26149d7756c41cd9c48208b85c1fa447770f583e84566",
+      "locations": {
+        "code": [
+          30
+        ],
+        "primes": [
+          30
+        ],
+        "offset": [
+          30
+        ],
+        "scale": [
+          30
+        ],
+        "capacity": [
+          30,
+          31
+        ],
+        "blocks": [
+          31
+        ],
+        "numeric": [
+          31
+        ]
+      },
+      "normalized_length": 3410,
+      "normalized_section_sha256": "79c5b62f30a9f3982ff80255e0e4211af8ddf74eb1de3150dd2f30d556e273d2"
+    },
+    "v2": {
+      "url": "https://arxiv.org/pdf/2605.22763v2",
+      "pdf_sha256": "d71b78f1ea764ea0489b7fdec3c53d394cf99cd2ac2a22c1d61e744618e9573d",
+      "locations": {
+        "code": [
+          31
+        ],
+        "primes": [
+          31
+        ],
+        "offset": [
+          31
+        ],
+        "scale": [
+          31
+        ],
+        "capacity": [
+          31,
+          32
+        ],
+        "blocks": [
+          31
+        ],
+        "numeric": [
+          32
+        ]
+      },
+      "normalized_length": 3410,
+      "normalized_section_sha256": "79c5b62f30a9f3982ff80255e0e4211af8ddf74eb1de3150dd2f30d556e273d2"
+    },
+    "scope": "PDF pins and normalized extracted-text comparison. Page furniture and whitespace removed. Layout, powers and typesetting require visual review."
+  },
+  "extension_checked": {
+    "Repeat": "df7e7a25f8c4e7b0b1346c41b8dfee32c0267708d28d857656caf3ffe950830b",
+    "Congruences": "769263670aec6c9ca3ca8ffbe2f41acf5946a3ef56c70ab86d66ece7e7aaf728",
+    "Sites": "437313fd9a69e03dc3767d74f615cb34ed8b3ba41df3fcdfb611c52464c29032",
+    "Steps": "2be9e20901e09cf5187bbdc6775d7fe8e790a6c672d1999ddacd1f66515e657a",
+    "Probes12": "c033c09e4f7720bc98e7dd2466590405aefa1abf7e3fa9ba13a7063de1d19410",
+    "Panel12": "caa929f2e7d45fa708db08b8498a4ea31e5c35fabc6e86ad950fa48e6e193423",
+    "Profile12": "e5b84833c38af6eb65bf1ebfc1ce8c636c138ec61ae790ec89e5a1deb92c718a",
+    "Boundary12": "a18bd02d56388e40b4e4afe7b4511d78b8545992ad2a853ee5238d1bbe987a5c",
+    "Uniform12": "bf8935da8be823354083f55b67e42cba2a19f6dde9de9f72e5e908413538e3f3",
+    "Cubic12": "8f7da9dc9e16105ff4e788d8b4f3f03888fed455c61e762e44365085a7064cba",
+    "Power12": "66c3ce5421c8b896959efc161c79ed587b5de21d327d2321cbe0ee8b77b4caf6",
+    "Transfer12": "be060a434dcc624ea7c9871053f1c4f94e3c0d08c252335acdb4412cb311e21f",
+    "CountLimit": "06800d171848c771826cde5cac493afac4befdeb4e67db7d9c459ea8974a9f5a",
+    "Thinning": "5d626984f1db2d1be399a35864221fdbd594c3e83f1c81945e64c0e13a6d3174",
+    "Frequency": "e97c0e0a0503239ab691ae6940ad7f67bafdcc4731df18e8f6c06fd3b88ccc23",
+    "BaseCount": "b0d1a1114a3d3a9c2505469746d76137469f6abf23c36859521490d7ba642ad1",
+    "RealPos": "fbf46657c6c593b58586ac6cf8043240299f371c4b7a8c6c2dc9f1c97d369883",
+    "Quadratic": "4ecbd3c7e33601dcd90ca30a334e9fdb658926e7f3ec5f674a2d742bedb24a51",
+    "Envelope": "6234951314b80092d2f2d63fe1c84a9d52635493ee8f4d175719712fbc513428",
+    "Pressure": "0a0e4a60a55a0d5091adc83c304b47cd217a3c8e8d4efe88febb2092d1dcf7ea",
+    "Capacity": "c9c6e70a92038b1f835a808cb76cc50601cd8d62e30872fd41d8b3044e10c839",
+    "Edges": "0b0311571db7aeb02f711fca5bbef1297b0e72a01c180b5c7589547c03d58c4c",
+    "Endpoints": "6aa2dede641cf0516128511ff859b81471f4520414a351324ab134e0e7a36072",
+    "Stable": "f8345495e8db8d31d6fbd9de0b33590f17e8f7a61c198f11e2dfaefd88651ed0",
+    "Dichotomy": "87f1aca4218fd91eaf91d5618f4d0dccfac835459bb19e41ce33d58a530134d0",
+    "Within": "43b93a2901125ed916f47fdd64f094b675b48fcccb43ce79f6264042969a7664",
+    "Cells": "ebce73124de9514b661848a3f7beed6412f15ce7f049458bad6d35e2ada86e73",
+    "Fibre": "3e20b7237bb46448c6155730e407bd13fbb665d16f5fe1065b1d2482de8f0e59",
+    "Patch": "1c2438882df4aa812573a89af454efbe7bed128503e124c6ace6fa84160dd40f",
+    "Recover": "20218a7b627498f6df981687ce954ef3eccd91405ae86b7be0da3b783270aef9",
+    "Dual": "863175720e6ffd424954167a93d6de4acd105d8b624069548b848ebeab341b4e",
+    "Unchanged": "19afc3953bca8971f53a2b384de3b1599585e7c6760f94e0d485125becd50c51",
+    "Readings": "7f556399543e578a18a4000abc0e93a3580538e124bf5d0af559435192216daa",
+    "SameTable": "93298361bf24416f7236017749cd765ebfc89e2c69abe22f940b4561e0ee2c95",
+    "Mass": "c4d896b4f60afae268197e0a0cb171ab873cdb08753d0b9bbcc9b6236ec82806",
+    "Bands": "e9e5cec16da40055bc53d134d0321364b9fcbe25f8e5666f985a4bf3533fb591",
+    "Size": "f7b220b3a13d7e72a21b9478cc8ace56cb7115ed8a32b01c3de0b300849388c9",
+    "Complete": "8faa9090a7c710c9b0b46e9a5ec3448dcd12545b83eab0e5f911c48a9a065d1b",
+    "Ladder": "a1942611107587a231d12b23af7e271c7123acc87f360dc666812bc07294cc3d",
+    "Upper": "feab6580e653418efd40f546a6439eb904a5fe7675c76966391278e8b1e7f7c5",
+    "Channels": "035814c846dbe04f3e38cdf8b1a17b4e9a30cd1e7d77ac8c54193369ccc11620",
+    "Signals": "f138ec21137bf070d16f60dc1df1609478df98fcd975e833fb4c6e1dff3b9a39",
+    "Rows": "6c1c30f99a1188efbeff9ce8d81ef6213bd009dbc96a093a9563fbe0dced856c",
+    "Events": "5e4474c689a486a2185fc582068fea40a308fd5274ad9e194af14699b99874ba",
+    "Windows": "b748330aac0dcf7135ad9088b3d72cba9fe19b26398b3d6123398a8b9fa4d7e6",
+    "Stages": "c84015afdf4d3db14f1431f82762581eeac90d2e8e634a4e31ec38979c53498c",
+    "Levels": "8bfd8d776e719ddbdd8427158928ddf12c18d2601ba9b95ae994060d994a47f1",
+    "Union12": "18955902ac0b193439f219d096cea9f449c5c36799b6ccf66f0457547f46c55f",
+    "Limits": "1a51e316e0a4e34637ce96cd15c5be4908bec072e92c018d2227a95929e90780",
+    "Diagonal": "1401a9a035a646733b305d3309e95b0aae449cc536efa5a35c8b36b2eff2f6e4",
+    "Tails": "14397cef3cf28ffe7df15c7ee37d905dc70f04ad3bc04d40d1aecb7c8e29a8f1",
+    "Shadows": "e2897b92e851a0e671014a4ed982f83c208ae2290ff96c9dae368c14a09dd324",
+    "Access": "ce245241b50871425e719311bc513cf0a755ca3cbafe954fca903abacab0a0d6",
+    "Peaks": "99ac5f3b7fbe12a14a99b780c596c131c175f2580ed6797d1ebab056b5e39830",
+    "Bounded": "b8edc03080721abbb38c5d340fb7c058c2364f36020a05aecf31a5d44bd176e6",
+    "Reverse": "201297829bbb3400133f287916a5bcf3d889159679a3c1ecffca267ca2d54a43",
+    "Coding": "c73356f0b4c4c0429a60dd01e897022888493ebceeb8766e768252eec4de5f99",
+    "Release": "4018f8111c29363b1781481cdfa7e72db278a7d900faedc64c1bbc986cee3b70",
+    "SharpEdge": "4d6c5c9534d3561bd425b86a8600a9f9aa73a8115ac3b1290334dbec062d8761",
+    "FinitePool": "82299f521aa566275df6862e88805ef68b5231e3c0f6ecf0a313fcfa4fbc8ac2",
+    "Canonical": "a9f3b3a536523149c1125150a6aeac5659c06a6ead8603c25e696e2359c0b533",
+    "BasePR": "c3ab5d1f8710dca148627dee6bc05e4e9efe8cd0f08bdcaa482de6a0abd9fe19",
+    "Combined": "0403b50a8c9420965e8bb006e984180a3c537484014fd9c4a02d7d15e66b8c0e",
+    "Judgement": "ac53a080895794902f7b9c942bc8af6cbfdc45156a36ec681d0e599f3906cedb",
+    "Frame": "c1f79f39940cb808ab07a957f18fb3fd1dab5bc8355f8c7eaa1974b9595ad559",
+    "Gate": "10e9e886282dc2cd469f78996adda45119a5bd5514a127dd65b52ff331158c6c"
+  },
+  "edge_checked": {
+    "Deficit": "6fa4b92431e47fbef7d5455b7f95dbd2ad2703160687f6d9ecda7fd4f1974b9c",
+    "Shift": "f2df556508af12342267fd967eb09b9bdd8dc8495095e37eb3b4bbc86390584e",
+    "Contact": "8920b6998cf863fe11924dcc769e8782760b83b902d8bbc62f40210196b2272e",
+    "Cuts": "32917671a191baaa60dc28030bc0b2641602fbf11bd6533a9820b73bb640fbc0",
+    "Window": "68937517b4e15f0bcf8c452d40d1bdb63bf6c41d3d885c845db46783ed11cf9c",
+    "Attainment": "8f6f9cfe8a6dcefd8b875872383f7b306e2eef80e3899b04381c94e6603d0dee",
+    "EndpointFamily": "e0d3c57b8ee584a064c4864155609c688d8d61edb95d57cf4c7b5f440683c681",
+    "EndpointCost": "b7048fe6f0901941afd28bd7e80b0044866784db1217f0a67034f1e7ebd0158a",
+    "Certificates": "47388910b45fc93b19f1619641c6055cbc8682384ec48ce2431a3ca029e7328a",
+    "LocalReport": "69a757fddde08260fc1130ba7f152da4b36ac05ad78a0462b2a9f807e8c22247",
+    "Sequence": "6a3e18eebc08a9ef3158c26109c8bc725f8b969346beb0644009adbe9ab30428",
+    "QueryReport": "20c8d357fd64d65bb9ade31a04bcfa669748bf6153af8d28ea0d59be06b2675d",
+    "Directory": "a629bca86708c4c38a55b7566cc403a89966c852dda2b8f170c325c55714bbe8",
+    "Closure": "a315816c6e50192d34178367deaa4536c5308d9053f19debd9c9293ba1736ab4"
+  },
+  "specific_checked": {
+    "APNOriginalA": "c42238294d8d2d88ec752c5f293486a759b163412929dc4bc67d08702a499a59",
+    "APNOriginalB": "f155135c1e845cb3041abe20edce22e660c407b48620d696ea6325c75ae91b66",
+    "RepeatedA": "f7332f731393062dfde0a72af52a306626a60b928814489f2d1ec5125e259f02",
+    "CountA": "3672f8ee039ad16f3fd1111a40cfc9ef999fc656330a7414450e17517009f090",
+    "MarginA": "58384912877014bbb75802213ec3bbf9d72a196dc62a816eeb0e62818e4e86bb",
+    "ExactA": "41748b89fc199892fde8f6eaaae27afe087cdbb6e2a0d99aa486ebe7401d742d",
+    "Ordinals": "b1b82cd6fb844bf5dac6816c8180b3bcdb3cd5b8ea82c382a767772b438e931d",
+    "Interface": "c7613edccf3f3f508d700f273f9d3cea21e747dda7578ac4dcb7d276236cad46",
+    "Subpower": "0646656c7bd083f37bf6866a20a614fef78b8f5cc0bb38a2b7786fdc1b849153",
+    "Price": "92a258b5484284a97e2d027e801dd7f1724f0c322d5790c134ecddb32ae285d9",
+    "Roots": "6d193c7f1666f570d0f145367b09a96063bab7740b6ded4870f867b22041f9f8",
+    "Heavy": "ef9bc4056dc27aa90e9c9ea0e3dc6214a87740128bd419d35f37f5080e37daea",
+    "Supply": "37b158584144e14d63435744c2bdc17d82e2299769ff0848ddc63ca59d4e2692",
+    "Blend": "9e3743475970c04525f2993f8a75351a44b5bbaf8a84354579fbd3a4a402d80e",
+    "Bursts": "600b0da2481e62e7aa57bbf275c13315a1634c41e9cc726fb1360f23fb844862",
+    "SelectorCost": "4d1ee40dceabad1b8d7d2e210ae4c294b2d6c1d5a676740671faab9ef5916e49",
+    "RepeatedB": "e17f4318ca6aaafb207df0b493fa0215594b18c226a9ed11b188c6fd436240b7",
+    "ValidB": "5a7ad3cea41236577c5cb941937d04f528fe4f4adf8c8c44be571467026c401c",
+    "HandoffB": "23b26a34d6c20beac0b2759abdcbf99124c2ccff16d3cfb216a4f2b84c02dd06"
+  },
+  "modules": {
+    "TernaryMap": {
+      "source_sha256": "0a94a59a73deb550e97444eec33841795cac2068c45a937671298a6d1a935f51",
+      "local_imports": [],
+      "targets": {
+        "TP01.PaperA.nil": [
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.split": [
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.inc": [
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.bound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.small": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "warnings": 0
+    },
+    "PaperBlocks": {
+      "source_sha256": "b088d63c202322f2188bd7a17bf0b59b6fc18895594fbe65cf530e831bdd60ae",
+      "local_imports": [
+        "TernaryMap",
+        "Ordinals"
+      ],
+      "targets": {
+        "TP01.PaperA.coprime": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.prev_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.prev_pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.mult_pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.unit_pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.start_pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.offset_lt": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.start_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.eqmod": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.own": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.earlier": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.point_inc": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "warnings": 0
+    },
+    "PrintedRadius": {
+      "source_sha256": "c107e0621e4565a6b4b5b538d08b655e744f2eeeda2793c2e3210f0921f3cc3b",
+      "local_imports": [
+        "PaperBlocks"
+      ],
+      "targets": {
+        "TP01.PaperA.mult_up": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.mult_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.sixth": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.numeric": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.capacity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.shape": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.growth": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.order": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.amount_pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.rapid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "warnings": 0
+    },
+    "PaperLegal": {
+      "source_sha256": "d2836795029149495c97edb2b35fe2197274b1e7f535e6ac107f19e2707ee8ad",
+      "local_imports": [
+        "PrintedRadius",
+        "Repeat"
+      ],
+      "targets": {
+        "TP01.PaperA.positive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.separated": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.begins": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.infinite": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.source_mod": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.later_mod": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.rival": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.legal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "warnings": 0
+    },
+    "PaperCount": {
+      "source_sha256": "fb68033fd06cfbc7ca354a961d6e7ebb29c062efa5bb73e08c9e3eb892cf4df4",
+      "local_imports": [
+        "PaperLegal"
+      ],
+      "targets": {
+        "TP01.PaperA.initial_subset": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.initial_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.prior": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.disjoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.sum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.pre": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.on_left": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.changed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.past_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.past_step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.partial_count": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.cover": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.paid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.small_past": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "warnings": 0
+    },
+    "PaperMargin": {
+      "source_sha256": "66b61b9419038c440b5235dc1d5ca706a5d4ebc304909fddfdfd1ec0d8310e89",
+      "local_imports": [
+        "PaperCount",
+        "Release"
+      ],
+      "targets": {
+        "TP01.PaperA.ceiling": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.early": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.place": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.reach": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.reserve": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.real_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.margin": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "warnings": 0
+    },
+    "PaperCut": {
+      "source_sha256": "e51c6cfb4fe6b8200f6258c9871f0f8f90c4777dfc154b3512282de225669d0c",
+      "local_imports": [
+        "PaperMargin",
+        "Cuts",
+        "Stable"
+      ],
+      "targets": {
+        "TP01.PaperA.amount_cast": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.room": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.endpoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.robust": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.original": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.meets_print": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PaperA.full": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "warnings": 0
+    },
+    "TwoWitnesses": {
+      "source_sha256": "6f135f0e8e4d62f7984208b6e034d0d1c8e49f9f0a3a56d729dfdbac7daaeacc",
+      "local_imports": [
+        "PaperCut",
+        "ExactA"
+      ],
+      "targets": {
+        "TP01.PairedA.by_text": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PairedA.by_release": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PairedA.same_claim": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PairedA.strict_gap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PairedA.different": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PairedA.robust": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PairedA.separation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "TP01.PairedA.hidden": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "warnings": 1
+    }
+  },
+  "inspections": 73
+}
