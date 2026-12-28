@@ -62,5 +62,5 @@ A [further replay for this edition](VERIFY.md#7-replay-during-preparation-of-the
 
 ## Collaborator
 
-- <a href="https://github.com/rhinolorin-hue"><img src="https://github.com/rhinolorin-hue.png" width="32" height="32" alt="rhinolorin"></a> rhinolorin (@rhinolorin-hue)
+- <img src="https://github.com/rhinolorin-hue.png" width="32" height="32" alt="rhinolorin"> rhinolorin (@rhinolorin-hue)
 
