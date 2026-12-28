@@ -1,0 +1,23 @@
+{
+  "id": "FC741UOnly",
+  "part": "isolated",
+  "source": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean",
+  "source_sha256": "b330a0789b379fc6a2aa8e6f548f83aee85a0dc405bb0300d2a8084775e60c4f",
+  "test_sha256": "e6889e9f63662ed72902206857e4180c4e5749b863dffad678b10824322412c7",
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "environment_manifest": "d5f3544a12eb2b6ae6913524e16b0e62cad4ca279d0cfa89e4d4bd5c467bffd5",
+  "warning_count": 38,
+  "sorry_warnings_in_entire_test_file": 0,
+  "target_axioms": {
+    "Erdos741.erdos_741.variants.upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.checkedU": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

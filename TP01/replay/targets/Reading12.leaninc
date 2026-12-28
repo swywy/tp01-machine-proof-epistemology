@@ -1,0 +1,51 @@
+namespace TP01.Replay
+open Erdos12 Set Filter TP01.Reading TP01.Size TP01.Cubic TP01.Effective
+
+theorem realize12 : Nonempty Layout := by
+  obtain ⟨gt,dist,pr,smallp⟩ := TP01.Effective.primes available12
+  obtain ⟨C,cc⟩ := sarkozy_CRT topPrime pr dist
+  have upper := P_n_bound topPrime smallp
+  have lower := P_n_def_pos topPrime gt
+  apply TP01.Reading.inhabited (p:=topPrime) (C:=C) _ cc lower upper
+  · intro i
+    have z := space (p:=topPrime) lower upper i
+    have u : P_n_def topPrime (mark i) ≤ base i :=
+      z.2.1.trans (TP01.Cubic.small _)
+    exact B_seq_ncard (fun _ => base i) topPrime C (mark i) (by change 4 * base i ≥ P_n_def topPrime (mark i); omega) z.1
+  · intro i t
+    have v : (2:ℕ)^2 ≤ 2^(i+1) := Nat.pow_le_pow_right (by decide) (by omega)
+    exact v.trans_lt (TP01.Effective.dyadic available12 i).2.1
+
+theorem allowed12 :
+    ∃ A, evidence A ∧ strict A ∧
+      (∀ n, ∃ B, evidence B ∧ panel B=panel A ∧ ¬strict B ∧ ∀ k≤n, k∈A ↔ k∈B) ∧
+      ∀ n, exact_cost look (ask (C:=classOf A n)) 1 := by
+  obtain ⟨T⟩ := realize12
+  exact T.full_strength
+
+theorem conventions12 :
+    (¬ ∃ c : ℝ, 0<c ∧ ∀ B, input B → failsOften B c) ∧
+    (¬ ∀ B, input B → ∃ c : ℝ, 0<c ∧ failsOften B c) ∧
+    ∃ A, input A ∧ allReal A ∧
+      ∀ d : ℝ, 0<d → ∃ B ⊆ A, B ≠ A ∧ input B ∧ value B=d := by
+  obtain ⟨A,h,s,_⟩ := allowed12
+  have p : input A := ⟨h.1,s,h.2.1⟩
+  have g := h.2.2.2.1
+  obtain ⟨y,n,x⟩ := answers p g
+  exact ⟨y,n,A,p,g,x⟩
+
+#print axioms TP01.Printed.fading
+#print axioms TP01.Printed.vanishes
+#print axioms TP01.Printed.mixed
+#print axioms TP01.Reading.equivalent
+#print axioms TP01.Reading.Layout.strong_iff
+#print axioms TP01.Reading.Layout.any_rounding
+#print axioms TP01.Reading.Layout.same_table
+#print axioms TP01.Reading.Layout.injective
+#print axioms TP01.Reading.Layout.class_cost
+#print axioms realize12
+#print axioms allowed12
+#print axioms conventions12
+#check conventions12
+#check allowed12
+end TP01.Replay

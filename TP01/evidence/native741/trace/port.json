@@ -1,0 +1,114 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "probe_sha256": "09e6c5e6e0c24e655ee8efee43505ddeba2fa9cea21660b0b0e504085733aa9b",
+  "assembled_sha256": "296be670f4daad84497b7514108558693c541c9128672cf44848b0540075cf62",
+  "scope": "Legacy import. Direct constants of types, bodies incl. opaque, and inductive constructors. No expression order, multiplicities, or generation history.",
+  "stdout": "TP01_AXIOM propext\nTP01_AXIOM Quot.sound\nTP01_AXIOM Classical.choice\nTP01_ROWS 12630 3\n",
+  "root": "OMA.disproof",
+  "project": "registry",
+  "names": 12630,
+  "modules": 490,
+  "local": 196,
+  "direct_import_names": 790,
+  "kinds": {
+    "axiom": 3,
+    "constructor": 495,
+    "def": 3666,
+    "inductive": 427,
+    "opaque": 12,
+    "quotient": 4,
+    "recursor": 97,
+    "theorem": 7926
+  },
+  "tagged_occurrence_edges": 275058,
+  "axioms_via_reachable_declarations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "control_not_reached": "Erdos741.erdos_741.variants.lower",
+  "sample_shortest_paths": {
+    "Erdos741.LowerDensityCounterexample.CounterexampleA": [
+      [
+        "OMA.disproof",
+        "body",
+        "Erdos741.LowerDensityCounterexample.CounterexampleA"
+      ]
+    ],
+    "Erdos741.LowerDensityCounterexample.lowerDensity_CounterexampleA_add_pos": [
+      [
+        "OMA.disproof",
+        "body",
+        "Erdos741.LowerDensityCounterexample.lowerDensity_CounterexampleA_add_pos"
+      ]
+    ],
+    "Erdos741.LowerDensityCounterexample.exists_cfg_of_partition": [
+      [
+        "OMA.disproof",
+        "body",
+        "Erdos741.LowerDensityCounterexample.exists_cfg_of_partition"
+      ]
+    ],
+    "Erdos741.LowerDensityCounterexample.target_sumset_ncard_bound": [
+      [
+        "OMA.disproof",
+        "body",
+        "Erdos741.LowerDensityCounterexample.target_sumset_ncard_bound"
+      ]
+    ],
+    "Set.lowerDensity": [
+      [
+        "OMA.disproof",
+        "type",
+        "Set.lowerDensity"
+      ]
+    ],
+    "Classical.choice": [
+      [
+        "OMA.disproof",
+        "body",
+        "Erdos741.LowerDensityCounterexample.exists_cfg_of_partition"
+      ],
+      [
+        "Erdos741.LowerDensityCounterexample.exists_cfg_of_partition",
+        "body",
+        "Classical.propDecidable"
+      ],
+      [
+        "Classical.propDecidable",
+        "body",
+        "Classical.choice"
+      ]
+    ],
+    "Quot.sound": [
+      [
+        "OMA.disproof",
+        "body",
+        "StrictMono.id_le"
+      ],
+      [
+        "StrictMono.id_le",
+        "body",
+        "funext"
+      ],
+      [
+        "funext",
+        "body",
+        "Quot.sound"
+      ]
+    ],
+    "propext": [
+      [
+        "OMA.disproof",
+        "body",
+        "StrictMono.id_le"
+      ],
+      [
+        "StrictMono.id_le",
+        "body",
+        "propext"
+      ]
+    ]
+  },
+  "sha256_raw_graph": "9b3c545927a3fae0b35a949a98500ff611a66ef055e6e467193779724a68c941"
+}

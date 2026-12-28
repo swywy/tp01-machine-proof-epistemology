@@ -1,0 +1,131 @@
+{
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "modules": {
+    "Warrant": {
+      "source_sha256": "d54eee96c7f8ec38d65603936ec5d776ef39b75600256eec99f834cf5c597366",
+      "checks": 10
+    },
+    "Profiles": {
+      "source_sha256": "094169a46e739299f16005e656a30c865f7508fe574a5608c6326bbaf3b22092",
+      "checks": 8
+    },
+    "Support": {
+      "source_sha256": "5e219f7062e6abeb48b99aeb352d577db9d4a1949c8a668f287fba124bea7118",
+      "checks": 8
+    },
+    "Arity": {
+      "source_sha256": "e0c7a33923616279fb14ddc5cfc20e28d3d82d6d12fe1301a7df3a186811d33d",
+      "checks": 5
+    },
+    "Confirm": {
+      "source_sha256": "98170d4f6b310e7fc405d744ae2d7cf07a90cf2070f2891146c74c184608d8a7",
+      "checks": 5
+    },
+    "Tests": {
+      "source_sha256": "bd9f7f804d742524997884974b27af7b3c202ec8349c2e3557c29b477fbd9ef7",
+      "checks": 6
+    },
+    "Disjunctions": {
+      "source_sha256": "2b01c56bc517f4c7983b735442eedd2ca22619122e401db292bc84b841824041",
+      "checks": 7
+    },
+    "Public": {
+      "source_sha256": "4ea7c7348828487fab78026581355b14215450508c14672df495ea99ce5d19fe",
+      "checks": 11
+    },
+    "Context": {
+      "source_sha256": "e3bb699e851ad6752ec2d0e2ba21d7e7312d4e76e6d019170d11833ffeba4a3b",
+      "checks": 9
+    },
+    "VersionPolicy": {
+      "source_sha256": "a325fb8fe5da984287fd226e1f4805b7222113701e3b2798066e53d4dc9ad3a8",
+      "checks": 6
+    },
+    "Scopes": {
+      "source_sha256": "3dc78056f6551c7de35e230379b2df2472c1ffbf5db8f1fc1f7e3f78fe2e6b55",
+      "checks": 6
+    },
+    "ScopeMerge": {
+      "source_sha256": "2814e285832e7ed00af1da6b74c1641830e6d8fa719d5578761688a1cc8ac673",
+      "checks": 6
+    },
+    "Gap": {
+      "source_sha256": "7907075390420230ea19da4690cf434eaa29dd6cefbb293bf10f70b5735f1688",
+      "checks": 8
+    },
+    "Lower125": {
+      "source_sha256": "c2e58d18eb33ff8f4fba9e66eb3b59213c6cfe5959593f51e42413cfeccfbb6c",
+      "checks": 12
+    },
+    "Zone": {
+      "source_sha256": "7a42940855de80713a2ad6031fef1148a9b3f91d4101da9ed6a7dbc5db0da6e5",
+      "checks": 7
+    },
+    "ZoneRatio": {
+      "source_sha256": "ca88c948a6089cefb34a9b72d7ba8ad213109e58f12b943eacca23d906fb034d",
+      "checks": 5
+    },
+    "Rank": {
+      "source_sha256": "6c90f6e6cf16a84dfd77afc995bfcc00531804ceda2fe1fa7207ec2b8105aebd",
+      "checks": 5
+    },
+    "Bases": {
+      "source_sha256": "920c4b324e2fa3fc5418b5a56d38ee7a8064de616932dd0305c528bd963f7930",
+      "checks": 7
+    },
+    "FiniteTransfer": {
+      "source_sha256": "47df8c0fdd137fd83459d42311fcbbf0d499145eb616f682be64db4c383d0830",
+      "checks": 7
+    },
+    "Eight": {
+      "source_sha256": "237eda42320ab7cf2f9f209d40b90bdb293de3777ec219b3dfe24dd292204f44",
+      "checks": 5
+    },
+    "GapB": {
+      "source_sha256": "5ec08148eedc8e0366ec0200bd02cff63603a7f5dbde044eb20ef6514c9016b2",
+      "checks": 3
+    },
+    "Decision": {
+      "source_sha256": "ac770b8d0a8e9ad55bf7f3f23f3d907effccc24fdfa03e1869b95a823146e8cb",
+      "checks": 6
+    },
+    "Menus": {
+      "source_sha256": "13536431ff76d91a1bda1833e7240c95a70af99d43f0131e7a284cb4831345d4",
+      "checks": 8
+    },
+    "Erasure": {
+      "source_sha256": "3571cb5cc38b66003dfff0e4d1a0f166f901f71b90d8a47e5830bbac17950dba",
+      "checks": 7
+    },
+    "Signed": {
+      "source_sha256": "11e0b8d59f8f38864aadaeeeb52ffa84249316f45203bd234953f13c81e4c324",
+      "checks": 9
+    },
+    "LocalSigned": {
+      "source_sha256": "d6a95a964cc3efc6a7dbf53e45159aeb32435810f5cf7782b8ccf89cf736e713",
+      "checks": 5
+    },
+    "SignedThemes": {
+      "source_sha256": "acd0d1a5ccf154b39d2b6291a14f8bc863c3b5101ae7bd4814869b45806a6bd0",
+      "checks": 10
+    },
+    "Scales": {
+      "source_sha256": "4aadd53bcd0796b17a93690763f676b5d407353a31d64c909afad98d386fc669",
+      "checks": 5
+    },
+    "Retest": {
+      "source_sha256": "c01a26215beb8ac5644e17d42f36f14307d442d5bc63b9c085ed0fdb3af3568f",
+      "checks": 4
+    },
+    "Crosscheck": {
+      "source_sha256": "f0f2cdd927c30afe4a13c202896b506d3a868a8c7d2b421f8bb5f93c1285841e",
+      "checks": 4
+    }
+  },
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiom_inspections": 204
+}

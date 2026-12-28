@@ -1,0 +1,177 @@
+{
+  "repo": "https://github.com/google-deepmind/alphaproof-nexus-results",
+  "commit": "0647711a71183c1ea492ad60860776617ce1ea88",
+  "lake_manifest_sha256": "d5f3544a12eb2b6ae6913524e16b0e62cad4ca279d0cfa89e4d4bd5c467bffd5",
+  "dependencies": {
+    "formal_conjectures": "7862bf6a6976c26acb086b6b2cec12ad1d92ce5d",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "plausible": "009dc1e6f2feb2c96c081537d80a0905b2c6498f",
+    "LeanSearchClient": "5ce7f0a355f522a952a3d678d696bd563bb4fd28",
+    "importGraph": "8f497d55985a189cea8020d9dc51260af1e41ad2",
+    "proofwidgets": "c04225ee7c0585effbd933662b3151f01b600e40",
+    "aesop": "cb837cc26236ada03c81837bebe0acd9c70ced7d",
+    "Qq": "bd58c9efe2086d56ca361807014141a860ddbf8c",
+    "batteries": "b25b36a7caf8e237e7d1e6121543078a06777c8a",
+    "Cli": "55c37290ff6186e2e965d68cf853a57c0702db82"
+  },
+  "density_sha256": "ec15df51f6094464961c20dab4fad4dfb592520ea2b033ec783a44d0c6a9e867",
+  "cases": {
+    "APN741N": {
+      "location": "nexus",
+      "path": "APNOutputs/ErdosProblems/erdos_741.parts.i.lean",
+      "url": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean",
+      "sha256": "481e87ebaa4058e5ce4f2cf85f229cf4382a633c6de02cd4617c8bf1212184df",
+      "target": "Erdos741.target_theorem_0",
+      "kind": "N741",
+      "close_namespace": "Erdos741",
+      "isolate_lines_inclusive": null
+    },
+    "APN125L": {
+      "location": "nexus",
+      "path": "APNOutputs/ErdosProblems/erdos_125.variants.positive_lower_density.lean",
+      "url": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_125.variants.positive_lower_density.lean",
+      "sha256": "12e2df1ba973bde5028ccd1f66e7ae3ba493144213337d9f71f39e28d5d0c47c",
+      "target": "Erdos125.target_theorem_0",
+      "kind": "L125",
+      "close_namespace": "Erdos125",
+      "isolate_lines_inclusive": null
+    },
+    "FC741U": {
+      "location": "extras",
+      "path": "741-9d492049e4.lean",
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean",
+      "sha256": "b330a0789b379fc6a2aa8e6f548f83aee85a0dc405bb0300d2a8084775e60c4f",
+      "target": "Erdos741.erdos_741.variants.upper",
+      "kind": "U741",
+      "close_namespace": null,
+      "isolate_lines_inclusive": [
+        [
+          1,
+          34
+        ],
+        [
+          62,
+          238
+        ]
+      ]
+    },
+    "FC741N": {
+      "location": "extras",
+      "path": "741-486bc8afae.lean",
+      "url": "https://raw.githubusercontent.com/mo271/formal-conjectures/486bc8afae062b6711cd16d3466d651ee2880a52/FormalConjectures/ErdosProblems/741.lean",
+      "sha256": "e5c9beacb4bf765bdf1d10210d370771382ff6ca0a46773f78c057c970807ebe",
+      "target": "Erdos741.erdos_741.parts.i",
+      "kind": "N741",
+      "close_namespace": null,
+      "isolate_lines_inclusive": null,
+      "also": [
+        "B741",
+        "Zone741"
+      ]
+    },
+    "FC125L": {
+      "location": "extras",
+      "path": "125-c27415379b.lean",
+      "url": "https://raw.githubusercontent.com/mo271/formal-conjectures/c27415379b5dbe34105d1fdd707994540c4c6fc7/FormalConjectures/ErdosProblems/125.lean",
+      "sha256": "371f4e6441a6ceb203c90eafbdd6eb358049f081948b16078e97cc17619084a6",
+      "target": "Erdos125.erdos_125.variants.positive_lower_density",
+      "kind": "L125",
+      "close_namespace": null,
+      "isolate_lines_inclusive": [
+        [
+          1,
+          27
+        ],
+        [
+          42,
+          481
+        ]
+      ]
+    },
+    "APN741B": {
+      "location": "nexus",
+      "path": "APNOutputs/ErdosProblems/erdos_741.parts.ii.lean",
+      "url": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.ii.lean",
+      "sha256": "77a222124ab3d8b85346656614dc5cb5f57d41c911525ca6641255b4ba9260c8",
+      "target": "Erdos741.target_theorem_0",
+      "kind": "B741",
+      "close_namespace": "Erdos741",
+      "isolate_lines_inclusive": null
+    },
+    "Pauzner741L": {
+      "location": "extras",
+      "path": "741-aa88a549a5.lean",
+      "url": "https://raw.githubusercontent.com/ilpauzner/formal-conjectures/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean",
+      "sha256": "4b3740639627c2916bdd69be8e5a6961d6d1b480a05951cd2cbfb0cf46918027",
+      "target": "Erdos741.erdos_741.variants.lower",
+      "kind": "L741",
+      "close_namespace": null,
+      "isolate_lines_inclusive": null,
+      "port_lines_inclusive": [
+        51,
+        967
+      ],
+      "original_lean": "4.33.1"
+    },
+    "APN26T": {
+      "location": "nexus",
+      "path": "APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean",
+      "url": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean",
+      "sha256": "5c48abbba23217e2f5426cb43c3efbf9ab8e6e1a1fa7fde8103a7956c5939afe",
+      "target": "Erdos26.target_theorem_0",
+      "kind": "T26",
+      "close_namespace": "Erdos26",
+      "isolate_lines_inclusive": null
+    },
+    "APN12A": {
+      "location": "nexus",
+      "path": "APNOutputs/ErdosProblems/erdos_12.parts.i.lean",
+      "url": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.i.lean",
+      "sha256": "c42238294d8d2d88ec752c5f293486a759b163412929dc4bc67d08702a499a59",
+      "target": "Erdos12.target_theorem_0",
+      "kind": "A12",
+      "close_namespace": "Erdos12",
+      "isolate_lines_inclusive": null
+    },
+    "APN12B": {
+      "location": "nexus",
+      "path": "APNOutputs/ErdosProblems/erdos_12.parts.ii.lean",
+      "url": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean",
+      "sha256": "f155135c1e845cb3041abe20edce22e660c407b48620d696ea6325c75ae91b66",
+      "target": "Erdos12.target_theorem_0",
+      "kind": "B12",
+      "close_namespace": "Erdos12",
+      "isolate_lines_inclusive": null
+    },
+    "APN138D": {
+      "location": "nexus",
+      "path": "APNOutputs/ErdosProblems/erdos_138.variants.difference.lean",
+      "url": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_138.variants.difference.lean",
+      "sha256": "c43f8170bbf340464e25fbdc479f6d407d04cda5850521e572aea2d7b53af133",
+      "target": "Erdos138.target_theorem_0",
+      "kind": "D138",
+      "close_namespace": "Erdos138",
+      "isolate_lines_inclusive": null
+    },
+    "APN152": {
+      "location": "nexus",
+      "path": "APNOutputs/ErdosProblems/erdos_152.lean",
+      "url": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_152.lean",
+      "sha256": "fb9cf6bb4de746f9e520e07ce9fccbddd6cd63eafb674bbe60dd457a827c6e35",
+      "target": "Erdos152.target_theorem_0",
+      "kind": "I152",
+      "close_namespace": "Erdos152",
+      "isolate_lines_inclusive": null
+    },
+    "APN846": {
+      "location": "nexus",
+      "path": "APNOutputs/ErdosProblems/erdos_846.lean",
+      "url": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_846.lean",
+      "sha256": "47f77fbc9646be4c1c58ae5713c7dcbee610f8b006e049f4f6c74ebc6159d227",
+      "target": "Erdos846.target_theorem_0",
+      "kind": "P846",
+      "close_namespace": "Erdos846",
+      "isolate_lines_inclusive": null
+    }
+  }
+}

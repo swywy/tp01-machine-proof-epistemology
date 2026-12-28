@@ -1,0 +1,51 @@
+@@ 04|II &nbsp; Readings and evidence|The missing qualifier|
+<p class="lede">Suppose that A + A has positive density. Can A always be partitioned into two disjoint parts such that the sumset of each part with itself also has positive density?</p>
+<p>[[erdos94|Erdős (1994, p. 263, §1.5)]] mentions this joint problem with Burr. Nearby, §1.3 presents addition in terms of strictly increasing integer sequences and explicitly mentions upper density. The corresponding wording in §1.5 leaves the kind of density unspecified. A present-day editor can stipulate a convention for a database. The historical author’s intention requires separate evidence.</p>
+<div class="formula">A + A = { a + b &nbsp;|&nbsp; a, b ∈ A }<br>ρ<sub>E</sub>(n) = |E ∩ [0, n)| / n &nbsp;&nbsp; (n &gt; 0)</div>
+<p>Write Q(P) for the universal claim above, with P interpreting both occurrences of “positive density”. Allow a = b and count the natural numbers from 0. The original sequence is bounded below. Translating it into the nonnegative integers translates its sumset by twice the constant. A fixed shift affects prefix counts by a bounded amount and preserves all three densities.</p>
+<table><thead><tr><th style="width:23%">Reading P</th><th style="width:37%">Requirement on ρ<sub>E</sub>(n)</th><th>Q(P)</th><th>Proof</th></tr></thead><tbody>
+<tr><td>N &nbsp; Natural</td><td>Limit exists and is positive</td><td class="neg">No</td><td>[[APN741N#L1486-L1504|APN, l. 1486]]</td></tr>
+<tr><td>L &nbsp; Lower</td><td>Positive limit inferior</td><td class="neg">No</td><td>[[Pauzner741#L932-L967|Pauzner, l. 932]]</td></tr>
+<tr><td>U &nbsp; Upper</td><td>Positive limit superior</td><td class="pos">Yes</td><td>[[FC741U#L228-L238|Database, l. 228]]</td></tr>
+</tbody></table>
+<div class="ask"><span class="label">Why strength alone cannot decide the issue</span>For one set, N implies L and L implies U. In Q(P), weakening P enlarges the class of sets to be partitioned and relaxes the demands on the two colour classes. These effects pull in opposite directions.</div>
+<p>[[fcAug|A revision on 7 August 2026]] made upper density the primary reading of part (i) and retained the natural-density variant. The [[fc741|29 October snapshot]] gives yes for the main entry, no for natural density and still lists lower density as open. Further proofs are now available (p. 12).</p>
+<p><b>The wording requires a partition of all of A.</b> If elements may be discarded, the set S on p. 9 has two disjoint subsets whose self-sumsets both have natural density 1/4. With an exhaustive partition, S is a counterexample for N.</p>
+<p class="small">Historical and database evidence also bears on N and U. The explicitly listed variant L tests whether the answers can be used together. I do not assign the three equal historical plausibility.</p>
+%% <b>Edition.</b> <i>Mathematica Pannonica</i> 5(2), 1994, 261–269. Printed p. 263 is p. 117 of the bound scan. Compare the [[APNDefs#L43-L102|density definitions, ll. 43–102]]. For the text, conversion of objects and full-text links, see <code>cases/741.md</code>.
+
+@@ 05|II &nbsp; Readings and evidence|Following a preprint link to its theorem|
+<p class="lede">Both versions of the preprint take the reader from an upper-density argument for 741(i) to a file refuting the natural-density variant. Both mathematical results have support. The link fails to do the job a reader entrusts to it.</p>
+<h3>Extracting the clickable annotations one by one</h3>
+<table class="tight"><thead><tr><th>Section</th><th>v1 &nbsp; Heading → link</th><th>v2 &nbsp; Heading → link</th><th style="width:36%">Target at the pinned revision</th></tr></thead><tbody>
+<tr><td>12(i) / 12(ii)</td><td>30 → 33 / 31 → 33</td><td>31 → 34 / 32 → 34</td><td>12(i) and 12(ii), respectively</td></tr>
+<tr><td>125 / 138</td><td>34 → 35 / 35 → 35</td><td>34 → 35 / 35 → 36</td><td>The listed variants</td></tr>
+<tr><td><b>741(i)</b></td><td>35 → 37</td><td>36 → 37</td><td><em>N for 741(i)</em> instead of U</td></tr>
+<tr><td><b>741(ii)</b></td><td>37 → 37</td><td>37 → 38</td><td><em>12(ii)</em>, real exponent and counts</td></tr>
+<tr><td>26 / 846</td><td>38 → 39 / 39 → 41</td><td>38 → 40 / 40 → 42</td><td>Variant of 26 and problem 846</td></tr>
+<tr><td>152</td><td>41 → 42</td><td>42 → 43</td><td>152</td></tr>
+</tbody></table>
+<p class="note">Physical PDF pages. [[v1#page=37|Version 1 has 59 pages]], [[v2#page=37|version 2 has 60]]. Each version has 23 clickable regions for this directory. Grouping wrapped URLs by page and address leaves nine groups pointing to eight distinct files.</p>
+<p>[[v2#page=6|On p. 6 of v2]] the authors report a change of reading. Pages 36–37 support U and credit an interpretive judgement to Thomas Bloom. The linked Lean file ends with a declaration of the form <code>answer(False) ↔ Q(N)</code>. A [[apnletter|prose proof for upper density]] is available separately. A further link on p. 38 leads to [[APN12B#L762-L771|12(ii), l. 762]]. A separate search by number does locate the relevant existence theorem for [[APN741B#L625-L635|741(ii), l. 625]].</p>
+<div class="box"><span class="label">Scope of the finding</span>The original URLs refer to a mutable main branch. The Git tree identifier of [[apndirectory|this directory]] was the same at six inspected commits. The finding concerns the links in these two versions and their targets there. I infer nothing about what the authors saw when writing, who made the discovery, links in the [[science26|journal version]] or AI error rates.</div>
+<p>Given <code>False ↔ Q(N)</code>, assuming Q(N) yields a contradiction. This declaration alone supplies no proof of Q(U). If we credit this link with an upper-density certificate available elsewhere, we lose track of which claim to retract when the link is corrected.</p>
+<p class="small">[[toledo|Toledo’s review]] and the Erdős Problems AI reading notes already record related observations. Here I also extracted the annotations, pinned the revisions and checked targets locally. The depth of formal inspection varies across the nine files.</p>
+%% <b>Reproduction.</b> APN commit <code>0647711a71183c1ea492ad60860776617ce1ea88</code>. See <code>cases/corpus.md</code> and <code>evidence/corpus.json</code>. Classifying a reading from a proof sketch requires interpretation.
+
+@@ 06|II &nbsp; Readings and evidence|Why upper density permits both colours|
+<p class="lede">Give one long block to red and the next to blue. Each colour can secure positive upper density by repeatedly attaining a positive proportion at scales of its own.</p>
+<svg class="framed" viewBox="0 0 636 138" role="img" aria-label="Alternating blocks allow red and blue to predominate in different prefixes.">
+<g font-size="14" fill="#34505b"><text x="22" y="26">Successful prefixes can alternate</text><text x="425" y="26">Schematic illustration only</text></g>
+<g fill="#ad5939"><rect x="24" y="49" width="30" height="35"/><rect x="113" y="49" width="93" height="35"/><rect x="366" y="49" width="245" height="35"/></g>
+<g fill="#14736e"><rect x="56" y="49" width="55" height="35"/><rect x="208" y="49" width="156" height="35"/></g>
+<g fill="white" font-size="14" text-anchor="middle"><text x="39" y="72">R</text><text x="83" y="72">B</text><text x="160" y="72">Red</text><text x="286" y="72">Blue</text><text x="489" y="72">Red</text></g>
+<path stroke="#79949a" d="M24 94H611M24 90V100M112 90V100M205 90V100M365 90V100M611 90V100"/>
+<g font-size="14" fill="#344f58"><text x="22" y="120">0</text><text x="283" y="120">Previous endpoint K</text><text x="480" y="120">Current endpoint n</text></g></svg>
+<h3>When A itself has positive upper density</h3>
+<p>Suppose that for arbitrarily large n, A occupies at least a fraction c &gt; 0 of the first n numbers. Given the preceding endpoint K, choose a successful n with K ≤ cn/2. The new block then contains at least cn/2 elements of A. Each colour receives infinitely many such blocks. Fix one element of each colour. Translating the entire colour class by this element gives a subset of its self-sumset that still has positive upper density.</p>
+<h3>When A is sparse but A + A has positive upper density</h3>
+<p>Let a(n) count the members of A in [0,n). Among the scales at which the self-sumset count is at least cn, take n so large that Ka(n) ≤ cn/2. This is possible because K is fixed and a(n)/n tends to zero. At most Ka(n) distinct sums below n use at least one old summand. At least cn/2 sums can be represented entirely within the new block. Assign the whole block to the current colour.</p>
+<div class="ask"><span class="label">Where the argument stops</span>The two colours need never predominate in the same prefix. Still less need they do so in every sufficiently long prefix. The block argument cannot be applied directly to L or N.</div>
+<h3>Checking the corresponding signature</h3>
+<p>I checked both the full file and the requisite fragment at a fixed revision. Three other declarations in the full file use placeholders. In isolation, both <code>Erdos741.erdos_741.variants.upper</code> and its restatement in terms of prefix proportions, <code>TP01.Replay.checkedU</code>, passed. Style or deprecation warnings remain.</p>
+%% <b>Sources.</b> Adapted from [[v2#page=36|Tsoukalas et al., v2, pp. 36–37]], with half-open intervals throughout. I separately checked the [[FC741U#L228-L238|upper-density declaration]] locally. See <code>evidence/public/FC741UOnly.json</code> for the isolated check.

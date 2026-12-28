@@ -1,0 +1,30 @@
+/- The cell results instantiated by an explicit new scale and the
+public arithmetic lemmas retained from APN's second proof of #12. -/
+namespace TP01.Replay
+open Erdos12 Set TP01.Cubic TP01.Inquiry TP01.Size TP01.Size.Edge
+open scoped Classical
+
+theorem after12 :
+    ∃ U : Set ℕ, IsGood U ∧ (∀ k ∈ U,0<k) ∧ allExponents U ∧
+      ∃ a : Domain U, ∀ n : ℕ,
+       Cell.divided U (table a.1) a.1 n ∧
+       (∀ (S : Set ℝ) (p : ℝ),
+         exact_cost (aware S) (target p (U:=U) (T:=table a.1) (F:=a.1) (n:=n))
+           (if p≤1 ∨ p∈S then 0 else 2)) ∧
+       (∀ p : ℝ, 1<p → carries U (table a.1) a.1 n p) ∧
+       (∀ (Z : Type) (G : Cell U (table a.1) a.1 n → Z),
+         each G → Cardinal.mk (Set.range G)=Cardinal.continuum) ∧
+       (∃ H : Cell U (table a.1) a.1 n → Ticket, fixed_supports H ∧ ¬reads H brief ∧
+          exact_cost (access H) Cell.readout 1) ∧
+       (∀ (Y : ℕ → Type) (L : (i : ℕ) → Cell U (table a.1) a.1 n → Y i), (∀ i, each (L i)) →
+          ∃ H : Cell U (table a.1) a.1 n → Ticket, fixed_supports H ∧ ∀ i, ¬reads H (L i)) := by
+  obtain ⟨U,u,z,v⟩ := simultaneous12
+  obtain ⟨a,r⟩ := Cell.nontrivial u v
+  refine ⟨U,u,z,v,a,fun n => ?_⟩
+  have d := (r n).1
+  exact ⟨d,Edge.cost d,fun _ h => Edge.carry d h,fun _ _ h => Edge.size d h,
+    Edge.closure_gap d,fun _ L g => Edge.no_directory d L g⟩
+
+#print axioms after12
+#check after12
+end TP01.Replay

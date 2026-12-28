@@ -1,0 +1,16 @@
+open scoped Pointwise
+namespace TP01.Replay
+
+def expectedL (T : Set ℕ) : Prop :=
+  0 < Filter.liminf (fun n : ℕ => Set.partialDensity T Set.univ n) Filter.atTop
+
+theorem checkedL741 :
+    ¬ (∀ S : Set ℕ, expectedL (S + S) → ∃ S₁ S₂ : Set ℕ, S = S₁ ∪ S₂ ∧
+        Disjoint S₁ S₂ ∧ expectedL (S₁ + S₁) ∧ expectedL (S₂ + S₂)) :=
+  UPSTREAM_TARGET
+
+#check UPSTREAM_TARGET
+#print axioms UPSTREAM_TARGET
+#check checkedL741
+#print axioms checkedL741
+end TP01.Replay

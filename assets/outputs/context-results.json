@@ -1,0 +1,123 @@
+{
+  "Two-item interactions checked directly in sequence": 138240,
+  "Complete binary archives": [
+    {
+      "Readings": 1,
+      "Row sets": 4,
+      "Equivalence classes of uniform answers by local limit": [
+        4,
+        4
+      ],
+      "Minimum number of local items": 0,
+      "Additional combinations of candidate set and bound tested": 6
+    },
+    {
+      "Readings": 2,
+      "Row sets": 16,
+      "Equivalence classes of uniform answers by local limit": [
+        16,
+        16,
+        16
+      ],
+      "Minimum number of local items": 0,
+      "Additional combinations of candidate set and bound tested": 45
+    },
+    {
+      "Readings": 3,
+      "Row sets": 256,
+      "Equivalence classes of uniform answers by local limit": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "Minimum number of local items": 0,
+      "Additional combinations of candidate set and bound tested": 1020
+    },
+    {
+      "Readings": 4,
+      "Row sets": 65536,
+      "Equivalence classes of uniform answers by local limit": [
+        14420,
+        55812,
+        65536,
+        65536,
+        65536
+      ],
+      "Minimum number of local items": 2,
+      "Additional combinations of candidate set and bound tested": 0
+    }
+  ],
+  "Restricted rule classes": [
+    {
+      "Readings": 4,
+      "Maximum disjunction width": 1,
+      "Maximal scenarios": 1,
+      "Admissible row sets": 2480,
+      "Equivalence classes for 0 to 2 local items": [
+        892,
+        2480,
+        2480
+      ],
+      "Minimum number of local items": 1
+    },
+    {
+      "Readings": 4,
+      "Maximum disjunction width": 1,
+      "Maximal scenarios": 2,
+      "Number of ordered pairs enumerated": 6150400,
+      "Admissible row sets": 15902,
+      "Equivalence classes for 0 to 2 local items": [
+        3590,
+        14062,
+        15902
+      ],
+      "Minimum number of local items": 2
+    },
+    {
+      "Readings": 4,
+      "Maximum disjunction width": 2,
+      "Maximal scenarios": 1,
+      "Admissible row sets": 19488,
+      "Equivalence classes for 0 to 2 local items": [
+        4881,
+        16989,
+        19488
+      ],
+      "Minimum number of local items": 2
+    },
+    {
+      "Readings": 4,
+      "Maximum disjunction width": 3,
+      "Maximal scenarios": 1,
+      "Admissible row sets": 31744,
+      "Equivalence classes for 0 to 2 local items": [
+        7097,
+        27361,
+        31744
+      ],
+      "Minimum number of local items": 2
+    },
+    {
+      "Readings": 4,
+      "Maximum disjunction width": 4,
+      "Maximal scenarios": 1,
+      "Admissible row sets": 32768,
+      "Equivalence classes for 0 to 2 local items": [
+        7210,
+        27906,
+        32768
+      ],
+      "Minimum number of local items": 2
+    }
+  ],
+  "Counterexample 1100": [
+    [
+      "0000",
+      "1100"
+    ],
+    [
+      "0000"
+    ]
+  ]
+}

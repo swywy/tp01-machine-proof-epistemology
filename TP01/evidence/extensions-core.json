@@ -1,0 +1,1368 @@
+{
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "source": {
+    "name": "741-aa88a549a5.lean",
+    "url": "https://raw.githubusercontent.com/ilpauzner/formal-conjectures/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean",
+    "sha256": "4b3740639627c2916bdd69be8e5a6961d6d1b480a05951cd2cbfb0cf46918027"
+  },
+  "environment_manifest": "d5f3544a12eb2b6ae6913524e16b0e62cad4ca279d0cfa89e4d4bd5c467bffd5",
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "contains_FC_API": false,
+  "modules": {
+    "Gap": {
+      "from": "verification/Gap.lean",
+      "source_sha256": "7907075390420230ea19da4690cf434eaa29dd6cefbb293bf10f70b5735f1688",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Gap.geom",
+        "TP01.Gap.near",
+        "TP01.Gap.gaps_zero",
+        "TP01.Gap.gaps_subset",
+        "TP01.Gap.all_gaps",
+        "TP01.Gap.count_eq",
+        "TP01.Gap.band_impossible",
+        "TP01.Gap.no_band_for_any_start"
+      ]
+    },
+    "Lower125": {
+      "from": "verification/Lower125.lean",
+      "source_sha256": "c2e58d18eb33ff8f4fba9e66eb3b59213c6cfe5959593f51e42413cfeccfbb6c",
+      "generated": false,
+      "local_imports": [
+        "Gap"
+      ],
+      "inspections": [
+        "TP01.Lower125.pigeon",
+        "TP01.Lower125.near_powers",
+        "TP01.Lower125.split_digits",
+        "TP01.Lower125.scale_cover",
+        "TP01.Lower125.count_bound",
+        "TP01.Lower125.count_mono",
+        "TP01.Lower125.count_cover",
+        "TP01.Lower125.contract",
+        "TP01.Lower125.sparse_prefix",
+        "TP01.Lower125.lower_zero",
+        "TP01.Lower125.lower_zero_sub",
+        "TP01.Lower125.lower_zero_every_start"
+      ]
+    },
+    "Zone": {
+      "from": "verification/Zone.lean",
+      "source_sha256": "7a42940855de80713a2ad6031fef1148a9b3f91d4101da9ed6a7dbc5db0da6e5",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Zone.special_bad",
+        "TP01.Zone.halves_bad",
+        "TP01.Zone.exact_rule",
+        "TP01.Zone.exact_cut",
+        "TP01.Zone.recorded_cut",
+        "TP01.Zone.midpoint_fails",
+        "TP01.Zone.basis"
+      ]
+    },
+    "ZoneRatio": {
+      "from": "verification/ZoneRatio.lean",
+      "source_sha256": "ca88c948a6089cefb34a9b72d7ba8ad213109e58f12b943eacca23d906fb034d",
+      "generated": false,
+      "local_imports": [
+        "Zone"
+      ],
+      "inspections": [
+        "TP01.Zone.worst_scales",
+        "TP01.Zone.uniform_cut",
+        "TP01.Zone.centered_counterexample",
+        "TP01.Zone.forced",
+        "TP01.Zone.obstruction"
+      ]
+    },
+    "Rank": {
+      "from": "verification/Rank.lean",
+      "source_sha256": "6c90f6e6cf16a84dfd77afc995bfcc00531804ceda2fe1fa7207ec2b8105aebd",
+      "generated": false,
+      "local_imports": [
+        "Gap"
+      ],
+      "inspections": [
+        "TP01.Rank.counts",
+        "TP01.Rank.diagonal",
+        "TP01.Rank.two_colors",
+        "TP01.Rank.run_count",
+        "TP01.Rank.block_pos"
+      ]
+    },
+    "Bases": {
+      "from": "verification/Bases.lean",
+      "source_sha256": "920c4b324e2fa3fc5418b5a56d38ee7a8064de616932dd0305c528bd963f7930",
+      "generated": false,
+      "local_imports": [
+        "Rank",
+        "ZoneRatio"
+      ],
+      "inspections": [
+        "TP01.Bases.region",
+        "TP01.Bases.excludes_one",
+        "TP01.Bases.obstruction",
+        "TP01.Bases.basis",
+        "TP01.Bases.lower_B",
+        "TP01.Bases.lower_A",
+        "TP01.Bases.contrast"
+      ]
+    },
+    "FiniteTransfer": {
+      "from": "verification/FiniteTransfer.lean",
+      "source_sha256": "47df8c0fdd137fd83459d42311fcbbf0d499145eb616f682be64db4c383d0830",
+      "generated": false,
+      "local_imports": [
+        "Bases"
+      ],
+      "inspections": [
+        "TP01.FiniteTransfer.transfer",
+        "TP01.FiniteTransfer.extend_gap",
+        "TP01.FiniteTransfer.pad_gap",
+        "TP01.FiniteTransfer.pad_exact",
+        "TP01.FiniteTransfer.eventual_iff",
+        "TP01.FiniteTransfer.zero_iff",
+        "TP01.FiniteTransfer.two_examples"
+      ]
+    },
+    "Eight": {
+      "from": "verification/Eight.lean",
+      "source_sha256": "237eda42320ab7cf2f9f209d40b90bdb293de3777ec219b3dfe24dd292204f44",
+      "generated": false,
+      "local_imports": [
+        "Zone",
+        "Rank"
+      ],
+      "inspections": [
+        "TP01.Eight.table",
+        "TP01.Eight.short",
+        "TP01.Eight.middle",
+        "TP01.Eight.filled",
+        "TP01.Eight.endpoints"
+      ]
+    },
+    "GapB": {
+      "from": "verification/GapB.lean",
+      "source_sha256": "5ec08148eedc8e0366ec0200bd02cff63603a7f5dbde044eb20ef6514c9016b2",
+      "generated": false,
+      "local_imports": [
+        "FiniteTransfer",
+        "Gap"
+      ],
+      "inspections": [
+        "TP01.GapB.force_pad",
+        "TP01.GapB.many_miss",
+        "TP01.GapB.gap_either"
+      ]
+    },
+    "Erasure": {
+      "from": "verification/Erasure.lean",
+      "source_sha256": "3571cb5cc38b66003dfff0e4d1a0f166f901f71b90d8a47e5830bbac17950dba",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Erasure.same",
+        "TP01.Erasure.same_output",
+        "TP01.Erasure.choice_ok",
+        "TP01.Erasure.accessible_iff",
+        "TP01.Erasure.recover_iff",
+        "TP01.Erasure.usable_iff",
+        "TP01.Erasure.projection"
+      ]
+    },
+    "Scales": {
+      "from": "verification/Scales.lean",
+      "source_sha256": "4aadd53bcd0796b17a93690763f676b5d407353a31d64c909afad98d386fc669",
+      "generated": false,
+      "local_imports": [
+        "FiniteTransfer"
+      ],
+      "inspections": [
+        "TP01.Scales.basis_unchanged",
+        "TP01.Scales.obstruction_unchanged",
+        "TP01.Scales.untouched",
+        "TP01.Scales.step_iff",
+        "TP01.Scales.family"
+      ]
+    },
+    "BaseCount": {
+      "from": "replay/common/BaseCount.lean",
+      "source_sha256": "b0d1a1114a3d3a9c2505469746d76137469f6abf23c36859521490d7ba642ad1",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Common.hit_split",
+        "TP01.Common.miss_mono",
+        "TP01.Common.hit_extra",
+        "TP01.Common.complete_step",
+        "TP01.Common.aligned",
+        "TP01.Common.sparse_iff"
+      ]
+    },
+    "Frequency": {
+      "from": "replay/common/Frequency.lean",
+      "source_sha256": "e97c0e0a0503239ab691ae6940ad7f67bafdcc4731df18e8f6c06fd3b88ccc23",
+      "generated": false,
+      "local_imports": [
+        "BaseCount"
+      ],
+      "inspections": [
+        "TP01.Common.dist_miss",
+        "TP01.Common.full_iff",
+        "TP01.Common.positive_iff",
+        "TP01.Common.zero_iff",
+        "TP01.Common.pos_limit"
+      ]
+    },
+    "PredicateCount": {
+      "from": "replay/common/PredicateCount.lean",
+      "source_sha256": "0cd4f5e06f9f136b5e11fc5e7c83f96b9b672c173f05b01f8e290b884f724a5d",
+      "generated": false,
+      "local_imports": [
+        "Gap",
+        "BaseCount"
+      ],
+      "inspections": [
+        "TP01.Common.count_hit"
+      ]
+    },
+    "Powers125": {
+      "from": "replay/common/Powers125.lean",
+      "source_sha256": "01c5d213cec0d9f70573acab29de1c2042e002c1baf6ecdee17bc877bef8fa78",
+      "generated": false,
+      "local_imports": [
+        "Lower125",
+        "PredicateCount"
+      ],
+      "inspections": [
+        "TP01.Powers125.powers_eq",
+        "TP01.Powers125.digits_sum",
+        "TP01.Powers125.sparse_every_start"
+      ]
+    },
+    "Translate125": {
+      "from": "replay/common/Translate125.lean",
+      "source_sha256": "74fae9f754f33f70ee5f447b1eabb599ccd10e55d0f5a3801548a10b9ef9c97d",
+      "generated": false,
+      "local_imports": [
+        "Powers125"
+      ],
+      "inspections": [
+        "TP01.Powers125.card_low",
+        "TP01.Powers125.translate",
+        "TP01.Powers125.card_deltas",
+        "TP01.Powers125.exact_translate",
+        "TP01.Powers125.add_finite_hit",
+        "TP01.Powers125.sandwich"
+      ]
+    },
+    "Band125": {
+      "from": "replay/common/Band125.lean",
+      "source_sha256": "280fccc694ad99090c4bd51035e972cb029da1201c91fbeadeaeed3145643618",
+      "generated": false,
+      "local_imports": [
+        "Powers125",
+        "Frequency"
+      ],
+      "inspections": [
+        "TP01.Powers125.pos_band",
+        "TP01.Powers125.no_natural_from_gaps",
+        "TP01.Powers125.natural_answer"
+      ]
+    },
+    "SignTransfer": {
+      "from": "replay/common/SignTransfer.lean",
+      "source_sha256": "7159f23fcd599d7963bf36ece94d5a9277a647912ee696e3b8fff08958e65f2a",
+      "generated": false,
+      "local_imports": [
+        "Frequency"
+      ],
+      "inspections": [
+        "TP01.Common.ceiling_ratio",
+        "TP01.Common.often_iff",
+        "TP01.Common.bound_transports"
+      ]
+    },
+    "Analytic125": {
+      "from": "replay/common/Analytic125.lean",
+      "source_sha256": "2731f19d2b2897fb3af15d2733e2521fbb56d53a7cc6be12bdd4c876b550be86",
+      "generated": false,
+      "local_imports": [
+        "Band125",
+        "Translate125",
+        "SignTransfer"
+      ],
+      "inspections": [
+        "TP01.Powers125.positivity_equiv",
+        "TP01.Powers125.zero_lower",
+        "TP01.Powers125.alternative_natural",
+        "TP01.Powers125.digit_zero"
+      ]
+    },
+    "RankAPI": {
+      "from": "replay/common/RankAPI.lean",
+      "source_sha256": "724be648c71cef92ee32648a129e464605bbca62bc41bdad508be6ebf5fcad9c",
+      "generated": false,
+      "local_imports": [
+        "PredicateCount",
+        "Frequency",
+        "FiniteTransfer"
+      ],
+      "inspections": [
+        "TP01.Common.pos",
+        "TP01.Common.double_set",
+        "TP01.Common.split_pos",
+        "TP01.Common.literal_sets"
+      ]
+    },
+    "Peak": {
+      "from": "replay/common/Peak.lean",
+      "source_sha256": "e5aba6c70668d56a451308a06bb5336fac20cd38d76b1beb8cf3b0171e93cb2c",
+      "generated": false,
+      "local_imports": [
+        "SignTransfer"
+      ],
+      "inspections": [
+        "TP01.Common.peak_one",
+        "TP01.Common.peak_mono"
+      ]
+    },
+    "CubeBase": {
+      "from": "replay/common/CubeBase.lean",
+      "source_sha256": "5b232eebe553ea907cbc0e5a7fb4ea09bebf809c5c0f02cb40c3ed2f9bd2a994",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Cube.triangle",
+        "TP01.Cube.block",
+        "TP01.Cube.variance"
+      ]
+    },
+    "CubeMass": {
+      "from": "replay/common/CubeMass.lean",
+      "source_sha256": "c59a91e0d20e9d26dcf6c34ccc2283bd78850da5204b5dd013d0819dbc234869",
+      "generated": false,
+      "local_imports": [
+        "CubeBase"
+      ],
+      "inspections": [
+        "TP01.Cube.concentration",
+        "TP01.Cube.expansion"
+      ]
+    },
+    "CubeShift": {
+      "from": "replay/common/CubeShift.lean",
+      "source_sha256": "279181c137abf5fd0ee77489c9f109248a577e4798b03b5cf3168c8aa0e00ea1",
+      "generated": false,
+      "local_imports": [
+        "CubeBase"
+      ],
+      "inspections": [
+        "TP01.Cube.zero_mem",
+        "TP01.Cube.shift_lt",
+        "TP01.Cube.card_bound",
+        "TP01.Cube.sparse",
+        "TP01.Cube.realize"
+      ]
+    },
+    "Cube": {
+      "from": "replay/common/Cube.lean",
+      "source_sha256": "fcb1dd6b923f88d3a6db68a46a305fa1a5f83f42f0f845383e60b3c10c90e2ec",
+      "generated": false,
+      "local_imports": [
+        "CubeMass",
+        "CubeShift"
+      ],
+      "inspections": [
+        "TP01.Cube.majority",
+        "TP01.Cube.thin",
+        "TP01.Cube.sparse_majority"
+      ]
+    },
+    "DonorW": {
+      "from": "replay/common/assemble.py",
+      "source_sha256": "257e46b1fc17884b152432415bb1e62aaf8d5cc140db4330c0642fbcf4a4633c",
+      "generated": true,
+      "local_imports": [
+        "Cube"
+      ],
+      "inspections": [
+        "TP01.Common.m_eq",
+        "TP01.Common.scale_chain",
+        "TP01.Common.linForm_hub_add",
+        "TP01.Common.GadgetK_subset_Ico",
+        "TP01.Common.exists_cfg_of_partition",
+        "TP01.Common.mem_baseWFinset",
+        "TP01.Common.baseW_size",
+        "TP01.Common.pow_le_pred_pow_add"
+      ]
+    },
+    "Window": {
+      "from": "replay/common/Window.lean",
+      "source_sha256": "c5a69ab94193bd88f59207edffa1934eda4644df3e39a25ff44e6311357299b4",
+      "generated": false,
+      "local_imports": [
+        "BaseCount",
+        "DonorW"
+      ],
+      "inspections": [
+        "TP01.Common.stage_le_scale"
+      ]
+    },
+    "InitialW": {
+      "from": "replay/common/InitialW.lean",
+      "source_sha256": "ea31bc556125e33a4b983e96887cef3480ee272cbd2840ec54a7a9cbdc5bf64b",
+      "generated": false,
+      "local_imports": [
+        "Window"
+      ],
+      "inspections": [
+        "TP01.Common.interval_mem",
+        "TP01.Common.initial",
+        "TP01.Common.bridge_grid",
+        "TP01.Common.bridge"
+      ]
+    },
+    "RowsW": {
+      "from": "replay/common/RowsW.lean",
+      "source_sha256": "dfed0e738ce01d4c0171446d48f5c4a34decf622855da63e424358f6b7195008",
+      "generated": false,
+      "local_imports": [
+        "Window"
+      ],
+      "inspections": [
+        "TP01.Common.rows_card",
+        "TP01.Common.slots_cover",
+        "TP01.Common.slot_data",
+        "TP01.Common.digit_loss",
+        "TP01.Common.slot_loss",
+        "TP01.Common.period_loss"
+      ]
+    },
+    "EmitW": {
+      "from": "replay/common/EmitW.lean",
+      "source_sha256": "a3ff3ba73653ffee6122057781a59d89511b3b13f948b7de42fc82abb929d871",
+      "generated": false,
+      "local_imports": [
+        "RowsW"
+      ],
+      "inspections": [
+        "TP01.Common.point_ok",
+        "TP01.Common.carry",
+        "TP01.Common.read_label",
+        "TP01.Common.emit_inj",
+        "TP01.Common.emit_bounds",
+        "TP01.Common.fill_slot",
+        "TP01.Common.fill_period"
+      ]
+    },
+    "CoverW": {
+      "from": "replay/common/CoverW.lean",
+      "source_sha256": "388df2a6d76d05a297468ee955cb4e2714270d1d914872cfa78fe48b4b3c3747",
+      "generated": false,
+      "local_imports": [
+        "InitialW",
+        "EmitW"
+      ],
+      "inspections": [
+        "TP01.Common.grid",
+        "TP01.Common.config",
+        "TP01.Common.endpoint",
+        "TP01.Common.entrance",
+        "TP01.Common.stage",
+        "TP01.Common.full_sums"
+      ]
+    },
+    "BucketW": {
+      "from": "replay/common/BucketW.lean",
+      "source_sha256": "6955740f7d09de7c62b409d6b0e6af79cdfe426a9a5f38555b2688300cbd90d4",
+      "generated": false,
+      "local_imports": [
+        "RowsW"
+      ],
+      "inspections": [
+        "TP01.Common.small_slot",
+        "TP01.Common.bucket_mem",
+        "TP01.Common.sparse_shift",
+        "TP01.Common.bucket_bound"
+      ]
+    },
+    "DonorThin": {
+      "from": "replay/common/assemble_thin.py",
+      "source_sha256": "f82e6b1915d57733f9f187e16081465fd4bb6649fcc7f363a87b5c5ff76a76cb",
+      "generated": true,
+      "local_imports": [
+        "BucketW"
+      ],
+      "inspections": [
+        "TP01.Common.mem_target_lt_NScale_cases",
+        "TP01.Common.target_sumset_ncard_bound"
+      ]
+    },
+    "CommonW": {
+      "from": "replay/common/CommonW.lean",
+      "source_sha256": "1cc0123c29b2a518b0c51c1873f31c28c1c116e5ab014045e975c38a07354e5f",
+      "generated": false,
+      "local_imports": [
+        "CoverW",
+        "DonorThin"
+      ],
+      "inspections": [
+        "TP01.Common.alternative",
+        "TP01.Common.cannot_split",
+        "TP01.Common.common_witness",
+        "TP01.Common.same_witness_all"
+      ]
+    },
+    "AnalyticW": {
+      "from": "replay/common/AnalyticW.lean",
+      "source_sha256": "4ca85010886ab9ad8e7c6a862d8e7747e938a375a8521a1d411e61194d965ad3",
+      "generated": false,
+      "local_imports": [
+        "CommonW",
+        "Frequency"
+      ],
+      "inspections": [
+        "TP01.Common.common_limits"
+      ]
+    },
+    "Seven": {
+      "from": "replay/exact/Seven.lean",
+      "source_sha256": "e46f157108301a9a6abf4b0e10e3acc1128c102014c24146d0e30e547f48a4ed",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Seven.sums",
+        "TP01.Seven.twice_card",
+        "TP01.Seven.seed_balance",
+        "TP01.Seven.difference",
+        "TP01.Seven.meet",
+        "TP01.Seven.one_good",
+        "TP01.Seven.light"
+      ]
+    },
+    "Design": {
+      "from": "replay/exact/construct.py",
+      "source_sha256": "877ba832fdd08c4bbc5a4150a24dafa5a6bf425dc21d627c5278f4a5c48bc01d",
+      "generated": true,
+      "local_imports": [
+        "Seven"
+      ],
+      "inspections": [
+        "TP01.Exact.RParam_pos",
+        "TP01.Exact.scale_chain",
+        "TP01.Exact.coeffPair_apply",
+        "TP01.Exact.linForm_hub_add",
+        "TP01.Exact.hub_bounds",
+        "TP01.Exact.GadgetK_subset_Ico",
+        "TP01.Exact.exists_cfg_of_partition"
+      ]
+    },
+    "StageX": {
+      "from": "replay/exact/StageX.lean",
+      "source_sha256": "857de85c899bfc3d332235883e87682190d3dd28964606bded6f3d7830915877",
+      "generated": false,
+      "local_imports": [
+        "Design",
+        "BaseCount"
+      ],
+      "inspections": [
+        "TP01.Exact.stage_le_m",
+        "TP01.Exact.early",
+        "TP01.Exact.full_blocks",
+        "TP01.Exact.small_slot",
+        "TP01.Exact.transition"
+      ]
+    },
+    "AllX": {
+      "from": "replay/exact/AllX.lean",
+      "source_sha256": "66d5b8e253b7c953c8b01eda13bab30e0363074aa329cc109c82e5b7b55c649c",
+      "generated": false,
+      "local_imports": [
+        "StageX"
+      ],
+      "inspections": [
+        "TP01.Exact.choose_slot",
+        "TP01.Exact.fit",
+        "TP01.Exact.make_sum",
+        "TP01.Exact.whole"
+      ]
+    },
+    "LightX": {
+      "from": "replay/exact/LightX.lean",
+      "source_sha256": "ae0c662418ceec81ca394ee159c29edf59ebd86bd7f0e7c161b853ecc25f0843",
+      "generated": false,
+      "local_imports": [
+        "StageX"
+      ],
+      "inspections": [
+        "TP01.Exact.shifted_sum",
+        "TP01.Exact.bucket_mem",
+        "TP01.Exact.bucket_bound"
+      ]
+    },
+    "DigitX": {
+      "from": "replay/exact/DigitX.lean",
+      "source_sha256": "6b367c0996157062abf1ced78401a6f5da749be395ecd7e72303343c9f0e6504",
+      "generated": false,
+      "local_imports": [
+        "StageX"
+      ],
+      "inspections": [
+        "TP01.Exact.saturated",
+        "TP01.Exact.dirty",
+        "TP01.Exact.dirty_add",
+        "TP01.Exact.other_zero",
+        "TP01.Exact.control"
+      ]
+    },
+    "CountX": {
+      "from": "replay/exact/CountX.lean",
+      "source_sha256": "874097bc82fa6ecddb4f38b4a35c424e656c83cafcf74b9efae00df7174f94d8",
+      "generated": false,
+      "local_imports": [
+        "DigitX"
+      ],
+      "inspections": [
+        "TP01.Exact.col_mem",
+        "TP01.Exact.col_bound",
+        "TP01.Exact.marked_mem",
+        "TP01.Exact.mark_bound"
+      ]
+    },
+    "ClassifyX": {
+      "from": "replay/exact/ClassifyX.lean",
+      "source_sha256": "65fac377c81718f4a848d8e81f9a89deccba11d9df1a926918dfc01ad38698c8",
+      "generated": false,
+      "local_imports": [
+        "StageX"
+      ],
+      "inspections": [
+        "TP01.Exact.classify"
+      ]
+    },
+    "FiberX": {
+      "from": "replay/exact/FiberX.lean",
+      "source_sha256": "c0ea42745e1786844a16b26237d1fdbee6c79c6de840ad45845e4c737d1ddad4",
+      "generated": false,
+      "local_imports": [
+        "StageX"
+      ],
+      "inspections": [
+        "TP01.Exact.fiber_inj",
+        "TP01.Exact.fiber_bound"
+      ]
+    },
+    "EstimateX": {
+      "from": "replay/exact/EstimateX.lean",
+      "source_sha256": "3e34784ccf781e9df11661abe0654c662a9017a6c499742eb27b68aa4dfbe43c",
+      "generated": false,
+      "local_imports": [
+        "LightX",
+        "ClassifyX",
+        "CountX",
+        "FiberX"
+      ],
+      "inspections": [
+        "TP01.Exact.support_card",
+        "TP01.Exact.both_slots",
+        "TP01.Exact.old_new",
+        "TP01.Exact.opposite"
+      ]
+    },
+    "ExactX": {
+      "from": "replay/exact/ExactX.lean",
+      "source_sha256": "a45c36dd97f93714733a1dd5dee4c8157da5d814212793de1b83ff5e396e2633",
+      "generated": false,
+      "local_imports": [
+        "AllX",
+        "EstimateX",
+        "Frequency"
+      ],
+      "inspections": [
+        "TP01.Exact.contradict_pos",
+        "TP01.Exact.incompatible",
+        "TP01.Exact.fixed_colour",
+        "TP01.Exact.exact_witness",
+        "TP01.Exact.one_object_all"
+      ]
+    },
+    "ConsequencesX": {
+      "from": "replay/exact/ConsequencesX.lean",
+      "source_sha256": "4dbaf61117ae9feefab30ed9b1ebd35430d87c35a599865aefcdca7450d86aac",
+      "generated": false,
+      "local_imports": [
+        "ExactX"
+      ],
+      "inspections": [
+        "TP01.Exact.gaps_positive",
+        "TP01.Exact.univ_full",
+        "TP01.Exact.univ_limit",
+        "TP01.Exact.simultaneous"
+      ]
+    },
+    "OscillateX": {
+      "from": "replay/exact/OscillateX.lean",
+      "source_sha256": "2a110458530a21d502097995194c7316880267075e0ffbbc9d47f81b2a82126f",
+      "generated": false,
+      "local_imports": [
+        "ExactX",
+        "Peak"
+      ],
+      "inspections": [
+        "TP01.Exact.colour_union",
+        "TP01.Exact.owns_blue",
+        "TP01.Exact.bridge_long",
+        "TP01.Exact.high_at",
+        "TP01.Exact.low_at",
+        "TP01.Exact.fixed",
+        "TP01.Exact.explicit_split"
+      ]
+    },
+    "ProfileX": {
+      "from": "replay/exact/ProfileX.lean",
+      "source_sha256": "0e6867e8599a290daa6da80ccd220f17ec7a4c3cae7bf6a81c7f290f09da0c05",
+      "generated": false,
+      "local_imports": [
+        "OscillateX",
+        "RankAPI",
+        "ConsequencesX"
+      ],
+      "inspections": [
+        "TP01.Exact.basis_osc",
+        "TP01.Exact.controlled_example"
+      ]
+    },
+    "FullZ": {
+      "from": "replay/profiles/FullZ.lean",
+      "source_sha256": "f9df47e78114c368e8791b12e6735a30fca968ef4312f268ade764d359205f7c",
+      "generated": false,
+      "local_imports": [
+        "RankAPI",
+        "Eight"
+      ],
+      "inspections": [
+        "TP01.Witness.hue_split",
+        "TP01.Witness.early",
+        "TP01.Witness.advanceZ",
+        "TP01.Witness.holesZ",
+        "TP01.Witness.cube",
+        "TP01.Witness.zone_full",
+        "TP01.Witness.density_one_Z"
+      ]
+    },
+    "Roles": {
+      "from": "replay/profiles/Roles.lean",
+      "source_sha256": "9409bd291c77dfad0d825ec78a565d62c46cbde222af8f89dd209bf6fd9942e3",
+      "generated": false,
+      "local_imports": [
+        "ConsequencesX",
+        "FullZ",
+        "GapB",
+        "Band125"
+      ],
+      "inspections": [
+        "TP01.Witness.must",
+        "TP01.Witness.exact_double",
+        "TP01.Witness.bounded",
+        "TP01.Witness.blocked",
+        "TP01.Witness.absentL",
+        "TP01.Witness.roleZ",
+        "TP01.Witness.roleB",
+        "TP01.Witness.roleX"
+      ]
+    },
+    "Patterns": {
+      "from": "replay/profiles/Patterns.lean",
+      "source_sha256": "967d18fc1212a2669e7b3ebf3be6ad08ed72564fa63504b789d2ac6c5da6e0f2",
+      "generated": false,
+      "local_imports": [
+        "Roles"
+      ],
+      "inspections": [
+        "TP01.Witness.high",
+        "TP01.Witness.syndetic",
+        "TP01.Witness.role0",
+        "TP01.Witness.free_gap",
+        "TP01.Witness.roleN",
+        "TP01.Witness.classify"
+      ]
+    },
+    "Quarter": {
+      "from": "replay/profiles/Quarter.lean",
+      "source_sha256": "fc3129b4b3f02aef1bdb83a1f0c2f2c4491bedb59ea42e346ebe32909bbbcb49",
+      "generated": false,
+      "local_imports": [
+        "RankAPI"
+      ],
+      "inspections": [
+        "TP01.Witness.prog_card",
+        "TP01.Witness.estimate",
+        "TP01.Witness.decay3",
+        "TP01.Witness.bands4",
+        "TP01.Witness.quarter"
+      ]
+    },
+    "Discard": {
+      "from": "replay/profiles/Discard.lean",
+      "source_sha256": "3a840f6085778293fd6352949d5704d458b9a13b1235b2f13aaf70e4ff8ec17c",
+      "generated": false,
+      "local_imports": [
+        "Quarter",
+        "Patterns"
+      ],
+      "inspections": [
+        "TP01.Witness.only_cross",
+        "TP01.Witness.inside",
+        "TP01.Witness.apart",
+        "TP01.Witness.slices",
+        "TP01.Witness.discard"
+      ]
+    },
+    "Records": {
+      "from": "replay/profiles/Records.lean",
+      "source_sha256": "eef484d6f3d5d6392a73433a812b8226434f870e9e4bd98f69dd1e76fa4a3390",
+      "generated": false,
+      "local_imports": [
+        "Roles",
+        "Erasure"
+      ],
+      "inspections": [
+        "TP01.Witness.hZ",
+        "TP01.Witness.hX",
+        "TP01.Witness.checked_equality",
+        "TP01.Witness.any_readout",
+        "TP01.Witness.records_differ",
+        "TP01.Witness.unequal_sets",
+        "TP01.Witness.no_recovery",
+        "TP01.Witness.no_N",
+        "TP01.Witness.keeping_data"
+      ]
+    },
+    "ScaleCost": {
+      "from": "replay/profiles/ScaleCost.lean",
+      "source_sha256": "1110f24e6d9972f799edca831d3ab4d7be01ce754a64396b0d5ba952e449f5ac",
+      "generated": false,
+      "local_imports": [
+        "RankAPI",
+        "Scales"
+      ],
+      "inspections": [
+        "TP01.Scales.agree",
+        "TP01.Scales.good_iff",
+        "TP01.Scales.limit",
+        "TP01.Scales.bin_size",
+        "TP01.Scales.capacity",
+        "TP01.Scales.raw_fixed",
+        "TP01.Scales.raw_iff",
+        "TP01.Scales.raw_fails",
+        "TP01.Scales.raw_capacity",
+        "TP01.Scales.raw_count",
+        "TP01.Scales.separation"
+      ]
+    },
+    "ScaleRecords": {
+      "from": "replay/profiles/ScaleRecords.lean",
+      "source_sha256": "cdfeaad71c62bd3f0cedcb2f5af85ad50570a14d586337894c7fbd139a6712ae",
+      "generated": false,
+      "local_imports": [
+        "Records",
+        "ScaleCost"
+      ],
+      "inspections": [
+        "TP01.Witness.full_up",
+        "TP01.Witness.paint_altered",
+        "TP01.Witness.same_profile",
+        "TP01.Witness.equal_values",
+        "TP01.Witness.no_named_step",
+        "TP01.Witness.no_unsigned_shortcut",
+        "TP01.Witness.no_menu_from_value"
+      ]
+    },
+    "Bound26": {
+      "from": "replay/profiles/Bound26.lean",
+      "source_sha256": "84812faa23ae6260c6ecdcade219a63a69f621cd83e45723db86cb501b20b995",
+      "generated": false,
+      "local_imports": [
+        "Frequency"
+      ],
+      "inspections": [
+        "TP01.Replay.from_all_counts"
+      ]
+    },
+    "Thinning": {
+      "from": "replay/profiles/Thinning.lean",
+      "source_sha256": "5d626984f1db2d1be399a35864221fdbd594c3e83f1c81945e64c0e13a6d3174",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Thin.cnt_step",
+        "TP01.Thin.cnt_mono",
+        "TP01.Thin.diff_mono",
+        "TP01.Thin.increasing",
+        "TP01.Thin.jump",
+        "TP01.Thin.subset",
+        "TP01.Thin.budget",
+        "TP01.Thin.quota",
+        "TP01.Thin.touches",
+        "TP01.Thin.least"
+      ]
+    },
+    "CountLimit": {
+      "from": "replay/profiles/CountLimit.lean",
+      "source_sha256": "06800d171848c771826cde5cac493afac4befdeb4e67db7d9c459ea8974a9f5a",
+      "generated": false,
+      "local_imports": [
+        "Thinning",
+        "Frequency"
+      ],
+      "inspections": [
+        "TP01.Thin.unbounded_zero",
+        "TP01.Thin.eventual_of_real",
+        "TP01.Thin.unbounded_ampleness",
+        "TP01.Thin.infinite",
+        "TP01.Thin.mono_demand",
+        "TP01.Thin.reaches",
+        "TP01.Thin.often_low",
+        "TP01.Thin.eventually_high",
+        "TP01.Thin.exact_liminf",
+        "TP01.Thin.transfer",
+        "TP01.Thin.root_grows",
+        "TP01.Thin.root_transfer"
+      ]
+    },
+    "Transfer12": {
+      "from": "replay/profiles/Transfer12.lean",
+      "source_sha256": "be060a434dcc624ea7c9871053f1c4f94e3c0d08c252335acdb4412cb311e21f",
+      "generated": false,
+      "local_imports": [
+        "CountLimit"
+      ],
+      "inspections": [
+        "TP01.Thin.hereditary",
+        "TP01.Thin.exact_infinite",
+        "TP01.Thin.distinct",
+        "TP01.Thin.existential",
+        "TP01.Thin.divergence_of_growth",
+        "TP01.Thin.same_or_changed"
+      ]
+    },
+    "RealPos": {
+      "from": "replay/profiles/RealPos.lean",
+      "source_sha256": "fbf46657c6c593b58586ac6cf8043240299f371c4b7a8c6c2dc9f1c97d369883",
+      "generated": false,
+      "local_imports": [
+        "CountLimit"
+      ],
+      "inspections": [
+        "TP01.Thin.positive_real_iff",
+        "TP01.Thin.bounded_returns",
+        "TP01.Thin.fixed_iff"
+      ]
+    },
+    "Power12": {
+      "from": "replay/profiles/Power12.lean",
+      "source_sha256": "66c3ce5421c8b896959efc161c79ed587b5de21d327d2321cbe0ee8b77b4caf6",
+      "generated": false,
+      "local_imports": [
+        "Transfer12",
+        "RealPos"
+      ],
+      "inspections": [
+        "TP01.Thin.orderB",
+        "TP01.Thin.quarter",
+        "TP01.Thin.transform",
+        "TP01.Thin.transferB"
+      ]
+    },
+    "Cubic12": {
+      "from": "replay/profiles/Cubic12.lean",
+      "source_sha256": "8f7da9dc9e16105ff4e788d8b4f3f03888fed455c61e762e44365085a7064cba",
+      "generated": false,
+      "local_imports": [
+        "Power12"
+      ],
+      "inspections": [
+        "TP01.Cubic.posM",
+        "TP01.Cubic.QE",
+        "TP01.Cubic.small",
+        "TP01.Cubic.gap",
+        "TP01.Cubic.increasing",
+        "TP01.Cubic.bracket",
+        "TP01.Cubic.count_bound",
+        "TP01.Cubic.exponent",
+        "TP01.Cubic.fits"
+      ]
+    },
+    "Uniform12": {
+      "from": "replay/profiles/Uniform12.lean",
+      "source_sha256": "bf8935da8be823354083f55b67e42cba2a19f6dde9de9f72e5e908413538e3f3",
+      "generated": false,
+      "local_imports": [
+        "Cubic12"
+      ],
+      "inspections": [
+        "TP01.Cubic.prefix_mono",
+        "TP01.Cubic.uniform",
+        "TP01.Cubic.from_counts",
+        "TP01.Cubic.uniform_implies_good_size"
+      ]
+    },
+    "Boundary12": {
+      "from": "replay/profiles/Boundary12.lean",
+      "source_sha256": "a18bd02d56388e40b4e4afe7b4511d78b8545992ad2a853ee5238d1bbe987a5c",
+      "generated": false,
+      "local_imports": [
+        "Uniform12"
+      ],
+      "inspections": [
+        "TP01.Range.weight_pos",
+        "TP01.Range.weight_mono",
+        "TP01.Range.weight_grows",
+        "TP01.Range.up",
+        "TP01.Range.dominates",
+        "TP01.Range.above",
+        "TP01.Range.below",
+        "TP01.Range.lower_test",
+        "TP01.Range.closed_cut",
+        "TP01.Range.open_cut"
+      ]
+    },
+    "Profile12": {
+      "from": "replay/profiles/Profile12.lean",
+      "source_sha256": "e5b84833c38af6eb65bf1ebfc1ce8c636c138ec61ae790ec89e5a1deb92c718a",
+      "generated": false,
+      "local_imports": [
+        "Boundary12"
+      ],
+      "inspections": [
+        "TP01.Range.trim",
+        "TP01.Range.realize",
+        "TP01.Range.twins",
+        "TP01.Range.family",
+        "TP01.Range.hereditary_nonuniform",
+        "TP01.Range.separate"
+      ]
+    },
+    "Panel12": {
+      "from": "replay/profiles/Panel12.lean",
+      "source_sha256": "caa929f2e7d45fa708db08b8498a4ea31e5c35fabc6e86ad950fa48e6e193423",
+      "generated": false,
+      "local_imports": [
+        "Profile12"
+      ],
+      "inspections": [
+        "TP01.Range.clamp_pos",
+        "TP01.Range.clamp_lt",
+        "TP01.Range.slice_value",
+        "TP01.Range.reply_ok",
+        "TP01.Range.cnt_upper",
+        "TP01.Range.demand_order",
+        "TP01.Range.ordered_counts",
+        "TP01.Range.power_self",
+        "TP01.Range.enough",
+        "TP01.Range.agrees"
+      ]
+    },
+    "Union12": {
+      "from": "replay/profiles/Union12.lean",
+      "source_sha256": "18955902ac0b193439f219d096cea9f449c5c36799b6ccf66f0457547f46c55f",
+      "generated": false,
+      "local_imports": [
+        "Panel12"
+      ],
+      "inspections": [
+        "TP01.Range.panel_bound",
+        "TP01.Range.panel_cut",
+        "TP01.Range.finite_fails",
+        "TP01.Range.reconstruct"
+      ]
+    },
+    "Probes12": {
+      "from": "replay/profiles/Probes12.lean",
+      "source_sha256": "c033c09e4f7720bc98e7dd2466590405aefa1abf7e3fa9ba13a7063de1d19410",
+      "generated": false,
+      "local_imports": [
+        "Panel12"
+      ],
+      "inspections": [
+        "TP01.Range.not_zero",
+        "TP01.Range.choose_query",
+        "TP01.Range.indistinguishable",
+        "TP01.Range.no_local_certificate"
+      ]
+    },
+    "Limits": {
+      "from": "replay/inquiry/Limits.lean",
+      "source_sha256": "1a51e316e0a4e34637ce96cd15c5be4908bec072e92c018d2227a95929e90780",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Test.lift_height",
+        "TP01.Test.compose",
+        "TP01.Test.eventually_true",
+        "TP01.Test.often_true",
+        "TP01.Test.same.shrink",
+        "TP01.Test.seen_neg",
+        "TP01.Test.uniform_finite",
+        "TP01.Test.seen_all"
+      ]
+    },
+    "Diagonal": {
+      "from": "replay/inquiry/Diagonal.lean",
+      "source_sha256": "1401a9a035a646733b305d3309e95b0aae449cc536efa5a35c8b36b2eff2f6e4",
+      "generated": false,
+      "local_imports": [
+        "Limits"
+      ],
+      "inspections": [
+        "TP01.Test.stamp_iff",
+        "TP01.Test.base_point",
+        "TP01.Test.check_seen",
+        "TP01.Test.code_open",
+        "TP01.Test.diagonal_two",
+        "TP01.Test.diagonal_three"
+      ]
+    },
+    "Levels": {
+      "from": "replay/inquiry/Levels.lean",
+      "source_sha256": "8bfd8d776e719ddbdd8427158928ddf12c18d2601ba9b95ae994060d994a47f1",
+      "generated": false,
+      "local_imports": [
+        "Probes12",
+        "Union12"
+      ],
+      "inspections": [
+        "TP01.Inquiry.dpos",
+        "TP01.Inquiry.dsmall",
+        "TP01.Inquiry.danti",
+        "TP01.Inquiry.cofinal",
+        "TP01.Inquiry.epos",
+        "TP01.Inquiry.elower",
+        "TP01.Inquiry.e_hit",
+        "TP01.Inquiry.weaker",
+        "TP01.Inquiry.reduce",
+        "TP01.Inquiry.absorb",
+        "TP01.Inquiry.margin",
+        "TP01.Inquiry.small_often"
+      ]
+    },
+    "Stages": {
+      "from": "replay/inquiry/Stages.lean",
+      "source_sha256": "c84015afdf4d3db14f1431f82762581eeac90d2e8e634a4e31ec38979c53498c",
+      "generated": false,
+      "local_imports": [
+        "Levels"
+      ],
+      "inspections": [
+        "TP01.Inquiry.build_step",
+        "TP01.Inquiry.build",
+        "TP01.Inquiry.Plan.edges",
+        "TP01.Inquiry.Plan.starts",
+        "TP01.Inquiry.Plan.locate"
+      ]
+    },
+    "Windows": {
+      "from": "replay/inquiry/Windows.lean",
+      "source_sha256": "b748330aac0dcf7135ad9088b3d72cba9fe19b26398b3d6123398a8b9fa4d7e6",
+      "generated": false,
+      "local_imports": [
+        "Stages"
+      ],
+      "inspections": [
+        "TP01.Inquiry.incr",
+        "TP01.Inquiry.Plan.sub",
+        "TP01.Inquiry.Plan.local_bit",
+        "TP01.Inquiry.Plan.index",
+        "TP01.Inquiry.Plan.before",
+        "TP01.Inquiry.Plan.lower_free",
+        "TP01.Inquiry.Plan.lower_keep",
+        "TP01.Inquiry.Plan.spoil"
+      ]
+    },
+    "Events": {
+      "from": "replay/inquiry/Events.lean",
+      "source_sha256": "5e4474c689a486a2185fc582068fea40a308fd5274ad9e194af14699b99874ba",
+      "generated": false,
+      "local_imports": [
+        "Windows"
+      ],
+      "inspections": [
+        "TP01.Inquiry.Plan.tail_of_safe",
+        "TP01.Inquiry.Plan.good",
+        "TP01.Inquiry.Plan.no_unsafe",
+        "TP01.Inquiry.Plan.exact_level",
+        "TP01.Inquiry.Plan.exact_events",
+        "TP01.Inquiry.Plan.each_bad_row"
+      ]
+    },
+    "Rows": {
+      "from": "replay/inquiry/Rows.lean",
+      "source_sha256": "6c1c30f99a1188efbeff9ce8d81ef6213bd009dbc96a093a9563fbe0dced856c",
+      "generated": false,
+      "local_imports": [
+        "Events",
+        "Limits"
+      ],
+      "inspections": [
+        "TP01.Inquiry.index_eq",
+        "TP01.Inquiry.row_pair",
+        "TP01.Inquiry.col_pair",
+        "TP01.Inquiry.first_bound",
+        "TP01.Inquiry.from_row",
+        "TP01.Inquiry.to_row",
+        "TP01.Inquiry.many",
+        "TP01.Inquiry.Plan.rows"
+      ]
+    },
+    "Signals": {
+      "from": "replay/inquiry/Signals.lean",
+      "source_sha256": "f138ec21137bf070d16f60dc1df1609478df98fcd975e833fb4c6e1dff3b9a39",
+      "generated": false,
+      "local_imports": [
+        "Rows",
+        "Diagonal"
+      ],
+      "inspections": [
+        "TP01.Inquiry.seen_const",
+        "TP01.Inquiry.seen_both",
+        "TP01.Inquiry.seen_any",
+        "TP01.Inquiry.seen_lost",
+        "TP01.Inquiry.seen_pulse",
+        "TP01.Inquiry.quiet",
+        "TP01.Inquiry.Plan.triple"
+      ]
+    },
+    "Channels": {
+      "from": "replay/inquiry/Channels.lean",
+      "source_sha256": "035814c846dbe04f3e38cdf8b1a17b4e9a30cd1e7d77ac8c54193369ccc11620",
+      "generated": false,
+      "local_imports": [
+        "Signals"
+      ],
+      "inspections": [
+        "TP01.Inquiry.ask_zero",
+        "TP01.Inquiry.seen_queries",
+        "TP01.Inquiry.transport",
+        "TP01.Inquiry.cnt_agrees",
+        "TP01.Inquiry.count_test",
+        "TP01.Inquiry.Plan.data",
+        "TP01.Inquiry.Plan.seen_bits",
+        "TP01.Inquiry.Plan.seen_counts",
+        "TP01.Inquiry.three_lower"
+      ]
+    },
+    "Upper": {
+      "from": "replay/inquiry/Upper.lean",
+      "source_sha256": "feab6580e653418efd40f546a6439eb904a5fe7675c76966391278e8b1e7f7c5",
+      "generated": false,
+      "local_imports": [
+        "Channels"
+      ],
+      "inspections": [
+        "TP01.Inquiry.height_neg",
+        "TP01.Inquiry.height_and",
+        "TP01.Inquiry.height_true",
+        "TP01.Inquiry.height_all",
+        "TP01.Inquiry.height_ex",
+        "TP01.Inquiry.form1",
+        "TP01.Inquiry.form2",
+        "TP01.Inquiry.form3",
+        "TP01.Inquiry.three_upper",
+        "TP01.Inquiry.two_upper",
+        "TP01.Inquiry.one_upper"
+      ]
+    },
+    "Tails": {
+      "from": "replay/inquiry/Tails.lean",
+      "source_sha256": "14397cef3cf28ffe7df15c7ee37d905dc70f04ad3bc04d40d1aecb7c8e29a8f1",
+      "generated": false,
+      "local_imports": [
+        "Channels"
+      ],
+      "inspections": [
+        "TP01.Inquiry.wait_seen",
+        "TP01.Inquiry.eventually_quiet",
+        "TP01.Inquiry.pair_reduction",
+        "TP01.Inquiry.protected_tail",
+        "TP01.Inquiry.tail_seen",
+        "TP01.Inquiry.two_lower"
+      ]
+    },
+    "Shadows": {
+      "from": "replay/inquiry/Shadows.lean",
+      "source_sha256": "e2897b92e851a0e671014a4ed982f83c208ae2290ff96c9dae368c14a09dd324",
+      "generated": false,
+      "local_imports": [
+        "Channels"
+      ],
+      "inspections": [
+        "TP01.Inquiry.Plan.fails",
+        "TP01.Inquiry.Plan.indist",
+        "TP01.Inquiry.Plan.safe",
+        "TP01.Inquiry.Plan.protected_one",
+        "TP01.Inquiry.Plan.tail_probe",
+        "TP01.Inquiry.Plan.growth_probe",
+        "TP01.Inquiry.Plan.probes",
+        "TP01.Inquiry.Plan.bundle",
+        "TP01.Inquiry.one_lower"
+      ]
+    },
+    "Ladder": {
+      "from": "replay/inquiry/Ladder.lean",
+      "source_sha256": "a1942611107587a231d12b23af7e271c7123acc87f360dc666812bc07294cc3d",
+      "generated": false,
+      "local_imports": [
+        "Upper",
+        "Tails",
+        "Shadows"
+      ],
+      "inspections": [
+        "TP01.Inquiry.mono_height",
+        "TP01.Inquiry.restrict_domain",
+        "TP01.Inquiry.threshold_of_step",
+        "TP01.Inquiry.exact_heights",
+        "TP01.Inquiry.global_height",
+        "TP01.Inquiry.inside_height",
+        "TP01.Inquiry.hard_three",
+        "TP01.Inquiry.hard_two"
+      ]
+    },
+    "Complete": {
+      "from": "replay/inquiry/Complete.lean",
+      "source_sha256": "8faa9090a7c710c9b0b46e9a5ec3448dcd12545b83eab0e5f911c48a9a065d1b",
+      "generated": false,
+      "local_imports": [
+        "Ladder"
+      ],
+      "inspections": [
+        "TP01.Inquiry.delayed",
+        "TP01.Inquiry.delayed_iff",
+        "TP01.Inquiry.delayed_seen",
+        "TP01.Inquiry.hard_one",
+        "TP01.Inquiry.complete_levels"
+      ]
+    }
+  },
+  "std_modules_repeated": [
+    "Gap",
+    "Lower125",
+    "Zone",
+    "ZoneRatio",
+    "Rank",
+    "Bases",
+    "FiniteTransfer",
+    "Eight",
+    "GapB",
+    "Erasure",
+    "Scales"
+  ],
+  "axiom_inspections": 473,
+  "new_axiom_inspections": 402
+}

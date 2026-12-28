@@ -1,0 +1,20 @@
+open scoped Pointwise
+namespace TP01.Replay
+
+def sumset : Set ℕ :=
+  { x : ℕ | (Nat.digits 3 x).toFinset ⊆ {0, 1} } +
+  { x : ℕ | (Nat.digits 4 x).toFinset ⊆ {0, 1} }
+
+theorem checkedL :
+    ¬ (0 < Filter.liminf (fun n : ℕ => Set.partialDensity sumset Set.univ n) Filter.atTop) :=
+  UPSTREAM_TARGET.mpr
+
+theorem zeroL : sumset.lowerDensity = 0 :=
+  le_antisymm (not_lt.mp checkedL) (Set.lowerDensity_nonneg sumset)
+
+#check UPSTREAM_TARGET
+#print axioms UPSTREAM_TARGET
+#check checkedL
+#print axioms checkedL
+#print axioms zeroL
+end TP01.Replay

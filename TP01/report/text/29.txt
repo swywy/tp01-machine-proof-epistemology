@@ -1,0 +1,28 @@
+@@ 29|附录 A　受控重编|一份反驳对题录的哪一部分有依赖|
+<p>移植稿的目标取题录正句的类型再加否定。假如有人不肯信任题录中的正句，这会使反驳失效吗？</p>
+<h3>去掉题录证明值</h3>
+<p>从固定题录提取正句 P，不导入第 741 题。给一个局部变量 h 以类型 P，改取 h 的类型再加否定。反驳的最后 32 行保持不变。离开局部区段后，要求 <code>TP01.Scoped.direct</code> 无须再给 h 就能直接交出 ¬P。检查通过。原件的引用图和公理表还另行核对过，并未在这个否定中检出正句的占位证明。</p>
+<h3>保留证明文字，切换导入方式</h3>
+<table class="center tight"><thead><tr><th style="width:40%">实际记录</th><th>可达的本地声明</th><th>首层外部名字</th></tr></thead><tbody>
+<tr><td>原稿 / 移植稿</td><td>196 / 196</td><td>786 / 790</td></tr>
+<tr><td>两套工程均用模块头</td><td>各 196</td><td>各 786</td></tr>
+<tr><td>两套工程均用普通导入</td><td>各 196</td><td>各 790</td></tr>
+</tbody></table>
+<p>进一步固定同一题录工程和相同的模块头，加入对整数序文件的直接导入。只改下面这一处。两次完整受控输入只差一个词和空格。</p>
+<div class="box"><code>import FormalConjecturesForMathlib.Data.Int.Order.Basic</code><br><code>import <b>all</b> FormalConjecturesForMathlib.Data.Int.Order.Basic</code></div>
+<p>第一行取到的整数偏序来自条件完备格的实例，第二行取到了该文件的私有实例。统一根名、命名空间和本地私有前缀后，前者重现原稿整张首层引用表，后者重现移植稿的。11 个共同声明的值用名表有变化。6 个对照中的原集合均另作等式检查。</p>
+<div class="ask"><b>该撤回什么。</b> 若原题录的证明值失信，否定仍有据。若目录指错了类型，就须更正“这里判的是什么”。若共用的计数步骤有错，则两处都要查。只说“依赖题录”分不清这三项。</div>
+%% <b>复做</b>　<code>method/38-intervention.md</code>。导入规则见[[leanmods|手册 §5.3.1]]，公理机制见[[leanax|固定工具链源码]]。[[alama12|Alama 等]]已区分脚本重放与逻辑条件。对照组所比的图在首个导入名处停止。
+
+@@ 30|附录 B　读者所需的信息|所有名字都对上，问题仍可能问反|
+<p>第 29 页说明，引用有别可以源于日常的导入选择。反过来，若两个文件的每个可达声明都一一同名，并且用名关系也逐条相同，是否就能把两份答案合并？</p>
+<p>令下标 0 代表 A₀，1 代表 X。各自的自和记作 D₀ 与 D₁。问 S(i,j)，即 D<sub>i</sub> 是否为 D<sub>j</sub> 的真子集。显然 D₀ ⊊ D₁=ℕ。反向为假。把两条等价定理放在两个隔离目录中的同名模块，以同名根声明登记。布尔标记 false 表示 0，true 表示 1。</p>
+<table class="tight"><thead><tr><th>实际打印的两项问答</th><th style="width:22%">所问包含</th></tr></thead><tbody>
+<tr><td><code>verdict false true ↔ smaller false true</code><br><code>comparison false true</code></td><td class="pos">是</td></tr>
+<tr><td><code>verdict true false ↔ smaller true false</code><br><code>comparison true false</code></td><td class="neg">否</td></tr>
+</tbody></table>
+<p>这里 verdict i j 表示 i 为 0 且 j 为 1，smaller 是所问的真包含。两条等价定理均为真，内核都接受。导出的表按声明分别记录所属模块、名字、种类、类型用名、值用名与归纳构造子，并沿所有这些引用递归。没有替换任何名称。</p>
+<div class="grid"><div><span class="label">每份档案中的可达声明</span><b class="big">7,345</b><p>分布在 315 个模块。</p></div><div><span class="label">每份档案中分类记录的边</span><b class="big">134,904</b><p>解压后逐条相等。</p></div></div>
+<p>只看这张表，任何读法函数在两个输入上都必须给出同一结果。它不可能总能答对方向。此处只须多交一位指明顺序。保存完整类型也足够。[[tw24|Blaauwbroek §2.2]]的应用图本来就区分函数与实参，不能把这里的失败套给它。</p>
+<div class="ask"><b>回到主问题。</b> 一份表足以告诉我们哪些声明值得回查。若要把一个方向明确的结论交给读者，还必须保留能确定该方向的依据。</div>
+%% <b>复做</b>　<code>method/39-order.md</code>、<code>evidence/native741/order</code>。此处是新造的两份对照记录。丢失发生在导出用名集合时，与第 13 页的证明无关性是两种现象。

@@ -1,0 +1,26 @@
+{
+  "browser": "156.0.8078.79",
+  "mode": "In memory, offline. Entry ID, title and horizontal page overflow.",
+  "results": [
+    {
+      "file": "assets/TP01-reader.html",
+      "sha256": "24b482a3dbf21cea17d4efda64b766f5882e6fc101b46c76ef38d5c6b5844b7a",
+      "widths": {
+        "1366": 3002,
+        "730": 3002,
+        "375": 3002,
+        "320": 3002
+      }
+    },
+    {
+      "file": "TP01/assets/TP01-reader.html",
+      "sha256": "97b334f621f4bb305172f25b00e5dc3c38bae21fbac760d545f7eb1e881a435e",
+      "widths": {
+        "1366": 3002,
+        "730": 3002,
+        "375": 3002,
+        "320": 3002
+      }
+    }
+  ]
+}

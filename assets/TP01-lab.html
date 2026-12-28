@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Certificates and answers · TP01 offline experiments</title>
+<style>
+:root{--ink:#172e37;--muted:#425f68;--teal:#006d67;--tint:#e0f1ec;--red:#963a22;--pale:#fbe7db;--gold:#b88238;--rule:#d6dfdb;--sheet:#fffffc}
+*{box-sizing:border-box}
+body{margin:0;background:#f2f3ef;color:var(--ink);font:16px/1.72 "Liberation Sans",Arial,sans-serif}
+header{background:#103842;color:white;padding:28px 5vw 0}
+header>div,main,footer{max-width:1080px;margin:auto}
+.eyebrow{font:600 12px/1.5 "Noto Sans Mono",monospace;letter-spacing:2px;color:#a9d5cb}
+h1,h2,h3,.num{font-family:"Liberation Serif",Georgia,serif;line-height:1.42}
+h1{font-size:clamp(26px,3.7vw,40px);font-weight:700;margin:9px 0}
+header p{color:#d1e4e2;margin:5px 0 22px;font-size:15px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{flex:1;border:none;background:transparent;color:#d3e2e2;border-bottom:4px solid transparent;padding:12px 8px;font-size:15px}
+nav button[aria-pressed=true]{background:#214a53;border-bottom-color:#e4b575;color:#fff}
+main,footer{width:90vw}main{padding:22px 0 10px}
+body,details,section{overflow-wrap:anywhere}section[hidden]{display:none}
+h2{font-size:24px;margin:0 0 8px}h3{font-size:19px;margin:0 0 12px}
+section>p{max-width:960px;margin:4px 0 22px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:16px 0}
+.card{background:var(--sheet);border:1px solid var(--rule);padding:22px 24px;border-radius:9px;min-width:0}
+.grid .card{margin:0}
+.step{font-weight:700;font-size:13px;color:var(--teal);letter-spacing:1px;margin-bottom:4px}
+p{margin:9px 0}
+.muted,small,footer,details{font-size:14px;color:var(--muted)}
+button,select,input{font:inherit}button,input,select{accent-color:var(--teal);cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #cd883b;outline-offset:2px}
+fieldset{border:0;padding:0;margin:14px 0 10px;min-width:0}
+legend{padding:0 0 6px;font-weight:600}
+label.pick{display:flex;align-items:center;gap:10px;cursor:pointer;margin:5px 0;padding:9px 12px;border-radius:6px;background:#f4f6f4;line-height:1.55}
+label.pick:has(:checked){background:var(--tint);box-shadow:inset 3px 0 var(--teal)}
+input[type=checkbox],input[type=radio]{width:18px;height:18px;flex-shrink:0;margin:0}
+label.pick span{flex:1;min-width:0}
+label.pick b{color:var(--teal)}
+.verdict{font-size:19px;font-weight:700;margin:4px 0 8px;line-height:1.45}
+.yes,.no,.soft{padding:14px 16px;border-radius:5px;background:var(--tint);border-left:4px solid var(--teal);margin:12px 0}
+.yes .verdict{color:var(--teal)}
+.no{background:var(--pale);border-left-color:var(--red)}
+.no .verdict{color:var(--red)}
+.soft{background:#f1f2ee;border-left-color:#6a8384}
+hr{border:0;border-top:1px solid var(--rule);margin:20px 0 12px}
+select{border:1px solid #809995;padding:7px 12px;background:white;border-radius:5px;max-width:100%;color:var(--ink)}
+input[type=range]{width:100%}
+table{border-collapse:collapse;font-size:15px;width:100%;margin:14px 0}
+td,th{overflow-wrap:anywhere;text-align:left;border-bottom:1px solid var(--rule);padding:8px 5px}
+th{color:var(--muted);font-size:.93em}
+tr.keep{background:var(--tint)}
+td[data-bit]{text-align:center;font:600 17px/1.4 monospace;color:var(--teal)}
+td[data-bit='0']{color:var(--red)}td[data-bit='0']::after{content:"0"}td[data-bit='1']::after{content:"1"}
+.rows td,.rows th{text-align:center} .rows td:first-child,.rows th:first-child{text-align:left}
+.positions{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+.positions .cell{text-align:center;line-height:1.4;padding:7px 0;min-height:62px;color:var(--ink);background:#f2f5f3;border:1px solid #cbd7d2;border-radius:6px;font-weight:700}
+.positions .zero{background:var(--pale);color:#782e10;border-color:#b9673b}
+strong{font-weight:700}
+.num{font-size:36px;color:var(--teal);font-weight:700}
+.inline{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+a{color:var(--teal);text-underline-offset:3px}
+summary{cursor:pointer;font-weight:600}details{border-top:1px solid #ccd6d4;padding:12px 0}
+footer{border-top:1px solid #ccd6d4;padding:16px 0 28px}footer b{color:var(--teal)}
+@media(max-width:760px){body{font-size:15px}header{padding-top:19px}header p{margin-bottom:13px}
+nav button{flex:1 0 44%;font-size:14px;padding:8px 2px}
+.grid{grid-template-columns:1fr}.card{padding:16px 15px}h2{font-size:21px}td,th{padding:7px 3px;font-size:14px}.positions .cell{min-height:54px}label.pick{padding:9px}main{padding-top:17px}.muted,details,footer{font-size:13px}}
+@media print{nav{display:none}.grid{grid-template-columns:1fr 1fr}.card{break-inside:avoid}*{print-color-adjust:exact}body{background:white}}
+</style></head>
+<body>
+<header><div><div class="eyebrow">TP01 / Philosophy of technology / Offline experiments</div>
+<h1>A certificate passed. What may we say next?</h1>
+<p>Take Erdős Problem 741. Change one condition of use at a time and see which judgements change.</p>
+<nav aria-label="Choose an experiment"><button aria-pressed="true" data-panel="scope">01 · Common answer</button><button aria-pressed="false" data-panel="object">02 · Reuse the original</button><button aria-pressed="false" data-panel="trust">03 · Cross-check</button><button aria-pressed="false" data-panel="choice">04 · Select an entry</button></nav></div></header>
+<main>
+<section id="scope"><h2>Who can use one answer?</h2>
+<p>If the self-sumset A+A of a set A has positive density, can we partition A into two parts so that each self-sumset also has positive density? Repeated addends are allowed. A counterexample must meet the ambient-set condition and exclude every qualifying partition.</p>
+<div class="grid"><div class="card"><div class="step">01 · Choose the audience</div><h3>How will readers understand “positive density”?</h3>
+<div id="readings"></div>
+<hr><label for="witness"><strong>Which set will you also pass on?</strong></label>
+<p><select id="witness"><option value="s">S · SandorA in the attachment</option><option value="a">A₀ · Pauzner’s original set</option><option value="x">X · This paper’s construction</option></select></p>
+<div class="muted">A catalogue requiring only a sign need not name a counterexample. Here we also ask whether the chosen set works as a common counterexample.</div></div>
+<div class="card"><div class="step">02 · Check both commitments</div><div aria-live="polite" id="scopeJudgement"></div><div id="why"></div></div></div>
+<details open><summary>Scope of evidence</summary><p>Based on cases/741.md, 741-five.md, 741-exact.md and 741-separation.md in the archive. The readings define the selected scope of service. We infer no unique historical authorial intent. Public files separately prove a negative answer for natural density and an affirmative one for upper density. A shared problem number alone cannot make them interchangeable.</p></details></section>
+<section id="object" hidden><h2>Does an existence proof identify its original witness?</h2>
+<p>Two records use Z and X respectively to prove the same proposition. There is a complete additive basis A of order two with no bipartition into colours whose self-sumsets both have bounded gaps. Ask only whether the original A can also serve as a counterexample for natural density.</p>
+<div class="grid"><div class="card"><div class="step">01 · Set the original and the form of delivery</div>
+<fieldset><legend>Original held by the editor</legend><label class="pick"><input type="radio" name="origin" value="z" checked>Z · Intervals by powers of 100</label><label class="pick"><input type="radio" name="origin" value="x">X · Self-sumset covers all natural numbers</label></fieldset>
+<fieldset><legend>What the recipient actually receives</legend><label class="pick"><input type="radio" name="channel" value="proof" checked>Only the Lean proof value for the existential proposition</label><label class="pick"><input type="radio" name="channel" value="data">The object and its proof, plus a table of uses</label></fieldset>
+<p class="muted">The first panel takes the editor’s perspective. The second uses only the input promised to the recipient.</p></div>
+<div class="card"><div class="step">02 · Grounds available to the recipient</div><div id="received" aria-live="polite"></div>
+<table><thead><tr><th>Possible original</th><th>Original claim</th><th>Natural-density counterexample</th></tr></thead><tbody id="models"></tbody></table>
+<p class="muted">With only the proof value, changing the original cannot change what the recipient can judge. Adding a reliable index of originals changes the input.</p></div></div>
+<details><summary>Technical limits</summary><p>In T11, checked_equality uses rfl to prove the two existential proof values equal. The theorem no_N excludes ordinary functions recovering the use of the original construction from this value alone. Source text, filenames, expression syntax and expert testimony can all add information. Retaining an object supplies no decision algorithm for arbitrary sets.</p></details></section>
+<section id="trust" hidden><h2>If three reviewers all say yes, whom can we ask next?</h2>
+<p>One hidden object is Z, S or X. Three sources each check one column. At most one source may err arbitrarily throughout. N and G rule out a partition with both colour self-sumsets having positive natural density or both having bounded gaps, respectively. P says a partition can give both positive lower density. All refer to the same ambient set.</p>
+<div class="grid"><div class="card"><div class="step">01 · Record each reply</div><div id="reports" class="inline"></div>
+<fieldset><legend>Ask the N source to check G</legend><label class="pick"><input type="radio" name="again" value="-" checked>No follow-up yet</label><label class="pick"><input type="radio" name="again" value="1">Reply 1</label><label class="pick"><input type="radio" name="again" value="0">Reply 0</label></fieldset>
+<p class="muted">1 means yes and 0 means no. The possibly faulty source stays fixed across replies. Sound sources answer truthfully every time.</p></div>
+<div class="card"><div class="step">02 · Rows compatible with the reports</div>
+<table class="rows"><thead><tr><th>Original</th><th>N</th><th>G</th><th>P</th><th>Possible</th></tr></thead><tbody id="reviewRows"></tbody></table>
+<div id="decide" aria-live="polite"></div></div></div>
+<div class="card"><h3>How many more binary replies are needed?</h3><p class="muted">Generalise to n object types, with exactly the corresponding column false in each row. These are worst-case counts over initial and supplementary replies. Actual questions may take different amounts of time to check.</p>
+<div class="grid"><div><label for="n">Object types n · <strong id="nv"></strong></label><input id="n" type="range" min="3" max="40" value="3">
+<label for="t">Items required to hold jointly t · <strong id="tv"></strong></label><input id="t" type="range" min="1" max="2" value="2"></div>
+<div><table><thead><tr><th>Questions allowed</th><th>Fixed</th><th>Adaptive</th></tr></thead><tbody id="cost"></tbody></table></div></div>
+<p class="muted">The new-source row still assumes at most one fault overall and no common cause of error between new and existing sources. These institutional assumptions give no estimates of failure rates for actual researchers or repositories.</p></div>
+<details><summary>Basis of checks</summary><p>Review741.lean verifies the three actual objects in T33. T34 formally proves the fixed and adaptive counts for arbitrary binary questions to existing sources. The other two rows have written derivations. The browser computes the formulae directly without running a proof assistant.</p></details></section>
+<section id="choice" hidden><h2>What does the choice of a true entry itself convey?</h2>
+<p>Put each of five named sets in a separate record. Readers know that exactly two fail to refute the natural-density version. Write 0 for failure. Under a trusted convention a custodian can convey all five entries by disclosing only one position and its truth value.</p>
+<div class="grid"><div class="card"><div class="step">01 · What the custodian knows</div>
+<p><label for="zeros"><strong>Choose the two zero positions</strong></label> <select id="zeros"></select></p>
+<div class="positions" id="given"></div><p class="muted">Arrange 0 to 4 around a circle in order. For adjacent zeros disclose the first zero. For separated zeros disclose the 1 between them. The index also carries information.</p>
+<fieldset><legend>What goes to the reader</legend><label class="pick"><input type="radio" name="rule" value="use" checked>One true entry with the selection protocol trusted</label><label class="pick"><input type="radio" name="rule" value="drop">Trust only the entry’s truth and withdraw trust in selection</label><label class="pick"><input type="radio" name="rule" value="mix">Add another true entry and erase the initial selection mark</label></fieldset></div>
+<div class="card"><div class="step">02 · How many tables still fit?</div><div id="candidates" aria-live="polite"></div>
+<table class="rows"><thead><tr><th>Zeros at</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead><tbody id="left"></tbody></table>
+<p class="muted" id="explain"></p></div></div>
+<details open><summary>Which information changes?</summary><p>In the mixture both entries are true and the first person is known to have followed the protocol. Only the identity of that person’s selection is lost. Keeping its mark permits recovery even with additional true material. The general theorem of T35 also bounds the candidates remaining before and after withdrawal of trust.</p></details></section>
+</main>
+<footer><b>TP01 / Evidence and use</b> · All four experiments run locally. This page makes no network requests, saves no choices and logs no visits. See the cases and method directories in the archive for mathematical results and hypothetical scenarios.</footer>
+<script>
+
+"use strict";
+const el=id=>document.getElementById(id);
+const radio=n=>document.querySelector('input[name="'+n+'"]:checked').value;
+const show=(id,html)=>{el(id).innerHTML=html};
+const card=(type,label,why)=>'<div class="'+type+'"><div class="verdict">'+label+'</div>'+why+'</div>';
+const bits=a=>a.map(b=>'<td data-bit="'+b+'" aria-label="'+b+'"></td>').join('');
+const R=[
+ ["n","Natural density","The limit exists and is positive","No"],
+ ["l","Lower density","The lower limit is positive","No"],
+ ["u","Upper density","The upper limit is positive","Yes"]
+];
+show('readings',R.map(([id,name,desc,sign])=>'<label class="pick"><input id="r'+id+'" type="checkbox" '+(id!=='u'?'checked':'')+'><span><strong>'+name+'</strong><br><small>'+desc+'</small></span><b>'+sign+'</b></label>').join(''));
+const W={
+ s:{name:'S',n:'The self-sumset is all natural numbers. No bipartition gives both self-sumsets an existing positive natural density.',l:'A partition gives both self-sumsets positive lower density. There is no partition obstruction here.',fits:'n'},
+ a:{name:'A₀',n:'The ambient self-sumset has lower density 1/8 and upper density 1. With no natural density, it cannot supply a counterexample on this reading.',l:'The ambient self-sumset has lower density 1/8. In every bipartition at least one colour self-sumset has lower density zero.',fits:'l'},
+ x:{name:'X',n:'The self-sumset of X covers every natural number. After partition at least one colour self-sumset has lower density zero, so both cannot have positive natural density.',l:'The self-sumset of X covers every natural number. In every partition at least one colour self-sumset has lower density zero.',fits:'nl'}
+};
+function scope(){
+ const a=R.filter(([id])=>el('r'+id).checked);
+ const y=W[el('witness').value];
+ if(!a.length){show('scopeJudgement',card('soft','Choose a reading first','Without an audience we draw no inference.'));show('why','');return}
+ const same=new Set(a.map(r=>r[3])).size===1;
+ const ok=a.every(([id])=>y.fits.includes(id));
+ const q=same?'Common answer “'+a[0][3]+'”':'Separate answers required';
+ show('scopeJudgement',card(same?'yes':'no',q,a.map(r=>r[1]+' gives '+r[3]).join(', ')+'.')+
+ card(ok?'yes':'no',y.name+(ok?' works as a common counterexample':' cannot serve as a common counterexample'),ok?'All selected premises and partition obstructions hold.':'Check the readings below.'));
+ show('why',a.map(([id,name])=>'<p class="muted"><strong>'+name+' · </strong>'+(id==='u'?'The upper-density version has a general affirmative proof. No set can be its counterexample.':y[id])+'</p>').join(''));
+}
+function identity(){
+ const keep=radio('channel')==='data',a=radio('origin');
+ const rows=['z','x'].filter(z=>!keep||z===a);
+ show('received',keep?card(a==='x'?'yes':'no',a==='x'?'X can be reused':'Z cannot be reused',a==='x'?'The requirement of positive natural density for both colour self-sumsets is obstructed.':'Z has a partition giving both colour self-sumsets natural density 1.'):
+ card('soft','Use of the original is unsettled','Both originals meet the existential claim. Their existential proof values are definitionally equal in Lean, but the natural-density uses are opposite.'));
+ show('models',rows.map(z=>'<tr><td>'+z.toUpperCase()+'</td><td>Holds</td><td>'+(z==='x'?'Yes':'No')+'</td></tr>').join(''));
+}
+const letters=['N','G','P'],objects=['Z','S','X'],line=[0,1,2].map(i=>[0,1,2].map(j=>Number(i!==j)));
+show('reports',letters.map((name,i)=>'<label>'+name+' <select aria-label="'+name+' initial reply" id="v'+i+'"><option>1</option><option>0</option></select></label>').join(''));
+function review(){
+ const a=line.map((_,i)=>Number(el('v'+i).value)),q=radio('again');
+ const live=line.map(row=>line.some((_,d)=>row.every((v,i)=>d===i||a[i]===v)&&(d===0||q==='-'||Number(q)===row[1])));
+ const common=letters.filter((_,i)=>line.every((row,j)=>!live[j]||row[i]));
+ show('reviewRows',line.map((row,i)=>'<tr class="'+(live[i]?'keep':'')+'"><td>'+objects[i]+'</td>'+bits(row)+'<td>'+(live[i]?'Yes':'No')+'</td></tr>').join(''));
+ show('decide',!live.some(Boolean)?card('no','Conflicting reports','At most one faulty source cannot explain this combination. Check the institutional premise or the input.'):
+ common.length?card('yes','Can deliver '+common.join(', '),'Every remaining row supports the listed judgements.'):
+ card('soft','No common judgement available','Every pair of rows shares a statement. No statement is common to all three.'));
+}
+function prices(){
+ const n=+el('n').value;el('t').max=String(n-1);
+ const t=+el('t').value,r=n-t;
+ el('nv').textContent=n;el('tv').textContent=t;
+ function cost(rule){let b=0;while(rule(b)>r*2**b)b++;return b}
+ const fresh=cost(b=>n);
+ const matrix=[['Existing sources, original columns',n===3&&t===2?3:t,t],['Existing sources, any binary question',cost(b=>n+b),cost(b=>n+1)],['New sources, any binary question',fresh,fresh]];
+ show('cost',matrix.map(row=>'<tr>'+row.map(z=>'<td>'+z+'</td>').join('')+'</tr>').join(''));
+}
+const book=[];
+for(let i=0;i<5;i++)for(let j=i+1;j<5;j++){
+ const a=[0,1,2,3,4].map(z=>Number(z!==i&&z!==j));
+ const m=a.findIndex((v,t)=>v===0?a[(t+1)%5]===0:a[(t+1)%5]===0&&a[(t+4)%5]===0);
+ book.push({a,zeros:i+', '+j,m:[m,a[m]]});
+}
+show('zeros',book.map((o,i)=>'<option value="'+i+'">'+o.zeros+'</option>').join(''));el('zeros').value='1';
+function choose(){
+ const x=book[+el('zeros').value],u=radio('rule');
+ const fits=(a,m)=>a[m[0]]===m[1],eq=(m,n)=>m[0]===n[0]&&m[1]===n[1];
+ let sent=[x.m];
+ if(u==='mix'){
+   const partner=book.find(y=>y!==x&&fits(x.a,y.m)&&fits(y.a,x.m));
+   sent.push(partner.m);sent.sort((a,b)=>a[0]-b[0]);
+ }
+ const worlds=book.filter(y=>sent.every(m=>fits(y.a,m))&&(u==='drop'||sent.some(m=>eq(m,y.m))));
+ show('given',x.a.map((v,i)=>'<div class="cell '+(v===0?'zero':'')+'"><small>No. '+i+'</small><br><b>'+v+'</b></div>').join(''));
+ show('candidates','<p>'+sent.map(([i,v])=>'Entry '+i+' is '+v).join(', ')+'</p><div class="inline"><span class="num">'+worlds.length+'</span><strong>'+(worlds.length===1?'possible table':'possible tables')+'</strong></div>');
+ show('left',worlds.map(y=>'<tr><td>'+y.zeros+'</td>'+bits(y.a)+'</tr>').join(''));
+ el('explain').textContent=u==='use'?'The selected index and value together tell the recipient where both zeros are.':u==='drop'?'Keep every table consistent with this fact. The entry’s truth value has not changed.':'Both tables yield the two observed truths, with different initial selections.';
+}
+function redraw(){scope();identity();review();prices();choose()}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('nav button').forEach(v=>v.setAttribute('aria-pressed',String(b===v)));
+ document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==b.dataset.panel);
+}));
+document.querySelectorAll('input,select').forEach(x=>{x.addEventListener('input',redraw);x.addEventListener('change',redraw)});
+redraw();
+</script>
+</body></html>

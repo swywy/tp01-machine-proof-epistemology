@@ -1,0 +1,63 @@
+Upper741.lean:55:76: warning: `Nat.lt_succ` has been deprecated: Use `Nat.lt_succ_iff` instead
+
+Note: `Nat.lt_succ_iff` is protected. References to this constant must include its prefix `Nat` even when inside its namespace.
+Upper741.lean:51:43: warning: This simp argument is unused:
+  true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [Filter.limsup_eq, A.inter_comm, Set.partialDensity]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Upper741.lean:64:3: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Upper741.lean:65:3: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Upper741.lean:66:3: warning: Variable name `A` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _A
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Upper741.lean:66:19: warning: Variable name `B` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _B
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Upper741.lean:67:19: warning: Variable name `m` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Upper741.lean:69:55: warning: Variable name `and` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _and
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Upper741.lean:70:58: warning: Variable name `and` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _and
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Upper741.lean:63:8: warning: The namespace `Erdos741` is duplicated in the declaration `Erdos741.Erdos741.upperDensity_pos_implies_seq.extracted_1_3`.
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+Upper741.lean:113:69: warning: `Nat.lt_succ` has been deprecated: Use `Nat.lt_succ_iff` instead
+
+Note: `Nat.lt_succ_iff` is protected. References to this constant must include its prefix `Nat` even when inside its namespace.
+Upper741.lean:163:234: warning: `Nat.lt_succ` has been deprecated: Use `Nat.lt_succ_iff` instead
+
+Note: `Nat.lt_succ_iff` is protected. References to this constant must include its prefix `Nat` even when inside its namespace.
+'Erdos741.erdos_741.variants.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Upper.solved' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,114 @@
+/-
+TP01. Each complete P-period lies in one configuration. Its new
+representations may be added to the entire preceding sumset.
+-/
+open Set
+open scoped Pointwise
+open SOURCE_NAMESPACE
+set_option autoImplicit false
+set_option maxHeartbeats 900000
+namespace TP01.Original
+noncomputable section
+
+lemma next_block {a t p : ℕ} (g : p ∣ a) (u : t*p < a) :
+    (t+1)*p ≤ a := by
+  obtain ⟨z,rfl⟩ := g
+  rw [mul_comm p] at *
+  exact Nat.mul_le_mul_right _ (Nat.lt_of_mul_lt_mul_right u)
+
+theorem one_period {k t : ℕ} (a : N0 k ≤ t*PParam k)
+    (b : (t+1)*PParam k ≤ M_end (k+1)) :
+    8*mParam k * count (t*PParam k) + mParam k * PParam k ≤
+      8*mParam k * count ((t+1)*PParam k) + PParam k := by
+  have sc := scale_chain k
+  have mp := M_end_ge_16 k
+  have lo : NScale k 0 ≤ t * PParam k := a
+  have hi : t * PParam k < NScale k (RParam k) := by
+    rw [← M_end_succ]
+    rw [add_mul,one_mul] at b
+    omega
+  obtain ⟨j,v,s,u⟩ := exists_step_interval (RParam k) lo hi
+  let r : Fin (RParam k) := ⟨j,v⟩
+  let c := getCfg k r
+  have y := next_block (PParam_dvd_NScale k (j+1)) u
+  let F := (inputs c).image (emit c t)
+  have h : count (t*PParam k) + F.card ≤ count ((t+1)*PParam k) := by
+    apply Common.hit_extra (by rw [add_mul,one_mul]; omega)
+    intro x hx
+    obtain ⟨z,hz,rfl⟩ := Finset.mem_image.mp hx
+    have loc := local_code t hz
+    have fix := group_code t hz
+    have l := low_lt hz
+    have m : entry k t z.2 ∈ Wk k r := by
+      refine ⟨?_,?_,?_,loc⟩
+      · change NScale k j ≤ _
+        unfold entry;omega
+      · change _ < NScale k (j+1)
+        rw [add_mul,one_mul] at y
+        unfold entry;omega
+      · unfold entry
+        rw [(mul_add_div_mod t (show low k z.2 < PParam k by omega)).2]
+        exact l
+    have q : localHub c z.1 ∈ CounterexampleA :=
+      Or.inr (mem_iUnion.mpr ⟨k,Or.inl (Or.inr ⟨_,_,rfl⟩)⟩)
+    have w : entry k t z.2 ∈ CounterexampleA :=
+      Or.inr (mem_iUnion.mpr ⟨k,Or.inr (mem_iUnion.mpr ⟨r,m⟩)⟩)
+    exact ⟨Set.add_mem_add q w,fix.2⟩
+  have e : F.card = (qParam k * mParam k) * (units k * (baseWFinset k c).card) := by
+    unfold F
+    rw [Finset.card_image_of_injOn (unique_entry c t)]
+    simp [inputs,PairIdx]
+  have f := yield_estimate c
+  rw [← e] at f
+  have v := Nat.mul_le_mul_left (8*mParam k) h
+  rw [mul_add] at v
+  omega
+
+theorem aligned {k : ℕ} (t : ℕ) (a : N0 k ≤ t*PParam k) (b : t*PParam k ≤ M_end (k+1)) :
+    mParam k * (t * PParam k) ≤ 8*mParam k * count (t*PParam k) + (t * PParam k) := by
+  have sc := scale_chain k
+  have mp := M_end_ge_16 k
+  induction t with
+  | zero => simp
+  | succ t ih =>
+    by_cases v : N0 k ≤ t*PParam k
+    · have h := one_period v b
+      have e := ih v (by rw [Nat.succ_mul] at b;omega)
+      rw [Nat.succ_mul,mul_add]
+      rw [Nat.succ_mul t] at h
+      omega
+    · have d : PParam k ∣ N0 k := PParam_dvd_NScale k 0
+      have x := le_antisymm (next_block d (not_le.mp v)) a
+      rw [x]
+      have l := Nat.mul_le_mul_left (mParam k) (bridge (by omega : L0 k ≤ N0 k) le_rfl)
+      rw [mul_left_comm] at l
+      rw [mul_assoc 8]
+      omega
+
+theorem late {k n : ℕ} (a : N0 k ≤ n) (b : n ≤ M_end (k+1)) :
+    mParam k * n ≤ 8*mParam k * count n + 2*n := by
+  have sc := scale_chain k
+  have mp := M_end_ge_16 k
+  have p : 0 < PParam k := by omega
+  let t := n/PParam k
+  have l : N0 k ≤ t * PParam k := by
+    have d : PParam k ∣ N0 k := PParam_dvd_NScale k 0
+    exact (Nat.div_mul_cancel d).symm.le.trans (Nat.mul_le_mul_right _ (Nat.div_le_div_right a))
+  have u : t*PParam k ≤ n := Nat.div_mul_le_self _ _
+  have x := aligned t l (u.trans b)
+  have y := Nat.mul_le_mul_left (8*mParam k) (count_mono u)
+  have z := Nat.mul_le_mul_left (mParam k) (show n≤t*PParam k + PParam k by
+    have g := (Nat.div_lt_iff_lt_mul p).mp (Nat.lt_succ_self t)
+    rw [Nat.succ_mul] at g; omega)
+  rw [mul_add] at z
+  have e : mParam k * PParam k ≤ n := by
+    have h : 10 * (mParam k * PParam k) ≤ n := by rw [←mul_assoc]; exact a
+    omega
+  omega
+
+#print axioms next_block
+#print axioms one_period
+#print axioms aligned
+#print axioms late
+end
+end TP01.Original

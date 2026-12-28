@@ -1,0 +1,19 @@
+{
+  "merge_blob": "1f5c5db7fd84d54b2d60ee9873f4467b50995c78",
+  "merge_sha256": "0e22681ed7b5eecd4e53c728dbda8599f10a82ca3fd1d1005df763fff3e5c1f7",
+  "merge_reading": "source inspection only",
+  "registered_proof": "https://github.com/mo271/formal-conjectures/blob/09c54540aa51cb40dff73660c94a82e2631386f8/FormalConjectures/ErdosProblems/26.lean#L625",
+  "apn_fc_commit": "7862bf6a6976c26acb086b6b2cec12ad1d92ce5d",
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "apn_fc_source_sha256": "3ad304caa9fc2f95e9d69c5cb05403dbe43f0e619f81e5e0f694e3e226fcc3e5",
+  "query": "import Record26\n#print axioms Erdos26.erdos_26.variants.tenenbaum\n",
+  "expected_placeholder": {
+    "Erdos26.erdos_26.variants.tenenbaum": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "APN project registry file. Not the external proof."
+}

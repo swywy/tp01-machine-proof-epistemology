@@ -1,0 +1,14 @@
+{
+  "url": "https://github.com/google-deepmind/formal-conjectures/pull/3698",
+  "number": 3698,
+  "state": "closed",
+  "merged": true,
+  "head_sha": "a41757fc7366cec4013378daae2a5a278b67e4b6",
+  "base_sha": "add3031f64cd35abec8477cfca8e720f21f4be4e",
+  "head_repo_full_name": "mo271/formal-conjectures",
+  "merge_commit_sha": "a6479459a39c5981dcf72ed112219a752ac2678e",
+  "merged_at": "2026-04-06T12:41:47Z",
+  "file_blob": "1f5c5db7fd84d54b2d60ee9873f4467b50995c78",
+  "raw_url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/a6479459a39c5981dcf72ed112219a752ac2678e/FormalConjectures/ErdosProblems/26.lean",
+  "scope": "Point-in-time GitHub pull and blob metadata. This merge recorded the answer and proof URI. It did not insert the external proof body into the registry."
+}

@@ -1,0 +1,649 @@
+{
+  "order": "Each list reads r=1,...,n-1. Delivery = n-r true claims. One possible failed domain.",
+  "fixed_constructed": {
+    "3": [
+      {
+        "atomic_fixed": 3,
+        "atomic_adapt": 2,
+        "binary_fixed": 3,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 1,
+        "atomic_adapt": 1,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      }
+    ],
+    "4": [
+      {
+        "atomic_fixed": 3,
+        "atomic_adapt": 3,
+        "binary_fixed": 3,
+        "binary_adapt": 3,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 2,
+        "atomic_adapt": 2,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 1,
+        "atomic_adapt": 1,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      }
+    ],
+    "5": [
+      {
+        "atomic_fixed": 4,
+        "atomic_adapt": 4,
+        "binary_fixed": 3,
+        "binary_adapt": 3,
+        "extra_domain": 3
+      },
+      {
+        "atomic_fixed": 3,
+        "atomic_adapt": 3,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 2,
+        "atomic_adapt": 2,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 1,
+        "atomic_adapt": 1,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      }
+    ],
+    "6": [
+      {
+        "atomic_fixed": 5,
+        "atomic_adapt": 5,
+        "binary_fixed": 4,
+        "binary_adapt": 3,
+        "extra_domain": 3
+      },
+      {
+        "atomic_fixed": 4,
+        "atomic_adapt": 4,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 3,
+        "atomic_adapt": 3,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 2,
+        "atomic_adapt": 2,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 1,
+        "atomic_adapt": 1,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      }
+    ],
+    "7": [
+      {
+        "atomic_fixed": 6,
+        "atomic_adapt": 6,
+        "binary_fixed": 4,
+        "binary_adapt": 3,
+        "extra_domain": 3
+      },
+      {
+        "atomic_fixed": 5,
+        "atomic_adapt": 5,
+        "binary_fixed": 3,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 4,
+        "atomic_adapt": 4,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 3,
+        "atomic_adapt": 3,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 2,
+        "atomic_adapt": 2,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 1,
+        "atomic_adapt": 1,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      }
+    ],
+    "8": [
+      {
+        "atomic_fixed": 7,
+        "atomic_adapt": 7,
+        "binary_fixed": 4,
+        "binary_adapt": 4,
+        "extra_domain": 3
+      },
+      {
+        "atomic_fixed": 6,
+        "atomic_adapt": 6,
+        "binary_fixed": 3,
+        "binary_adapt": 3,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 5,
+        "atomic_adapt": 5,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 4,
+        "atomic_adapt": 4,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 3,
+        "atomic_adapt": 3,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 2,
+        "atomic_adapt": 2,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 1,
+        "atomic_adapt": 1,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      }
+    ],
+    "9": [
+      {
+        "atomic_fixed": 8,
+        "atomic_adapt": 8,
+        "binary_fixed": 4,
+        "binary_adapt": 4,
+        "extra_domain": 4
+      },
+      {
+        "atomic_fixed": 7,
+        "atomic_adapt": 7,
+        "binary_fixed": 3,
+        "binary_adapt": 3,
+        "extra_domain": 3
+      },
+      {
+        "atomic_fixed": 6,
+        "atomic_adapt": 6,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 5,
+        "atomic_adapt": 5,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 4,
+        "atomic_adapt": 4,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 3,
+        "atomic_adapt": 3,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 2,
+        "atomic_adapt": 2,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 1,
+        "atomic_adapt": 1,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      }
+    ],
+    "10": [
+      {
+        "atomic_fixed": 9,
+        "atomic_adapt": 9,
+        "binary_fixed": 4,
+        "binary_adapt": 4,
+        "extra_domain": 4
+      },
+      {
+        "atomic_fixed": 8,
+        "atomic_adapt": 8,
+        "binary_fixed": 3,
+        "binary_adapt": 3,
+        "extra_domain": 3
+      },
+      {
+        "atomic_fixed": 7,
+        "atomic_adapt": 7,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 6,
+        "atomic_adapt": 6,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 5,
+        "atomic_adapt": 5,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 4,
+        "atomic_adapt": 4,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 3,
+        "atomic_adapt": 3,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 2,
+        "atomic_adapt": 2,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 1,
+        "atomic_adapt": 1,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      }
+    ],
+    "11": [
+      {
+        "atomic_fixed": 10,
+        "atomic_adapt": 10,
+        "binary_fixed": 4,
+        "binary_adapt": 4,
+        "extra_domain": 4
+      },
+      {
+        "atomic_fixed": 9,
+        "atomic_adapt": 9,
+        "binary_fixed": 3,
+        "binary_adapt": 3,
+        "extra_domain": 3
+      },
+      {
+        "atomic_fixed": 8,
+        "atomic_adapt": 8,
+        "binary_fixed": 3,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 7,
+        "atomic_adapt": 7,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 6,
+        "atomic_adapt": 6,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 5,
+        "atomic_adapt": 5,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 4,
+        "atomic_adapt": 4,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 3,
+        "atomic_adapt": 3,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 2,
+        "atomic_adapt": 2,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 1,
+        "atomic_adapt": 1,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      }
+    ],
+    "12": [
+      {
+        "atomic_fixed": 11,
+        "atomic_adapt": 11,
+        "binary_fixed": 4,
+        "binary_adapt": 4,
+        "extra_domain": 4
+      },
+      {
+        "atomic_fixed": 10,
+        "atomic_adapt": 10,
+        "binary_fixed": 3,
+        "binary_adapt": 3,
+        "extra_domain": 3
+      },
+      {
+        "atomic_fixed": 9,
+        "atomic_adapt": 9,
+        "binary_fixed": 3,
+        "binary_adapt": 3,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 8,
+        "atomic_adapt": 8,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 7,
+        "atomic_adapt": 7,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 2
+      },
+      {
+        "atomic_fixed": 6,
+        "atomic_adapt": 6,
+        "binary_fixed": 2,
+        "binary_adapt": 2,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 5,
+        "atomic_adapt": 5,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 4,
+        "atomic_adapt": 4,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 3,
+        "atomic_adapt": 3,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 2,
+        "atomic_adapt": 2,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      },
+      {
+        "atomic_fixed": 1,
+        "atomic_adapt": 1,
+        "binary_fixed": 1,
+        "binary_adapt": 1,
+        "extra_domain": 1
+      }
+    ]
+  },
+  "shorter_schedules_rejected": {
+    "3": {
+      "atomic_fixed": [
+        45,
+        1
+      ],
+      "binary_fixed": [
+        45,
+        1
+      ]
+    },
+    "4": {
+      "atomic_fixed": [
+        136,
+        16,
+        1
+      ],
+      "binary_fixed": [
+        406,
+        28,
+        1
+      ]
+    },
+    "5": {
+      "atomic_fixed": [
+        2925,
+        325,
+        25,
+        1
+      ],
+      "binary_fixed": [
+        2850,
+        75,
+        1,
+        1
+      ]
+    }
+  },
+  "online_optimum": {
+    "3": {
+      "atomic_adapt": [
+        2,
+        1
+      ],
+      "binary_adapt": [
+        2,
+        1
+      ],
+      "extra_domain": [
+        2,
+        1
+      ]
+    },
+    "4": {
+      "atomic_adapt": [
+        3,
+        2,
+        1
+      ],
+      "binary_adapt": [
+        3,
+        2,
+        1
+      ],
+      "extra_domain": [
+        2,
+        1,
+        1
+      ]
+    },
+    "5": {
+      "atomic_adapt": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "binary_adapt": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "extra_domain": [
+        3,
+        2,
+        1,
+        1
+      ]
+    },
+    "6": {
+      "atomic_adapt": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "binary_adapt": [
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "extra_domain": [
+        3,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    "7": {
+      "atomic_adapt": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "binary_adapt": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "extra_domain": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    "8": {
+      "atomic_adapt": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "binary_adapt": [
+        4,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "extra_domain": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

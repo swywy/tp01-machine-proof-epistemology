@@ -1,0 +1,25 @@
+link_as_recorded	source_id	physical_page	checked_url	pages	copy_sha256	scope
+https://arxiv.org/pdf/1608.06661v1#page=4	perm16	4	https://arxiv.org/pdf/1608.06661v1	13	b8b9b533b476d7e8791b3daa380fd9bf331c766090acb33fd32552af5b9ec12c	checked copy
+https://arxiv.org/pdf/1805.03852v2#page=5	names18	5	https://arxiv.org/pdf/1805.03852v2	18	d59e917ddf1fa7463e475139c53a63fee17796a81dc56011f2d3cc83b934e5f9	checked copy
+https://arxiv.org/pdf/2401.02950v2#page=8	tw24	8	https://arxiv.org/pdf/2401.02950v2	47	97a0a285995ca7f50b7c6f2c8073e220b0355ff6123db9371e8b6be4480bb91b	checked copy
+https://arxiv.org/pdf/2603.29961v2#page=4	apssv26	4	https://arxiv.org/pdf/2603.29961v2	6	9b752f2c27c44fe6ad69ab365e2a3f533b67c159a467567b57608c4040295430	checked copy
+https://arxiv.org/pdf/2605.22763v1#page=30	apnv1	30	https://arxiv.org/pdf/2605.22763v1	59	1fe6b92bb5eb0b454cd26149d7756c41cd9c48208b85c1fa447770f583e84566	checked copy
+https://arxiv.org/pdf/2605.22763v1#page=31	apnv1	31	https://arxiv.org/pdf/2605.22763v1	59	1fe6b92bb5eb0b454cd26149d7756c41cd9c48208b85c1fa447770f583e84566	checked copy
+https://arxiv.org/pdf/2605.22763v1#page=37	apnv1	37	https://arxiv.org/pdf/2605.22763v1	59	1fe6b92bb5eb0b454cd26149d7756c41cd9c48208b85c1fa447770f583e84566	checked copy
+https://arxiv.org/pdf/2605.22763v1#page=38	apnv1	38	https://arxiv.org/pdf/2605.22763v1	59	1fe6b92bb5eb0b454cd26149d7756c41cd9c48208b85c1fa447770f583e84566	checked copy
+https://arxiv.org/pdf/2605.22763v2#page=31	apnv2	31	https://arxiv.org/pdf/2605.22763v2	60	d71b78f1ea764ea0489b7fdec3c53d394cf99cd2ac2a22c1d61e744618e9573d	checked copy
+https://arxiv.org/pdf/2605.22763v2#page=32	apnv2	32	https://arxiv.org/pdf/2605.22763v2	60	d71b78f1ea764ea0489b7fdec3c53d394cf99cd2ac2a22c1d61e744618e9573d	checked copy
+https://arxiv.org/pdf/2605.22763v2#page=34	apnv2	34	https://arxiv.org/pdf/2605.22763v2	60	d71b78f1ea764ea0489b7fdec3c53d394cf99cd2ac2a22c1d61e744618e9573d	checked copy
+https://arxiv.org/pdf/2605.22763v2#page=36	apnv2	36	https://arxiv.org/pdf/2605.22763v2	60	d71b78f1ea764ea0489b7fdec3c53d394cf99cd2ac2a22c1d61e744618e9573d	checked copy
+https://arxiv.org/pdf/2605.22763v2#page=37	apnv2	37	https://arxiv.org/pdf/2605.22763v2	60	d71b78f1ea764ea0489b7fdec3c53d394cf99cd2ac2a22c1d61e744618e9573d	checked copy
+https://arxiv.org/pdf/2605.22763v2#page=38	apnv2	38	https://arxiv.org/pdf/2605.22763v2	60	d71b78f1ea764ea0489b7fdec3c53d394cf99cd2ac2a22c1d61e744618e9573d	checked copy
+https://arxiv.org/pdf/2605.22763v2#page=6	apnv2	6	https://arxiv.org/pdf/2605.22763v2	60	d71b78f1ea764ea0489b7fdec3c53d394cf99cd2ac2a22c1d61e744618e9573d	checked copy
+https://cs-web.bu.edu/faculty/gacs/papers/commoninf.pdf#page=3	gk73	3	https://cs-web.bu.edu/faculty/gacs/papers/commoninf.pdf	14	072e141dec08eabaee184b2289628480e99688e57c1e02216271d4849e3db861	checked copy
+https://hexagonmath.org/pdf/2611.00765v1#page=3	hexagon12	3	https://hexagonmath.org/pdf/2611.00765v1	16	2f1694b6d1dc70d4bf371f63e9d1d291afe4e5146f6129ca386aa567307776cc	checked copy
+https://pea.lib.pte.hu/server/api/core/bitstreams/1976b9df-4842-4a0e-b726-fb8c3ebc599d/content#page=117	erdos94	117	https://pea.lib.pte.hu/server/api/core/bitstreams/1976b9df-4842-4a0e-b726-fb8c3ebc599d/content	149	38be53153815d509e9974acad32d2a8071bf9d592f6daa0b8e39faf40d4c901e	checked copy
+https://philpapers.org/archive/DETTIM-2.pdf#page=14	trust26	14				Manuscript locator only. No reference-copy digest in the archive.
+https://revistas.usp.br/resenhasimeusp/article/download/74798/78366/0#page=3	erdos95	3	https://revistas.usp.br/resenhasimeusp/article/download/74798/78366/0	22	72244b739a348d4520532cac43e7a6036039e3a3ebb81c0453e972009e188946	checked copy
+https://revistas.usp.br/resenhasimeusp/en/article/view/74798#page=3	erdos95	3	https://revistas.usp.br/resenhasimeusp/article/download/74798/78366/0	22	72244b739a348d4520532cac43e7a6036039e3a3ebb81c0453e972009e188946	landing page. Follow checked_url for PDF pagination
+https://www.impan.pl/shop/en/publication/transaction/download/product/109048#page=5	burr96	5	https://www.impan.pl/shop/en/publication/transaction/download/product/109048	6	ef3a64728d60b4bd5c89cbfa95c6f5e9a5fea5fb260ed894753b219408bee722	checked copy
+https://www.numdam.org/item/AST_1975__24-25__295_0.pdf#page=9	erdos75	9	https://www.numdam.org/item/AST_1975__24-25__295_0.pdf	17	be2c55c5a963649d74b017f2567f0c36287fd1fdefe729d20f612b006ce3d115	checked copy
+https://www.numdam.org/item/AST_1975__24-25__295_0/#page=9	erdos75	9	https://www.numdam.org/item/AST_1975__24-25__295_0.pdf	17	be2c55c5a963649d74b017f2567f0c36287fd1fdefe729d20f612b006ce3d115	landing page. Follow checked_url for PDF pagination

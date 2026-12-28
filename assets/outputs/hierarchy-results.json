@@ -1,0 +1,113 @@
+{
+  "Description": "Fixed ordered readings, named sources and one initial all-1 answer. The index t runs from 0 to the number of readings minus 1. Synthetic enumeration only.",
+  "Enumeration": [
+    {
+      "Number of readings": 2,
+      "Number of failure domains": 2,
+      "Number of joint tables": 64,
+      "Nonconstant upward-closed families": 4,
+      "Current answer only": 1,
+      "By count": 4,
+      "By source with t additional entries fixed": [
+        16,
+        64
+      ],
+      "By source with confirmation of t current entries only": [
+        16,
+        49
+      ],
+      "At most b reversals and unrestricted confirmations": [
+        49,
+        64
+      ],
+      "Classification count by intersection closure for each failure set": 49,
+      "Minimum fixed-length bits per level, arbitrary values": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "Largest equivalence class, arbitrary values": [
+        25,
+        1
+      ]
+    },
+    {
+      "Number of readings": 2,
+      "Number of failure domains": 3,
+      "Number of joint tables": 5832,
+      "Nonconstant upward-closed families": 18,
+      "Current answer only": 1,
+      "By count": 9,
+      "By source with t additional entries fixed": [
+        324,
+        5832
+      ],
+      "By source with confirmation of t current entries only": [
+        324,
+        3529
+      ],
+      "At most b reversals and unrestricted confirmations": [
+        3529,
+        5832
+      ],
+      "Classification count by intersection closure for each failure set": 3529,
+      "Minimum fixed-length bits per level, arbitrary values": [
+        0,
+        4,
+        9,
+        13
+      ],
+      "Largest equivalence class, arbitrary values": [
+        431,
+        1
+      ]
+    },
+    {
+      "Number of readings": 3,
+      "Number of failure domains": 2,
+      "Number of joint tables": 16384,
+      "Nonconstant upward-closed families": 4,
+      "Current answer only": 1,
+      "By count": 8,
+      "By source with t additional entries fixed": [
+        64,
+        5329,
+        16384
+      ],
+      "By source with confirmation of t current entries only": [
+        64,
+        2025,
+        3721
+      ],
+      "At most b reversals and unrestricted confirmations": [
+        3721,
+        14400,
+        16384
+      ],
+      "Classification count by intersection closure for each failure set": 3721,
+      "Minimum fixed-length bits per level, arbitrary values": [
+        0,
+        3,
+        6,
+        13,
+        14
+      ],
+      "Largest equivalence class, arbitrary values": [
+        11881,
+        676,
+        1
+      ]
+    }
+  ],
+  "Proper subsets checked for distinguishing witnesses": {
+    "2": 3,
+    "3": 7,
+    "4": 15,
+    "5": 31,
+    "6": 63,
+    "7": 127,
+    "8": 255,
+    "9": 511
+  }
+}

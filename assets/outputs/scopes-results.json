@@ -1,0 +1,439 @@
+{
+  "Note": "Constructed examples. All counts describe behavioural classes or exhaustive judgements and provide no project statistics.",
+  "All archives and all menus": [
+    {
+      "Readings": 1,
+      "Number of row sets": 4,
+      "Nonempty scope menus": 1,
+      "Number of classification judgements": 7,
+      "Merged situations checked directly": 0,
+      "Specified menu": [
+        {
+          "Permitted scopes": [
+            "1"
+          ],
+          "No merger, nonempty archives, each shared reuse limit": [
+            3,
+            3
+          ],
+          "Mergers allowed, all archives, rows by shared reuse limit and columns by local limit": [
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "Permitted scopes": [
+            "1"
+          ],
+          "No merger, nonempty archives, each shared reuse limit": [
+            3,
+            3
+          ],
+          "Mergers allowed, all archives, rows by shared reuse limit and columns by local limit": [
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "Permitted scopes": [
+            "1"
+          ],
+          "No merger, nonempty archives, each shared reuse limit": [
+            3,
+            3
+          ],
+          "Mergers allowed, all archives, rows by shared reuse limit and columns by local limit": [
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "Permitted scopes": [
+            "1"
+          ],
+          "No merger, nonempty archives, each shared reuse limit": [
+            3,
+            3
+          ],
+          "Mergers allowed, all archives, rows by shared reuse limit and columns by local limit": [
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "Readings": 2,
+      "Number of row sets": 16,
+      "Nonempty scope menus": 7,
+      "Number of classification judgements": 84,
+      "Merged situations checked directly": 437760,
+      "Specified menu": [
+        {
+          "Permitted scopes": [
+            "11"
+          ],
+          "No merger, nonempty archives, each shared reuse limit": [
+            3,
+            10,
+            13
+          ],
+          "Mergers allowed, all archives, rows by shared reuse limit and columns by local limit": [
+            [
+              4,
+              13,
+              16
+            ],
+            [
+              13,
+              16,
+              16
+            ],
+            [
+              16,
+              16,
+              16
+            ]
+          ]
+        },
+        {
+          "Permitted scopes": [
+            "01"
+          ],
+          "No merger, nonempty archives, each shared reuse limit": [
+            13,
+            15,
+            15
+          ],
+          "Mergers allowed, all archives, rows by shared reuse limit and columns by local limit": [
+            [
+              16,
+              16,
+              16
+            ],
+            [
+              16,
+              16,
+              16
+            ],
+            [
+              16,
+              16,
+              16
+            ]
+          ]
+        },
+        {
+          "Permitted scopes": [
+            "11"
+          ],
+          "No merger, nonempty archives, each shared reuse limit": [
+            3,
+            10,
+            13
+          ],
+          "Mergers allowed, all archives, rows by shared reuse limit and columns by local limit": [
+            [
+              4,
+              13,
+              16
+            ],
+            [
+              13,
+              16,
+              16
+            ],
+            [
+              16,
+              16,
+              16
+            ]
+          ]
+        },
+        {
+          "Permitted scopes": [
+            "01",
+            "10",
+            "11"
+          ],
+          "No merger, nonempty archives, each shared reuse limit": [
+            15,
+            15,
+            15
+          ],
+          "Mergers allowed, all archives, rows by shared reuse limit and columns by local limit": [
+            [
+              16,
+              16,
+              16
+            ],
+            [
+              16,
+              16,
+              16
+            ],
+            [
+              16,
+              16,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "Readings": 3,
+      "Number of row sets": 256,
+      "Nonempty scope menus": 127,
+      "Number of classification judgements": 2413,
+      "Merged situations checked directly": 0,
+      "Specified menu": [
+        {
+          "Permitted scopes": [
+            "011",
+            "101",
+            "110"
+          ],
+          "No merger, nonempty archives, each shared reuse limit": [
+            57,
+            224,
+            255,
+            255
+          ],
+          "Mergers allowed, all archives, rows by shared reuse limit and columns by local limit": [
+            [
+              82,
+              225,
+              256,
+              256
+            ],
+            [
+              225,
+              256,
+              256,
+              256
+            ],
+            [
+              256,
+              256,
+              256,
+              256
+            ],
+            [
+              256,
+              256,
+              256,
+              256
+            ]
+          ]
+        },
+        {
+          "Permitted scopes": [
+            "001"
+          ],
+          "No merger, nonempty archives, each shared reuse limit": [
+            217,
+            255,
+            255,
+            255
+          ],
+          "Mergers allowed, all archives, rows by shared reuse limit and columns by local limit": [
+            [
+              256,
+              256,
+              256,
+              256
+            ],
+            [
+              256,
+              256,
+              256,
+              256
+            ],
+            [
+              256,
+              256,
+              256,
+              256
+            ],
+            [
+              256,
+              256,
+              256,
+              256
+            ]
+          ]
+        },
+        {
+          "Permitted scopes": [
+            "111"
+          ],
+          "No merger, nonempty archives, each shared reuse limit": [
+            3,
+            28,
+            84,
+            101
+          ],
+          "Mergers allowed, all archives, rows by shared reuse limit and columns by local limit": [
+            [
+              4,
+              65,
+              225,
+              256
+            ],
+            [
+              65,
+              225,
+              256,
+              256
+            ],
+            [
+              225,
+              256,
+              256,
+              256
+            ],
+            [
+              256,
+              256,
+              256,
+              256
+            ]
+          ]
+        },
+        {
+          "Permitted scopes": [
+            "001",
+            "010",
+            "011",
+            "100",
+            "101",
+            "110",
+            "111"
+          ],
+          "No merger, nonempty archives, each shared reuse limit": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "Mergers allowed, all archives, rows by shared reuse limit and columns by local limit": [
+            [
+              256,
+              256,
+              256,
+              256
+            ],
+            [
+              256,
+              256,
+              256,
+              256
+            ],
+            [
+              256,
+              256,
+              256,
+              256
+            ],
+            [
+              256,
+              256,
+              256,
+              256
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "Single-deletion criterion": [
+    {
+      "Readings": 1,
+      "Row-by-row single-deletion comparisons": 4,
+      "Full scope only, minimum local limit from no reuse through complete reuse": [
+        0,
+        0
+      ]
+    },
+    {
+      "Readings": 2,
+      "Row-by-row single-deletion comparisons": 36,
+      "Full scope only, minimum local limit from no reuse through complete reuse": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "Readings": 3,
+      "Row-by-row single-deletion comparisons": 224,
+      "Full scope only, minimum local limit from no reuse through complete reuse": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "Readings": 4,
+      "Row-by-row single-deletion comparisons": 1200,
+      "Full scope only, minimum local limit from no reuse through complete reuse": [
+        4,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "Readings": 5,
+      "Row-by-row single-deletion comparisons": 5952,
+      "Full scope only, minimum local limit from no reuse through complete reuse": [
+        5,
+        4,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "Readings": 6,
+      "Row-by-row single-deletion comparisons": 28224,
+      "Full scope only, minimum local limit from no reuse through complete reuse": [
+        6,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  ]
+}

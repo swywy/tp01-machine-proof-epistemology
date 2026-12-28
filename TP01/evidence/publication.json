@@ -1,0 +1,93 @@
+{
+  "source": "https://arxiv.org/pdf/2605.22763v2",
+  "pdf_sha256": "d71b78f1ea764ea0489b7fdec3c53d394cf99cd2ac2a22c1d61e744618e9573d",
+  "pymupdf": "1.26.6",
+  "commit": "0647711a71183c1ea492ad60860776617ce1ea88",
+  "test_scope": "PDF annotations and source bytes only",
+  "printed_pages": {
+    "6": {
+      "markers_checked": 3
+    },
+    "35": {
+      "markers_checked": 1
+    },
+    "36": {
+      "markers_checked": 2
+    },
+    "37": {
+      "markers_checked": 2
+    },
+    "38": {
+      "markers_checked": 1
+    }
+  },
+  "source_targets": {
+    "125-L": {
+      "pdf_page": 35,
+      "fixed_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_125.variants.positive_lower_density.lean#L342-L347",
+      "source_sha256": "12e2df1ba973bde5028ccd1f66e7ae3ba493144213337d9f71f39e28d5d0c47c",
+      "lines_inclusive": [
+        342,
+        347
+      ],
+      "line_sha256_lf_no_final_lf": "0334df26291ac16acfba6a675649643de63f1797402d60c5bed0bb12789e7817",
+      "source_markers": [
+        "False",
+        "(A + B).lowerDensity"
+      ],
+      "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_125.variants.positive_lower_density.lean",
+      "link_fragments": 3
+    },
+    "741-i": {
+      "pdf_page": 37,
+      "fixed_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean#L1486-L1491",
+      "source_sha256": "481e87ebaa4058e5ce4f2cf85f229cf4382a633c6de02cd4617c8bf1212184df",
+      "lines_inclusive": [
+        1486,
+        1491
+      ],
+      "line_sha256_lf_no_final_lf": "170218e5331aa97af696f8570c832c859f5d0f15c93344397eafa65ca1f07927",
+      "source_markers": [
+        "False",
+        "HasPosDensity (A + A)",
+        "Disjoint"
+      ],
+      "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_741.parts.i.lean",
+      "link_fragments": 2
+    },
+    "741-ii-link": {
+      "pdf_page": 38,
+      "fixed_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L762-L763",
+      "source_sha256": "f155135c1e845cb3041abe20edce22e660c407b48620d696ea6325c75ae91b66",
+      "lines_inclusive": [
+        762,
+        763
+      ],
+      "line_sha256_lf_no_final_lf": "aef79c617d877126978078c3b4b001824d25f6f3d3ee6c56e65d392395314409",
+      "source_markers": [
+        "False",
+        "(0 : ℝ)",
+        "IsGood",
+        "Infinite"
+      ],
+      "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean",
+      "link_fragments": 3
+    },
+    "741-ii-number": {
+      "pdf_page": null,
+      "fixed_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.ii.lean#L625-L635",
+      "source_sha256": "77a222124ab3d8b85346656614dc5cb5f57d41c911525ca6641255b4ba9260c8",
+      "lines_inclusive": [
+        625,
+        635
+      ],
+      "line_sha256_lf_no_final_lf": "64bba96b8d009a813eb0e4f369a3cba8c8124985a936789db32761a7a0e945dd",
+      "source_markers": [
+        "Classical.choose",
+        "cassels_set",
+        "IsAddBasisOfOrder",
+        "IsSyndetic"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "file": "TP01-lab.html",
+  "sha256": "72630e5b0c220c68a0ad2cb2ae2dc5bae18d9271f043c62d5b16705e1d92dad6",
+  "browser": "156.0.8078.79",
+  "mode": "in-memory HTML, offline, no file URL navigation",
+  "cases": {
+    "scope": 24,
+    "object": 4,
+    "review": 24,
+    "prices": 779,
+    "book": 30
+  },
+  "viewports": {
+    "1366": 4,
+    "390": 4,
+    "320": 4
+  }
+}

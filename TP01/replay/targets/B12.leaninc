@@ -1,0 +1,43 @@
+TP01_THIN_12
+open Erdos12 Set Filter
+namespace TP01.Replay
+theorem checked12B :
+    ¬∃ c > (0 : ℝ), ∀ A : Set ℕ, IsGood A →
+      {n : ℕ | ((A ∩ Icc 1 n).ncard : ℝ) < (n : ℝ) ^ (1-c)}.Infinite :=
+  UPSTREAM_TARGET.mpr
+
+-- These two theorems use only the public part (ii) and the new bridge.
+theorem changed12 :
+    ∃ A : Set ℕ, IsGood A ∧
+      (∀ᶠ n : ℕ in atTop, (n : ℝ) ^ (1-1/4:ℝ) ≤ ((A ∩ Icc 1 n).ncard : ℝ)) ∧
+      (∃ p>(0:ℝ), ∀ᶠ n : ℕ in atTop, p ≤ ((A ∩ Icc 1 n).ncard : ℝ) / Real.sqrt n) ∧
+      ¬(0 < liminf (fun n : ℕ => ((A ∩ Icc 1 n).ncard : ℝ) / Real.sqrt n) atTop) ∧
+      ∀ d>(0:ℝ), ∃ B ⊆ A, B≠A ∧ IsGood B ∧
+        liminf (fun n : ℕ => ((B ∩ Icc 1 n).ncard : ℝ) / Real.sqrt n) atTop = d :=
+  TP01.Thin.transform checked12B
+
+theorem from12B :
+    ∃ A : Set ℕ, IsGood A ∧ 0 < liminf
+      (fun n : ℕ => ((A ∩ Icc 1 n).ncard : ℝ) / Real.sqrt n) atTop :=
+  TP01.Thin.transferB checked12B
+
+theorem no_selection12 :
+    ∃ F : ℝ → Set ℕ, (∀ c > (0:ℝ), IsGood (F c) ∧
+      ∀ᶠ n : ℕ in atTop, (n:ℝ) ^ (1-c) ≤ ((F c ∩ Icc 1 n).ncard : ℝ)) ∧
+      ∀ c > (0:ℝ), ∀ B ⊆ F c,
+        ¬(∀ d > (0:ℝ), ∀ᶠ n : ℕ in atTop, (n:ℝ) ^ (1-d) ≤ ((B ∩ Icc 1 n).ncard : ℝ)) :=
+  TP01.Range.separate checked12B
+
+#print axioms UPSTREAM_TARGET
+#check UPSTREAM_TARGET
+#print axioms checked12B
+#check checked12B
+#print axioms TP01.Thin.transform
+#print axioms TP01.Thin.transferB
+#print axioms changed12
+#check changed12
+#print axioms from12B
+#check from12B
+#print axioms no_selection12
+#check no_selection12
+end TP01.Replay

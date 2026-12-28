@@ -1,0 +1,14 @@
+{
+  "v1": "https://arxiv.org/pdf/2605.22763v1",
+  "v2": "https://arxiv.org/pdf/2605.22763v2",
+  "pr7679": "https://github.com/google-deepmind/formal-conjectures/pull/7679",
+  "pr5190": "https://github.com/lefttosolve2/open-math-agents/pull/5190",
+  "px741": "https://proofxiv.org/problems/erdos-problem-741-erdos-741-variants-lower",
+  "fc741": "https://github.com/google-deepmind/formal-conjectures/blob/d9f6ffa8dd7fc2b8b597dd1f7a824d27b12b88af/FormalConjectures/ErdosProblems/741.lean#L38-L80",
+  "fcAug": "https://github.com/google-deepmind/formal-conjectures/commit/82929dcea450c594e1e8b065447506b4391480b2",
+  "apndirectory": "https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems",
+  "apnletter": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/NaturalLanguageProofs/ErdosProblems/erdos741i.pdf",
+  "april26": "https://github.com/mo271/formal-conjectures/blob/09c54540aa51cb40dff73660c94a82e2631386f8/FormalConjectures/ErdosProblems/26.lean",
+  "pre26": "https://github.com/google-deepmind/formal-conjectures/blob/a6479459a39c5981dcf72ed112219a752ac2678e/FormalConjectures/ErdosProblems/26.lean#L115-L118",
+  "fc26": "https://github.com/google-deepmind/formal-conjectures/blob/7862bf6a6976c26acb086b6b2cec12ad1d92ce5d/FormalConjectures/ErdosProblems/26.lean#L115-L118"
+}

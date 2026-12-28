@@ -1,0 +1,55 @@
+namespace TP01.Replay
+open Erdos12 Set Filter TP01.Thin TP01.Cubic TP01.Effective TP01.Size
+
+theorem available12 : TP01.Effective.available := by
+  intro i
+  have u := Nat.exists_prime_lt_and_le_two_mul (2^(i+1)) (by norm_num)
+  simpa only [pow_succ' 2 (i+1)] using u
+
+theorem concrete12 : IsGood source ∧ allExponents source := by
+  obtain ⟨gt,dist,pr,smallp⟩ := TP01.Effective.primes available12
+  obtain ⟨C,cc⟩ := sarkozy_CRT topPrime pr dist
+  let p := topPrime
+  let B := fun n => { x ∈ Icc (10*M n) (14*M n) | x % P_n_def p n = C n % P_n_def p n }
+  have props := fun n => B_n_props p C M n (cc n).1 (cc n).2
+  have inc : ∀ n, B n ⊆ portion n := by
+    intro n x b
+    exact ⟨b.1.1,b.1.2,(props n).1 x b,fun i v => (props n).2.1 i v x b⟩
+  have bound := P_n_bound p smallp
+  have ppos := P_n_def_pos p gt
+  have w : allExponents source := by
+    apply from_residues ppos bound inc
+    intro n
+    have h : 4*M n ≥ P_n_def p n := by
+      have b := (bound n).trans (TP01.Cubic.small n)
+      omega
+    exact B_seq_ncard M p C n h (ppos n)
+  refine ⟨?_,w⟩
+  have h := sarkozy_seq_of_aux portion p M (1/4)
+    (fun _ _ y => y.2.2.1) gt (fun i _ b _ y => y.2.2.2 i b)
+    (fun _ _ y => y.1) (fun _ _ y => y.2.1)
+    (fun _ _ t => gap t) (uniform_implies_good_size w).1 (w _ (by norm_num))
+  exact sarkozy_implies_good h
+
+theorem actual_codes12 :
+    IsGood (high source) ∧ (∀ n∈high source, 0<n) ∧
+      TP01.Effective.challenge (high source) ∧ short (table (high source)) ∧
+      simple (table (high source)) := by
+  obtain ⟨p,v⟩ := concrete12
+  have h := TP01.Effective.complete source_pr p v
+  exact ⟨h.1,fun _ y => positive_source _ y.1,h,description h.2.1,
+    simple_table h.2.1 h.2.2.2.1⟩
+
+#print axioms available12
+#print axioms concrete12
+#print axioms TP01.Effective.source_pr
+#print axioms TP01.Effective.complete
+#print axioms TP01.Effective.simple_table
+#print axioms TP01.Scripts.any_record
+#print axioms TP01.Scripts.one_flip
+#print axioms TP01.Scripts.guess_primitive
+#print axioms TP01.Scripts.Frame.two_sides
+#print axioms TP01.Scripts.Frame.membership_primitive
+#print axioms actual_codes12
+#check actual_codes12
+end TP01.Replay

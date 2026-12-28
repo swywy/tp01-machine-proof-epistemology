@@ -1,0 +1,19 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "project": "registry",
+  "file": "Attempt741.lean",
+  "exit_code": 0,
+  "edited_file_sha256": "3f9ee3384a45bc803b4627b2faa432aaf47009bd936c4bd6ce5f1be9caa3edff",
+  "statement_sha256": "db729b90689b19e2a4000658cb095eed69b0da8400ed54141a58e49d5a7336c0",
+  "proof_body_sha256": "d766ff879936d07b87dea2260ae791aea90e354034616e5b4a8857d03a302b9e",
+  "compared_without_query_sha256": "d82cbba142dede6f06d2e857f94830a96ced1ef81f4353a04346ac589e0bba46",
+  "baseline": "483824b02300304c7599a453ba9bfe41f7a055b579a95d1907fbca25e54cdc6b",
+  "inspected_targets": {
+    "OMA.switched": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "log_sha256": "7f5aa7483446903a3f3103fca398dd25e80df6a487256fb67be75f703772dc21"
+}

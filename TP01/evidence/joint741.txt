@@ -1,0 +1,42 @@
+# Joint
+'TP01.Joint.fixed' does not depend on any axioms
+'TP01.Joint.components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Joint.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Joint.agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Joint.colouring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Joint.message' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Joint.sender' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Joint741
+Joint741.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+'TP01.Shared.facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.local_use' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.choose_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.pooled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.no_left_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.no_right_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.silent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.no_left_msg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.no_right_msg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.editor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Shared.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,133 @@
+/-
+TP01. Explicit omissions of the unmodified lower-density witness.
+Append after the original proof. Replace SOURCE_NAMESPACE with the
+namespace of its helper declarations, without changing any definition.
+-/
+open Set
+open scoped Pointwise
+open SOURCE_NAMESPACE
+set_option autoImplicit false
+set_option maxHeartbeats 700000
+namespace TP01.Original
+
+def early (k : ℕ) (r : Fin (RParam k)) (x : ℕ) : Prop :=
+  x < NScale k r.val ∧ (x % PParam k < (mParam k+1)*D0 k ∨ QParam k ∣ x)
+
+lemma hub_is_early {k : ℕ} (r : Fin (RParam k)) {x : ℕ} (a : x ∈ Hk k) :
+    early k r x := by
+  obtain ⟨j,u,rfl⟩ := a
+  have b := hub_bounds k j u
+  have s := scale_chain k
+  have z : N0 k ≤ NScale k r.val := le_stepScale k (N0 k) r.val
+  refine ⟨by omega,Or.inl ?_⟩
+  rw [Nat.mod_eq_of_lt b.2.2,add_mul,one_mul]
+  have le : (j.val + 1)*D0 k ≤ mParam k * D0 k := Nat.mul_le_mul_right _ j.isLt
+  unfold hub
+  omega
+
+lemma prior_or_current {k : ℕ} (r : Fin (RParam k)) {x : ℕ} (a : x ∈ CounterexampleA)
+    (b : x < NScale k (r.val+1)) : early k r x ∨ x ∈ Wk k r := by
+  let H := hubSet k (getCfg k r)
+  by_cases h : x ∈ H
+  · obtain ⟨i,v,rfl⟩ := h
+    exact Or.inl (hub_is_early r ⟨_,_,rfl⟩)
+  have dj : Disjoint (CounterexampleA \ H) H :=
+    Set.disjoint_left.mpr fun _ u v => u.2 v
+  have t := mem_target_lt_NScale_cases Set.diff_subset dj k r (Set.Subset.refl H) ⟨a,h⟩ b
+  rcases t with ⟨g,p|p|p⟩|t
+  · have sc := scale_chain k
+    left
+    refine ⟨g,Or.inl ?_⟩
+    rw [add_mul,one_mul]; omega
+  · obtain ⟨j,_,_,rfl⟩ := p
+    have d : QParam k ∣ L0 k := dvd_mul_left _ _
+    exact Or.inl ⟨g,Or.inr (dvd_mul_of_dvd_right d _)⟩
+  · exact Or.inl (hub_is_early r p.1)
+  · exact Or.inr t
+
+lemma restricted {k z : ℕ} (r : Fin (RParam k)) (a : z ∈ CounterexampleA + CounterexampleA)
+    (b : z < NScale k (r.val+1)) (s : 2*NScale k r.val ≤ z) :
+    z % PParam k < (mParam k+2)*D0 k ∨ linForm k (getCfg k r) z % mParam k = 0 := by
+  have sc := scale_chain k
+  have small : ∀ {x y : ℕ}, x % PParam k < (mParam k+1)*D0 k →
+      y % PParam k < DHalf k → (x+y) % PParam k < (mParam k+2)*D0 k := by
+    intro x y a b
+    rw [Nat.add_mod]
+    apply lt_of_le_of_lt (Nat.mod_le _ _)
+    rw [add_mul] at a ⊢
+    omega
+  have both : ∀ {x y : ℕ}, early k r x → y ∈ Wk k r →
+      (x+y) % PParam k < (mParam k+2)*D0 k ∨ linForm k (getCfg k r) (x+y) % mParam k = 0 := by
+    intro x y g w
+    rcases g.2 with p|p
+    · exact Or.inl (small p w.2.2.1)
+    · right
+      rw [linForm_add_mul_QParam _ p]
+      exact w.2.2.2.2
+  obtain ⟨x,hx,y,hy,rfl⟩ := Set.mem_add.mp a
+  rcases prior_or_current r hx (by omega) with g|g <;>
+    rcases prior_or_current r hy (by omega) with h|h
+  · have := g.1
+    have := h.1
+    omega
+  · exact both g h
+  · rw [add_comm]
+    exact both h g
+  · exact Or.inl (small (by have := g.2.2.1; rw [add_mul,one_mul]; omega) h.2.2.1)
+
+noncomputable def slot (k r : ℕ) : ℕ := 2*NScale k r + (mParam k+2)*D0 k
+
+theorem omitted {k u : ℕ} (r : Fin (RParam k)) (hu : 0<u) (hm : u < mParam k) :
+    slot k r.val + u ∉ CounterexampleA + CounterexampleA := by
+  have sc := scale_chain k
+  have m := mParam_ge_four k
+  have q : 0 < QParam k := pow_pos (BParam_pos k) _
+  have ub : u < BParam k := hm.trans (mParam_lt_BParam k)
+  have bq := Nat.le_of_dvd q (BParam_dvd_QParam k)
+  have ds : D0 k > 0 := by omega
+  have off : (mParam k+2)*D0 k + u < PParam k := by
+    unfold PParam
+    have g := Nat.mul_le_mul_right (D0 k) (show mParam k+3 ≤ 2*mParam k by omega)
+    rw [add_mul] at g ⊢
+    omega
+  have sn : N0 k ≤ NScale k r.val := le_stepScale k (N0 k) r.val
+  have hpd := PParam_dvd_NScale k r.val
+  have d : QParam k ∣ slot k r.val := by
+    have t := QParam_dvd_D0 k
+    have g : QParam k ∣ PParam k := dvd_mul_of_dvd_right t _
+    exact dvd_add (dvd_mul_of_dvd_right (dvd_trans g hpd) _) (dvd_mul_of_dvd_right t _)
+  have b : slot k r.val + u < NScale k (r.val+1) := by
+    rw [NScale_succ]
+    have g := Nat.mul_le_mul_right (NScale k r.val) (show 4 ≤ 4*mParam k by omega)
+    unfold slot
+    omega
+  intro h
+  rcases restricted r h b (by unfold slot;omega) with a|a
+  · have t : 2*NScale k r.val % PParam k = 0 := Nat.mod_eq_zero_of_dvd (dvd_mul_of_dvd_right hpd _)
+    rw [slot, add_assoc,Nat.add_mod,t,zero_add,Nat.mod_mod,Nat.mod_eq_of_lt off] at a
+    omega
+  · rw [linForm_add_mul_QParam _ d,linForm,Nat.mod_eq_of_lt ub,Nat.div_eq_of_lt ub] at a
+    have hzero : hiForm k (getCfg k r) 0 = 0 := by simp [hiForm,digit]
+    rw [hzero,add_zero,Nat.mod_eq_of_lt hm] at a
+    omega
+
+theorem unbounded_gaps (b : ℕ) : ∃ x : ℕ, ∀ i ≤ b, x+i ∉ CounterexampleA + CounterexampleA := by
+  let r : Fin (RParam b) := ⟨0,RParam_pos b⟩
+  refine ⟨slot b r.val+1,fun i hi => ?_⟩
+  rw [add_assoc]
+  exact omitted r (by omega) (by unfold mParam qParam; omega)
+
+theorem not_all : CounterexampleA + CounterexampleA ≠ (univ : Set ℕ) := by
+  intro h
+  obtain ⟨x,hx⟩ := unbounded_gaps 0
+  exact hx 0 le_rfl (by rw [h]; exact mem_univ _)
+
+#print axioms hub_is_early
+#print axioms prior_or_current
+#print axioms restricted
+#print axioms omitted
+#check unbounded_gaps
+#print axioms unbounded_gaps
+#check not_all
+#print axioms not_all
+end TP01.Original

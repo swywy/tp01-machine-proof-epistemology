@@ -1,0 +1,211 @@
+{
+  "id": "TP01-T19",
+  "commit": "0647711a71183c1ea492ad60860776617ce1ea88",
+  "code": {
+    "source": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean",
+    "sha256": "f155135c1e845cb3041abe20edce22e660c407b48620d696ea6325c75ae91b66",
+    "locations": [
+      {
+        "label": "predicate",
+        "lines": [
+          48,
+          50
+        ],
+        "span_sha256": "6fb6c4b4d119b5822c606254585e927af00dd357798e86627f18dfc88e2bb8a8",
+        "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L48-L50"
+      },
+      {
+        "label": "same_block",
+        "lines": [
+          112,
+          119
+        ],
+        "span_sha256": "eb9f5b38ddebed2799a63bc145714b2f9575ffb6e12c02ce376143ffe0b4d4bf",
+        "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L112-L119"
+      },
+      {
+        "label": "public_prime_bounds",
+        "lines": [
+          243,
+          243
+        ],
+        "span_sha256": "d4ea47bc2dd5a7707cacfbb08e95cd8f6867125475379b8836d5dfb3e575ad6d",
+        "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L243-L243"
+      },
+      {
+        "label": "prime_choice",
+        "lines": [
+          244,
+          245
+        ],
+        "span_sha256": "ce5206d5e6a093306571bc3ce5ce858fefd3e926ac40f1a01b786b0b508dfbfe",
+        "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L244-L245"
+      },
+      {
+        "label": "residues_and_product",
+        "lines": [
+          284,
+          291
+        ],
+        "span_sha256": "711328e8336fd9655155e373797bbdb98a49da5f5088f86aafcc3f54ddd13318",
+        "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L284-L291"
+      },
+      {
+        "label": "block_definition",
+        "lines": [
+          329,
+          336
+        ],
+        "span_sha256": "ae617156b8e11099f5322c9ad6f23fac283bf347028186cda785647e93b60d95",
+        "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L329-L336"
+      },
+      {
+        "label": "radius",
+        "lines": [
+          421,
+          424
+        ],
+        "span_sha256": "4879548c86ab30133237ec8d8b965734dad9a3b4dd49ad18cc454955bdc57e76",
+        "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L421-L424"
+      },
+      {
+        "label": "count_lemma",
+        "lines": [
+          623,
+          624
+        ],
+        "span_sha256": "5de68062976b353d94cf3c2f6c5be466a09ccf701f461722ae988374ca434c5f",
+        "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L623-L624"
+      },
+      {
+        "label": "block_choice",
+        "lines": [
+          637,
+          647
+        ],
+        "span_sha256": "61d70ec95400d3d0bd6b8f554e7cfe73f75857977cbd3db575fe6bcce2e42c5c",
+        "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L637-L647"
+      },
+      {
+        "label": "parameter_link",
+        "lines": [
+          689,
+          704
+        ],
+        "span_sha256": "fe048bc4036bc06aa808637fdc7ab8778a3a23389300cc1ae765cdaefdbf234c",
+        "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L689-L704"
+      },
+      {
+        "label": "union",
+        "lines": [
+          741,
+          752
+        ],
+        "span_sha256": "6e4c7d8e48ad4b63eb9ac1e4f0cda26730638a50b64c3a591f75e03671f7529a",
+        "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L741-L752"
+      },
+      {
+        "label": "final_parameter",
+        "lines": [
+          762,
+          779
+        ],
+        "span_sha256": "7a1c5a4234f96a3a8542e58c6ca44518217263fb2250ef20be5411a2a183bc54",
+        "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L762-L779"
+      }
+    ]
+  },
+  "v1": {
+    "pdf": "https://arxiv.org/pdf/2605.22763v1",
+    "sha256": "1fe6b92bb5eb0b454cd26149d7756c41cd9c48208b85c1fa447770f583e84566",
+    "locations": [
+      {
+        "label": "statement",
+        "page": 31,
+        "url": "https://arxiv.org/pdf/2605.22763v1#page=31"
+      },
+      {
+        "label": "one_set",
+        "page": 31,
+        "url": "https://arxiv.org/pdf/2605.22763v1#page=31"
+      },
+      {
+        "label": "any_epsilon",
+        "page": 32,
+        "url": "https://arxiv.org/pdf/2605.22763v1#page=32"
+      },
+      {
+        "label": "fix_c",
+        "page": 32,
+        "url": "https://arxiv.org/pdf/2605.22763v1#page=32"
+      },
+      {
+        "label": "alphabet",
+        "page": 32,
+        "url": "https://arxiv.org/pdf/2605.22763v1#page=32"
+      },
+      {
+        "label": "dimension",
+        "page": 32,
+        "url": "https://arxiv.org/pdf/2605.22763v1#page=32"
+      },
+      {
+        "label": "sphere",
+        "page": 32,
+        "url": "https://arxiv.org/pdf/2605.22763v1#page=32"
+      },
+      {
+        "label": "comment",
+        "page": 33,
+        "url": "https://arxiv.org/pdf/2605.22763v1#page=33"
+      }
+    ]
+  },
+  "v2": {
+    "pdf": "https://arxiv.org/pdf/2605.22763v2",
+    "sha256": "d71b78f1ea764ea0489b7fdec3c53d394cf99cd2ac2a22c1d61e744618e9573d",
+    "locations": [
+      {
+        "label": "statement",
+        "page": 32,
+        "url": "https://arxiv.org/pdf/2605.22763v2#page=32"
+      },
+      {
+        "label": "one_set",
+        "page": 32,
+        "url": "https://arxiv.org/pdf/2605.22763v2#page=32"
+      },
+      {
+        "label": "any_epsilon",
+        "page": 32,
+        "url": "https://arxiv.org/pdf/2605.22763v2#page=32"
+      },
+      {
+        "label": "fix_c",
+        "page": 32,
+        "url": "https://arxiv.org/pdf/2605.22763v2#page=32"
+      },
+      {
+        "label": "alphabet",
+        "page": 33,
+        "url": "https://arxiv.org/pdf/2605.22763v2#page=33"
+      },
+      {
+        "label": "dimension",
+        "page": 33,
+        "url": "https://arxiv.org/pdf/2605.22763v2#page=33"
+      },
+      {
+        "label": "sphere",
+        "page": 33,
+        "url": "https://arxiv.org/pdf/2605.22763v2#page=33"
+      },
+      {
+        "label": "comment",
+        "page": 34,
+        "url": "https://arxiv.org/pdf/2605.22763v2#page=34"
+      }
+    ]
+  },
+  "scope": "Pinned bytes and reading locations only. No judgement of witness identity or authorial intention."
+}

@@ -1,0 +1,12 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "command": [
+    "leanchecker",
+    "--verbose",
+    "Port741"
+  ],
+  "tested_input": "0758fd6a168100f377e0d57c2d546d32a90ce888216bca1225b380965be21c65",
+  "exit_code": 0,
+  "stdout": "replaying Port741\n",
+  "scope": "Replay local declarations in the same kernel against the project's existing imported environment."
+}

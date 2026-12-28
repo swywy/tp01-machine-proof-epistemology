@@ -1,0 +1,37 @@
+/-
+TP01. Trace constants syntactically present in local kernel types and values.
+Stop at every imported constant. This is not the transitive dependency
+graph of imported proofs or a history of the generation process.
+-/
+open Lean in
+set_option maxHeartbeats 3000000 in
+run_cmd do
+  let env ← getEnv
+  let nk := env.checked.get
+  let mut todo : List Name := [`TRACE_ROOT]
+  let mut seen : NameSet := {}
+  let mut rows : Array Json := #[]
+  let mut imported : Array Json := #[]
+  while !todo.isEmpty do
+    let n := todo.head!
+    todo := todo.tail!
+    if seen.contains n then continue
+    seen := seen.insert n
+    if let some idx := env.getModuleIdxFor? n then
+      let m := env.header.moduleNames[idx.toNat]!
+      imported := imported.push (toJson #[n.toString,m.toString])
+      continue
+    let some c := nk.find? n | throwError "TP01 missing local constant {n}"
+    let t := c.type.getUsedConstants.qsort Name.lt
+    let v := match c.value? true with
+      | some b => b.getUsedConstants.qsort Name.lt
+      | none => #[]
+    let ext := match c with
+      | .inductInfo i => i.ctors.toArray
+      | _ => #[]
+    let names := fun (a : Array Name) => toJson (a.map Name.toString)
+    rows := rows.push (Json.mkObj [("name",toJson n.toString),
+      ("type",names t),("body",names v),("constructors",names ext)])
+    todo := (t ++ v ++ ext).toList ++ todo
+  let out := Json.mkObj [("local",toJson rows),("boundary",toJson imported)]
+  IO.println ("TP01_FRONTIER " ++ out.compress)

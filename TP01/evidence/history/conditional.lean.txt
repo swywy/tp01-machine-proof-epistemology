@@ -1,0 +1,98 @@
+import ReadingClass
+import Realize
+import Consequences
+import Canonical
+import Fading
+open Set Filter
+namespace Erdos12
+abbrev IsGood (A : Set ℕ) : Prop := A.Infinite ∧
+  ∀ᵉ (a ∈ A) (b ∈ A) (c ∈ A), a ∣ b + c → a < b →
+  a < c → b = c
+def IsGoodSarkozySeq (B : ℕ → Set ℕ) (p : ℕ → ℕ) (c : ℝ) : Prop :=
+  (∀ n, ∀ x ∈ B n, x % p n = 0) ∧
+  (∀ n, p n > 2) ∧
+  (∀ n m, n < m → ∀ y ∈ B m, y % p n = 1) ∧
+  (∀ n, ∀ x ∈ B n, ∀ y ∈ B n, ∀ z ∈ B n, x < y → x < z → y + z < 3 * x) ∧
+  (∀ n m, n < m → ∀ x ∈ B n, ∀ y ∈ B m, x < y) ∧
+  (⋃ n, B n).Infinite ∧
+  ∀ᶠ (N : ℕ) in atTop, (N : ℝ) ^ (1 - c) ≤ (((⋃ n, B n) ∩ Icc 1 N).ncard : ℝ)
+def P_n_def (p : ℕ → ℕ) (n : ℕ) : ℕ := p n * ∏ m ∈ Finset.range n, p m
+end Erdos12
+set_option linter.unusedVariables false
+namespace TP01.Replay
+open Erdos12 Set Filter TP01.Reading TP01.Size TP01.Cubic TP01.Effective
+
+variable (sarkozy_primes :  ∃ p : ℕ → ℕ, (∀ n, p n > 2) ∧ (∀ n m, n < m → p n ≠ p m) ∧ (∀ n, Nat.Prime (p n)) ∧ (∀ n, p n ≤ 2^(n+2)))
+variable (sarkozy_CRT : ∀ (p : ℕ → ℕ) (h_prime : ∀ n, Nat.Prime (p n)) (h_dist : ∀ n m, n < m → p n ≠ p m), 
+  ∃ C : ℕ → ℕ, ∀ n, C n % p n = 0 ∧ ∀ m, m < n → C n % p m = 1)
+variable (B_n_props : ∀ (p : ℕ → ℕ) (C : ℕ → ℕ) (M : ℕ → ℕ) (n : ℕ)
+  (h_C_pn : C n % p n = 0)
+  (h_C_pm : ∀ m, m < n → C n % p m = 1), 
+  let B := { x ∈ Icc (10 * M n) (14 * M n) | x % (P_n_def p n) = C n % (P_n_def p n) };
+  (∀ x ∈ B, x % p n = 0) ∧
+  (∀ m, m < n → ∀ x ∈ B, x % p m = 1) ∧
+  (∀ x ∈ B, x ≥ 10 * M n) ∧
+  (∀ x ∈ B, x ≤ 14 * M n))
+variable (P_n_bound : ∀ (p : ℕ → ℕ) (hp_bound : ∀ n, p n ≤ 2^(n+2)) (n : ℕ), 
+  P_n_def p n ≤ 2^((n+2)^2))
+variable (P_n_def_pos : ∀ (p : ℕ → ℕ) (h_pgt2 : ∀ n, p n > 2) (n : ℕ),  P_n_def p n > 0)
+variable (B_seq_ncard : ∀ (M : ℕ → ℕ) (p : ℕ → ℕ) (C : ℕ → ℕ) (n : ℕ) (hM_len : 4 * M n ≥ P_n_def p n) (h_p_pos : P_n_def p n > 0), 
+  (4 * M n / P_n_def p n - 1 : ℝ) ≤ (({ x ∈ Icc (10 * M n) (14 * M n) | x % (P_n_def p n) = C n % (P_n_def p n) } : Set ℕ).ncard : ℝ))
+variable (sarkozy_seq_of_aux : ∀ (B : ℕ → Set ℕ) (p : ℕ → ℕ) (M : ℕ → ℕ) (c : ℝ)
+  (h_mod0 : ∀ n, ∀ x ∈ B n, x % p n = 0)
+  (h_pgt2 : ∀ n, p n > 2)
+  (h_mod1 : ∀ n m, n < m → ∀ y ∈ B m, y % p n = 1)
+  (h_lower : ∀ n, ∀ x ∈ B n, x ≥ 10 * M n)
+  (h_upper : ∀ n, ∀ x ∈ B n, x ≤ 14 * M n)
+  (h_gap : ∀ n m, n < m → 14 * M n < 10 * M m)
+  (h_inf : (⋃ n, B n).Infinite)
+  (h_dense : ∀ᶠ (N : ℕ) in atTop, (N : ℝ) ^ (1 - c) ≤ (((⋃ n, B n) ∩ Icc 1 N).ncard : ℝ)), 
+  IsGoodSarkozySeq B p c)
+variable (sarkozy_implies_good : ∀ {B : ℕ → Set ℕ} {p : ℕ → ℕ} {c : ℝ}
+  (h : IsGoodSarkozySeq B p c),  IsGood (⋃ n, B n))
+variable (available12 : TP01.Effective.available)
+include sarkozy_primes sarkozy_CRT B_n_props P_n_bound P_n_def_pos B_seq_ncard sarkozy_seq_of_aux sarkozy_implies_good available12
+theorem realize12 : Nonempty Layout := by
+  obtain ⟨gt,dist,pr,smallp⟩ := TP01.Effective.primes available12
+  obtain ⟨C,cc⟩ := sarkozy_CRT topPrime pr dist
+  have upper := P_n_bound topPrime smallp
+  have lower := P_n_def_pos topPrime gt
+  apply TP01.Reading.inhabited (p:=topPrime) (C:=C) _ cc lower upper
+  · intro i
+    have z := space (p:=topPrime) lower upper i
+    have u : P_n_def topPrime (mark i) ≤ base i :=
+      z.2.1.trans (TP01.Cubic.small _)
+    exact B_seq_ncard (fun _ => base i) topPrime C (mark i) (by change 4 * base i ≥ P_n_def topPrime (mark i); omega) z.1
+  · intro i t
+    have v : (2:ℕ)^2 ≤ 2^(i+1) := Nat.pow_le_pow_right (by decide) (by omega)
+    exact v.trans_lt (TP01.Effective.dyadic available12 i).2.1
+
+theorem allowed12 :
+    ∃ A, evidence A ∧ strict A ∧
+      (∀ n, ∃ B, evidence B ∧ panel B=panel A ∧ ¬strict B ∧ ∀ k≤n, k∈A ↔ k∈B) ∧
+      ∀ n, exact_cost look (ask (C:=classOf A n)) 1 := by
+  obtain ⟨T⟩ := realize12 sarkozy_primes sarkozy_CRT B_n_props P_n_bound P_n_def_pos B_seq_ncard sarkozy_seq_of_aux sarkozy_implies_good available12
+  exact T.full_strength
+
+theorem conventions12 :
+    (¬ ∃ c : ℝ, 0<c ∧ ∀ B, input B → failsOften B c) ∧
+    (¬ ∀ B, input B → ∃ c : ℝ, 0<c ∧ failsOften B c) ∧
+    ∃ A, input A ∧ allReal A ∧
+      ∀ d : ℝ, 0<d → ∃ B ⊆ A, B ≠ A ∧ input B ∧ value B=d := by
+  obtain ⟨A,h,s,_⟩ := allowed12 sarkozy_primes sarkozy_CRT B_n_props P_n_bound P_n_def_pos B_seq_ncard sarkozy_seq_of_aux sarkozy_implies_good available12
+  have p : input A := ⟨h.1,s,h.2.1⟩
+  have g := h.2.2.2.1
+  obtain ⟨y,n,x⟩ := answers p g
+  exact ⟨y,n,A,p,g,x⟩
+
+end TP01.Replay
+/- TP01 PUBLIC EDITION. NOTICE OF MODIFICATION
+This historical experiment adapts definitions and hypotheses from the
+AlphaProof Nexus file erdos_12.parts.ii.lean, Copyright 2025 Google LLC.
+https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean
+Apache License, Version 2.0. See ../../LICENSE-Apache-2.0.txt.
+Instead of establishing the auxiliary lemmas here, TP01 made their types
+parameters of a conditional interface, with separate imports and proofs.
+This notice was appended after the recorded trial. The preceding text
+and the original diagnostic line numbers are unchanged.
+-/

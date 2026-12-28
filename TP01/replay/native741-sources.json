@@ -1,0 +1,43 @@
+{
+  "toolchain": "4.33.1",
+  "compiler_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "linux_x86_64_release": {
+    "browser_download_url": "https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst",
+    "size": 570405234,
+    "digest": "sha256:890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+    "name": "lean-4.33.1-linux.tar.zst",
+    "id": 523687465
+  },
+  "projects": {
+    "origin": {
+      "url": "https://github.com/ilpauzner/formal-conjectures",
+      "rev": "aa88a549a5c17fce7cc97aef62949ebab69e2fb9"
+    },
+    "registry": {
+      "url": "https://github.com/google-deepmind/formal-conjectures",
+      "rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+    }
+  },
+  "registry_problem_sha256": "a49c25980475eb4fbc926d3f075922ab185043d37cb5bbd01d25a03028777360",
+  "packages": {
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+  },
+  "catalog": {
+    "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/4cf3c8a08f12430426461790190c76627c007abd/data/catalog.json",
+    "sha256": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f",
+    "git_blob": "dfdf3b5d704e110e83e6559721093cfcd7b338d3"
+  },
+  "client": {
+    "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/4cf3c8a08f12430426461790190c76627c007abd/tools/oma.sh",
+    "sha256": "9f3b3925f99012fb30713ccd0509ba4c43e5af4525a9959305793cd05feff6d9",
+    "git_blob": "34fe3d4bc6e8fd0c3c6d8e8c98e2b1de40c62051"
+  }
+}

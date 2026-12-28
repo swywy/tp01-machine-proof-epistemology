@@ -1,0 +1,365 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "project": "registry",
+  "log_sha256": "dc7af0cc9694d29db362a9e1fd4df282031cc0451c115e5b4770e9b8a73dc150",
+  "root_module_sha256": "0758fd6a168100f377e0d57c2d546d32a90ce888216bca1225b380965be21c65",
+  "assembly": {
+    "public_namespace": "Erdos741.LowerDensityCounterexample",
+    "source_proof_tail": {
+      "input": "741-4cf3c8a08f.lean",
+      "lines": [
+        868,
+        896
+      ],
+      "sha256_including_final_newline": "95a4877e05ee76f659bf48d1a0de2132498fa46af125d586e80a317f78c56c65"
+    },
+    "FCAPI_inclusive": [
+      [
+        13,
+        36
+      ],
+      [
+        45,
+        105
+      ],
+      [
+        128,
+        132
+      ],
+      [
+        135,
+        138
+      ],
+      [
+        147,
+        147
+      ]
+    ],
+    "original_extensions": [
+      "OriginalGap",
+      "BoundedMove",
+      "OriginalUpper",
+      "OriginalMass",
+      "OriginalLabels",
+      "OriginalBridge",
+      "OriginalPeriod",
+      "OriginalTails",
+      "OriginalLimits",
+      "OriginalFar"
+    ],
+    "namespace_of_new_object": "TP01.Interfaces.X",
+    "stated_limit": "Assembly of X from the same blueprint. No identity of chosen enumerations between Lean versions is assumed."
+  },
+  "queries": 61,
+  "source_sha256": "e1f34a4d088234da57b4f66500236cac1b8faa5f935e43cc84207d213e145afd",
+  "inspected_targets": {
+    "TP01.Interfaces.X": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Interfaces.X_selfsum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Interfaces.X_forces_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Interfaces.X_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Interfaces.X_oscillates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Interfaces.partial_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Interfaces.lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Interfaces.upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Interfaces.natural": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Interfaces.positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Interfaces.common_X": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Interfaces.versions_X": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.hub_is_early": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.prior_or_current": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.restricted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.omitted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.unbounded_gaps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.not_all": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.sum_near": [
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.preserve_gaps": [
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.robust": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.no_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.finite_extras": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.escape_needed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.zone_hit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.zone_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.upper_endpoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.base_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.high_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.units_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.yield_estimate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.low_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.local_code": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.group_code": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.label_code": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.unique_entry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.count_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.run_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.bridge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.next_block": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.one_period": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.aligned": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.late": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.smaller": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.end_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.uniform_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.low_subsequence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.density_peaks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.lower_side": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.upper_side": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.exact_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.exact_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.no_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.X_far": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.X_fresh": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Original.distinct_sets": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Pair741.A₀": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Pair741.origin_blocks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Pair741.X_blocks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Pair741.named_separation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "warnings": 2,
+  "imports": [
+    "Port741",
+    "ProfileX"
+  ]
+}

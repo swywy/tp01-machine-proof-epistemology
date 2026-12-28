@@ -1,0 +1,347 @@
+{
+  "commits": [
+    {
+      "commit": "42f344cfa9d57154f36e6b9bef1f71760a438c54",
+      "committer_time": "2026-05-19T15:01:08Z",
+      "tree": "4e095b735d0afa8a01178d01c771264c1e111133"
+    },
+    {
+      "commit": "9c5916204886a7a399a49090b0140f070e966cec",
+      "committer_time": "2026-05-19T15:09:42Z",
+      "tree": "4e095b735d0afa8a01178d01c771264c1e111133"
+    },
+    {
+      "commit": "77378c192ed3f865fe3947829462fedea3f1d099",
+      "committer_time": "2026-05-20T09:45:07Z",
+      "tree": "4e095b735d0afa8a01178d01c771264c1e111133"
+    },
+    {
+      "commit": "a1912f87962d51aae63d14051b95dabc28afab35",
+      "committer_time": "2026-05-20T13:33:43Z",
+      "tree": "4e095b735d0afa8a01178d01c771264c1e111133"
+    },
+    {
+      "commit": "c58c3cd01dd8cb5705606565ac23bfd81d432ae5",
+      "committer_time": "2026-05-25T17:55:37Z",
+      "tree": "4e095b735d0afa8a01178d01c771264c1e111133"
+    },
+    {
+      "commit": "0647711a71183c1ea492ad60860776617ce1ea88",
+      "committer_time": "2026-06-05T14:10:13Z",
+      "tree": "4e095b735d0afa8a01178d01c771264c1e111133"
+    }
+  ],
+  "sources": {
+    "APN12A": {
+      "file": "APNOutputs/ErdosProblems/erdos_12.parts.i.lean",
+      "raw_sha256": "c42238294d8d2d88ec752c5f293486a759b163412929dc4bc67d08702a499a59",
+      "lines": [
+        1228,
+        1229
+      ],
+      "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.i.lean#L1228-L1229",
+      "declared_boolean": true,
+      "target_source_sha256": "6a6c43e01ab3afe94043aebd9aba244b3d24f663cf7a98105a4335712715cc1d"
+    },
+    "APN12B": {
+      "file": "APNOutputs/ErdosProblems/erdos_12.parts.ii.lean",
+      "raw_sha256": "f155135c1e845cb3041abe20edce22e660c407b48620d696ea6325c75ae91b66",
+      "lines": [
+        762,
+        763
+      ],
+      "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L762-L763",
+      "declared_boolean": false,
+      "target_source_sha256": "aef79c617d877126978078c3b4b001824d25f6f3d3ee6c56e65d392395314409"
+    },
+    "APN125L": {
+      "file": "APNOutputs/ErdosProblems/erdos_125.variants.positive_lower_density.lean",
+      "raw_sha256": "12e2df1ba973bde5028ccd1f66e7ae3ba493144213337d9f71f39e28d5d0c47c",
+      "lines": [
+        342,
+        347
+      ],
+      "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_125.variants.positive_lower_density.lean#L342-L347",
+      "declared_boolean": false,
+      "target_source_sha256": "0334df26291ac16acfba6a675649643de63f1797402d60c5bed0bb12789e7817"
+    },
+    "APN138D": {
+      "file": "APNOutputs/ErdosProblems/erdos_138.variants.difference.lean",
+      "raw_sha256": "c43f8170bbf340464e25fbdc479f6d407d04cda5850521e572aea2d7b53af133",
+      "lines": [
+        906,
+        911
+      ],
+      "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_138.variants.difference.lean#L906-L911",
+      "declared_boolean": true,
+      "target_source_sha256": "0793e26886cf48535abb16a9d6c215a9a883153b4b67895cd04acb54402c692e"
+    },
+    "APN741N": {
+      "file": "APNOutputs/ErdosProblems/erdos_741.parts.i.lean",
+      "raw_sha256": "481e87ebaa4058e5ce4f2cf85f229cf4382a633c6de02cd4617c8bf1212184df",
+      "lines": [
+        1486,
+        1491
+      ],
+      "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean#L1486-L1491",
+      "declared_boolean": false,
+      "target_source_sha256": "170218e5331aa97af696f8570c832c859f5d0f15c93344397eafa65ca1f07927"
+    },
+    "APN741B": {
+      "file": "APNOutputs/ErdosProblems/erdos_741.parts.ii.lean",
+      "raw_sha256": "77a222124ab3d8b85346656614dc5cb5f57d41c911525ca6641255b4ba9260c8",
+      "lines": [
+        634,
+        635
+      ],
+      "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.ii.lean#L634-L635",
+      "declared_boolean": true,
+      "target_source_sha256": "46ed0f2b9fc3b4b51032809a827616a4519057120995fc84994ce88b1c3a6ad7"
+    },
+    "APN26T": {
+      "file": "APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean",
+      "raw_sha256": "5c48abbba23217e2f5426cb43c3efbf9ab8e6e1a1fa7fde8103a7956c5939afe",
+      "lines": [
+        1053,
+        1054
+      ],
+      "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean#L1053-L1054",
+      "declared_boolean": false,
+      "target_source_sha256": "3da3d94bc2b87ec078a5b02193d6e4d4248c0b355dd24657ae390496df4a6fc0"
+    },
+    "APN846": {
+      "file": "APNOutputs/ErdosProblems/erdos_846.lean",
+      "raw_sha256": "47f77fbc9646be4c1c58ae5713c7dcbee610f8b006e049f4f6c74ebc6159d227",
+      "lines": [
+        909,
+        914
+      ],
+      "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_846.lean#L909-L914",
+      "declared_boolean": false,
+      "target_source_sha256": "98372887dd5d962af6ce675289c50f762aa9f0c8fec051935f2caa5af2650f00"
+    },
+    "APN152": {
+      "file": "APNOutputs/ErdosProblems/erdos_152.lean",
+      "raw_sha256": "fb9cf6bb4de746f9e520e07ce9fccbddd6cd63eafb674bbe60dd457a827c6e35",
+      "lines": [
+        505,
+        510
+      ],
+      "url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_152.lean#L505-L510",
+      "declared_boolean": true,
+      "target_source_sha256": "be69691f6d246cf63993e15ca0901819df15d88c428e038e49ffda9acd22164f"
+    }
+  },
+  "pymupdf": "1.26.6",
+  "scope": "All EP theorem files at pinned commit and PDF page–URI pairs. Reading headings manually assigned.",
+  "v1": {
+    "url": "https://arxiv.org/pdf/2605.22763v1",
+    "sha256": "1fe6b92bb5eb0b454cd26149d7756c41cd9c48208b85c1fa447770f583e84566",
+    "pages": 59,
+    "same_repo_distinct_page_URI_pairs": 16,
+    "in_scope_fragments": 23,
+    "in_scope_page_URI_pairs": 9,
+    "distinct_lean_targets": 8,
+    "number_matches": 8,
+    "no_in_scope_link": [
+      "APN741B"
+    ],
+    "links": [
+      {
+        "reading": "12(i)",
+        "heading_page": 30,
+        "link_page": 33,
+        "fragments": 3,
+        "same_file_as_number": true,
+        "expected_by_number": "APN12A",
+        "actual": "APN12A",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_12.parts.i.lean"
+      },
+      {
+        "reading": "12(ii)",
+        "heading_page": 31,
+        "link_page": 33,
+        "fragments": 3,
+        "same_file_as_number": true,
+        "expected_by_number": "APN12B",
+        "actual": "APN12B",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean"
+      },
+      {
+        "reading": "125",
+        "heading_page": 34,
+        "link_page": 35,
+        "fragments": 3,
+        "same_file_as_number": true,
+        "expected_by_number": "APN125L",
+        "actual": "APN125L",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_125.variants.positive_lower_density.lean"
+      },
+      {
+        "reading": "138(difference)",
+        "heading_page": 35,
+        "link_page": 35,
+        "fragments": 3,
+        "same_file_as_number": true,
+        "expected_by_number": "APN138D",
+        "actual": "APN138D",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_138.variants.difference.lean"
+      },
+      {
+        "reading": "741(i)",
+        "heading_page": 35,
+        "link_page": 37,
+        "fragments": 2,
+        "same_file_as_number": true,
+        "expected_by_number": "APN741N",
+        "actual": "APN741N",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_741.parts.i.lean"
+      },
+      {
+        "reading": "741(ii)",
+        "heading_page": 37,
+        "link_page": 37,
+        "fragments": 3,
+        "same_file_as_number": false,
+        "expected_by_number": "APN741B",
+        "actual": "APN12B",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean"
+      },
+      {
+        "reading": "26(variant)",
+        "heading_page": 38,
+        "link_page": 39,
+        "fragments": 2,
+        "same_file_as_number": true,
+        "expected_by_number": "APN26T",
+        "actual": "APN26T",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean"
+      },
+      {
+        "reading": "846",
+        "heading_page": 39,
+        "link_page": 41,
+        "fragments": 2,
+        "same_file_as_number": true,
+        "expected_by_number": "APN846",
+        "actual": "APN846",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_846.lean"
+      },
+      {
+        "reading": "152",
+        "heading_page": 41,
+        "link_page": 42,
+        "fragments": 2,
+        "same_file_as_number": true,
+        "expected_by_number": "APN152",
+        "actual": "APN152",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_152.lean"
+      }
+    ]
+  },
+  "v2": {
+    "url": "https://arxiv.org/pdf/2605.22763v2",
+    "sha256": "d71b78f1ea764ea0489b7fdec3c53d394cf99cd2ac2a22c1d61e744618e9573d",
+    "pages": 60,
+    "same_repo_distinct_page_URI_pairs": 16,
+    "in_scope_fragments": 23,
+    "in_scope_page_URI_pairs": 9,
+    "distinct_lean_targets": 8,
+    "number_matches": 8,
+    "no_in_scope_link": [
+      "APN741B"
+    ],
+    "links": [
+      {
+        "reading": "12(i)",
+        "heading_page": 31,
+        "link_page": 34,
+        "fragments": 3,
+        "same_file_as_number": true,
+        "expected_by_number": "APN12A",
+        "actual": "APN12A",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_12.parts.i.lean"
+      },
+      {
+        "reading": "12(ii)",
+        "heading_page": 32,
+        "link_page": 34,
+        "fragments": 3,
+        "same_file_as_number": true,
+        "expected_by_number": "APN12B",
+        "actual": "APN12B",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean"
+      },
+      {
+        "reading": "125",
+        "heading_page": 34,
+        "link_page": 35,
+        "fragments": 3,
+        "same_file_as_number": true,
+        "expected_by_number": "APN125L",
+        "actual": "APN125L",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_125.variants.positive_lower_density.lean"
+      },
+      {
+        "reading": "138(difference)",
+        "heading_page": 35,
+        "link_page": 36,
+        "fragments": 3,
+        "same_file_as_number": true,
+        "expected_by_number": "APN138D",
+        "actual": "APN138D",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_138.variants.difference.lean"
+      },
+      {
+        "reading": "741(i)",
+        "heading_page": 36,
+        "link_page": 37,
+        "fragments": 2,
+        "same_file_as_number": true,
+        "expected_by_number": "APN741N",
+        "actual": "APN741N",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_741.parts.i.lean"
+      },
+      {
+        "reading": "741(ii)",
+        "heading_page": 37,
+        "link_page": 38,
+        "fragments": 3,
+        "same_file_as_number": false,
+        "expected_by_number": "APN741B",
+        "actual": "APN12B",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean"
+      },
+      {
+        "reading": "26(variant)",
+        "heading_page": 38,
+        "link_page": 40,
+        "fragments": 2,
+        "same_file_as_number": true,
+        "expected_by_number": "APN26T",
+        "actual": "APN26T",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean"
+      },
+      {
+        "reading": "846",
+        "heading_page": 40,
+        "link_page": 42,
+        "fragments": 2,
+        "same_file_as_number": true,
+        "expected_by_number": "APN846",
+        "actual": "APN846",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_846.lean"
+      },
+      {
+        "reading": "152",
+        "heading_page": 42,
+        "link_page": 43,
+        "fragments": 2,
+        "same_file_as_number": true,
+        "expected_by_number": "APN152",
+        "actual": "APN152",
+        "embedded_url": "https://github.com/google-deepmind/alphaproof-nexus-results/blob/main/APNOutputs/ErdosProblems/erdos_152.lean"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "source": {
+    "name": "741-4cf3c8a08f.lean",
+    "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean",
+    "sha256": "63bd32ca1c86083ac9c79985e537a24d12614d5c6453b4b6852b3de0d70f8b55"
+  },
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "working_tree": {
+    "url": "https://github.com/google-deepmind/formal-conjectures",
+    "rev": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "file": "Port741.lean",
+  "file_sha256": "0758fd6a168100f377e0d57c2d546d32a90ce888216bca1225b380965be21c65",
+  "unchanged_prefix_bytes": 49347,
+  "appendix_sha256": "fa253f2124db74613deb0146204fe91bc51732fbf36f8db085dcf18a89de70cf",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "-o",
+    "Port741.olean",
+    "Port741.lean"
+  ],
+  "number_of_source_sorry_warnings": 0,
+  "all_warnings": 1,
+  "inspected_targets": {
+    "OMA.disproof": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.LowerDensityCounterexample.CounterexampleA": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.LowerDensityCounterexample.sumset_scale_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.LowerDensityCounterexample.lowerDensity_CounterexampleA_add_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.LowerDensityCounterexample.exists_cfg_of_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.LowerDensityCounterexample.target_sumset_ncard_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Native.by_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Native.verified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Native.identified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "control_not_counted": {
+    "name": "Erdos741.erdos_741.variants.lower",
+    "expected_placeholder": true,
+    "reported": "propext, sorryAx, Classical.choice, Quot.sound"
+  },
+  "trace_summary": {
+    "target": "OMA.disproof",
+    "excluded_control": "Erdos741.erdos_741.variants.lower",
+    "local_declarations": 196,
+    "immediate_imports": 790,
+    "immediate_import_modules": 158
+  }
+}

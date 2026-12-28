@@ -1,0 +1,13 @@
+namespace TP01.Replay
+open Erdos12 TP01.Effective TP01.Size
+
+theorem programs12 :
+    IsGood (high source) ∧ (∀ n∈high source, 0<n) ∧
+    TP01.Size.EndCode.demand2 (high source) := by
+  obtain ⟨p,v⟩ := concrete12
+  have r := TP01.Size.EndCode.application source_pr p v
+  exact ⟨r.1,fun _ y => positive_source _ y.1,r⟩
+
+#print axioms programs12
+#check programs12
+end TP01.Replay

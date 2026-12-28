@@ -1,0 +1,8 @@
+namespace TP01.Replay
+theorem checked152 : Filter.Tendsto Erdos152.f Filter.atTop Filter.atTop :=
+  UPSTREAM_TARGET.mp True.intro
+#print axioms UPSTREAM_TARGET
+#check UPSTREAM_TARGET
+#print axioms checked152
+#check checked152
+end TP01.Replay

@@ -1,0 +1,32 @@
+{
+  "Pauzner741": {
+    "name": "741-aa88a549a5.lean",
+    "url": "https://raw.githubusercontent.com/ilpauzner/formal-conjectures/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean",
+    "sha256": "4b3740639627c2916bdd69be8e5a6961d6d1b480a05951cd2cbfb0cf46918027"
+  },
+  "PauznerDefs": {
+    "name": "741-aa88a549a5.density.lean",
+    "url": "https://raw.githubusercontent.com/ilpauzner/formal-conjectures/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjecturesForMathlib/Data/Set/Density.lean",
+    "sha256": "b4e4f4470637787e108fa7da1ba7d5f1ca4d6cc48e119d84b8a4eb9a80a8e98f"
+  },
+  "PauznerToolchain": {
+    "name": "741-aa88a549a5.version",
+    "url": "https://raw.githubusercontent.com/ilpauzner/formal-conjectures/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/lean-toolchain",
+    "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "PauznerManifest": {
+    "name": "741-aa88a549a5.manifest.json",
+    "url": "https://raw.githubusercontent.com/ilpauzner/formal-conjectures/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/lake-manifest.json",
+    "sha256": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9"
+  },
+  "OMA741": {
+    "name": "741-4cf3c8a08f.lean",
+    "url": "https://raw.githubusercontent.com/lefttosolve2/open-math-agents/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean",
+    "sha256": "63bd32ca1c86083ac9c79985e537a24d12614d5c6453b4b6852b3de0d70f8b55"
+  },
+  "APNDefs": {
+    "name": "741-apn-density.lean",
+    "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/7862bf6a6976c26acb086b6b2cec12ad1d92ce5d/FormalConjecturesForMathlib/Data/Set/Density.lean",
+    "sha256": "ec15df51f6094464961c20dab4fad4dfb592520ea2b033ec783a44d0c6a9e867"
+  }
+}

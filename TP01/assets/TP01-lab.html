@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>证书与答案 · TP01 离线推演</title>
+<style>
+:root{--ink:#172e37;--muted:#425f68;--teal:#006d67;--tint:#e0f1ec;--red:#963a22;--pale:#fbe7db;--gold:#b88238;--rule:#d6dfdb;--sheet:#fffffc}
+*{box-sizing:border-box}
+body{margin:0;background:#f2f3ef;color:var(--ink);font:16px/1.72 "Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif}
+header{background:#103842;color:white;padding:28px 5vw 0}
+header>div,main,footer{max-width:1080px;margin:auto}
+.eyebrow{font:600 12px/1.5 "Noto Sans Mono",monospace;letter-spacing:2px;color:#a9d5cb}
+h1,h2,h3,.num{font-family:"Noto Serif CJK SC","Songti SC",serif;line-height:1.42}
+h1{font-size:clamp(26px,3.7vw,40px);font-weight:700;margin:9px 0}
+header p{color:#d1e4e2;margin:5px 0 22px;font-size:15px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{flex:1;border:none;background:transparent;color:#d3e2e2;border-bottom:4px solid transparent;padding:12px 8px;font-size:15px}
+nav button[aria-pressed=true]{background:#214a53;border-bottom-color:#e4b575;color:#fff}
+main,footer{width:90vw}main{padding:22px 0 10px}
+section[hidden]{display:none}
+h2{font-size:24px;margin:0 0 8px}h3{font-size:19px;margin:0 0 12px}
+section>p{max-width:960px;margin:4px 0 22px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:16px 0}
+.card{background:var(--sheet);border:1px solid var(--rule);padding:22px 24px;border-radius:9px;min-width:0}
+.grid .card{margin:0}
+.step{font-weight:700;font-size:13px;color:var(--teal);letter-spacing:1px;margin-bottom:4px}
+p{margin:9px 0}
+.muted,small,footer,details{font-size:14px;color:var(--muted)}
+button,select,input{font:inherit}button,input,select{accent-color:var(--teal);cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #cd883b;outline-offset:2px}
+fieldset{border:0;padding:0;margin:14px 0 10px;min-width:0}
+legend{padding:0 0 6px;font-weight:600}
+label.pick{display:flex;align-items:center;gap:10px;cursor:pointer;margin:5px 0;padding:9px 12px;border-radius:6px;background:#f4f6f4;line-height:1.55}
+label.pick:has(:checked){background:var(--tint);box-shadow:inset 3px 0 var(--teal)}
+input[type=checkbox],input[type=radio]{width:18px;height:18px;flex-shrink:0;margin:0}
+label.pick span{flex:1}
+label.pick b{color:var(--teal)}
+.verdict{font-size:19px;font-weight:700;margin:4px 0 8px;line-height:1.45}
+.yes,.no,.soft{padding:14px 16px;border-radius:5px;background:var(--tint);border-left:4px solid var(--teal);margin:12px 0}
+.yes .verdict{color:var(--teal)}
+.no{background:var(--pale);border-left-color:var(--red)}
+.no .verdict{color:var(--red)}
+.soft{background:#f1f2ee;border-left-color:#6a8384}
+hr{border:0;border-top:1px solid var(--rule);margin:20px 0 12px}
+select{border:1px solid #809995;padding:7px 12px;background:white;border-radius:5px;max-width:100%;color:var(--ink)}
+input[type=range]{width:100%}
+table{border-collapse:collapse;font-size:15px;width:100%;margin:14px 0}
+td,th{text-align:left;border-bottom:1px solid var(--rule);padding:8px 5px}
+th{color:var(--muted);font-size:.93em}
+tr.keep{background:var(--tint)}
+td[data-bit]{text-align:center;font:600 17px/1.4 monospace;color:var(--teal)}
+td[data-bit='0']{color:var(--red)}td[data-bit='0']::after{content:"0"}td[data-bit='1']::after{content:"1"}
+.rows td,.rows th{text-align:center} .rows td:first-child,.rows th:first-child{text-align:left}
+.positions{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+.positions .cell{text-align:center;line-height:1.4;padding:7px 0;min-height:62px;color:var(--ink);background:#f2f5f3;border:1px solid #cbd7d2;border-radius:6px;font-weight:700}
+.positions .zero{background:var(--pale);color:#782e10;border-color:#b9673b}
+strong{font-weight:700}
+.num{font-size:36px;color:var(--teal);font-weight:700}
+.inline{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+a{color:var(--teal);text-underline-offset:3px}
+summary{cursor:pointer;font-weight:600}details{border-top:1px solid #ccd6d4;padding:12px 0}
+footer{border-top:1px solid #ccd6d4;padding:16px 0 28px}footer b{color:var(--teal)}
+@media(max-width:760px){body{font-size:15px}header{padding-top:19px}header p{margin-bottom:13px}
+nav button{flex:1 0 44%;font-size:14px;padding:8px 2px}
+.grid{grid-template-columns:1fr}.card{padding:16px 15px}h2{font-size:21px}td,th{padding:7px 3px;font-size:14px}.positions .cell{min-height:54px}label.pick{padding:9px}main{padding-top:17px}.muted,details,footer{font-size:13px}}
+@media print{nav{display:none}.grid{grid-template-columns:1fr 1fr}.card{break-inside:avoid}*{print-color-adjust:exact}body{background:white}}
+</style></head>
+<body>
+<header><div><div class="eyebrow">TP01　 /　技术哲学研究　 /　离线推演</div>
+<h1>证书通过了，能接着说什么？</h1>
+<p>以 Erdős 第 741 题为例。每次只改变一项使用条件，观察哪些判断随之改变。</p>
+<nav aria-label="选择推演"><button aria-pressed="true" data-panel="scope">01　共同答复</button><button aria-pressed="false" data-panel="object">02　沿用原件</button><button aria-pressed="false" data-panel="trust">03　交叉复核</button><button aria-pressed="false" data-panel="choice">04　选择一格</button></nav></div></header>
+<main>
+<section id="scope"><h2>一次回答能给多少读者使用？</h2>
+<p>假如集合 A 的自和 A+A 有正密度，能否把 A 分成两份，让每一份的自和也有正密度？自和允许重复加数。一个合格反例既要满足母集条件，还须排除所有合格分割。</p>
+<div class="grid"><div class="card"><div class="step">01　指定受众</div><h3>读者会怎样理解“正密度”</h3>
+<div id="readings"></div>
+<hr><label for="witness"><strong>还要把哪个集合交给读者？</strong></label>
+<p><select id="witness"><option value="s">S　附件中的 SandorA</option><option value="a">A₀　Pauzner 原集合</option><option value="x">X　本报告的构造</option></select></p>
+<div class="muted">题录只要一个符号时可以不指定反例。这里另问所选集合能否担任共同反例。</div></div>
+<div class="card"><div class="step">02　核对两项承诺</div><div aria-live="polite" id="scopeJudgement"></div><div id="why"></div></div></div>
+<details open><summary>证据范围</summary><p>依据研究包中的 cases/741.md、741-five.md、741-exact.md 与 741-separation.md。这里把读法集合当成已选定的服务范围，未推断历史作者的唯一意图。公开文件分别有自然密度否定与上密度肯定的证明，不能据相同的题号互换。</p></details></section>
+<section id="object" hidden><h2>一条存在证明能告诉你原来用的是谁吗？</h2>
+<p>两份档案分别用 Z 和 X 证明同一个命题。存在完全二阶加法基 A，使它无法二分成自和都有界间隙的两色。现在只问原来的 A 能否继续作为自然密度版反例。</p>
+<div class="grid"><div class="card"><div class="step">01　设置原件与交付方式</div>
+<fieldset><legend>编辑手中的原件</legend><label class="pick"><input type="radio" name="origin" value="z" checked>Z　按 100 的幂划区</label><label class="pick"><input type="radio" name="origin" value="x">X　自和覆盖全部自然数</label></fieldset>
+<fieldset><legend>接收者实际拿到的材料</legend><label class="pick"><input type="radio" name="channel" value="proof" checked>只有 Lean 存在命题的证明值</label><label class="pick"><input type="radio" name="channel" value="data">对象连同证明，另有用途表</label></fieldset>
+<p class="muted">左栏是编辑视角。右栏只使用约定交付给接收者的输入。</p></div>
+<div class="card"><div class="step">02　接收者可以使用的依据</div><div id="received" aria-live="polite"></div>
+<table><thead><tr><th>仍可能的原件</th><th>原命题</th><th>自然密度反例</th></tr></thead><tbody id="models"></tbody></table>
+<p class="muted">在只交付证明值的情况下，更换原件不会改变接收者能作出的判断。加入可靠的原件索引便会改变输入。</p></div></div>
+<details><summary>技术边界</summary><p>T11 的 checked_equality 用 rfl 证明两份存在证明值相等。no_N 排除仅由此值恢复原构造用途的普通函数。源码、文件名、表达式语法、专家证词都可以是额外材料。保留对象不等于给出了任意集合的判定算法。</p></details></section>
+<section id="trust" hidden><h2>三位复核人都答是，还能追问谁？</h2>
+<p>同一个隐藏对象为 Z、S、X 中的一种。三处来源各核自己的一列，整次咨询至多一处可能任意出错。N 和 G 表示排除两色自和均有正自然密度或均有界间隙的分割。P 则表示可以两色均有正下密度。三者都指同一个母集。</p>
+<div class="grid"><div class="card"><div class="step">01　逐项记录收到的答复</div><div id="reports" class="inline"></div>
+<fieldset><legend>请 N 来源再核 G 列</legend><label class="pick"><input type="radio" name="again" value="-" checked>暂不补问</label><label class="pick"><input type="radio" name="again" value="1">答 1</label><label class="pick"><input type="radio" name="again" value="0">答 0</label></fieldset>
+<p class="muted">1 为是，0 为否。一个来源无论回答几次，失误位置保持固定，正常来源每次都如实回答。</p></div>
+<div class="card"><div class="step">02　与当前报告相容的行</div>
+<table class="rows"><thead><tr><th>原件</th><th>N</th><th>G</th><th>P</th><th>仍可能</th></tr></thead><tbody id="reviewRows"></tbody></table>
+<div id="decide" aria-live="polite"></div></div></div>
+<div class="card"><h3>至少还需几次二元答复？</h3><p class="muted">一般化到 n 类对象，每行恰好自己的那一列为假。这里是全部初答与补答中的最坏次数，实际问题的核查时间可以不同。</p>
+<div class="grid"><div><label for="n">对象种数 n　<strong id="nv"></strong></label><input id="n" type="range" min="3" max="40" value="3">
+<label for="t">需共同成立的条数 t　<strong id="tv"></strong></label><input id="t" type="range" min="1" max="2" value="2"></div>
+<div><table><thead><tr><th>提问范围</th><th>预先固定</th><th>按答追问</th></tr></thead><tbody id="cost"></tbody></table></div></div>
+<p class="muted">“新增来源”一行仍假设全体至多一处失误，且新来源不与原有来源共用失误原因。这些是制度设定，不是对实际研究者或仓库的失误率估计。</p></div>
+<details><summary>核查依据</summary><p>T33 的三个真实对象以 Review741.lean 核实。T34 对原有来源任意二分问题的固定与追问次数有形式证明，其他两行另有文字推导。程序直接按公式计算，不在浏览器内运行证明助手。</p></details></section>
+<section id="choice" hidden><h2>挑选哪一条真材料，本身说明了什么？</h2>
+<p>把五个具名集合各放入一份档案，读者知道恰有两份不能反驳自然密度版。把“不能”记为 0。若双方有可信约定，保管人只公开某一位和它的真值，就能传达全部五位。</p>
+<div class="grid"><div class="card"><div class="step">01　保管人所知</div>
+<p><label for="zeros"><strong>选取两个 0 的位置</strong></label>　<select id="zeros"></select></p>
+<div class="positions" id="given"></div><p class="muted">从 0 到 4 排成一个圆。两零相邻时公布前一位的 0。隔开时公布夹在中间的那个 1。编号也携带信息。</p>
+<fieldset><legend>交给读者</legend><label class="pick"><input type="radio" name="rule" value="use" checked>一格真值，并信赖选取协议</label><label class="pick"><input type="radio" name="rule" value="drop">只信这格为真，撤回对选取的信赖</label><label class="pick"><input type="radio" name="rule" value="mix">混入另一条真记录，抹去初选标记</label></fieldset></div>
+<div class="card"><div class="step">02　从材料还能还原几张表？</div><div id="candidates" aria-live="polite"></div>
+<table class="rows"><thead><tr><th>两零位置</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead><tbody id="left"></tbody></table>
+<p class="muted" id="explain"></p></div></div>
+<details open><summary>改变的是哪项信息</summary><p>混合时两条都真，且知道第一人遵守协议，唯一丢失的是哪一条由他选出。若保留标记，新增真材料不妨碍恢复。T35 的一般定理还允许限制信赖撤回前后各能剩下多少候选。</p></details></section>
+</main>
+<footer><b>TP01　 /　证据与可用性</b>　·　四项推演均为本地计算。无联网调用，不保存选择，不记录访问。数学结果与假设场景分别见研究包的 cases 和 method 目录。</footer>
+<script>
+
+"use strict";
+const el=id=>document.getElementById(id);
+const radio=n=>document.querySelector('input[name="'+n+'"]:checked').value;
+const show=(id,html)=>{el(id).innerHTML=html};
+const card=(type,label,why)=>'<div class="'+type+'"><div class="verdict">'+label+'</div>'+why+'</div>';
+const bits=a=>a.map(b=>'<td data-bit="'+b+'" aria-label="'+b+'"></td>').join('');
+const R=[
+ ["n","自然密度","极限存在且为正","否"],
+ ["l","下密度","下极限为正","否"],
+ ["u","上密度","上极限为正","是"]
+];
+show('readings',R.map(([id,name,desc,sign])=>'<label class="pick"><input id="r'+id+'" type="checkbox" '+(id!=='u'?'checked':'')+'><span><strong>'+name+'</strong><br><small>'+desc+'</small></span><b>'+sign+'</b></label>').join(''));
+const W={
+ s:{name:'S',n:'自和是全部自然数，任何二分都不能使两个自和的自然密度均存在且为正。',l:'存在使两个自和都有正下密度的分割。分割障碍不成立。',fits:'n'},
+ a:{name:'A₀',n:'母集自和的下密度为 1/8，上密度为 1，没有自然密度，不能充当自然密度版的反例。',l:'母集自和的下密度为 1/8，且每个二分至少一色自和的下密度为零。',fits:'l'},
+ x:{name:'X',n:'X 的自和覆盖全部自然数。分割后至少一色自和的下密度为零，因此无法都具有正自然密度。',l:'X 的自和覆盖全部自然数，且任意分割至少一色自和的下密度为零。',fits:'nl'}
+};
+function scope(){
+ const a=R.filter(([id])=>el('r'+id).checked);
+ const y=W[el('witness').value];
+ if(!a.length){show('scopeJudgement',card('soft','请先选一种读法','没有受众时不作推断。'));show('why','');return}
+ const same=new Set(a.map(r=>r[3])).size===1;
+ const ok=a.every(([id])=>y.fits.includes(id));
+ const q=same?'可以共答“'+a[0][3]+'”':'必须分项回答';
+ show('scopeJudgement',card(same?'yes':'no',q,a.map(r=>r[1]+'版答'+r[3]).join('，')+'。')+
+ card(ok?'yes':'no',y.name+(ok?' 可以作共同反例':' 不能作共同反例'),ok?'所有选中的前提与分割障碍都成立。':'请检查下列分支。'));
+ show('why',a.map(([id,name])=>'<p class="muted"><strong>'+name+'　</strong>'+(id==='u'?'上密度版有一般性肯定证明，任何集合都不能成为它的反例。':y[id])+'</p>').join(''));
+}
+function identity(){
+ const keep=radio('channel')==='data',a=radio('origin');
+ const rows=['z','x'].filter(z=>!keep||z===a);
+ show('received',keep?card(a==='x'?'yes':'no',a==='x'?'可以沿用 X':'不能沿用 Z',a==='x'?'两色自和都要有正自然密度的要求受到阻碍。':'Z 有一项分割，使两色自和的自然密度都是 1。'):
+ card('soft','原件用途尚不能确定','两个原件都满足存在命题。它们的存在证明值在 Lean 里定义相等，但自然密度用途相反。'));
+ show('models',rows.map(z=>'<tr><td>'+z.toUpperCase()+'</td><td>满足</td><td>'+(z==='x'?'能':'不能')+'</td></tr>').join(''));
+}
+const letters=['N','G','P'],objects=['Z','S','X'],line=[0,1,2].map(i=>[0,1,2].map(j=>Number(i!==j)));
+show('reports',letters.map((name,i)=>'<label>'+name+'　<select aria-label="'+name+' 的初始答复" id="v'+i+'"><option>1</option><option>0</option></select></label>').join(''));
+function review(){
+ const a=line.map((_,i)=>Number(el('v'+i).value)),q=radio('again');
+ const live=line.map(row=>line.some((_,d)=>row.every((v,i)=>d===i||a[i]===v)&&(d===0||q==='-'||Number(q)===row[1])));
+ const common=letters.filter((_,i)=>line.every((row,j)=>!live[j]||row[i]));
+ show('reviewRows',line.map((row,i)=>'<tr class="'+(live[i]?'keep':'')+'"><td>'+objects[i]+'</td>'+bits(row)+'<td>'+(live[i]?'是':'否')+'</td></tr>').join(''));
+ show('decide',!live.some(Boolean)?card('no','报告冲突','当前组合无法用至多一处失误来解释。请复查制度前提或输入。'):
+ common.length?card('yes','可以交付 '+common.join('、'),'仍可能的每一行都支持列出的判断。'):
+ card('soft','没有共同可交付的判断','每两行都能共用一句，三行合在一起却没有共同句。'));
+}
+function prices(){
+ const n=+el('n').value;el('t').max=String(n-1);
+ const t=+el('t').value,r=n-t;
+ el('nv').textContent=n;el('tv').textContent=t;
+ function cost(rule){let b=0;while(rule(b)>r*2**b)b++;return b}
+ const fresh=cost(b=>n);
+ const matrix=[['原来源，只问原列',n===3&&t===2?3:t,t],['原来源，任意二分',cost(b=>n+b),cost(b=>n+1)],['新增来源，任意二分',fresh,fresh]];
+ show('cost',matrix.map(row=>'<tr>'+row.map(z=>'<td>'+z+'</td>').join('')+'</tr>').join(''));
+}
+const book=[];
+for(let i=0;i<5;i++)for(let j=i+1;j<5;j++){
+ const a=[0,1,2,3,4].map(z=>Number(z!==i&&z!==j));
+ const m=a.findIndex((v,t)=>v===0?a[(t+1)%5]===0:a[(t+1)%5]===0&&a[(t+4)%5]===0);
+ book.push({a,zeros:i+'、'+j,m:[m,a[m]]});
+}
+show('zeros',book.map((o,i)=>'<option value="'+i+'">'+o.zeros+'</option>').join(''));el('zeros').value='1';
+function choose(){
+ const x=book[+el('zeros').value],u=radio('rule');
+ const fits=(a,m)=>a[m[0]]===m[1],eq=(m,n)=>m[0]===n[0]&&m[1]===n[1];
+ let sent=[x.m];
+ if(u==='mix'){
+   const partner=book.find(y=>y!==x&&fits(x.a,y.m)&&fits(y.a,x.m));
+   sent.push(partner.m);sent.sort((a,b)=>a[0]-b[0]);
+ }
+ const worlds=book.filter(y=>sent.every(m=>fits(y.a,m))&&(u==='drop'||sent.some(m=>eq(m,y.m))));
+ show('given',x.a.map((v,i)=>'<div class="cell '+(v===0?'zero':'')+'"><small>位 '+i+'</small><br><b>'+v+'</b></div>').join(''));
+ show('candidates','<p>'+sent.map(([i,v])=>'第 '+i+' 位为 '+v).join('，')+'</p><div class="inline"><span class="num">'+worlds.length+'</span><strong>张表仍然可能</strong></div>');
+ show('left',worlds.map(y=>'<tr><td>'+y.zeros+'</td>'+bits(y.a)+'</tr>').join(''));
+ el('explain').textContent=u==='use'?'接收者由所选位置及真值共同确定两格 0 的位置。':u==='drop'?'每张与这条事实相容的表都须保留。该条目的真假没有改变。':'两张表均能给出所见的两条真话，但各自的初选记录不同。';
+}
+function redraw(){scope();identity();review();prices();choose()}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('nav button').forEach(v=>v.setAttribute('aria-pressed',String(b===v)));
+ document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==b.dataset.panel);
+}));
+document.querySelectorAll('input,select').forEach(x=>{x.addEventListener('input',redraw);x.addEventListener('change',redraw)});
+redraw();
+</script>
+</body></html>

@@ -1,0 +1,186 @@
+# Gap
+'TP01.Gap.geom' depends on axioms: [propext, Quot.sound]
+'TP01.Gap.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Gap.gaps_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Gap.gaps_subset' does not depend on any axioms
+'TP01.Gap.all_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Gap.count_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Gap.band_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Gap.no_band_for_any_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Zone
+'TP01.Zone.special_bad' depends on axioms: [propext, Quot.sound]
+'TP01.Zone.halves_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.exact_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.exact_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.recorded_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.midpoint_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# ZoneRatio
+'TP01.Zone.worst_scales' depends on axioms: [propext, Quot.sound]
+'TP01.Zone.uniform_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.centered_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Zone.forced' depends on axioms: [propext, Quot.sound]
+'TP01.Zone.obstruction' depends on axioms: [propext, Quot.sound]
+
+# Rank
+'TP01.Rank.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Rank.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Rank.two_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Rank.run_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Rank.block_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Bases
+'TP01.Bases.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Bases.excludes_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Bases.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Bases.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Bases.lower_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Bases.lower_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Bases.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# FiniteTransfer
+'TP01.FiniteTransfer.transfer' depends on axioms: [propext, Quot.sound]
+'TP01.FiniteTransfer.extend_gap' depends on axioms: [propext, Quot.sound]
+'TP01.FiniteTransfer.pad_gap' depends on axioms: [propext, Quot.sound]
+'TP01.FiniteTransfer.pad_exact' depends on axioms: [propext, Quot.sound]
+'TP01.FiniteTransfer.eventual_iff' depends on axioms: [propext, Quot.sound]
+'TP01.FiniteTransfer.zero_iff' depends on axioms: [propext, Quot.sound]
+'TP01.FiniteTransfer.two_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# BaseCount
+'TP01.Common.hit_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.miss_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.hit_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.complete_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.sparse_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Frequency
+Frequency.lean:6:0: warning: 
+'Mathlib.Data.Real.Archimedean' has been deprecated: please replace this import by
+
+import Mathlib.Algebra.Order.Archimedean.Real.Basic
+'TP01.Common.dist_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.pos_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# SignTransfer
+'TP01.Common.ceiling_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.often_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.bound_transports' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Peak
+'TP01.Common.peak_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.peak_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Seven
+'TP01.Seven.sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Seven.twice_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Seven.seed_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Seven.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Seven.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Seven.one_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Seven.light' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Design
+'TP01.Exact.RParam_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.scale_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.coeffPair_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.linForm_hub_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.hub_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.GadgetK_subset_Ico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.exists_cfg_of_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# StageX
+'TP01.Exact.stage_le_m' depends on axioms: [propext, Quot.sound]
+'TP01.Exact.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.full_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.small_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# AllX
+'TP01.Exact.choose_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.make_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# LightX
+'TP01.Exact.shifted_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.bucket_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.bucket_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# DigitX
+'TP01.Exact.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.dirty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.dirty_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.other_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# CountX
+'TP01.Exact.col_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.col_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.marked_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.mark_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# ClassifyX
+'TP01.Exact.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# FiberX
+'TP01.Exact.fiber_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# EstimateX
+'TP01.Exact.support_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.both_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.old_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# ExactX
+'TP01.Exact.contradict_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.fixed_colour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.exact_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.one_object_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# OscillateX
+'TP01.Exact.colour_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.owns_blue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.bridge_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.high_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.low_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.explicit_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# PredicateCount
+PredicateCount.lean:20:71: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+'TP01.Common.count_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# RankAPI
+'TP01.Common.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.double_set' depends on axioms: [propext, Quot.sound]
+'TP01.Common.split_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Common.literal_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# ConsequencesX
+'TP01.Exact.gaps_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.univ_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.univ_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# ProfileX
+TP01.Exact.controlled_example :
+  ∃ A T O,
+    A + A = univ ∧
+      Osc A ∧
+        A = T ∪ O ∧
+          Disjoint T O ∧
+            Osc (T + T) ∧
+              Osc (O + O) ∧
+                ∀ (U V : Set ℕ),
+                  U ⊆ A → V ⊆ A → Disjoint U V → liminf (ratio (U + U)) atTop = 0 ∨ liminf (ratio (V + V)) atTop = 0
+'TP01.Exact.basis_osc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Exact.controlled_example' depends on axioms: [propext, Classical.choice, Quot.sound]

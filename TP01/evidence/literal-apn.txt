@@ -1,0 +1,37 @@
+# Triple26
+'TP01.Text26.Formula.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Formula.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Formula.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Formula.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Apart26
+'TP01.Text26.huge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.not_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.share' depends on axioms: [propext, Quot.sound]
+
+# APNDisjoint26
+APNDisjoint26.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+'TP01.Text26.another' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.interval_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.release_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]

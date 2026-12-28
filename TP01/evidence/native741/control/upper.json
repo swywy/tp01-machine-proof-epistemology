@@ -1,0 +1,52 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "project": "registry",
+  "file": "Upper741.lean",
+  "edited_file_sha256": "9a5d222f31a893a6dd1fda256ce0cab854200289ad8ebba9d06ee9a680deef77",
+  "assembly": {
+    "original_source": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean",
+    "source_sha256": "b330a0789b379fc6a2aa8e6f548f83aee85a0dc405bb0300d2a8084775e60c4f",
+    "lines": [
+      [
+        1,
+        34
+      ],
+      [
+        62,
+        238
+      ]
+    ],
+    "replacements": [
+      [
+        "FormalConjectures.Util.ProblemImports",
+        "FormalConjecturesUtil"
+      ],
+      [
+        "@[category research solved, AMS 5]\n",
+        ""
+      ],
+      [
+        "answer(True)",
+        "True"
+      ],
+      [
+        "open scoped Pointwise",
+        "open scoped Pointwise Classical"
+      ]
+    ],
+    "upper_statement_sha256": "95cfc513c782cce4f469596af55ed131b82a85993d57b567398cb262fac268ee"
+  },
+  "inspected_targets": {
+    "Erdos741.erdos_741.variants.upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Upper.solved": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "log_sha256": "575ca0337b42a26e8ad438737a971e9cffa80d9a41d07d7a56e218ecc603a8dd"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "APN846",
+  "part": "whole",
+  "source": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_846.lean",
+  "source_sha256": "47f77fbc9646be4c1c58ae5713c7dcbee610f8b006e049f4f6c74ebc6159d227",
+  "test_sha256": "437a3cc8d9b39f6fbe9698a6730e7a2ff9b41f7f2821c5aa3cd3a7a8d8cb35e4",
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "environment_manifest": "d5f3544a12eb2b6ae6913524e16b0e62cad4ca279d0cfa89e4d4bd5c467bffd5",
+  "warning_count": 218,
+  "sorry_warnings_in_entire_test_file": 0,
+  "target_axioms": {
+    "Erdos846.target_theorem_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.checked846": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

@@ -1,0 +1,804 @@
+path	bytes	sha256	rights_group	role	basis	archive_status	corresponding_file
+.gitattributes	100	c0b847646be16b9ce88f15541c90cb591c3ab46f3b6556bc1c55237bb7edb637	INDEX	distribution integrity	VERIFY.md	edition	
+CHANGELOG.md	5920	31b572f7f4ade18cebe8846c5a410ae4b4d9eba0f406ba961e1411ab5fca924f	TP01	edition documentation or scripts	README.md	edition	
+CITATION.cff	1153	cc571ad4e7d8d046ed25e42fb4602feb07a58a87b5594de4cb4e9967063f2cdd	TP01	edition documentation or scripts	README.md	edition	
+GUIDE.md	9154	143b2c9548de0c6251a5adb8472c3c859940ecd22322448df3e68ded502ffcd8	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/README.md
+NOTICE.txt	4252	3154d160d23dfb101ed1b321f29c6d29b8c4db6da308eff5eab2df2b8b24b8ea	NOTICE	attribution or terms	RIGHTS.md	English counterpart	TP01/NOTICE.txt
+PAGES.md	12018	cba133be8380d634ba0dcc4295a24f894b35de10c6c02a27011e8c88e120a838	INDEX	page concordance and selected queries	scripts/pages.py	edition	
+README.md	7303	e609a853c7f8495bb8a5f0a8aaad30884c3db7bbeb0dfd1300017ed9ff179a39	TP01	edition documentation or scripts	README.md	edition	
+REPRODUCE.md	14417	2b9ef3b89cd12d15d355f98491ae91c839f78b23fe9952ee24b8241380bd2c2b	TP01	edition documentation or scripts	README.md	English counterpart	TP01/REPRODUCE.md
+RIGHTS.md	9260	b040711138d01292011192066219c1dfcd36cb998b513fc0da49d3764eceb898	NOTICE	attribution or terms	RIGHTS.md	edition	
+SHA256SUMS			INDEX	distribution integrity	VERIFY.md	edition	
+TP01/LICENSE-Apache-2.0.txt	11358	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	NOTICE	attribution or terms	RIGHTS.md	preserved	
+TP01/MANIFEST.sha256	62790	d73b73d18d8b3df02dc2dc2bbc33d05c20f6a2b1ce7a73a2a3f471e59299ffa1	INDEX	distribution integrity	VERIFY.md	public checksums	
+TP01/NOTICE.txt	3514	13629ccdfdfbaeba3bdf6938ff6d66b9b2340eaf19097625970d78233e84b865	NOTICE	attribution or terms	RIGHTS.md	public-edition note	
+TP01/README.md	7315	a287572ab0ab9d886305f60b74107e910cf26313d3fd2c8c0708b8f55a627896	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/REPRODUCE.md	12048	1509793bb8ba93ac1411b073733e6d40816081d9530e0e1e7d0e691f2644f338	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/argument/answer.md	19471	9d6ad83b9223e7b1ca61fbf964cc3e893496a4bb1dbbe10071c858991ebea0d4	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/argument/dispute.md	32018	d6b4f7e7dc225d0d204b97a36a263672e7675572bd470fd72576a03b8078b0bf	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/argument/experiment.md	6112	79f32b3a4b38f58380ee265dba07cb66dd1a79692f64bd9c2e4bbccceeb5e759	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/argument/stimuli.json	3318	7e829ec86743061f4b4ed38a23801e53fc4392fda51934068f7d576f81877a99	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/assets/TP01-lab.html	19676	ac7157d8fc775d71ac4994b5dde0eb175ab8ce208f258f19c6cb0753dc97af33	TP01	offline experiments	TP01/verification/	preserved	
+TP01/assets/TP01-reader.html	4846386	97b334f621f4bb305172f25b00e5dc3c38bae21fbac760d545f7eb1e881a435e	MIXED	offline reader with quoted outputs	NOTICE.txt and audit/upstream.tsv	rebuilt reader	
+TP01/assets/TP01.bib	32586	642f167f336eb9f191c0b164e3451624db402446c5c800e2ffffdfa4431f38bd	REFERENCE	source catalogue	assets/sources.jsonl	preserved	
+TP01/assets/TP01.csl.json	60319	e097cbef993f3a4145cdb00fb55a27db8be58758713f0da19210d5ab9a43ff59	REFERENCE	source catalogue	assets/sources.jsonl	preserved	
+TP01/assets/claims.jsonl	26153	e36879434ee67637a01792d09c6ca28002a09e5fad39b2c9c494833b6ac905c3	INDEX	research catalogue	assets/contents.md	preserved	
+TP01/assets/claims.md	30666	6fda6de3e4c6674f6a9d6c998d9bbba34bdc01d5c840d62859421d19ffebefd0	INDEX	research catalogue	assets/contents.md	preserved	
+TP01/assets/contents.md	6226	be2184797a18d8ff53bd81a7a215835210c34936ec21fd7a0bd10397c59834b0	INDEX	research catalogue	assets/contents.md	preserved	
+TP01/assets/notes.jsonl	30689	fbd7cd580306540ed1be7fe86e124b3c68f1e0cac1eb2e4a52b22ad53642ab58	INDEX	research catalogue	assets/contents.md	updated log hash	
+TP01/assets/proofs.jsonl	589441	916847498bff5011072c839c4beb3bcf2916dfe36b132f4f79fb50e80b02e307	INDEX	research catalogue	assets/contents.md	preserved	
+TP01/assets/sources.jsonl	88166	3350f38526f39f2b4a5d8825f3ed74016910aad4e832566a34bfaaa41725f9c7	REFERENCE	source catalogue	assets/sources.jsonl	preserved	
+TP01/assets/sources.md	42125	ec6e37a47fc82fe8d7f0cd89565eb47d22d06b7e8139a271858c8c7abf4f9214	REFERENCE	source catalogue	assets/sources.jsonl	preserved	
+TP01/cases/12.md	10230	d4cca26f74c2c32c123580795a3527bcd8e36cc996b1c7ad55abf8a61c7bd98d	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/125.md	10972	1bbab4aeaf672cd2c6e147da17a9c425ae7f113a55ea1edef54376e4b2079b92	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/26.md	7537	81ac981f32dc7892d8e444d447c05494bddc1479c8969c8f043dd68c8daaa151	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/741-automaton.md	3796	3efac4896817d1ebd01076c0bdaa3832ca4228d3ee81f3d1dd390dcb8e414024	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/741-basis.md	9841	9f9112b1bd3a23583993588716c7582742ecd70b6bd3652fbee374ff7f125403	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/741-common.md	12081	1f6a24233d0742ee803086cf6e1ec106b36e1d888af01add9a7b1364480490e5	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/741-exact.md	12168	f57301d515bec3f1097feed8c6ad0176f1c0e3f384212a782bc44aef3a1ec0dd	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/741-five.md	7995	a9f1f19f0940e2bc2c82983b1fb2ae6d2ebad8f60fff4b6d5a34a0eeeb57d88b	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/741-lower.md	12392	835a48e040d2acafd4f1d41a2bf6a8960128396d538249e703992966f7ac8844	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/741-provenance.md	13595	9b10854798bcd00065d39af1a613bf2f256df28ad3a3728dc27bf23efa7b1fa3	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/741-separation.md	9059	5cc3351001d8ca871affc55d41a13b2627966b7d171351621d589e90cea78e95	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/741-spectrum.md	13059	8659114f84011dc041ae023ec02597fd5b23d004f1b93e7f7cdb6b88e3910dbe	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/741.md	13254	dba08c30d73018d11390241629c5a4d4046c3e9913782e82523350f9a792e003	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/cases/corpus.md	5977	bf94c1d55824f5c009814e0e5a21677692d40df219cf2363f6b6427191f7a1ef	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/evidence/26-article.json	1512	aeff20b8bb23c94d4841ae88a8566dee7c6b4371b9808d40b95a2eec320dbf83	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/26-controls.json	535	7e332982eb9ef3563e41be958580f02cb4841d17c3ce70fd672c6e9ac1b4cb97	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/26-controls.txt	2502	fb8ddd2a0a033f16da101a6c26a6061c9b32c95cdd62cc3bc039aa8b57a108b1	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/26-cross.json	825	23d98926258e49a14f0ad9e842151f1cdee13f6fca3dd6799c793065fa2cac0c	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/26-merge.json	801	fdb4200173a0ded05f3dd0adbcfda38457faa39d06cc751b18b169dd814e8db5	REFERENCE	textual checks and version history	cases/ and audit/upstream.tsv	preserved	
+TP01/evidence/26-native-diagnostic.json	1237	69cd5bc8ad222f435cc961e668afea14d446b6db87dd58337f5f08b08b541918	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/26-native-diagnostic.txt	19901	02c1746926217278e25d314346079709662eb4b82c7279d57e386589933b2ef6	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/26-pins.json	1568	515f59426b53a865ed979786d13b9c396e19ce9ec9d25722a39a35efd8521fb0	REFERENCE	textual checks and version history	cases/ and audit/upstream.tsv	preserved	
+TP01/evidence/26-registry.json	941	687fc8d5d57b4fcaab40ae505e60b0f9912845ade20d2a6f5ce2515e70b2d619	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/26-registry.txt	1807	b49df216b58a1d18d67bac21fb90f5303843a9185afa6391615e70296ca0ca8a	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/427-rechecked.json	6567	035c385933bb7d645607c2b26f5157c9e4f09af2af97f401d735c3a91da104fb	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/741-alignment427.json	4064	8233e11c22e716a386d869824a6d47c5ed21c97066e92ff4f8fdccf4da9c76f4	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/741-alignment427.txt	176	ba302e6bdf0bb95453fd8bfc9368bb972d429c41e1577fd87f7a00eb77d0b40f	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/741-lineage.json	1285	e665906d851bb08d15ffb095350ca4738634f01710c67c2e9a717eeb847d10d6	REFERENCE	textual checks and version history	cases/ and audit/upstream.tsv	preserved	
+TP01/evidence/741-objects.json	12622	a8873f607e59661fb987cd76bec0cec72c6d5b1e3e87c8023a18c454a9ceca55	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/741-objects.txt	16726	91cc10557c2784a97ed454970613cdf0180175ba4db3ec899056cdd6f8522ef1	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/741-records.json	2143	b8ac0399bfadcc3316d645dc6c7c4fa76dd7e815302a770aa8b97bac9fe62e60	REFERENCE	textual checks and version history	cases/ and audit/upstream.tsv	preserved	
+TP01/evidence/builds/427.log.gz	108996	9213645dfe5e39b242bd0269ff1c1dfc6c7e845fac747b3d783ea6d2464e07eb	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/builds/433-projects.log.gz	4861	93a5cf1aa2009ee89b820062bb61c8b18e5e68809a1865b719f2cd0b4ed55dc8	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/builds/433.log.gz	123581	54c76f38d31bf68e4a07a3297a2c94755e8b97f8a99ed0cb992aa6200abafc67	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/builds/recheck427.log.gz	5717	140c957c84988a80bb048528ef11a3cf043209e0e4a5d732207bce23aa52e041	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/builds/recheck427plus.log.gz	430	b8ec3c7f1e6a7e59faa4ca764061db6bc49a6e91a5219cd8aed32e6127798c0e	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/builds/recheck433.log.gz	1148	506208fe79b63d8c64dcb1337a31577b0dd26eba72277b36c749e8da492270a0	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/choices-12.json	7420	31d3d136a70a2d84f4c49ce3ea6882907ec403a7ffff409bd9709567ea9b1876	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/consult.json	6783	dd7b47cffb920d863387c520f234cb9bec86d4c63b7fb7a6c215909e62242932	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/consult.txt	3302	bb73beb0131e5817b991a4f50a6f1f479a5b463f02bb36913db506793a3813d3	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/corpus.json	13727	9f60d6092462fa98c73eb0f73d0b792553200aa7d0c4c42929d8b96d06900cfd	REFERENCE	textual checks and version history	cases/ and audit/upstream.tsv	preserved	
+TP01/evidence/disclosure.json	3634	bf4bace687f6195d2b6f78c835f2696b419bb0df36c041c160d11218f6e476e3	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/disclosure.txt	1730	b3f4eb573e2da7b2db009f40456eaabbd3af0dc1d91ccd0a9692ffbe5cbf20ea	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/disclosure741.json	6742	7af2ea3a8a624df1f9d9e72afa23213b5c708d2f156d8bae110ee881a071cd0c	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/disclosure741.txt	1861	0bad09c5786a8f1d6e81ddcf8482e06519d5fb27079b8f2fbcd96df390628b95	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/edge.json	19544	d03e3449978296aa7d9c091c6dc07a515c822b1c1dffa1b7a6bd36bb4574a400	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/edge.txt	58412	065f8e3f5ad5d9e16027f7873cc44afdb369d40384b2570038b3e75fc95adf2d	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/extensions-core.json	39999	0250ce6ce8b02896f528d7a716db46cf812f70700bf263fee393851964528a9b	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/extensions-core.txt	40673	1b50985045060d9338bc414cc942cf975ca2cce16b9373824a52cbf652659bdb	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/extensions.json	77026	0641d0112cee0c7b243fcd8080a8981bd0c1aea3f23c9e2bd0262fe87c7c1898	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/extensions.txt	81744	2d6476e5d2958a9f6a3e75b247891e4b0da173ec9072ca04722cf74607207f3b	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/finite.json	15695	1c87ad248da6e3655ed8831bb59a4cd9d398713d5c6eaae7f79646a24dd27115	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/finite.txt	53391	5109726de555ecb2fc9edf42de01edf17ac12a7be5e26fb5489b2c93c5716aee	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/history/13-early-logs.txt	5247	21e32a9feb3b87b0e58d864e246e81c984675f93f533caad6bd67395736b32f6	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/history/conditional-warning.txt	484	0de83c9f839e3771d70dc754c2a4dd4e551f394a712070ec4060cf9f3f498198	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/history/conditional.lean.txt	5559	f7806088dc4221463808abff0ec2154784b6ded559826e5b5bd93f742a3ceb16	MIXED	conditional trial using APN12B	audit/upstream.tsv (APN12B)	attribution appended to intact historical input	
+TP01/evidence/joint.json	4926	e6cf37610a36879cf8346a83b8153bffebb6b1556eb941643ce0f8389a37d8bd	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/joint.txt	2889	81e4c62deb0ae5ebed92dceef0237ddbbddbb6bd589109afe26e32fa3e807e16	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/joint741.json	7592	39e59ffa6b1342a04c4a183928376beacb949e5024ec4ea75a675795732d699c	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/joint741.txt	2474	b505a2f6b33d77c597ff0e4b61209d6499180049e21d1cbbd74795b4d2f30918	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/lab-tested.json	369	547c60358aeefbc7798fda2820cf00ba7bc510e4203136919b2e483594bbbfc2	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/lean-axioms.txt	16149	a0495920007ea0fc804fa8ba0966e30f99c9944c32473013d17d263f98e8c6f3	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/lean-checks.json	4258	f2055d7cad11c4cfebcf6a1f9b66af53f35166c8f7fd632f607606dd01d4f030	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/literal-apn.json	2651	8c5eda016971f554414332b5d8963ba37ddca3eafff7656733baa1f82a5e1c4e	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/literal-apn.txt	1962	2970bea0b0e1f5ebd673cd6ccb2e5efb9a88abb460f10e6b4ae8adb35beda251	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/literal-april.json	8457	2e294dc4e77b28e5940deed00b998f968ecfd2d659be6f6079e2bb52c865c3b5	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/literal-april.txt	23375	e9917e92c2dc6265d0c92de1e3420a58fdf12234b087ad8802a44dc433cc8629	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/naming-examples.json	9805	ffbdc0444e0475efcf11a4bd2d6b7cb3de991fb6b6bf5795bc4dad46a2adf399	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/naming.json	3337	d6f6e01ed1531311fe8ed8b228e09b0943fb128d1fb30ca89c7e0a108cb39c04	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/naming.txt	2724	ba2026b3b8504ac40a8294419f42e5e216224132d10033717698108ef4cd5f38	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/matching.json	856	b4eb1980b81d0225034c256e8caa136e1ab1d9fe556f516a296b649ba3307378	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/matching.txt	74	7f5aa7483446903a3f3103fca398dd25e80df6a487256fb67be75f703772dc21	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/object-origin-legacy.json	4177	00e2937485948ec5f2767c56f72a478f0be97afa7cd9c031d53a3763d16f01bf	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/object-origin-legacy.txt	203	c43c5f3b53f0651197e85d865645aaacae83f2d8e8702756b27647aad61f9250	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/object-origin-module.json	4177	13e76c778a4bf986f0c29253eea510b33cf34a2427037f7fc7650be12e9d6cda	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/object-origin-module.txt	203	c43c5f3b53f0651197e85d865645aaacae83f2d8e8702756b27647aad61f9250	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/object-port-all.json	4176	497466128ba230fa06ef7934d620096ffd0911a1fc1b6b688743c0708e0e65b1	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/object-port-all.txt	203	c43c5f3b53f0651197e85d865645aaacae83f2d8e8702756b27647aad61f9250	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/object-port-legacy.json	4179	1def342c296702f746db6cc0e58b21d8534b7dca26bdfce9d00ce37f285f810d	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/object-port-legacy.txt	203	c43c5f3b53f0651197e85d865645aaacae83f2d8e8702756b27647aad61f9250	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/object-port-module.json	4179	fd133eba96e19cce4fb547f9893a1ecc64faeb5cdbaf190d146bf383b4883381	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/object-port-module.txt	203	c43c5f3b53f0651197e85d865645aaacae83f2d8e8702756b27647aad61f9250	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/object-port-regular.json	4180	5cc896652b5aeee1e7ca9f17e9ca52e7316c5d97f3000c90ba7f4f68cd7d5b4e	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/object-port-regular.txt	203	c43c5f3b53f0651197e85d865645aaacae83f2d8e8702756b27647aad61f9250	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/origin-legacy-graph.json.gz	33574	089c77cea0eaa98a4a15b0cd200f98ca5993edb9b0c9e9167dc395bfa29deb83	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/origin-legacy.json	1358	0b87b80f6b6e184a101ea107912a221077e7a1676e18c8e20e439395d9f167d8	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/origin-legacy.txt	574	76f19743ff9ce565656e99f7218f79ac92b9accb8d3b554835a100b08a7a56de	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/origin-module-graph.json.gz	28114	125e52dcc67ac77a4e1f2ea89e9788ffcef74fd4983ff7a0335fbd2039453aa9	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/origin-module.json	1358	e02876f50ec42051fef1f09b14665e70dbe061b8b2034ae5ce9b7bfa5c254e66	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/origin-module.txt	574	76f19743ff9ce565656e99f7218f79ac92b9accb8d3b554835a100b08a7a56de	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/port-all-graph.json.gz	28370	60846fd071ab722d140b93557398ea6d1508d0079953db0c9d03c282b548b959	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/port-all.json	1357	f3b5246371bf951c2523e335323d7399c6d79f87c27a401a8b3d8c3c1f86af6b	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/port-all.txt	666	236d564893d5089eb4a5a04f83022611b75d8e2449ea39fc201131a8e3160395	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/port-legacy-graph.json.gz	33574	089c77cea0eaa98a4a15b0cd200f98ca5993edb9b0c9e9167dc395bfa29deb83	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/port-legacy.json	1360	45de302c15b5b1d399f1c5af9a20567ebf2ba2944f669b4eba1b2418b889f9db	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/port-legacy.txt	574	76f19743ff9ce565656e99f7218f79ac92b9accb8d3b554835a100b08a7a56de	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/port-module-graph.json.gz	28114	125e52dcc67ac77a4e1f2ea89e9788ffcef74fd4983ff7a0335fbd2039453aa9	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/port-module.json	1360	c3e8b5022a9b0b0c699f314665720d81fbf094ee8f76dd5a8a629360273305b7	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/port-module.txt	574	76f19743ff9ce565656e99f7218f79ac92b9accb8d3b554835a100b08a7a56de	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/port-regular-graph.json.gz	28114	125e52dcc67ac77a4e1f2ea89e9788ffcef74fd4983ff7a0335fbd2039453aa9	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/port-regular.json	1361	6d8aeafd7dc091a2a7a20b14eca3788edddfd558fe95c7318d492933ac1395a7	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/port-regular.txt	730	1ed8611577eb2380a7de41a5c5c6d4b7f96bd35ab9403c889c586c948738c960	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/summary.json	13523	33cbbf171adbb4364cac93c65bda813c92ee1e475409ccab59bfb41303a49368	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/switched.json	905	606f41690937931d9525151d28271e8e1fa2b63636258e945fb1f6b83d91f21b	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/switched.txt	829	815bc7bd032d0dbd07e56fc18ace9a24c6b9fb0903b5653ef8653dfc33ccaf39	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/upper.json	1422	d06f113d083edf11a2f4031be3ff33bae9d5269fe4705367ebf5b4cbc8ab4472	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/control/upper.txt	3581	575ca0337b42a26e8ad438737a971e9cffa80d9a41d07d7a56e218ecc603a8dd	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/frontiers-compared.json	14840	b11c5b09498acb139bce892add5c8a923e6aca27c92947bd669a1d6953936d83	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/order/base.json	806	276444788d82ef1e894f45c0baae42598ed44522c1fd31fddb65032326ea114a	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/order/base.txt	338	3429eafcd2766ab0423f47124e7584b59bbc4c29db0c95f3e1a098b1c6449e86	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/order/forward.json	1526	16a9c9f35affebdd9174bc7c24c5bb271ac20403747a9dd2adff9259e7e019d6	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/order/forward.jsonl.gz	253443	501157c2eb29f91c93495b81474da4a8dbc5f264e72765683acccc6dd7e50a2a	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/order/forward.txt	180	254c9e9e8d1054ce4973c8a97a36fb61d16ad5523a31123d6f494b06c88c6b84	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/order/reverse.json	1526	47877fcf6926ef7bc64cc81edc8b1aaa46e40984f02d92d90c8c783aa2f2cd8c	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/order/reverse.jsonl.gz	253443	501157c2eb29f91c93495b81474da4a8dbc5f264e72765683acccc6dd7e50a2a	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/order/reverse.txt	180	23118e2aaded05926b3657afbf340736d72ff05fa8692b1d04afc17d71196690	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/origin-alignment.json	4007	09eb3510a3342092f55050216a4ee9b680969de1daafb2a2c460d0f4968a905e	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/origin-alignment.txt	400	d2b85a0ad77f9f158e42ca11ddb526d0909071160d8953d682d43090e7866e59	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/origin-analysis.json	4728	b350fbce5243e448e6b8ba40c85935618f2999c13c270fcfbcec8f7a2c465a14	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/origin-analysis.txt	4951	c8acce330ef7cbc4a72b61ece7544afd0a07db1be02e638f350bf78507844f16	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/origin-frontier.json	551437	11eb567e3081a7bb4b4e7969a042b56d749bf5092e897a2a58e60a20b8897aae	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/origin.json	2358	5a9b417740c42d3a459706cf537956a54dd3a26e48f696e6976c2142c245e1fe	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/origin.txt	1672	7b001e1562261ece0221b9bcb6945b34626df301b419c8331faf0b8a44fb1cc6	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/paired/origin.json	7709	10ae15172d2a98ccd585298442c9ab5a89bebc41d69748b09e9b2da332ff7fcf	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/paired/origin.txt	8516	dc7af0cc9694d29db362a9e1fd4df282031cc0451c115e5b4770e9b8a73dc150	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/paired/port.json	7736	08f0dc9da78d69e9e5cb1c00d5d6a1e768774f59bdeec96c09cfe98b5d37ed64	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/paired/port.txt	8516	dc7af0cc9694d29db362a9e1fd4df282031cc0451c115e5b4770e9b8a73dc150	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/paired/support.json	21717	a8cbd1620ce37f9ced6cd75d2caa4467bf8f7553ab36e227420ab5d81379bb45	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/paired/support.txt	10657	3d4e3b5bd1510019a06a8e77cd3d0df95d1eedcd765d588f1099af147edde00c	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/pins.json	2048	aa0c15e2d0f59c38aa4133839bd7dcd06415e082bf5ff07e5884519c46496428	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/port-alignment.json	4040	8420db74e953d69ba4d6c28b3b99435cc535416164085e613920de127c27f4d0	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/port-alignment.txt	425	39fdd39610f3bcfb52f7b7c9abb2b2594652a53e12c0e4c427b119ed62a49c57	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/port-analysis.json	4728	dd7853d5b2998a4147c9825b681a0e2db6ff1e0728ecf0c4682420733c32e648	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/port-analysis.txt	4945	9c2fa67890b6abcc4089d4551d50643bdbbe66436c400c7b9e0488a928ef9bef	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/port-frontier.json	603428	670f4e19c480323e7df8d74109b0460fd6d17a923f0a7fd82644bbe23394f90f	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/port.json	2471	3d539867253766c35c437650951e650222ee268943dbf34fa30ed80f2f336f38	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/port.txt	1839	f32d1018f1b7d4ea8ff692936116fb88697e30e60fbfb7f1b87a5e5e4fcc6e14	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/trace/comparison.json	14928	6208b53a3d16db8895f18e64956b0424fe92fd7ba10bfb275bf265902ec27aec	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/trace/origin-checker.json	447	5b9aebae1c3f3f81055b17ac190a84bb3748af760499edc54dbc07d2b4162de9	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/trace/origin.json	2953	624cc3c3a15b1e6b73959992997f51e50416a89255e47a778a2b99a4be7e292c	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/trace/origin.jsonl.gz	496099	1150595949eafe8024d577af1c87b7e06826e62874743e6c678ab1b5779405da	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/trace/port-checker.json	443	8d4c05c0ecef101a14aba9adc1f17afa685efe92d4a87ff76e6ce7f3dba07897	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/trace/port.json	2977	b613a1ed616c496a2935a3b72c76189c4215b4ecd961130d6de75223e2daded8	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/native741/trace/port.jsonl.gz	501737	95ac34c5ab5fc148b18121fc8f7cf49d3bbf00f66a2dd470b6286b5da31fa7dc	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/printed.json	20413	2251f6919a96bc62091bf3728763d0aa8a5d2c2b6741554d18a52eba4eebdf11	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/printed.txt	6748	9450fc92867bf495d9ebf068811c0de008c9cad68f4a82e5935b444507a7ec7c	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN125L.json	1020	838fe563907c4980773542108dad151b09b01df660e3202d411b93797631519b	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN125L.txt	64119	633eb95505a2c9b458f684090cda6f40ab72e8025526bc161c7fd64bc0737ca1	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN12A.json	899	ceccc001dbce13c2860f4808e168cd1dc386b8141565594a303aa519711084ed	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN12A.txt	114491	89556d1f036354d00f8786169b4cd1aa8180c707a57954d1aa16397c241cd211	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN12B.json	1399	6260be7910a35692e7cdadfef288e024d2d10a793432b8e9ca3920e8ff6cc6ce	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN12B.txt	61253	75dc32e22cf087c6a79ecc871ab5f5cdda13851dcde18da495601365ef0d93ff	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN12BUniformOnly.json	6638	adeaa54b92dbf0bcd5e746b7d059d44bb0c72b52b5489e38d29f8feaf38b1dca	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN12BUniformOnly.txt	58710	d2ca28e5f67fbed65c03ffc73e4beab77fa9f3247f6b3670217f0a4505918012	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN138D.json	914	5062573646b69dae11c376762caad9ad31d4b932b84f4586a07e7b6562b3af6b	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN138D.txt	60775	7c573e29e16cead5fe756755c28ba04a10fa438b320fe34771a5e717d1c3fb45	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN152.json	893	e4a60ae98d92422cfb376589e971288e6d916b3211bcea6ad06a43514090be20	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN152.txt	87712	d44b84d058d6851e41c2a3969c7fac854a41fc31632ae8b1cfbe82d57d658875	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN26T.json	1620	92d5209c8fc45f4d3b68eec4613dbebc84f6d895a7fd75283abffdb98895e1c7	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN26T.txt	126229	43690d2f400d37097dc1c73043b67f6efcd3083d1144d7f4c285d4c3cdf5fc96	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN741B.json	901	bf41b7ee847cb25a2c79d89430220a965cfba25bade70a26f000c84e6e1d0763	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN741B.txt	71185	2b40f985cbfcf94aa7b2f1ae5ad6eb2c45ba3f3580b1659c142aeafa38b6403c	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN741N.json	900	0005dc2877b8c8975df927cfe17ff85a72d06e246a83376af1c683a1422b23d1	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN741N.txt	159080	9664bbdef0a5c27d4664de2e7de078ddf150ed699addceff343a4b54c35dc3e0	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN846.json	893	83d129abea9c71ee8a580123f99d3daecae4c892515b37a03cefa3cbdc4f1397	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/APN846.txt	93784	779c7c31994835585e0244f2a04ce6525c4eaa08e45ef9145d4f41308c84eb6f	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/FC125L.json	996	69baeaa79ee8cd027fe0331a4627d500887364e8350f37b88a9237798ed8459e	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/FC125L.txt	19699	4568d752a1c8c1fd75555eb6501c6048ce5bfe8bc81d3fac9249b49104c33847	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/FC125LOnly.json	1003	7220122f915389e404d15765b08d32f31bba2216380be744608c98476d4591a4	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/FC125LOnly.txt	19704	0924584792369f9da93ec6a5050b2a2223b604049fb80defd8275d82e509a20c	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/FC741N.json	1382	76c4cd5d63301f6197c2a3ad7e16e778de2a5750ac97ebbfe3bd3b4e416f3729	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/FC741N.txt	41446	628008a24f0be53456109b674c6df1e1c9aab4ccbe9fa9356b74deac33a6114a	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/FC741U.json	893	2f7aeb4a24f3e3dc87161141d69fbf17150184d4d437197bda176dd38baa7208	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/FC741U.txt	6888	a177e2fa6353686057ff0894dc10ccd7f164fc41bd05970f1685f9b595b93f99	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/FC741UOnly.json	900	e8382e2f607ad3471c66d6ca5aa20a64f92f1b127e3fe023a5a374d974c0ebd8	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/FC741UOnly.txt	6588	e4cb82c1414f29711a8c2010b40e6fe4b9286e3da1876dc4b7dd93f5f1c61345	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/Pauzner741L.json	894	e9f7e6db6eda72279a5f6273ca1d404f11b60f8495c70e631336ef95ac1c95f8	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/public/Pauzner741L.txt	11718	9fd3b091e89e34f688ef4483f00abb6a6f4e6fb5e7d62e54fb431e0a194e919d	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/publication.json	3505	46be81b169a61901c97c0935ccc2ae2ebd9d9729d89c20d6a93db3c9f723d3d7	REFERENCE	textual checks and version history	cases/ and audit/upstream.tsv	preserved	
+TP01/evidence/python-checks.json	5062	70c3d4caf5c15e0526c100955237af0c142f8ad5c461e0a60a826d677dc98c12	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/reader-tested.json	536	0f33b46e2ab5843b620bcf3bcf64caeb636c4d485c227e38e98b9ccb6aac4417	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	reader retested	
+TP01/evidence/report-layout.json	18597	a4b32c14324d16c02e6e2e2d33d6b6f85b010349867df45c528282f58ce42f17	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/reproduction.json	24255	10ae7becb6a8922992d50e6b29c4a27388dbcd7d5da516cb632c0380ab1d31b4	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/rerun/26-native-diagnostic.txt	19901	7439a34b32d50a9722cc311f25347dc4f2c4729d42d2c22a3f889a5d1e0573ec	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/review.json	6714	6f5fb17d51368e0d25a95d1d6ca83fb9c2de546043c1bd600cc47072ecd2f4b5	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/review.txt	1866	42199365586ef0adb09cb1757c05c0630205b272a7044ab93fde8da00031f65e	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/shifts.json	9431	69e7d89cb21ca84f3bb24846dfe964e6ff8ad47c22ab6083be6efb31525eda23	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/shifts.txt	105211	537ad913de324f743baaae5d4b308f2162ff2e301bb001fecc6e436732500ce2	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/specific.json	25950	038cdb1ea6e43dbc33b7b24660d613243a92355fcb4c07a2021c4722956bbb05	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/specific.txt	183904	4c677d1ec5e8643ffa209461d2ec6a5226c809c5e5cd17d8622205122316d57c	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/sphere-example.json	358	1f314e042c064f145fa75389b71771528904038ab44cbab0257f9a4b48e185f9	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/sphere.json	20941	28fe4ec7f008bc0309418b4f3112596913de41cd8e11fbf98ae1e1ea68b9de9e	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/evidence/sphere.txt	6776	5d7f67166788a97da631330c6e8aa1a3ee909a8f0b8b425e2fc8184d5987986f	RECORD	proof record, check or diagnostic	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/method/01-warrant.md	10029	f8448b5e50dddacbeea057571f884029c54a50ad01f383ebc5a375fee615990b	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/02-records.md	8042	a412cfca2808470e5a847e420353d4c35c07f3b52df8cf92a7658ec3196d4687	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/03-corrections.md	11319	1b2c1dff13d7380ec15b2f6a98523179442a460c5ccf78d8b88c9ed0afe4b1f2	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/04-alternatives.md	7719	1af17e69b2f1f8ee0cf12e8ba2ff42bca225344986786c83196aabd8a7bfb306	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/05-public.md	6765	bf07a0c9d7f3a5d39c38864bc95d272fa1f75d7b7d51de53af5ed9bc5a9b4c07	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/06-versions.md	7466	f0081dc8738c90575966cc5ec007af93d342e7760b96ce5c0881f348786df6d4	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/07-joint.md	10284	90ef3916367b5dd560507fa2929a552d9f08c18a6a4e4b7ad2bfa31adfbfbfe5	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/08-scopes.md	10140	6681c9bf27859d9532614ebbf3c31f7a7910ad0bae54da2bd523f0d8ad653290	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/09-use.md	9510	cb1a28dfe3a4eaca537914b980d13b2842da5edffa4e4b877f57132d6dc4f645	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/10-choice.md	11330	da59fc586d97f822f35712bce5342d954f810edf16f2a5bad40708f1ab6cd3b4	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/11-lean.md	7500	49e81b767be4d22012b6e7103bcfc83547c6dc519d6d2d1e11244157e8397f38	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/12-signed.md	11552	2b11bcba365ee4f5395de5c46edc6c76e23cf9b3b800d6c75381c224217cbd41	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/13-scales.md	9388	6920932832f43d63f0228147e72d10a37a7951baad5e7c8e29bd3c896c373214	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/14-transfer.md	7003	419afbe8d20b5967de24c954089d555575dc2b509832af41fad31b44b602ccd1	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/15-limits.md	8052	34b15c892c0ea4393f5034155306d30ba0774ee535ea9e47c704ed12d81d9dc1	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/16-magnitude.md	5124	2b49a6cbe89b50858b8ef9aac433c43e915463a7938cb67317be4e19f197a284	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/17-recovery.md	4676	e5141186c46bc139b45594861fd671f2019287faa4fbe847f13cd55c8b778273	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/18-cells.md	5044	3cb81867ee56ab3fb7997e2e95672a188f5a0c722c22e69250de3aa62aa6bd4d	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/19-choices.md	7848	bfaef5da90c7812639d8c853fbd2981c3516b48aef08325fbfcc246d21aa2ec6	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/20-effective.md	6417	a1f2004a35a7018b2f28321397c63393d6a7c8d43f761f3e6d38b3960a73e15d	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/21-sampling.md	7700	c22107af2f5822d9f851c0c35b47ef5e8c5ce0906aaac96ff7cc8e845e317e5f	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/22-readings.md	6996	1cc6a23202974e5765ea708286086a576bcc31777a8bf396d811d42c52db6fd0	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/23-endpoint.md	7257	e3e5cc4cef8b01e02289a1e1d46f52a2cd9293931c7d2ec5c13e44049adac24e	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/24-reports.md	9128	9b431f628749f4d3901e19e872cece592c4216703e5b7d4e8f090d14a93013f2	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/25-programs.md	7560	d22cd679ac387ba3b6805e079ab5cf2091217c2695a255bee1b2e66e58b120e7	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/26-named.md	4906	6edf1516b67066c368bc9f5bebe44073a1c8144b0a99c5d28be99a6c41cf1ea0	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/27-choices.md	7281	4bbe337069f0d945692ffe8981c950c8fd5135469c9d279ce7dd0b172d34f45c	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/28-prefix.md	5968	0854186a1e9231ac62211ae11e609195ee47bcad181f2f1c436327490a303b5a	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/29-two.md	6768	005106b61cda326ecb04947997e030ff269448baf80db0bba8c00e1edee8c5f2	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/30-spheres.md	8188	26c77c5edbf6b86cf35caa51f36dade6ae03e336253cf417c7bfa0e95dfb8b38	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/31-shifts.md	5695	781381097611b93956da1826cd4002cb71fb12c5fd0e27f0ef8f8327ee0b6fe2	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/32-literal.md	7559	bd87fa19ca74a375c98946729e47c73364f500ad3d5eba1aad98448be18f79c1	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/33-retest.md	8479	40bc67036aa10c2b82154e1ee22f817634fc9f2c822c0013059e83d49b8ff7ca	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/34-frontier.md	13512	78eafc9d236a80b9989468437ce8b5e6bdcaba4df9549631be6c4227601875c9	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/35-disclosure.md	11766	4f75c379f7925203e69e93a400aa830677a5fe55bb2bbeab36826be5b796972a	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/36-joint.md	8510	b5a7b901726f5d0dddf11909f04349f199e8b8b1091851d030b0d38527581a28	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/37-exchange.md	10884	1bb0d93666c50324f4217220f7ef0fbb58d436271a8b9cb329afb9586942667c	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/38-intervention.md	8824	3660fa4eada7e52c09ac829d553a2c14c3517958ac2b82cafd698b7bc8d5a604	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/39-order.md	5987	92300ad39300e5f5323ee7797f6372366a3641c2a94ea604d595ffd9050d7d15	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/method/40-naming.md	9412	fa1a65240efc5c67ef41998f78f3149fff6c8207ae2d0aa763fcfc620d765f72	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	preserved	
+TP01/replay/Classification.lean	2450	3f4b3b2e2f1d9ed0b9af46d9d0c367c4c5e0c6dac3c96fe4d62e9c702e0d321f	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/Commands741.lean	5237	b4a3a702e6b9aad034eee970fb52b1a72c76a507964e246acfd4722467f58737	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/Disclosure741.lean	3227	aa7ca15ece80ccec30beb994255c536382236613a15ce99b69a5f55c17338f9e	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/FCAPI.lean	5306	8d11892c5ceb019153fcacff857996cb70255a9372941e0a2c8189697308ce4a	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/Joint741.lean	4811	aa200eed3d13345cee85c3762c3ef75477b3a7ad1f683f1e71e3e591d8274fcf	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/Review741.lean	3872	48bb982d25da7481303f27079afc5602358c785bdd715911f2473fdc15e183cd	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/acquire.py	6551	deea1f0b35a18b29efd0c4690a921d9aa2e25fb8c3c76b8ea271d1609e3565e2	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/align427.py	2437	4fd9221b220564cc3db907eaed67dc40bad8403adcefdce6f01e3425ad19ce30	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/article26.py	2435	c970adce125b08d3fc64feb9a9fa294689a6096a3e07e429c1acf4f36a2f9690	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/choice.py	3970	57aab3663e317997e7eac4a0126ed331ab2737643221cb908ae642b5a79c7318	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/BasePR.lean	2831	c3ab5d1f8710dca148627dee6bc05e4e9efe8cd0f08bdcaa482de6a0abd9fe19	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/Canonical.lean	2070	a9f3b3a536523149c1125150a6aeac5659c06a6ead8603c25e696e2359c0b533	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/Combined.lean	3137	0403b50a8c9420965e8bb006e984180a3c537484014fd9c4a02d7d15e66b8c0e	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/Compact.lean	2519	2a7db2806bbabf118c1160c87421728ae2be8fdc9d28652b1cecdf0ddb7ce032	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/Controlled.lean	2320	c91cf3a62f5f871ba312df67446ad4b58a684d230c8d596851781e7bd3784b69	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/FiniteFrame.lean	3566	70a47e159655bc7c7337331ffba24ed7de97e404a07351b504a5b226b106531e	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/FiniteSearch.lean	3037	f12849051b7c852fc836b23fe9c23f2aff8ae7a51ef52234458727dbc929fb1c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/Frame.lean	2728	c1f79f39940cb808ab07a957f18fb3fd1dab5bc8355f8c7eaa1974b9595ad559	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/Gate.lean	1805	10e9e886282dc2cd469f78996adda45119a5bd5514a127dd65b52ff331158c6c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/Judgement.lean	2949	ac53a080895794902f7b9c942bc8af6cbfdc45156a36ec681d0e599f3906cedb	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/RateCode.lean	3454	4ecc11f1942693d4129c5c01a49952d4f33f7df7024fe1ebf0e8f8b3708373e8	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/Slow.lean	3413	2a79a7f935ad82c275d26bcba5fa899588de6102455a75648567152e487928c8	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/code/Stable.lean	2658	f8345495e8db8d31d6fbd9de0b33590f17e8f7a61c198f11e2dfaefd88651ed0	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/Analytic125.lean	1343	2731f19d2b2897fb3af15d2733e2521fbb56d53a7cc6be12bdd4c876b550be86	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/AnalyticW.lean	620	4ca85010886ab9ad8e7c6a862d8e7747e938a375a8521a1d411e61194d965ad3	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/Band125.lean	2227	280fccc694ad99090c4bd51035e972cb029da1201c91fbeadeaeed3145643618	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/BaseCount.lean	4425	b0d1a1114a3d3a9c2505469746d76137469f6abf23c36859521490d7ba642ad1	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/BucketW.lean	2586	6955740f7d09de7c62b409d6b0e6af79cdfe426a9a5f38555b2688300cbd90d4	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/CommonW.lean	2445	1cc0123c29b2a518b0c51c1873f31c28c1c116e5ab014045e975c38a07354e5f	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/CoverW.lean	4757	388df2a6d76d05a297468ee955cb4e2714270d1d914872cfa78fe48b4b3c3747	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/Cube.lean	2093	fcb1dd6b923f88d3a6db68a46a305fa1a5f83f42f0f845383e60b3c10c90e2ec	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/CubeBase.lean	4200	5b232eebe553ea907cbc0e5a7fb4ea09bebf809c5c0f02cb40c3ed2f9bd2a994	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/CubeMass.lean	3464	c59a91e0d20e9d26dcf6c34ccc2283bd78850da5204b5dd013d0819dbc234869	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/CubeShift.lean	5267	279181c137abf5fd0ee77489c9f109248a577e4798b03b5cf3168c8aa0e00ea1	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/EmitW.lean	7100	a3ff3ba73653ffee6122057781a59d89511b3b13f948b7de42fc82abb929d871	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/Frequency.lean	4409	e97c0e0a0503239ab691ae6940ad7f67bafdcc4731df18e8f6c06fd3b88ccc23	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/InitialW.lean	2676	ea31bc556125e33a4b983e96887cef3480ee272cbd2840ec54a7a9cbdc5bf64b	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/Peak.lean	1621	e5aba6c70668d56a451308a06bb5336fac20cd38d76b1beb8cf3b0171e93cb2c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/Powers125.lean	3309	01c5d213cec0d9f70573acab29de1c2042e002c1baf6ecdee17bc877bef8fa78	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/PredicateCount.lean	1106	0cd4f5e06f9f136b5e11fc5e7c83f96b9b672c173f05b01f8e290b884f724a5d	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/RankAPI.lean	1359	724be648c71cef92ee32648a129e464605bbca62bc41bdad508be6ebf5fcad9c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/RowsW.lean	5002	dfed0e738ce01d4c0171446d48f5c4a34decf622855da63e424358f6b7195008	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/SignTransfer.lean	2555	7159f23fcd599d7963bf36ece94d5a9277a647912ee696e3b8fff08958e65f2a	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/Translate125.lean	4104	74fae9f754f33f70ee5f447b1eabb599ccd10e55d0f5a3801548a10b9ef9c97d	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/Window.lean	1825	c5a69ab94193bd88f59207edffa1934eda4644df3e39a25ff44e6311357299b4	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/assemble.py	3877	5c59e9a99d0625b8ea87725c6b67cf385e7561acd3a58c99117f40492d214842	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/common/assemble_thin.py	2685	25c53802f23de21f8129399d3e1ef496a57222e92b1ddb85019e4204c5a472a9	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/consult/Adaptive.lean	4606	db199d84a337c023ee4006d89a1396226deaf3cb5c8a4fb7c7c23143297b787c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/consult/Capacity.lean	3982	004ee3b373c1883c01521b3481d07a1e9f027638860317ee820226e7758c2722	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/consult/Deliver.lean	3138	5f3a38c4ab0df503303314e659ae0a28164c1f122f44615b69da1f13c239ae19	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/consult/Diverse.lean	3627	138cf9319a6dbd41ed59a19c3b00e4fba467a00fa23b28800bfa0f9064ac50de	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/consult/ReplyTree.lean	3496	810f6e3351b7b632a571180074d8ced3debc328f5f9a422989c0e975de42f95f	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/consult/SlotPlan.lean	3087	9f44d2dbfc61fe9e9bc1b42fe4187e59e31ebb0f059bb8af5e67221147161333	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/consult/WholePlan.lean	3982	3067f6a50f31a936f3d97734d4fdf49b21d20cb3b74c5a3994cfb1709fbb7d25	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/consult_check.py	2520	e6702b9117f47cd0a7f2bd2ae89ff1e3152443a718e8c43ea37a881b7b8c6b13	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/corpus.py	7261	08393bfd81ea017024334db0b8655c550680f1f89ffc13f7c369389765796ae6	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/disclosure/Delegation.lean	4319	2e9004856ee7bb862c75191635b0e20f7226fa726b71cf02f29d5f062acb5d79	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/disclosure/Licence.lean	2440	084682bf7e2b47a137f24b3ff4889203a186e3f714dd112972abf455b84518b1	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/disclosure/One35.lean	4494	f46208849e33184b3fb9c379294f9824ff4b9c1e259c34dd8e6082e66b205f39	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/disclosure/Profiles35.lean	4861	aaacea082d4dafeeeaf7d4c7bfa5838ed7b6aa03ae8a14fb6064f05c77fe7da4	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/disclosure/Selection.lean	4405	e50ee691d477e5fd3c691b099bfc3066d22ccdd7bb829456791b757702d38309	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/disclosure741_check.py	2301	a01c98088d43806477738fa583cdaa87e067e3ea6ba27d9fc7a3a3c586589b75	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/disclosure_check.py	2388	8af4da754cabd653909124f8e8bfe8b0ce5bcdd84ef58e5478a989da21aeb817	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/Attainment.lean	2504	8f6f9cfe8a6dcefd8b875872383f7b306e2eef80e3899b04381c94e6603d0dee	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/Certificates.lean	3938	47388910b45fc93b19f1619641c6055cbc8682384ec48ce2431a3ca029e7328a	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/Closure.lean	3138	a315816c6e50192d34178367deaa4536c5308d9053f19debd9c9293ba1736ab4	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/Contact.lean	3126	8920b6998cf863fe11924dcc769e8782760b83b902d8bbc62f40210196b2272e	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/Cuts.lean	3225	32917671a191baaa60dc28030bc0b2641602fbf11bd6533a9820b73bb640fbc0	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/Deficit.lean	2862	6fa4b92431e47fbef7d5455b7f95dbd2ad2703160687f6d9ecda7fd4f1974b9c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/Directory.lean	3067	a629bca86708c4c38a55b7566cc403a89966c852dda2b8f170c325c55714bbe8	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/EndpointCost.lean	3601	b7048fe6f0901941afd28bd7e80b0044866784db1217f0a67034f1e7ebd0158a	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/EndpointFamily.lean	3698	e0d3c57b8ee584a064c4864155609c688d8d61edb95d57cf4c7b5f440683c681	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/LocalReport.lean	3131	69a757fddde08260fc1130ba7f152da4b36ac05ad78a0462b2a9f807e8c22247	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/QueryReport.lean	3267	20c8d357fd64d65bb9ade31a04bcfa669748bf6153af8d28ea0d59be06b2675d	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/Sequence.lean	2570	6a3e18eebc08a9ef3158c26109c8bc725f8b969346beb0644009adbe9ab30428	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/Shift.lean	3097	f2df556508af12342267fd967eb09b9bdd8dc8495095e37eb3b4bbc86390584e	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge/Window.lean	3400	68937517b4e15f0bcf8c452d40d1bdb63bf6c41d3d885c845db46783ed11cf9c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/edge_check.py	5632	2f029d2476edbe6e36d47b86052511b65e3b3698a1c65b1729cf8e0fde0cf6d9	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/AllX.lean	3811	66d5b8e253b7c953c8b01eda13bab30e0363074aa329cc109c82e5b7b55c649c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/ClassifyX.lean	2066	65fac377c81718f4a848d8e81f9a89deccba11d9df1a926918dfc01ad38698c8	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/ConsequencesX.lean	3083	4dbaf61117ae9feefab30ed9b1ebd35430d87c35a599865aefcdca7450d86aac	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/CountX.lean	3105	874097bc82fa6ecddb4f38b4a35c424e656c83cafcf74b9efae00df7174f94d8	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/DigitX.lean	2916	6b367c0996157062abf1ced78401a6f5da749be395ecd7e72303343c9f0e6504	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/EstimateX.lean	3251	3e34784ccf781e9df11661abe0654c662a9017a6c499742eb27b68aa4dfbe43c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/ExactX.lean	3052	a45c36dd97f93714733a1dd5dee4c8157da5d814212793de1b83ff5e396e2633	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/FiberX.lean	2075	c0ea42745e1786844a16b26237d1fdbee6c79c6de840ad45845e4c737d1ddad4	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/LightX.lean	2828	ae0c662418ceec81ca394ee159c29edf59ebd86bd7f0e7c161b853ecc25f0843	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/OscillateX.lean	4204	2a110458530a21d502097995194c7316880267075e0ffbbc9d47f81b2a82126f	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/ProfileX.lean	1616	0e6867e8599a290daa6da80ccd220f17ec7a4c3cae7bf6a81c7f290f09da0c05	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/Seven.lean	5469	e46f157108301a9a6abf4b0e10e3acc1128c102014c24146d0e30e547f48a4ed	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/StageX.lean	3572	857de85c899bfc3d332235883e87682190d3dd28964606bded6f3d7830915877	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/exact/construct.py	6789	906fdadf71d8a25cb165e338de48596f1fa328444f78a018cd6320190f3284bc	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/extension_check.py	8336	a9e847ac1e90aeabc8c56b780daf94bfdb15dcfbb55e5d078342d9e2960f5095	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/finite/BudgetTwo.lean	2601	a570fec685b4a9f3788fc44af03b7d13343375fc2d01edaceee68a70b4958b7d	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/finite/DiagEnd.lean	3125	3d8d80429a6e1c1d7de11023dfb7812c2155f4deee0e2f26cb13f7bab2f2be0e	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/finite/FiniteOutput.lean	1646	4a029cc3bbaa317c4b201584a9fb7d21b683effb58f1f905f3870d95592a876a	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/finite/FiniteSignal.lean	2256	5540cf9cdcf42bd2cb35354133c3c5b99607aef83abd81fdba52d15196af60ac	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/finite/FiniteVerdict.lean	1953	d24e826fb85f86edb59cbf03938300cd69b072e7351747f2f49ce3025fb26f62	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/finite/FiniteWindow.lean	2971	3f852b93ef2666f28e66d81c1ffb2eaab612f83de075197fc28dcb87121aaa14	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/finite/Represent.lean	4100	e72dbdf9d19b95c1651853021245102b8b8a68f849b7a52bb85ed60cc916ff9d	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/finite/Schedule.lean	3692	dea33c9d500fed4d1b70e6dd0046b601775127d92bb4e440d3db84bcbb4b437f	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/finite/TwoGuesses.lean	3939	b0940c11d8363a0c928cda6144ac5560b19d50b75cefe0c3f49e87ec296b8cb8	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/finite_check.py	5776	0793bf0f0a172c997d91a6d691d08f806e61e7aeec112a106fab6887d6e29d65	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Channels.lean	4909	035814c846dbe04f3e38cdf8b1a17b4e9a30cd1e7d77ac8c54193369ccc11620	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Complete.lean	2768	8faa9090a7c710c9b0b46e9a5ec3448dcd12545b83eab0e5f911c48a9a065d1b	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Diagonal.lean	4218	1401a9a035a646733b305d3309e95b0aae449cc536efa5a35c8b36b2eff2f6e4	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Events.lean	2877	5e4474c689a486a2185fc582068fea40a308fd5274ad9e194af14699b99874ba	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Ladder.lean	3319	a1942611107587a231d12b23af7e271c7123acc87f360dc666812bc07294cc3d	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Levels.lean	3615	8bfd8d776e719ddbdd8427158928ddf12c18d2601ba9b95ae994060d994a47f1	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Limits.lean	3400	1a51e316e0a4e34637ce96cd15c5be4908bec072e92c018d2227a95929e90780	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Rows.lean	2623	6c1c30f99a1188efbeff9ce8d81ef6213bd009dbc96a093a9563fbe0dced856c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Shadows.lean	4156	e2897b92e851a0e671014a4ed982f83c208ae2290ff96c9dae368c14a09dd324	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Signals.lean	3573	f138ec21137bf070d16f60dc1df1609478df98fcd975e833fb4c6e1dff3b9a39	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Stages.lean	3187	c84015afdf4d3db14f1431f82762581eeac90d2e8e634a4e31ec38979c53498c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Tails.lean	4373	14397cef3cf28ffe7df15c7ee37d905dc70f04ad3bc04d40d1aecb7c8e29a8f1	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Upper.lean	4602	feab6580e653418efd40f546a6439eb904a5fe7675c76966391278e8b1e7f7c5	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/inquiry/Windows.lean	4155	b748330aac0dcf7135ad9088b3d72cba9fe19b26398b3d6123398a8b9fa4d7e6	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/intervene741.py	19424	70558801c201f1927aedbe5873ca325d15c9178794dda59aa2b6f4641215f03b	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/joint/Ends.lean	4658	c06539785e71a5b0c7ed210a0cf31037c1cc51ea6fc1afd2d104ae260389a701	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/joint/Exchange.lean	4692	53a87afa8130e45cfb2ca49a3dfb06903cebe256b58d5bf532d035134edca1c6	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/joint/Five.lean	6116	f0b8a52c325644c8f8b6594a093e53bc58e0d478c120421f3e06fb6f5d870540	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/joint741_check.py	2285	e1bd92d3a50b9d86adfe1582c4a56e30e2a1b116e21de38201ea37398578d8ff	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/joint_check.py	2200	f18244751f5505e5bf5ff811e41959f24cd0c6ee3354e77a1c9310c3c5b6365b	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/lineage.py	3057	a5927ea9145ddaa0dedfcdab3dfc1df865f7476384d4d533199c110688a3019a	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/literal/APNDisjoint26.lean	2169	f65a1589bf7e581f2f4aaaa3e43868f58fdd1ec1d66bc8d661ce51120a71f59e	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/literal/Apart26.lean	1654	4b4c71507fcfd71e19bdfe0d069115a7eee2e642bc0659503474254ff27daaa9	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/literal/BlockPath26.lean	2771	1d35fdaf21da1a3f5454e82ed37c8c6285c63a74126ac8a45bee7c69216fa6f6	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/literal/ExactText26.lean	2357	283292cafb61903366848aec8d65820958374b5d3ab99577328a00d3ecf9cd4b	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/literal/ThreeParts26.lean	5403	6ab130d08a8b6924c9c6c7152c06cce63a994231a4182aae0958866f9bb6096a	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/literal/Triple26.lean	3533	0b33103e2ba6fef0bf7adf4ebcf11d928738e82e011b0ee3dbc1c33eafe478e7	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/literal/TwoRoutes26.lean	2889	077cc5964e0b1124ed3944fc913632fa1278a5f509e1ff12254ac8b31bd8fe5f	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/literal_check.py	10045	cfe30e7585edb2fbbc318f6b253ec06a00d79b51e2bd319fe140a6521840c846	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/lower-ledger.json	1799	736c0d3580b5b26d8dd7d3ae9c44e61cde4dc09c97d65b3f2f4624d38828c64d	REFERENCE	input references	audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Access.lean	3648	ce245241b50871425e719311bc513cf0a755ca3cbafe954fca903abacab0a0d6	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Bands.lean	5329	e9e5cec16da40055bc53d134d0321364b9fcbe25f8e5666f985a4bf3533fb591	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Bounded.lean	3209	b8edc03080721abbb38c5d340fb7c058c2364f36020a05aecf31a5d44bd176e6	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Cells.lean	3639	ebce73124de9514b661848a3f7beed6412f15ce7f049458bad6d35e2ada86e73	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Coding.lean	4653	c73356f0b4c4c0429a60dd01e897022888493ebceeb8766e768252eec4de5f99	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Dichotomy.lean	2477	87f1aca4218fd91eaf91d5618f4d0dccfac835459bb19e41ce33d58a530134d0	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Dual.lean	1338	863175720e6ffd424954167a93d6de4acd105d8b624069548b848ebeab341b4e	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Fibre.lean	5139	3e20b7237bb46448c6155730e407bd13fbb665d16f5fe1065b1d2482de8f0e59	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Mass.lean	4280	c4d896b4f60afae268197e0a0cb171ab873cdb08753d0b9bbcc9b6236ec82806	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Patch.lean	3900	1c2438882df4aa812573a89af454efbe7bed128503e124c6ace6fa84160dd40f	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Peaks.lean	3473	99ac5f3b7fbe12a14a99b780c596c131c175f2580ed6797d1ebab056b5e39830	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Readings.lean	1856	7f556399543e578a18a4000abc0e93a3580538e124bf5d0af559435192216daa	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Recover.lean	3842	20218a7b627498f6df981687ce954ef3eccd91405ae86b7be0da3b783270aef9	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Reverse.lean	4837	201297829bbb3400133f287916a5bcf3d889159679a3c1ecffca267ca2d54a43	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/SameTable.lean	3176	93298361bf24416f7236017749cd765ebfc89e2c69abe22f940b4561e0ee2c95	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Size.lean	4547	f7b220b3a13d7e72a21b9478cc8ace56cb7115ed8a32b01c3de0b300849388c9	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Unchanged.lean	2832	19afc3953bca8971f53a2b384de3b1599585e7c6760f94e0d485125becd50c51	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/magnitude/Within.lean	4020	43b93a2901125ed916f47fdd64f094b675b48fcccb43ce79f6264042969a7664	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/naming_check.py	2840	cfcbe08da709338748811672355afd5d984d926a296bbf0b6bf9450dec00d30b	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/native741-sources.json	1981	eaaa9ee99d47dc9f7c95f870e4f1f96b1f628c0833491f0468218220ea54b860	REFERENCE	input references	audit/upstream.tsv	preserved	
+TP01/replay/native741.py	19090	49de8b33e8a789b075aac9df84826545f0ec10366ec92ce0cbac40534f2ae923	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/native_suite.py	2763	9abf77966ae253a91d2cc90bfe90cc6aeed12b5800cdef4132fa3d9ddb9adc3f	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/negative26.py	5487	0da99672238ff51bde8eacddbfd316bd8e2a141d88f08e7872540e077819477c	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/objects741.py	5210	1fa6c5bef0c60edbdcfdd9fb7ad552053662bcb1cb392f0b41dfc7d03f6e3381	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/order741.py	6125	7dc91bd0bbfd6a96ef72b6f321c3c75003548bba6cee71dc3759349bf2391364	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/paired741.py	6758	b4b050786e810f758f4af199503ab30237ea7b3b33652fd4eac45db9b14ff2d5	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/printed/PaperBlocks.lean	3407	b088d63c202322f2188bd7a17bf0b59b6fc18895594fbe65cf530e831bdd60ae	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/printed/PaperCount.lean	4029	fb68033fd06cfbc7ca354a961d6e7ebb29c062efa5bb73e08c9e3eb892cf4df4	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/printed/PaperCut.lean	4156	e51c6cfb4fe6b8200f6258c9871f0f8f90c4777dfc154b3512282de225669d0c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/printed/PaperLegal.lean	2473	d2836795029149495c97edb2b35fe2197274b1e7f535e6ac107f19e2707ee8ad	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/printed/PaperMargin.lean	2834	66b61b9419038c440b5235dc1d5ca706a5d4ebc304909fddfdfd1ec0d8310e89	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/printed/PrintedRadius.lean	4505	c107e0621e4565a6b4b5b538d08b655e744f2eeeda2793c2e3210f0921f3cc3b	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/printed/TernaryMap.lean	2397	0a94a59a73deb550e97444eec33841795cac2068c45a937671298a6d1a935f51	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/printed/TwoWitnesses.lean	2799	6f135f0e8e4d62f7984208b6e034d0d1c8e49f9f0a3a56d729dfdbac7daaeacc	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/printed_check.py	6390	abb4d3c4771d45c701a176de2a2f32419d68301ae6431c90e0c3dd5bc5de46a8	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Bound26.lean	1866	84812faa23ae6260c6ecdcade219a63a69f621cd83e45723db86cb501b20b995	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Boundary12.lean	4679	a18bd02d56388e40b4e4afe7b4511d78b8545992ad2a853ee5238d1bbe987a5c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/CountLimit.lean	5967	06800d171848c771826cde5cac493afac4befdeb4e67db7d9c459ea8974a9f5a	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Cubic12.lean	3412	8f7da9dc9e16105ff4e788d8b4f3f03888fed455c61e762e44365085a7064cba	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Discard.lean	2890	3a840f6085778293fd6352949d5704d458b9a13b1235b2f13aaf70e4ff8ec17c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/FullZ.lean	2976	f9df47e78114c368e8791b12e6735a30fca968ef4312f268ade764d359205f7c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Panel12.lean	4393	caa929f2e7d45fa708db08b8498a4ea31e5c35fabc6e86ad950fa48e6e193423	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Patterns.lean	3470	967d18fc1212a2669e7b3ebf3be6ad08ed72564fa63504b789d2ac6c5da6e0f2	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Power12.lean	2275	66c3ce5421c8b896959efc161c79ed587b5de21d327d2321cbe0ee8b77b4caf6	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Probes12.lean	3315	c033c09e4f7720bc98e7dd2466590405aefa1abf7e3fa9ba13a7063de1d19410	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Profile12.lean	3498	e5b84833c38af6eb65bf1ebfc1ce8c636c138ec61ae790ec89e5a1deb92c718a	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Quarter.lean	4664	fc3129b4b3f02aef1bdb83a1f0c2f2c4491bedb59ea42e346ebe32909bbbcb49	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/RealPos.lean	1820	fbf46657c6c593b58586ac6cf8043240299f371c4b7a8c6c2dc9f1c97d369883	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Records.lean	1936	eef484d6f3d5d6392a73433a812b8226434f870e9e4bd98f69dd1e76fa4a3390	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Roles.lean	4003	9409bd291c77dfad0d825ec78a565d62c46cbde222af8f89dd209bf6fd9942e3	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/ScaleCost.lean	7549	1110f24e6d9972f799edca831d3ab4d7be01ce754a64396b0d5ba952e449f5ac	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/ScaleRecords.lean	2910	cdfeaad71c62bd3f0cedcb2f5af85ad50570a14d586337894c7fbd139a6712ae	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Thinning.lean	5315	5d626984f1db2d1be399a35864221fdbd594c3e83f1c81945e64c0e13a6d3174	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Transfer12.lean	2476	be060a434dcc624ea7c9871053f1c4f94e3c0d08c252335acdb4412cb311e21f	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Uniform12.lean	2064	bf8935da8be823354083f55b67e42cba2a19f6dde9de9f72e5e908413538e3f3	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/profiles/Union12.lean	3558	18955902ac0b193439f219d096cea9f449c5c36799b6ccf66f0457547f46c55f	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/public_check.py	13852	2d09f015e9147300dc3cf9a443b94c834e282d55899bed2a2b75e4f23524a9f4	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/publication.py	3837	458a181717f9dbd2042748d36fefaea4c6505e4345f648fe3efee260fa961a32	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/Congruences.lean	3514	769263670aec6c9ca3ca8ffbe2f41acf5946a3ef56c70ab86d66ece7e7aaf728	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/Consequences.lean	1603	3dbf33605b201d98feeacb1644dc6a2e901ee8b195a76adb7032fad66d93ab99	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/Endpoints.lean	3316	6aa2dede641cf0516128511ff859b81471f4520414a351324ab134e0e7a36072	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/Hidden.lean	2643	85469a68c828e4a50ea897b5a803f2201c1bfeb45811dbfcb189ed194e9cf8a7	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/OneTest.lean	2913	46b9be79d1186226257b66c9d61470afdd1b1842c681d95870caa096f74a4b47	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/Plateau.lean	2804	80b04d991309e885977a7cf9a67b74ff8cd45580b39fb15699d652fb15972ebd	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/ReadingClass.lean	2571	baba0e1d3775124a0ab87e179a126cab35478f1679d510b6253512724232b624	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/Realize.lean	3026	da919c857737d6de514a9ec0ec58c4f6a0e8f79f3c657f19cd1e5b238d356b02	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/Registers.lean	2756	638b8c242ef259a7cd4a76e049bc2754c53bcf43d8de4627d5803f1bdef37965	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/Repeat.lean	2624	df7e7a25f8c4e7b0b1346c41b8dfee32c0267708d28d857656caf3ffe950830b	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/Rounding.lean	3701	51ed01ef8f746e375619c7b9dd045b1b7b0b248757978588b80cc3776d2fef37	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/Sites.lean	3963	437313fd9a69e03dc3767d74f615cb34ed8b3ba41df3fcdfb611c52464c29032	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/readings/Steps.lean	3001	2be9e20901e09cf5187bbdc6775d7fe8e790a6c672d1999ddacd1f66515e657a	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/replay-sources.json	7989	b5a61330d73344a8afeaf0b05f63aca42bed8e6d6031832305ea2b14d8ea6f01	REFERENCE	input references	audit/upstream.tsv	preserved	
+TP01/replay/review_check.py	3290	7e3b4e5d510f1532289c4432e650762e9f6929a7ca164477c7c0aaf0a95a4818	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/Achievable.lean	2348	7349477877d8e81b80f1501b7186e696c35224a9a1c949f9660cd39e764a3c98	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/AmpleCost.lean	1701	428710397b22144c6b0095a5b91a0d27ebffc8db838ba1c2803cf878eaab5e36	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/Coverage.lean	3215	12dc9474df9a5e8d9f98caccb061dca54fece4df5e32021cfcb47611e06dfc03	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/Gaps.lean	3836	f15e0ff134224cf3ad1f40c2c3172bbdd2d34bb59aa2e7e0d2607cf135895256	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/HardQ.lean	3323	83a056fb36273a38fdb1ea34ec790c5ba489257134da77dc4f08f0e3ca78a562	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/Horizon.lean	4025	67a7add3a3fb42aa81d5c50ebe1c286a3704ba284be78349c70028c08281ddd4	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/Impact.lean	2963	9912bbcd4159058aa3b3f45cb13e910150b7780aae73b6e964b3c73ccc5bcac4	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/LocalQ.lean	1745	5f64266bc75f684e35b06eb030cb4de28359f56d91fa883be86ea9ba6d2d6c5d	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/Quotas.lean	3643	4a51a3fffca5410487b9c4cb2872e7a5b53911048f44d9754ff3aafbb177e43d	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/ReadingsQ.lean	3762	21455f0c8a7238b1ae9462ac8296b1ee211adac8ae9b2acfb236b17af3e64f21	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/Schedules.lean	3633	99184322a2f1a2fb7f481fc59135cc01c12e5b4b55e8e7758291571aa04c3f5f	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/Sheets.lean	3302	9d81f4cd6b939f34d2bfc25b99667cab81ec5eab18cbd2dc417a0c2b98a6c6e8	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/Spacing.lean	3231	ef9f90b22311f3c6d99decbba50b6eda0c6f3985cfc687987d2106b2fa53d92c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/ThreeCases.lean	3854	a81dd94090672d33b03fcd09e367a3a5a6ff897971fdecc1b55e3668d2cbacc9	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sampling/TracesQ.lean	3212	aa9a60f4c56300c23d32cca54cc1ed71539cf1c1f6dd853595e5417408194948	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/Capacity.lean	4003	c9c6e70a92038b1f835a808cb76cc50601cd8d62e30872fd41d8b3044e10c839	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/DigitProfile.lean	3512	08b38e96fbb40450b3ffd12a489eb03ddbe4e5428f870bcaf8a4917952714548	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/DigitTotals.lean	2652	bfa5a839483e9b87f409bde30092777ad7bad1f91b5d20611891c3653302c343	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/Edges.lean	2768	0b0311571db7aeb02f711fca5bbef1297b0e72a01c180b5c7589547c03d58c4c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/Envelope.lean	3629	6234951314b80092d2f2d63fe1c84a9d52635493ee8f4d175719712fbc513428	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/Fading.lean	2521	c895ed845976f9c15beecac403b4c0ba7aa42515eaedc50038a5e20c5e003cfc	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/FinitePool.lean	3045	82299f521aa566275df6862e88805ef68b5231e3c0f6ecf0a313fcfa4fbc8ac2	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/Pressure.lean	2869	0a0e4a60a55a0d5091adc83c304b47cd217a3c8e8d4efe88febb2092d1dcf7ea	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/Printed.lean	2400	00ddbf285fdc898a0a11a16fdb4332b9edd9b39f2a9ccec7a0f2b56cc905817d	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/Quadratic.lean	3636	4ecbd3c7e33601dcd90ca30a334e9fdb658926e7f3ec5f674a2d742bedb24a51	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/Release.lean	2452	4018f8111c29363b1781481cdfa7e72db278a7d900faedc64c1bbc986cee3b70	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/SharpEdge.lean	3451	4d6c5c9534d3561bd425b86a8600a9f9aa73a8115ac3b1290334dbec062d8761	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/SmallTail.lean	2618	12f09800efba19988519c88ff02e738f79178019242797f698ea60c05ae5a33e	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/scales/Translations.lean	2471	9f6e3bc70c9c15427d3b83f2050fc1fc4e710d420a0f0bc097319de5d9ba25c2	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/shifts/ByPeriods.lean	2525	2afc2639e1849ed91f37ec314f6518caee17ab446b8828da568b9db7e0420a11	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/shifts/PeriodRate.lean	2905	b972f2ede94e86bfee92c5eaac09ba547d062c3894bdb4081b5682bd655d73cf	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/shifts/PrefixError.lean	2829	34857eb5b1b0d94f8fdc5875bbc3424f55b9ac58543bc22df94ba2c95fcb25bf	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/shifts/ShiftPair.lean	3759	ce26ed35d439414cd5c6f0e2a73b4537e667c34b40c8a4b297f5956bbf056743	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/shifts/ShiftRate.lean	2363	0b5d75ca72fed78856fd664f3ae45583e03be4dcba2b6d97e8ada5bb5f0e15ad	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/shifts/ShiftWhen.lean	2806	89d9630e05aeff75eda8b4dba92316a63e90c2467c6b5652c193bbd6a9c66773	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/shifts/ShiftedBlocks.lean	3159	368a411ec163c926fc79270cdf1f911c9b5b9fa461730015642fa6d72bcf2fb7	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/shifts/SmallerCap.lean	4169	dc7840632189a7d7b6537a8d45989d804cbc1fa8caf17e91ba39e270017f6f99	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/shifts_check.py	4685	058619ae124f73dc82bffb2828b8594af5f451ad9a131c486a8514fcecc97042	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/Blend.lean	2768	9e3743475970c04525f2993f8a75351a44b5bbaf8a84354579fbd3a4a402d80e	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/Bursts.lean	4653	600b0da2481e62e7aa57bbf275c13315a1634c41e9cc726fb1360f23fb844862	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/CountA.lean	3680	3672f8ee039ad16f3fd1111a40cfc9ef999fc656330a7414450e17517009f090	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/ExactA.lean	3999	41748b89fc199892fde8f6eaaae27afe087cdbb6e2a0d99aa486ebe7401d742d	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/HandoffB.lean	4191	23b26a34d6c20beac0b2759abdcbf99124c2ccff16d3cfb216a4f2b84c02dd06	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/Heavy.lean	3735	ef9bc4056dc27aa90e9c9ea0e3dc6214a87740128bd419d35f37f5080e37daea	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/Interface.lean	4542	c7613edccf3f3f508d700f273f9d3cea21e747dda7578ac4dcb7d276236cad46	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/MarginA.lean	3116	58384912877014bbb75802213ec3bbf9d72a196dc62a816eeb0e62818e4e86bb	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/Ordinals.lean	3632	b1b82cd6fb844bf5dac6816c8180b3bcdb3cd5b8ea82c382a767772b438e931d	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/Price.lean	4306	92a258b5484284a97e2d027e801dd7f1724f0c322d5790c134ecddb32ae285d9	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/RepeatedA.lean	1570	f7332f731393062dfde0a72af52a306626a60b928814489f2d1ec5125e259f02	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/RepeatedB.lean	5625	e17f4318ca6aaafb207df0b493fa0215594b18c226a9ed11b188c6fd436240b7	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/Roots.lean	2910	6d193c7f1666f570d0f145367b09a96063bab7740b6ded4870f867b22041f9f8	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/SelectorCost.lean	4502	4d1ee40dceabad1b8d7d2e210ae4c294b2d6c1d5a676740671faab9ef5916e49	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/Subpower.lean	2964	0646656c7bd083f37bf6866a20a614fef78b8f5cc0bb38a2b7786fdc1b849153	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/Supply.lean	4345	37b158584144e14d63435744c2bdc17d82e2299769ff0848ddc63ca59d4e2692	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific/ValidB.lean	5905	5a7ad3cea41236577c5cb941937d04f528fe4f4adf8c8c44be571467026c401c	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/specific_check.py	5070	f1c5835e5dfaa0355ae6a2a9097fc0d9079661321a5bd2e32ba21bb3ce84323e	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere/CompareGrowth.lean	1781	17eaebbc57956279553aa94d0ce0c09e6f70caeacb1a7d141809e01bb4fb66ef	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere/FourthMargin.lean	2377	a6577d92dcef7357b76d6cef1d96285e55429c2e0730ef2b8d4618b58cf16284	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere/IrrationalCut.lean	2387	57a448fc2d9c60f47664be46f28c35879905f2a8a701f511718b357f0eac74e2	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere/Numerals.lean	2437	8ca79cac56e8b86a323bbe176a292e3fd31db1e5fcd124b8da1391a02dcb668f	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere/PairedB.lean	2931	4a3f8f6411726f071dcc575f09ef648889e20888fa02979c9003c7ffcd5ad21d	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere/RankLoss.lean	2904	ba84db3255409b0d965eaf653202879397ec9dc64b3426c9b4e5455081cf7131	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere/SharedModuli.lean	2532	ac5e38b737747d69afc011bebb1ac382e8231be8b34a94d054c14e569ddc18a3	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere/Shell.lean	1885	11150bc7ab68908a87d9394d8e1a975612e4d291e8ba2f21341d214d5ec6bb46	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere/SphereData.lean	3370	ee71e81fc40ec8e724ceaa7376b66d4bf48dc13f47ebec29c2a5eaf9ef4c1233	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere/SphereEdge.lean	3359	2a87d363b9cc8c826e5d41ab506bd3bf935e1974f5be87f4caaff31a76fead96	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere/SphereLegal.lean	2928	5ab036f58924eb1a987680bdb743e12a6b6f43cd2bf4ed2d392051cf07ba16c1	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere/SpherePieces.lean	3627	68fac0be95d2d02c0e0d5041325cbcc903a28508418688401f8f21b2240ff13b	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/sphere_check.py	7001	25e2d49156b19521fa2ff510819b0098bebc9d79701802ca3c1078de8f813414	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/suite.py	6316	eb0a6e8f96b423c6634b470076da324def1714cf5ee3c0f31a4051a4645c966d	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/A12.leaninc	332	86c2ebb14d67bec3b22bdb3dc9e7be72658f0ec46b2fb9bdfcafb2e2b6188388	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/B12.leaninc	1671	5ec09676cbc8dca8ed69ab47c4fbc28047abc032bae4a050ba9ea0baa7852ca2	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/B741.leaninc	597	1660b16a95bef3bda7cb9382810ce1ce07fe9e8b427d2075962cedf800772bb0	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Boundary741.leaninc	1487	b99b3e200449300971656e9a84298fca26666ecd4dd854da587f2b6c008f3a32	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/BoundedMove.leaninc	2422	95aa45e50db009927d1353f7fe15e237dd2cab9dd02ce06f4a5870c02de03bfe	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Code12.leaninc	2196	0713b0027b7b6782de2160dd6386a39089bcf0d3234e6bff135e4bbfd4a65958	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/D138.leaninc	284	f79186a163ea237d2649d151dce27844a7c28d7e241af4df3e1610a0f3d308fd	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Edge12.leaninc	1479	6ddbe42cbc285a5fbc4ef558ac657ca7d3e90ec1571b926b2936cae5dc503076	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Finite12.leaninc	394	adde11e685d45d3030639db10096b71ea34ff207cc18ad5096e577eb10537a3e	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/I152.leaninc	242	b0d576974728026befbf6419f3d200910936ebf5a0cdf95953141d5b0a756d80	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Inquiry12.leaninc	535	07cb667064062ab5f08dee4e93481c64a3922c3db43898cf3221650ecadfe009	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/L125.leaninc	557	386f2ff8fca4151298b9d750a3048b38ac805ccf06e6657aa449c8f516a50198	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/L741.leaninc	502	057d827c578a71ebb957e272107b75ee3404c6c31667bc3653ffa514cf19568b	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Magnitude12.leaninc	973	ef6a48b7572439c3ba635f65dcd2a9654f709e6e7204ac8989698b7979c125e1	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/N741.leaninc	539	858e79971ba16712f480edac058f63f0ede50d04e0516be8ccc6af387d33ed0d	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Native741.leaninc	1531	fa1e138c890cdc80c0efc17c5dcb1319a3e142a98336374bae3a384f7b3221f7	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Order741.lean	1664	53263db03a2bbdb4d9612deefdd372c1c0b83dbc604dfd7d932d47c7eefaab89	MIXED	formal development with external imports	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/OriginalBridge.leaninc	3011	3f7f37e4660faffcb939c06e50b6dff64e0ce05cdac83989a01d9bf6ae8ac0b1	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/OriginalFar.leaninc	1003	3de44abe28235d3563ef407044ae957d375d6822a60fb3510fe9c3dd68163519	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/OriginalGap.leaninc	5280	5efa71cd692e983f1a86ecfc51216681b104ad1e6d07a0597dcf7115c5273314	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/OriginalLabels.leaninc	4038	95fb742f38e0d0072317f9b81e22094da0ea6de0894a7e1dd2a3aa6de31191fa	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/OriginalLimits.leaninc	2918	be15569bddd45c7ca1ea1b4ed05d5a73d348f321f2ed99ef0ae427f4c4af507f	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/OriginalMass.leaninc	3006	d2027f0201299f2c19fa368c10dde81deb1c25dcdc71a09313ce121e3ac6583a	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/OriginalPeriod.leaninc	4164	1f6017d87378f677cb3d930f9482d818b5cc4b9948598a94ece9e0745c5ea613	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/OriginalTails.leaninc	3159	171109fba8fe787094065332542c894389076bb82715c57f01f6ef97d03bbed2	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/OriginalUpper.leaninc	4749	b944f10856eb0f89ebdbac98b38ed3d009709d2071b959594dbe87dca3f22017	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/P846.leaninc	338	08461be3f1e21f2962fc632b733b34089a67100a29a78a8336863553b88cabda	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Pair741.leaninc	1916	0a4bd9417999cb54ed22faad4b0e407e3462447c70bef0cfe339dc9ec18b2507	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Probes12.leaninc	968	789c9e4633bd33841fd5fd050accbd75d0f10c9a96bbf07322cfff073929f28b	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Reading12.leaninc	2061	c7fbca26a628a0b721869029147526662446998093b653b36c36ab7249a84aad	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Sampling12.leaninc	1614	02a93f8aea5864e35025e372c2a46d15779c85c3ace0bd6f3bc0bd32740ca9c4	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Scale12.leaninc	1759	f6f46e459b805796b7d7f212268aef20174c3fdc7a3bed266accf99d347a49d4	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/T26.leaninc	2172	ef257d402c5f4c34d2662d78af36690df81fdefd4b178e6a22cbed09c9f6273d	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Trace741.leaninc	1949	09e6c5e6e0c24e655ee8efee43505ddeba2fa9cea21660b0b0e504085733aa9b	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/U12.leaninc	2552	f942295a7bd3a812c052e12575006e4ca0aaf0ee41d97636658b9282c0976132	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/U741.leaninc	502	807034b8da75cd70bfff944f33ab57f83999b30a1bc8e99cab7292681bfa5b0d	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/targets/Zone741.leaninc	803	980760791bb1902284a5fe144bb7b8a99ba018a3746ca26e3db42e0bbf62a586	MIXED	local checks appended to pinned sources	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/replay/trace741.py	9321	24e25291e5365ec8ce33f394bfc4bfd590b5b041cd37f369efc4961c7832755c	MIXED	assembly and replay programs	NOTICE.txt and audit/upstream.tsv	preserved	
+TP01/report/TP01.html	97953	a35244e6b9eb039e5b03a3fbbe71198c2dca69055dd5b24354f700f4861fca38	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/report/TP01.pdf	2440946	91447d99ae0616fbd9bb0cb3c273c61a1cced03bd2ac59cdd9f389b688f8a9b7	PDF	research manuscript	third-party/FONTS.txt and assets/sources.md	preserved	
+TP01/report/links.json	1413	5ed21e320ee670985f5a003970d66a6ef8444e9c6afae3c2b6606c8b3ee67fdd	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/report/reader.html.in	12487	38c679cfe87bcf34907bdfb59d8d37b759dd7ec868de0d3bbd9e761d618960db	TP01	document generation	TP01 research	preserved	
+TP01/report/reader.py	9400	fd8d7316a7eb46d2cff2d2c9f0d13c82dcb17a67649ea1963daa87daf604abb2	TP01	document generation	TP01 research	preserved	
+TP01/report/render.py	7580	1e24ad573d791df361a21574c370b64f4d2b49b507df79e23d15c008028df403	TP01	document generation	TP01 research	preserved	
+TP01/report/style.css	7290	5208f7baaa8830208c9c15b07d17ac821edda68a889411e760d3a2171637a429	TP01	document generation	TP01 research	preserved	
+TP01/report/text/01.txt	6204	d35d64b31c19e6c06addefe0c60dba50e68d69f76f08daa5e766ce707ec9ea9a	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/report/text/04.txt	8346	f7f14108adcd2278b8bf8b36ff6a0fd875881723a247b5fbeffd900b6460f002	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/report/text/07.txt	7284	2bba829630900c814f6b646f23f245f38de336a73134ce9522e9b570cfc02dd1	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/report/text/10.txt	9370	f69ccb0ad0873ecccc12a693fdf05f8efcfe0544bcdbfec0b75b6045d698f2f4	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/report/text/14.txt	6762	c1ad34c3db04620a22833a9314f8b63713c0a8f0a9c654557247ed302912b02e	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/report/text/17.txt	6059	3731aefcfe284f8470b600f4119e3574a8de00ad3c09d3bf6c124946949ce2bf	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/report/text/20.txt	7075	e621f724f3d91557b1a472ffbb563de30d49539f0bb2dd5f576260f043014b7c	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/report/text/23.txt	6980	c2cf9fa46ddc138a565be5196d9666fe024114fe6f83bcaaf405aadecc522e62	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/report/text/26.txt	7069	2098c9d9b7cf24e9a41df38d571518ce0684843f7fbd82f9c7ac862013e99b5c	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/report/text/29.txt	4678	e908508ee59b042f39105c3392017581674204fb541edf0efa501be6a065560a	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/report/text/31.txt	4288	d766c8977dc461f2b4c45028ef3aa355120c7d0481cd46150c01f118a2c3b42c	REFERENCE	paper text or source links	assets/sources.md	preserved	
+TP01/research-log.md	111032	d22f319ac281cf9d2d63cadc3df4cc9ea30b635590b1e6ff465ecacaa59fcbf2	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	administrative omissions	
+TP01/verification/Arity.lean	5005	e0c7a33923616279fb14ddc5cfc20e28d3d82d6d12fe1301a7df3a186811d33d	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Bases.lean	4674	920c4b324e2fa3fc5418b5a56d38ee7a8064de616932dd0305c528bd963f7930	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Confirm.lean	6781	98170d4f6b310e7fc405d744ae2d7cf07a90cf2070f2891146c74c184608d8a7	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Context.lean	9075	e3bb699e851ad6752ec2d0e2ba21d7e7312d4e76e6d019170d11833ffeba4a3b	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Crosscheck.lean	3981	f0f2cdd927c30afe4a13c202896b506d3a868a8c7d2b421f8bb5f93c1285841e	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Decision.lean	2728	ac770b8d0a8e9ad55bf7f3f23f3d907effccc24fdfa03e1869b95a823146e8cb	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Disjunctions.lean	10188	2b01c56bc517f4c7983b735442eedd2ca22619122e401db292bc84b841824041	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Eight.lean	2459	237eda42320ab7cf2f9f209d40b90bdb293de3777ec219b3dfe24dd292204f44	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Erasure.lean	2110	3571cb5cc38b66003dfff0e4d1a0f166f901f71b90d8a47e5830bbac17950dba	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/FiniteTransfer.lean	3583	47df8c0fdd137fd83459d42311fcbbf0d499145eb616f682be64db4c383d0830	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Gap.lean	5761	7907075390420230ea19da4690cf434eaa29dd6cefbb293bf10f70b5735f1688	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/GapB.lean	1780	5ec08148eedc8e0366ec0200bd02cff63603a7f5dbde044eb20ef6514c9016b2	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Joint.lean	6148	afe05653b84d509cec5686699b8b0d386c08c164b0b090524245b70dca80f9a9	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/LocalSigned.lean	3741	d6a95a964cc3efc6a7dbf53e45159aeb32435810f5cf7782b8ccf89cf736e713	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Lower125.lean	12410	c2e58d18eb33ff8f4fba9e66eb3b59213c6cfe5959593f51e42413cfeccfbb6c	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Menus.lean	4547	13536431ff76d91a1bda1833e7240c95a70af99d43f0131e7a284cb4831345d4	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Naming.lean	5309	e16276fd6d6b52ccbb4187a4f5db279523dd50690f016683d18e635c9d61dc16	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Profiles.lean	8520	094169a46e739299f16005e656a30c865f7508fe574a5608c6326bbaf3b22092	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Public.lean	8550	4ea7c7348828487fab78026581355b14215450508c14672df495ea99ce5d19fe	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Rank.lean	4514	6c90f6e6cf16a84dfd77afc995bfcc00531804ceda2fe1fa7207ec2b8105aebd	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Retest.lean	4041	c01a26215beb8ac5644e17d42f36f14307d442d5bc63b9c085ed0fdb3af3568f	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Scales.lean	2489	4aadd53bcd0796b17a93690763f676b5d407353a31d64c909afad98d386fc669	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/ScopeMerge.lean	6854	2814e285832e7ed00af1da6b74c1641830e6d8fa719d5578761688a1cc8ac673	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Scopes.lean	7383	3dc78056f6551c7de35e230379b2df2472c1ffbf5db8f1fc1f7e3f78fe2e6b55	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Signed.lean	7846	11e0b8d59f8f38864aadaeeeb52ffa84249316f45203bd234953f13c81e4c324	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/SignedThemes.lean	7171	acd0d1a5ccf154b39d2b6291a14f8bc863c3b5101ae7bd4814869b45806a6bd0	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Support.lean	5877	5e219f7062e6abeb48b99aeb352d577db9d4a1949c8a668f287fba124bea7118	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Tests.lean	12754	bd9f7f804d742524997884974b27af7b3c202ec8349c2e3557c29b477fbd9ef7	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/VersionPolicy.lean	11464	a325fb8fe5da984287fd226e1f4805b7222113701e3b2798066e53d4dc9ad3a8	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Warrant.lean	9923	d54eee96c7f8ec38d65603936ec5d776ef39b75600256eec99f834cf5c597366	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/Zone.lean	5532	7a42940855de80713a2ad6031fef1148a9b3f91d4101da9ed6a7dbc5db0da6e5	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/ZoneRatio.lean	3243	ca88c948a6089cefb34a9b72d7ba8ad213109e58f12b943eacca23d906fb034d	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/alternatives-results.json	5215	c483c456aa36a6d642c136671e7d23002f14f91c8f1d8705fcf5735da032f79e	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/alternatives.py	4619	223fe9dd024fbdfb3f3e536fb8815fee5d7ddd739d7c838574889ae9970c317e	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/audit-results.json	7926	e332e7f41462f4964f09495683fb1bda0813a0ade40d3d2d02288527f4ed1b3c	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/audit.py	11309	fc2006c1150de29f508d3ef93682a8850e41d94cefaf7f219798a24b3af4a44d	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/automaton-counts.json	10381	2ab1d15620a39ebec1a8ec3052284fbe3f5d2affe6fab31062a0e453d8b1e949	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/catalog.py	10052	40d25343a449bed42a747518646594e0ba639b8f717cb7d8b8e1d0c28cc79a56	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/compare_receipts.py	6281	75c11a303b5f39134502d71613442c4b64a96468b7faa1765aacd9022190ffad	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/context-results.json	2320	702f834870f83a5c14a244d907cb8896f7aab7c04546c7862aa6a4a1f0be6e8f	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/context.py	5918	5602b3c8dcc031b2f904447c38f15978d429e9dfca9dece8dbf07854d829b685	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/design-results.json	11874	7240cd0e89e87140a67621a7da544ac96b580ec19fc67eed3d4e7aca71a90e9a	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/design.py	2589	64cb595fc57101c74102cc09b4a7af2b95d0f76c78ecc656d475b05e0178b3cc	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/digit_automaton.py	5793	ba62194fb8461043f0d58e9dc36fd2b633b3b2798d2b15af661b867314ea4375	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/disclosure-results.json	41612	1c07b70afb7b69c170e88163f887d739f0303e9c708906917e72c3c412a99a1a	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/disclosure.py	6392	d655c5786732bb5ef9a7149e367d802e7946230f11aa7173f4411e38bd0ab47e	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/exchange-results.json	4653	0450d571144cb391c281d2063b3dc118fbfa9537dfa0285a3b15ac1cb64f0aad	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/exchange.py	5998	8e4d3d6f75804dd6acf8af1645d172f13691986377d10bb4cc931ea1c5f39098	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/finite-cases.json	4513	feb34e726bf3e19ba5228bc7f0e6f44e86b6314cafaa2ab8be73a4f74b766a24	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/finite_cases.py	7843	e61b3bd71ab647e70c989b01a01acc4a9cb86615e138e0383a17eebc51e6369a	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/frontier-results.json	12217	9a986211d825dd015c384a37178981f3fc9c0825cc4a3705d814e7e7536e9225	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/frontier.py	4987	a407c0d12740780dac47feb8110f2bafe5233faac58d32e53b691641db145b78	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/hierarchy-results.json	2287	dfd2be394dca1b650aa523f9d2444991d880f2e0b5e79aa6d07912a4592feec3	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/hierarchy.py	5693	db461b170b5464220a3cb14a4e9bd3227324179e6bd98b9b640c709b6ccbf0a7	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/lab_test.py	5955	160ed269c279e16f430395036dae50a7c0dc813c88e6dbb3ba95da0ef3ceefbf	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/lean-toolchain	25	d55ca0039a5479db5b38919d005b2c427b89b3be4f0184a20f2f4eae931f5bdb	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/menu-certificates.json	2846	4692c5434dfb874a60a609ad73ad3f006cd949d078ac20f4e8f593b2122dd11a	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/menus-results.json	6938	c4c7d5db43501ada8c19de622780902532fc3d5afeb8eaa9c738fb49a7853f1c	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/menus.py	5905	6c073dacf33dc16e7120c7e262e73d6d1684239e8bc2d9208b06d5a4a916c4fb	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/naming_examples.py	4991	dfecabe8e1139e80a0fe2854b9c4570abe468d2925959875f19bd90750f65436	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/policies-results.json	1472	aee76f98dd37b6f3e6dda70632e5f4eb9d75484d131a6b5b21a7e1bec1fe4eb4	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/policies.py	8286	35b5abc59132a4f2c74629a2facb9a6d2a69aae0a3211b50f38b4e2844ff947a	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/public-results.json	3306	d6feb851d837cf1c7c249ab268677b946768a0cd6ec4255a8be114a6020d6fd6	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/public.py	5747	bf9e8da60b76dd75c5abfe243c12aa5280f783f5e1166236b778895514390726	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/reader_test.py	5305	76660dda771191eebca5d4b55cf18851be84a7706d50b6dca34e410c6f45178f	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/recheck_logs.py	3904	17b358963c9a979f9d810ee5e7fcff9a645ea63ea681a71d0bb135f348014e21	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/reindex.py	6642	80eb4618cf7c348d411db844e88f3b08d2168b358c5bd1cb77b25e752276209c	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/retests-results.json	8568	7b9ef388a0009bc35b3a1231329d658a101541afb4e1741a76ec137f9709a771	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/retests.py	7054	a162562134e814558958f2fb41c702a1f21b958a5a2f55f7898aeeb1e5eeaacc	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/run_checks.py	6243	dd6385762a893c417c3acfcf6710bcdbcbe277d3e145b991f1e71916cd4b830a	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/scales-results.json	3249	2e61aaf6af43db60eb53f4ccb6e870bd63ca6a437428e38a47a37997514a2aa2	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/scales.py	3118	f6ffc651b43babfca18c16a3926484b1237d5ef79d429a34575f595618a262f2	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/scopes-results.json	8721	00ed8b3424d9b151b76213cf521bc9b87838c266b0e3db951428df433719336e	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/scopes.py	6802	3f65495e9cf751d908d122ed0bf778230cbfcbedfb52d277b8ccf1b065ecc226	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/signed-results.json	7331	695928106fbc08d1894c3962f1a2429d12e98e8e60e3ce9b2b4ef8fcec900e10	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/signed.py	8270	f449d63906e01b2ab13e680528c3ca3691cc16c1dc6d3cac332f7b71f60711b4	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/sphere_example.py	1374	912ca83d2a4789d2c205c5c41d26bc6c767c72ff121b69f7ad6c69912a0a36da	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/verify.py	9278	1eb01d4d8dd3e0deabcc6d485867f4be0ba98fed8de036fda99d4a0c4ae6d69c	TP01	study check or formal argument	TP01/verification/	preserved	
+TP01/verification/version-policy-results.json	7407	b64aace2ed243bc18210bdee46a49082b46e64cb3092bd52dfefb58ed4403d46	RECORD	model output	TP01/verification/	preserved	
+TP01/verification/version_policy.py	6710	a6460cb837a204edca637ec8649f284dfcb753d8e8edf5df751b0b27392ec440	TP01	study check or formal argument	TP01/verification/	preserved	
+VERIFY.md	16920	ef52068b2b3f095d910b31901452d609875609bc07c2c439471e09f176e2f678	TP01	edition documentation or scripts	README.md	edition	
+argument/answer.md	24441	284874d47ee8486ee8e2c370b80430b946d49302c12faa276a0dab43b7e5d209	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/argument/answer.md
+argument/dispute.md	39349	49bf76dc70dd750e4d5a05fc7a2eead405766a87d652d24822befbf2401af807	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/argument/dispute.md
+argument/experiment.md	8025	b53418a0761dbb0ebb0fb4717d1ca47b6af94ae76de063d444d659a638a57b77	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/argument/experiment.md
+argument/stimuli.json	3682	7839318035d1cd4da5c3ee4c742f8a6f6f2880f9fdb4aacd2b883c5db8598d4b	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/argument/stimuli.json
+assets/TP01-lab.html	21255	72630e5b0c220c68a0ad2cb2ae2dc5bae18d9271f043c62d5b16705e1d92dad6	TP01	offline experiments	TP01/verification/	English counterpart	TP01/assets/TP01-lab.html
+assets/TP01-reader.html	5119979	24b482a3dbf21cea17d4efda64b766f5882e6fc101b46c76ef38d5c6b5844b7a	MIXED	offline reader with quoted outputs	NOTICE.txt and audit/upstream.tsv	English counterpart	TP01/assets/TP01-reader.html
+assets/TP01.bib	32586	642f167f336eb9f191c0b164e3451624db402446c5c800e2ffffdfa4431f38bd	REFERENCE	source catalogue	assets/sources.jsonl	identical counterpart	TP01/assets/TP01.bib
+assets/TP01.csl.json	60319	e097cbef993f3a4145cdb00fb55a27db8be58758713f0da19210d5ab9a43ff59	REFERENCE	source catalogue	assets/sources.jsonl	identical counterpart	TP01/assets/TP01.csl.json
+assets/claims.jsonl	29518	aa8ab659d4d0a3337ef58af8bfbe4ef175c6ff26ab1e27dcbfa5133c41010f13	INDEX	research catalogue	assets/contents.md	English counterpart	TP01/assets/claims.jsonl
+assets/claims.md	35135	d45f3dfe095d07a1c8734d3fd23d1daf6233ca123664ddd7c6c9739c524f54f8	INDEX	research catalogue	assets/contents.md	English counterpart	TP01/assets/claims.md
+assets/contents.md	7490	ae419f84d222d323da9de6737428d4b0405fa00e763828d8a99363523bb02e8c	INDEX	research catalogue	assets/contents.md	English counterpart	TP01/assets/contents.md
+assets/labels.json	10809	b4396cbf48c41acae6e93529891a9d1a8334e9dacdf94098a08af546f21d1c02	INDEX	result labels	assets/outputs/README.md	edition	
+assets/notes.jsonl	36264	b9b707622cc3c8aaa7b1999b1b75d2fdda52b0a8bb58edede64926792a5b42a4	INDEX	research catalogue	assets/contents.md	English counterpart	TP01/assets/notes.jsonl
+assets/outputs/README.md	2012	8c5217552a8f3a273b84a7347ae5cb63688de6811c7b35c04afd7f8c22b4e1d9	INDEX	result labels	assets/outputs/README.md	edition	
+assets/outputs/alternatives-results.json	6687	b6dd864e64b04f2433e48e9d2d0f8bca508affae89db18c55ef9cb9a5b2dd251	INDEX	result labels	assets/outputs/README.md	English counterpart	TP01/verification/alternatives-results.json
+assets/outputs/audit-results.json	9283	3d066a03b37cee84cf178424f3899248ff2c451052c7490465cc0d40f133bf26	INDEX	result labels	assets/outputs/README.md	English counterpart	TP01/verification/audit-results.json
+assets/outputs/automaton-counts.json	10477	79fca52cc79ab93facb9c924e802bd8f415ce9d2f952ec6ef26cb300b8be85a8	INDEX	result labels	assets/outputs/README.md	English counterpart	TP01/verification/automaton-counts.json
+assets/outputs/context-results.json	2861	73982c3a4131a7357acb5877bb3739e39bc1375db2ad7b5e61002de08108ef80	INDEX	result labels	assets/outputs/README.md	English counterpart	TP01/verification/context-results.json
+assets/outputs/finite-cases.json	4685	6409e82ac085383dc394933ba4049c279eea35c39fd28aded1cc5d91967ee772	INDEX	result labels	assets/outputs/README.md	English counterpart	TP01/verification/finite-cases.json
+assets/outputs/hierarchy-results.json	2798	6dad18061611a02fb2d4500a4496dccdc521b6ca1184d93836a197b44646425a	INDEX	result labels	assets/outputs/README.md	English counterpart	TP01/verification/hierarchy-results.json
+assets/outputs/policies-results.json	1798	55f65e3900c42aee8c017198d4124f878095d922a651e393448e7aa7a3d19384	INDEX	result labels	assets/outputs/README.md	English counterpart	TP01/verification/policies-results.json
+assets/outputs/public-results.json	3944	cedcc08c870ecbc4d05303aa23105bd405e4af3ba1a385dfff0e4c9ba8ed9f4a	INDEX	result labels	assets/outputs/README.md	English counterpart	TP01/verification/public-results.json
+assets/outputs/reader-tested.json	539	2ff1e91e32fdc850592799f471c1f927b5364bfd9818b65d528eb17cebae6152	INDEX	result labels	assets/outputs/README.md	English counterpart	TP01/evidence/reader-tested.json
+assets/outputs/scopes-results.json	9479	f6fe09a3b308f694e8ae12cf5b2eebcb24ea9838bdeca80c7f195f1e846894d6	INDEX	result labels	assets/outputs/README.md	English counterpart	TP01/verification/scopes-results.json
+assets/outputs/version-policy-results.json	7600	3373688aacf2cb9b062695303e2905915497de9bb84365a16846e4bddc7ec46f	INDEX	result labels	assets/outputs/README.md	English counterpart	TP01/verification/version-policy-results.json
+assets/proofs.jsonl	589441	916847498bff5011072c839c4beb3bcf2916dfe36b132f4f79fb50e80b02e307	INDEX	research catalogue	assets/contents.md	identical counterpart	TP01/assets/proofs.jsonl
+assets/sources.jsonl	90705	b98446502d7f645831504191247ce99e8c1dd8a62a611b4411f77215cce4b465	REFERENCE	source catalogue	assets/sources.jsonl	English counterpart	TP01/assets/sources.jsonl
+assets/sources.md	46283	f692aff8612d1621bb8d1d7462a44f4c0b0c9a90849f3ae1447a15a435cec2d1	REFERENCE	source catalogue	assets/sources.jsonl	English counterpart	TP01/assets/sources.md
+audit/alignment.json	20372	9659f524a40946abf90f4c09b71d4264fd8473eedd76cf4bb0e869cfbbee6af5	RECORD	edition checks	VERIFY.md	edition	
+audit/all-views.json	632	cf6ae211069423d75bccd233facaa247aff4c194c9144de14239d5f4b058dbdd	RECORD	edition checks	VERIFY.md	edition	
+audit/documents.json	3795	7ac1f544a7ba8dd12dcad807593a18bf5724519c4d5bf64076c98193dd2353e2	RECORD	edition checks	VERIFY.md	edition	
+audit/file-inventory.tsv			INDEX	distribution integrity	VERIFY.md	edition	
+audit/lab-tested.json	369	deff1252f4f418c0ffb3539d0d9309ae99f81e2ba79f0d01b908f2a42a06e107	RECORD	edition checks	VERIFY.md	edition	
+audit/page-links.tsv	4612	639ac8821b43ae786da50bc9ad471f92a2fd6306951b04603e3a5413a1417e04	REFERENCE	pinned inputs and citation locations	RIGHTS.md	edition	
+audit/reader-tested.json	539	4b435045d537c3c6915c364afce57be09072074796fd44b8fe043390fd455506	RECORD	edition checks	VERIFY.md	edition	
+audit/replay.json	24255	4329189f4dffbf48d33f3a6117e780634adfc38ca017b89b888ce0b1fd2a588e	RECORD	edition checks	VERIFY.md	edition	
+audit/report-layout.json	18101	b031e1bbd8a37a8071faf275d5f76e55a3111038bb19c1fb0e14fc8d00a175eb	RECORD	edition checks	VERIFY.md	edition	
+audit/rerun/26-native-diagnostic.txt	19901	5c15bc73146776fa426d8fb3a8212708934d27f885d11a3dd1e8e204e823a656	RECORD	edition checks	VERIFY.md	edition	
+audit/source-lines.tsv	29005	41def38ed2b482152e0c572c80d1454cdf175bf48d3599dcaa15ae16310c2516	REFERENCE	pinned inputs and citation locations	RIGHTS.md	edition	
+audit/upstream.tsv	8263	ddf0c64a6366f3f6c10aaa3402909d966c3e5aada58a4c26fbfcce188bd18b63	REFERENCE	pinned inputs and citation locations	RIGHTS.md	edition	
+cases/12.md	13031	2a6ffe35e9c6bf8fade732fa373b45f60177b11afc1f6cde529434613cfa5ece	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/12.md
+cases/125.md	13867	0b3acad4bd9c9bd777d8a689c060b61e57d7783ebd93689d33cf733bd580aadd	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/125.md
+cases/26.md	9230	c05979fa27a9dc2ba54f117192887e1dd5897618604d72fe1bcb93a3023c6482	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/26.md
+cases/741-automaton.md	4536	c0db007e083e5b7681c001091713fad3f02c6f9c1359d9bbdea94baaf6498bdf	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/741-automaton.md
+cases/741-basis.md	11700	5c7f882184067d0d8e6085a994b1feea711cecee4dda891871d46d17bb97d2e3	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/741-basis.md
+cases/741-common.md	14725	c57b40b8df99391bb692c0e8e20c4ee64a1d397057100156e0fef946e67ce361	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/741-common.md
+cases/741-exact.md	14720	60b49488ca4d38debede442b17388cce13cd1d6a197ddc17bc00289793e5b176	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/741-exact.md
+cases/741-five.md	9495	7476ebbe05edf6a0b0b81830192219812e56723c19cb3ae8c3f6d20c66a034ad	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/741-five.md
+cases/741-lower.md	14897	938c11d5334375f493b2614a3fdb51129e05763fa0801d99983773a7a8e5b8da	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/741-lower.md
+cases/741-provenance.md	15989	e5709c5e699e366d27dc15fb8dc58efa01277c6c1e9b8f7f79e7a15c107ff60e	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/741-provenance.md
+cases/741-separation.md	10906	7f1601e73f601cf1d0d5c903500f85e94451e8980f2ebe511dd556ab0f5525e3	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/741-separation.md
+cases/741-spectrum.md	15526	3b93ef762bf879c8cbcc9964e8da5e414d52e79c56586b5fb140e713ac1251aa	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/741-spectrum.md
+cases/741.md	15775	bf931ae3939b9aa69f85ced38234aa04c56c0cae77f111a4a9eb17013c4640fe	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/741.md
+cases/corpus.md	6685	027816ea5677a2306d1f361a91da58cb729df500a2e9321fa0ed1cbe044cf195	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/cases/corpus.md
+method/01-warrant.md	12498	9dbf0fb59ac28bf7719d319653b6626a257eef200c9a7a4dacb09d1f397710f9	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/01-warrant.md
+method/02-records.md	10052	20f103ec45e4bf23f77e1c4d4963da4ff62151141d557906e50b0acf24566520	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/02-records.md
+method/03-corrections.md	13781	a026636bb57fb74690c797cfaa8ce63aa64e602d92c64dc6998e65f0c73a9f67	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/03-corrections.md
+method/04-alternatives.md	9444	9d212dbefe08656da553fa062f57754264993cfedd3e45be25e0c952cc043f66	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/04-alternatives.md
+method/05-public.md	8082	a271a92b56e99be0047ce988c13e28ee5b9f0aa5ae43b6b6a4e25d096d506c00	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/05-public.md
+method/06-versions.md	8959	f02d6d074ccbc8df0c0d815c358a3b7ff2824e9461d22035e8a3067037bb707e	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/06-versions.md
+method/07-joint.md	12389	51c9234a91a9f9cea91e45b95de3cc60c186043b653590101d4eaf12e18cae9f	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/07-joint.md
+method/08-scopes.md	12481	c82f8be026222a2a29de6081755bc403063c849bda5c38a3c77ce76645939fe5	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/08-scopes.md
+method/09-use.md	11717	d3f0f34fb7115fc808ded6c7075c66a829ef307fa6e531e768e7db46d2643c0a	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/09-use.md
+method/10-choice.md	13469	d4238e2f598c55df3e835aecd44e4a5ed5acb8aeb882b3a33db9cfa98a92f7eb	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/10-choice.md
+method/11-lean.md	8859	bc87edfdc467585d31c299b2fe18c0ee120d177762b4cd75a9622dcf7a833db2	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/11-lean.md
+method/12-signed.md	13825	99acfd244906be50a564c89eb4d881a555367ca2e4a2332bbbbcfc2b032c8fc7	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/12-signed.md
+method/13-scales.md	11125	09f0e5996d627c36fc27b29bef711ad0299144e914165706e710c8cc7819d38f	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/13-scales.md
+method/14-transfer.md	8612	c115b3a44b5cf01330fc861bdcbcdc33eea4d6f9ceab002753f87624bd4d3625	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/14-transfer.md
+method/15-limits.md	9849	7dacd8fd657d7d4015ec9d82d4b2834d5343d55cdd3d337c345ed5acc6060ee7	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/15-limits.md
+method/16-magnitude.md	6259	048239ecc77290654375210b30f3b768e3fc0b31911520cfbcc57528cf0beeeb	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/16-magnitude.md
+method/17-recovery.md	5588	dc701d1292cd88e00079ab76866563fc51be98713bfa2a1431cb41f2c5df9211	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/17-recovery.md
+method/18-cells.md	5988	811d5a48a9b5be59b17d6eba19863be73a44394eab1a33030f014a06133febb4	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/18-cells.md
+method/19-choices.md	9351	3677b21b9b6c212dec0e6b40ee15bf0bb0a50b081c089e0ee1491cb8d1a71e54	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/19-choices.md
+method/20-effective.md	7588	3c14a27af45534d8d0d6f9e03159ecf01d33b1c091ac8eb0792c84e272fa412a	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/20-effective.md
+method/21-sampling.md	9174	e9048e5cc93cc7210847047be6450fe77cdb30ab12df4b341ed0895c5f964f16	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/21-sampling.md
+method/22-readings.md	8122	9510d0086864ad3b4fa541a0e12f589a1ddf4ec3cdb6bf341f953bf5e8c644f0	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/22-readings.md
+method/23-endpoint.md	8319	8380b791c13331a946a589176a5947a5145708c89dbdec4ed9214feb9b392fb1	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/23-endpoint.md
+method/24-reports.md	10762	216906d34c9929ea4ebd0daa8d4b5c99ec0bba36182b653d4cf5a75183543e66	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/24-reports.md
+method/25-programs.md	8885	8f7f1837689faab22a452994f62a324892e36e287f9cfeef53a4a778640e211f	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/25-programs.md
+method/26-named.md	5810	9bd5c973a2f941cab587989210f810a46879915a626f27edb6bf6603bbd05383	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/26-named.md
+method/27-choices.md	8512	0992e40e6a89c70d0c5aa9e73c472af3691b9d5ce3894e4ece27633f453b8f62	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/27-choices.md
+method/28-prefix.md	6932	72ea3d8fb6c7da87d7ffbd212a30ecafc379eb16220ea16c4583bf5676aec93d	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/28-prefix.md
+method/29-two.md	8176	7b307041d23a1ccb18e82c7dfd73591b2269c5ad789dc39e714bb464cc888b08	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/29-two.md
+method/30-spheres.md	9778	0549f8ec69af637951b8cd326e0c88dc764ce32bd04f3a9a3723a37e14493627	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/30-spheres.md
+method/31-shifts.md	6823	ba646221a74f0b05f3fac74b7aa048ce85dab456885a54403bbf1985500dbfb5	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/31-shifts.md
+method/32-literal.md	9278	eea63676068480576e7dd08e98d2e204b45e85c552d38ae0b63d6ab26c85d809	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/32-literal.md
+method/33-retest.md	10013	d5f1da2c26eba527432a105606fe600be4970583b8d081a60ff21da8b2c5beda	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/33-retest.md
+method/34-frontier.md	16105	d0444c542c7bb6fc7d30caf1bd179913bdf595e20e67269a151076a794343a5b	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/34-frontier.md
+method/35-disclosure.md	14101	a0071c0143e541961dd3ff0fe471c898d86d3f9a9f1fb19505d3eb3d3a513758	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/35-disclosure.md
+method/36-joint.md	10598	e8cc0e4239e7dc0cbcdbf88b0bd65a01e1c0501df25c4c820cc0c594a762a304	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/36-joint.md
+method/37-exchange.md	13111	5ec9fbeb2836e29ea6d09d3d0439e8b248945322647f61db671814e2b84bb86f	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/37-exchange.md
+method/38-intervention.md	10969	26a71cf92a2c78c74d6a793b92c9ef2bf7a3987bc5c62959cf7b2d9d0f3e168e	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/38-intervention.md
+method/39-order.md	7225	09adc3f872d63c6fd8b06927dacef7ed35708ac3bb796baac72c764a5bc1a34a	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/39-order.md
+method/40-naming.md	11659	89a52a8a7b478de5703f0b66cb397dba82daacd59d0b4b64418251075726169c	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/method/40-naming.md
+paper/TP01-en.html	115659	c1b60894b24e291cf688a061e4dd9e411064b8c82adfa6a219d78762ffaa5e4f	REFERENCE	paper text or source links	assets/sources.md	English counterpart	TP01/report/TP01.html
+paper/TP01-en.pdf	666999	c652f2c94aad6b5c950d50a9ba8ba35f618cbcc73832fdf3a044271dee0990a8	PDF	research manuscript	third-party/FONTS.txt and assets/sources.md	English counterpart	TP01/report/TP01.pdf
+paper/render.py	7686	ebb4201adc868496374331cdc0667323d6c5748b7866de165daed993b1373635	TP01	document generation	TP01 research	English counterpart	TP01/report/render.py
+paper/style.css	10696	c8c7a975e2a0fb480ea9ad19ca0a3bf4ccacf829a463c2ab77f008d865dfaccb	TP01	document generation	TP01 research	English counterpart	TP01/report/style.css
+paper/text/01.txt	7287	49614544afc47d0c5a7a00466ce20d5f25547ebe8118f5ca7727c88f9d5ed76b	REFERENCE	paper text or source links	assets/sources.md	English counterpart	TP01/report/text/01.txt
+paper/text/04.txt	9519	7fed3a68a1fbd6a2f450bef1f42fe384640f3ca7e444bfb7a22bb28d90941498	REFERENCE	paper text or source links	assets/sources.md	English counterpart	TP01/report/text/04.txt
+paper/text/07.txt	8499	7e37e34fdf8b0f298ec1cb553c319614c3809dc56259d1cee60c7c3b0c555366	REFERENCE	paper text or source links	assets/sources.md	English counterpart	TP01/report/text/07.txt
+paper/text/10.txt	11029	1234caf4bc7dfafc6336e4a1ab77a467fcfecd2c393813159e2d72b3d201b714	REFERENCE	paper text or source links	assets/sources.md	English counterpart	TP01/report/text/10.txt
+paper/text/14.txt	7901	27d71b495da5fc885f8a9b44469ede2b988940d7ca951086b39ffaa4fcd56ea2	REFERENCE	paper text or source links	assets/sources.md	English counterpart	TP01/report/text/14.txt
+paper/text/17.txt	7543	93a9a251967c63f6428630f713333a0ebde371a238975acfadad60421070f476	REFERENCE	paper text or source links	assets/sources.md	English counterpart	TP01/report/text/17.txt
+paper/text/20.txt	8606	074fe52543ad0395e778e9403288c0b38b4ab74564451bf1e5c2dc6de85cf740	REFERENCE	paper text or source links	assets/sources.md	English counterpart	TP01/report/text/20.txt
+paper/text/23.txt	8224	f448cc92e547f9a9bbf7e560e8774fd044c11085ef81e289c1c7e866922067c3	REFERENCE	paper text or source links	assets/sources.md	English counterpart	TP01/report/text/23.txt
+paper/text/26.txt	8483	c408058058d0f2dbcb2d3cd2c894324b619d421eeead5b263586ac11eab563f6	REFERENCE	paper text or source links	assets/sources.md	English counterpart	TP01/report/text/26.txt
+paper/text/29.txt	5473	aa3411b98be6a007a5203fb0aaa30a190b414fe5aa6dbfc5b7c62579b50a498d	REFERENCE	paper text or source links	assets/sources.md	English counterpart	TP01/report/text/29.txt
+paper/text/31.txt	5350	1eb5b1bf12f099fc59de203a97f253c621db9fa0d5cd6e22f5c1dc839270825e	REFERENCE	paper text or source links	assets/sources.md	English counterpart	TP01/report/text/31.txt
+research-log.md	142129	7c56a5b086a287680d6266217931174c7add775a2e382aa7393045fc7ffff73b	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/research-log.md
+scripts/alignment.py	8726	38439ec647a15007f6aba24dc9a816766dcfca9fe8c55effadd87cc730940768	TP01	edition documentation or scripts	README.md	edition	
+scripts/check_views.py	2923	6a40a6d48b9f1b670d06a2a35d6279c471c8744053c704feaab2e5ab64b82805	TP01	edition documentation or scripts	README.md	edition	
+scripts/delivery.py	10842	405c9a260185d30e96ff78b4dda3a4f744ef430549aa5bae6e32812256685a31	TP01	edition documentation or scripts	README.md	edition	
+scripts/documents.py	10169	c3805f863423ed8248896b036b3e4fde04dda5b64967fe31ec41bb1a6598fd50	TP01	edition documentation or scripts	README.md	edition	
+scripts/index_en.py	11569	41a61c01113830041bbbd6749ecaed6ac8bc7fed0f0e7286efa27a778cdfa72d	TP01	edition documentation or scripts	README.md	edition	
+scripts/inputs.py	4694	86b08d0fd1d6695a7bbbb0bc3b0bbb1523d6b404cfa6cdf6ffeaf97e46b63ce6	TP01	edition documentation or scripts	README.md	edition	
+scripts/inventory.py	7474	0090f1c43d30a1740cdf10f835dc35edcbd77038d5f9568351fe6d5eaac418eb	TP01	edition documentation or scripts	README.md	edition	
+scripts/locators.py	6296	7d87282a872eaa9baa8559a8226406066a963b2aab5946cc3cbd42ded822a0fa	TP01	edition documentation or scripts	README.md	edition	
+scripts/pages.py	6334	eac8ba1e72cd3b3ef7586c1cc6fdc0072ac4d7e60b92912be42e61201cf4fc62	TP01	edition documentation or scripts	README.md	edition	
+scripts/reader_en.html.in	12536	693a6635796c2811c65cc6a25e2b0006f12bbe9a2df52192d9bd096eff246d1f	TP01	edition documentation or scripts	README.md	edition	
+scripts/reader_en.py	9678	20a876436eff87431c600aa7077bdfe5509d09250cc67fb543a6765e32c40da6	TP01	edition documentation or scripts	README.md	edition	
+scripts/results_en.py	3467	7b97f2d426a86eeef3f88cd76733c7641b496c5c234f2e06379c6692250bffc0	TP01	edition documentation or scripts	README.md	edition	
+scripts/test_lab_en.py	5981	295b5fe354eafb346f1e72349a95a35fd78e5b29be62f8e4c036480c48b95b23	TP01	edition documentation or scripts	README.md	edition	
+scripts/test_reader_en.py	5338	47414f7f552cedd8c4a312af4d54dfa4e7b63d2adbad78a5fa1b0eaf7fe5e49a	TP01	edition documentation or scripts	README.md	edition	
+scripts/verify.py	4820	2bc8367d094464de595c9cdbba270e220811c898c03d6c61474d39b757f28540	TP01	edition documentation or scripts	README.md	edition	
+third-party/FONTS.txt	10089	1aba21096123a848cf70858d99aed99a5ec48c9736afde792bd36675091d4e27	NOTICE	attribution or terms	RIGHTS.md	edition	

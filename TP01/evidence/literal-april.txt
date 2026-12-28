@@ -1,0 +1,434 @@
+# April26
+April26.lean:96:8: warning: declaration uses 'sorry'
+April26.lean:104:8: warning: declaration uses 'sorry'
+April26.lean:109:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:109:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:114:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:114:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:121:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:121:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:127:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:127:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:137:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:137:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:143:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:143:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:159:237: warning: `Nat.lt_succ` has been deprecated: Use `Nat.lt_succ_iff` instead
+
+Note: `Nat.lt_succ_iff` is protected. References to this constant must include its prefix `Nat` even when inside its namespace.
+April26.lean:162:244: warning: `Nat.succ_le` has been deprecated: Use `Nat.succ_le_iff` instead
+April26.lean:159:235: warning: This simp argument is unused:
+  a.lt_succ
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵_̵a̵l̵l̵[̵a̵.̵l̵t̵_̵s̵u̵c̵c̵,̵E̵x̵i̵s̵t̵s̵.̵i̵n̵t̵r̵o̵ ̵a̵,̵l̵e̵_̵o̵f̵_̵l̵t̵,̵N̵a̵t̵.̵l̵e̵_̵d̵i̵v̵_̵i̵f̵f̵_̵m̵u̵l̵_̵l̵e̵]̵s̲i̲m̲p̲_̲a̲l̲l̲ ̲[̲E̲x̲i̲s̲t̲s̲.̲i̲n̲t̲r̲o̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲l̲e̲_̲o̲f̲_̲l̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲N̲a̲t̲.̲l̲e̲_̲d̲i̲v̲_̲i̲f̲f̲_̲m̲u̲l̲_̲l̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+April26.lean:165:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:165:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:180:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:180:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:194:90: warning: This simp argument is unused:
+  Set.range_subset_iff
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵_̵a̵l̵l̵(̵c̵o̵n̵f̵i̵g̵s̲i̲m̲p̲_̲a̲l̲l̲ ̲(̲c̲o̲n̲f̲i̲g̲ := {̵s̵i̵n̵g̵l̵e̵P̵a̵s̵s̵:̵=̵1̵}̵)̵-̵c̵o̵n̵t̵e̵x̵t̵u̵a̵l̵[̵S̵e̵t̵.̵r̵a̵n̵g̵e̵_̵s̵u̵b̵s̵e̵t̵_̵i̵f̵f̵]̵{̲ ̲s̲i̲n̲g̲l̲e̲P̲a̲s̲s̲ ̲:̲=̲ ̲1̲ ̲}̲)̲ ̲-̲c̲o̲n̲t̲e̲x̲t̲u̲a̲l̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+April26.lean:188:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:188:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:200:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:200:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:203:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:203:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:206:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:206:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:211:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:211:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:279:32: warning: unused variable `hJ0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+April26.lean:280:5: warning: unused variable `hA_pos`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+April26.lean:279:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:279:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:286:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:286:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:290:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:290:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:294:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:294:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:297:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:297:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:299:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:299:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:324:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:324:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:337:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:337:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:343:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:343:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:346:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:346:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:362:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:362:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:378:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:378:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:382:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:382:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:385:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:385:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:390:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:390:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:404:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:404:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:430:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:430:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:432:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:432:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:434:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:434:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:439:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:439:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:444:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:444:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:451:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:451:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:465:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:465:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:468:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:468:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:472:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:472:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:476:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:476:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:516:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:516:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:518:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:518:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:526:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:526:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:547:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:547:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:551:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:551:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:556:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:556:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:560:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:560:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:564:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:564:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:570:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:570:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:579:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:579:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:601:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:601:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+April26.lean:611:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+April26.lean:611:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+
+# Triple26
+'TP01.Text26.Formula.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Formula.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Formula.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Formula.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Apart26
+'TP01.Text26.huge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.not_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.share' depends on axioms: [propext, Quot.sound]
+
+# BlockPath26
+'TP01.Text26.Ready.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Ready.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Ready.end_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Ready.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Ready.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Ready.goes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Ready.slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Ready.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# ExactText26
+'TP01.Text26.Ready.ending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Ready.previous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Ready.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Ready.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.Ready.printed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# TwoRoutes26
+TwoRoutes26.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+'TP01.Text26.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.april_breaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.april_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.step_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.populated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.actual_disagreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.exact_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.exact_thick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.exact_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# ThreeParts26
+ThreeParts26.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+'TP01.Text26.to_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.tail_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.first_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.middle_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.written' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.april_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.april_thick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.same_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Text26.read_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos26.erdos_26.variants.tenenbaum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos26.elementary_thick_sequence_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos26.multiples_density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos26.upperDensity_multiples_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos26.seq_A_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos26.exists_R_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos26.exists_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos26.counterexample_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

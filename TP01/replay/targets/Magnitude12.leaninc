@@ -1,0 +1,24 @@
+namespace TP01.Replay
+open Erdos12 Set Filter TP01.Cubic TP01.Thin TP01.Inquiry TP01.Size
+
+theorem actual_difference12 :
+    contrast Set.univ ∧
+    ∃ U : Set ℕ, IsGood U ∧ (∀ n ∈ U, 0<n) ∧ allExponents U ∧
+      contrast U ∧ reduction U ∧
+      (∃ A : Domain U, ∀ m : ℕ,
+       Cell.divided U (table A.1) A.1 m ∧
+       exact_cost Cell.leaf (Cell.readout (U:=U) (T:=table A.1) (F:=A.1) (n:=m)) 3 ∧
+       ∀ p : ℝ, (∃ B : Cell U (table A.1) A.1 m, value B.obj.1=p) ↔ p=0 ∨ 1≤p) := by
+  obtain ⟨U,p,g,v⟩ := simultaneous12
+  obtain ⟨a,b,c⟩ := global_contrast p v
+  exact ⟨a,U,p,g,v,b,c,Cell.nontrivial p v⟩
+
+#print axioms TP01.Size.global_contrast
+#print axioms TP01.Size.Cell.dichotomy
+#print axioms TP01.Size.Cell.nontrivial
+#print axioms TP01.Size.Cell.threshold_sharp
+#print axioms TP01.Size.recode_iff
+#print axioms TP01.Size.no_raw_least
+#print axioms actual_difference12
+#check actual_difference12
+end TP01.Replay

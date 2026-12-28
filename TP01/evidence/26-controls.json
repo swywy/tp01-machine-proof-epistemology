@@ -1,0 +1,19 @@
+{
+  "file": "import April26\n#print axioms Erdos26.erdos_26\n#print axioms Erdos26.erdos_26.variants.rusza\n",
+  "sha256": "0007cc3168d1cac9c7dcf1c3b1d8766c726547cff5970f56dee1252bfe83dd7c",
+  "expected_failures": {
+    "Erdos26.erdos_26": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos26.erdos_26.variants.rusza": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Two original unrelated placeholders. Not accepted as proofs."
+}

@@ -1,0 +1,2581 @@
+{
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "source": {
+    "name": "741-aa88a549a5.lean",
+    "url": "https://raw.githubusercontent.com/ilpauzner/formal-conjectures/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean",
+    "sha256": "4b3740639627c2916bdd69be8e5a6961d6d1b480a05951cd2cbfb0cf46918027"
+  },
+  "environment_manifest": "d5f3544a12eb2b6ae6913524e16b0e62cad4ca279d0cfa89e4d4bd5c467bffd5",
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "contains_FC_API": true,
+  "modules": {
+    "Gap": {
+      "from": "verification/Gap.lean",
+      "source_sha256": "7907075390420230ea19da4690cf434eaa29dd6cefbb293bf10f70b5735f1688",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Gap.geom",
+        "TP01.Gap.near",
+        "TP01.Gap.gaps_zero",
+        "TP01.Gap.gaps_subset",
+        "TP01.Gap.all_gaps",
+        "TP01.Gap.count_eq",
+        "TP01.Gap.band_impossible",
+        "TP01.Gap.no_band_for_any_start"
+      ]
+    },
+    "Lower125": {
+      "from": "verification/Lower125.lean",
+      "source_sha256": "c2e58d18eb33ff8f4fba9e66eb3b59213c6cfe5959593f51e42413cfeccfbb6c",
+      "generated": false,
+      "local_imports": [
+        "Gap"
+      ],
+      "inspections": [
+        "TP01.Lower125.pigeon",
+        "TP01.Lower125.near_powers",
+        "TP01.Lower125.split_digits",
+        "TP01.Lower125.scale_cover",
+        "TP01.Lower125.count_bound",
+        "TP01.Lower125.count_mono",
+        "TP01.Lower125.count_cover",
+        "TP01.Lower125.contract",
+        "TP01.Lower125.sparse_prefix",
+        "TP01.Lower125.lower_zero",
+        "TP01.Lower125.lower_zero_sub",
+        "TP01.Lower125.lower_zero_every_start"
+      ]
+    },
+    "Zone": {
+      "from": "verification/Zone.lean",
+      "source_sha256": "7a42940855de80713a2ad6031fef1148a9b3f91d4101da9ed6a7dbc5db0da6e5",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Zone.special_bad",
+        "TP01.Zone.halves_bad",
+        "TP01.Zone.exact_rule",
+        "TP01.Zone.exact_cut",
+        "TP01.Zone.recorded_cut",
+        "TP01.Zone.midpoint_fails",
+        "TP01.Zone.basis"
+      ]
+    },
+    "ZoneRatio": {
+      "from": "verification/ZoneRatio.lean",
+      "source_sha256": "ca88c948a6089cefb34a9b72d7ba8ad213109e58f12b943eacca23d906fb034d",
+      "generated": false,
+      "local_imports": [
+        "Zone"
+      ],
+      "inspections": [
+        "TP01.Zone.worst_scales",
+        "TP01.Zone.uniform_cut",
+        "TP01.Zone.centered_counterexample",
+        "TP01.Zone.forced",
+        "TP01.Zone.obstruction"
+      ]
+    },
+    "Rank": {
+      "from": "verification/Rank.lean",
+      "source_sha256": "6c90f6e6cf16a84dfd77afc995bfcc00531804ceda2fe1fa7207ec2b8105aebd",
+      "generated": false,
+      "local_imports": [
+        "Gap"
+      ],
+      "inspections": [
+        "TP01.Rank.counts",
+        "TP01.Rank.diagonal",
+        "TP01.Rank.two_colors",
+        "TP01.Rank.run_count",
+        "TP01.Rank.block_pos"
+      ]
+    },
+    "Bases": {
+      "from": "verification/Bases.lean",
+      "source_sha256": "920c4b324e2fa3fc5418b5a56d38ee7a8064de616932dd0305c528bd963f7930",
+      "generated": false,
+      "local_imports": [
+        "Rank",
+        "ZoneRatio"
+      ],
+      "inspections": [
+        "TP01.Bases.region",
+        "TP01.Bases.excludes_one",
+        "TP01.Bases.obstruction",
+        "TP01.Bases.basis",
+        "TP01.Bases.lower_B",
+        "TP01.Bases.lower_A",
+        "TP01.Bases.contrast"
+      ]
+    },
+    "FiniteTransfer": {
+      "from": "verification/FiniteTransfer.lean",
+      "source_sha256": "47df8c0fdd137fd83459d42311fcbbf0d499145eb616f682be64db4c383d0830",
+      "generated": false,
+      "local_imports": [
+        "Bases"
+      ],
+      "inspections": [
+        "TP01.FiniteTransfer.transfer",
+        "TP01.FiniteTransfer.extend_gap",
+        "TP01.FiniteTransfer.pad_gap",
+        "TP01.FiniteTransfer.pad_exact",
+        "TP01.FiniteTransfer.eventual_iff",
+        "TP01.FiniteTransfer.zero_iff",
+        "TP01.FiniteTransfer.two_examples"
+      ]
+    },
+    "Eight": {
+      "from": "verification/Eight.lean",
+      "source_sha256": "237eda42320ab7cf2f9f209d40b90bdb293de3777ec219b3dfe24dd292204f44",
+      "generated": false,
+      "local_imports": [
+        "Zone",
+        "Rank"
+      ],
+      "inspections": [
+        "TP01.Eight.table",
+        "TP01.Eight.short",
+        "TP01.Eight.middle",
+        "TP01.Eight.filled",
+        "TP01.Eight.endpoints"
+      ]
+    },
+    "GapB": {
+      "from": "verification/GapB.lean",
+      "source_sha256": "5ec08148eedc8e0366ec0200bd02cff63603a7f5dbde044eb20ef6514c9016b2",
+      "generated": false,
+      "local_imports": [
+        "FiniteTransfer",
+        "Gap"
+      ],
+      "inspections": [
+        "TP01.GapB.force_pad",
+        "TP01.GapB.many_miss",
+        "TP01.GapB.gap_either"
+      ]
+    },
+    "Erasure": {
+      "from": "verification/Erasure.lean",
+      "source_sha256": "3571cb5cc38b66003dfff0e4d1a0f166f901f71b90d8a47e5830bbac17950dba",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Erasure.same",
+        "TP01.Erasure.same_output",
+        "TP01.Erasure.choice_ok",
+        "TP01.Erasure.accessible_iff",
+        "TP01.Erasure.recover_iff",
+        "TP01.Erasure.usable_iff",
+        "TP01.Erasure.projection"
+      ]
+    },
+    "Scales": {
+      "from": "verification/Scales.lean",
+      "source_sha256": "4aadd53bcd0796b17a93690763f676b5d407353a31d64c909afad98d386fc669",
+      "generated": false,
+      "local_imports": [
+        "FiniteTransfer"
+      ],
+      "inspections": [
+        "TP01.Scales.basis_unchanged",
+        "TP01.Scales.obstruction_unchanged",
+        "TP01.Scales.untouched",
+        "TP01.Scales.step_iff",
+        "TP01.Scales.family"
+      ]
+    },
+    "BaseCount": {
+      "from": "replay/common/BaseCount.lean",
+      "source_sha256": "b0d1a1114a3d3a9c2505469746d76137469f6abf23c36859521490d7ba642ad1",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Common.hit_split",
+        "TP01.Common.miss_mono",
+        "TP01.Common.hit_extra",
+        "TP01.Common.complete_step",
+        "TP01.Common.aligned",
+        "TP01.Common.sparse_iff"
+      ]
+    },
+    "Frequency": {
+      "from": "replay/common/Frequency.lean",
+      "source_sha256": "e97c0e0a0503239ab691ae6940ad7f67bafdcc4731df18e8f6c06fd3b88ccc23",
+      "generated": false,
+      "local_imports": [
+        "BaseCount"
+      ],
+      "inspections": [
+        "TP01.Common.dist_miss",
+        "TP01.Common.full_iff",
+        "TP01.Common.positive_iff",
+        "TP01.Common.zero_iff",
+        "TP01.Common.pos_limit"
+      ]
+    },
+    "PredicateCount": {
+      "from": "replay/common/PredicateCount.lean",
+      "source_sha256": "0cd4f5e06f9f136b5e11fc5e7c83f96b9b672c173f05b01f8e290b884f724a5d",
+      "generated": false,
+      "local_imports": [
+        "Gap",
+        "BaseCount"
+      ],
+      "inspections": [
+        "TP01.Common.count_hit"
+      ]
+    },
+    "Powers125": {
+      "from": "replay/common/Powers125.lean",
+      "source_sha256": "01c5d213cec0d9f70573acab29de1c2042e002c1baf6ecdee17bc877bef8fa78",
+      "generated": false,
+      "local_imports": [
+        "Lower125",
+        "PredicateCount"
+      ],
+      "inspections": [
+        "TP01.Powers125.powers_eq",
+        "TP01.Powers125.digits_sum",
+        "TP01.Powers125.sparse_every_start"
+      ]
+    },
+    "Translate125": {
+      "from": "replay/common/Translate125.lean",
+      "source_sha256": "74fae9f754f33f70ee5f447b1eabb599ccd10e55d0f5a3801548a10b9ef9c97d",
+      "generated": false,
+      "local_imports": [
+        "Powers125"
+      ],
+      "inspections": [
+        "TP01.Powers125.card_low",
+        "TP01.Powers125.translate",
+        "TP01.Powers125.card_deltas",
+        "TP01.Powers125.exact_translate",
+        "TP01.Powers125.add_finite_hit",
+        "TP01.Powers125.sandwich"
+      ]
+    },
+    "Band125": {
+      "from": "replay/common/Band125.lean",
+      "source_sha256": "280fccc694ad99090c4bd51035e972cb029da1201c91fbeadeaeed3145643618",
+      "generated": false,
+      "local_imports": [
+        "Powers125",
+        "Frequency"
+      ],
+      "inspections": [
+        "TP01.Powers125.pos_band",
+        "TP01.Powers125.no_natural_from_gaps",
+        "TP01.Powers125.natural_answer"
+      ]
+    },
+    "SignTransfer": {
+      "from": "replay/common/SignTransfer.lean",
+      "source_sha256": "7159f23fcd599d7963bf36ece94d5a9277a647912ee696e3b8fff08958e65f2a",
+      "generated": false,
+      "local_imports": [
+        "Frequency"
+      ],
+      "inspections": [
+        "TP01.Common.ceiling_ratio",
+        "TP01.Common.often_iff",
+        "TP01.Common.bound_transports"
+      ]
+    },
+    "Analytic125": {
+      "from": "replay/common/Analytic125.lean",
+      "source_sha256": "2731f19d2b2897fb3af15d2733e2521fbb56d53a7cc6be12bdd4c876b550be86",
+      "generated": false,
+      "local_imports": [
+        "Band125",
+        "Translate125",
+        "SignTransfer"
+      ],
+      "inspections": [
+        "TP01.Powers125.positivity_equiv",
+        "TP01.Powers125.zero_lower",
+        "TP01.Powers125.alternative_natural",
+        "TP01.Powers125.digit_zero"
+      ]
+    },
+    "RankAPI": {
+      "from": "replay/common/RankAPI.lean",
+      "source_sha256": "724be648c71cef92ee32648a129e464605bbca62bc41bdad508be6ebf5fcad9c",
+      "generated": false,
+      "local_imports": [
+        "PredicateCount",
+        "Frequency",
+        "FiniteTransfer"
+      ],
+      "inspections": [
+        "TP01.Common.pos",
+        "TP01.Common.double_set",
+        "TP01.Common.split_pos",
+        "TP01.Common.literal_sets"
+      ]
+    },
+    "Peak": {
+      "from": "replay/common/Peak.lean",
+      "source_sha256": "e5aba6c70668d56a451308a06bb5336fac20cd38d76b1beb8cf3b0171e93cb2c",
+      "generated": false,
+      "local_imports": [
+        "SignTransfer"
+      ],
+      "inspections": [
+        "TP01.Common.peak_one",
+        "TP01.Common.peak_mono"
+      ]
+    },
+    "CubeBase": {
+      "from": "replay/common/CubeBase.lean",
+      "source_sha256": "5b232eebe553ea907cbc0e5a7fb4ea09bebf809c5c0f02cb40c3ed2f9bd2a994",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Cube.triangle",
+        "TP01.Cube.block",
+        "TP01.Cube.variance"
+      ]
+    },
+    "CubeMass": {
+      "from": "replay/common/CubeMass.lean",
+      "source_sha256": "c59a91e0d20e9d26dcf6c34ccc2283bd78850da5204b5dd013d0819dbc234869",
+      "generated": false,
+      "local_imports": [
+        "CubeBase"
+      ],
+      "inspections": [
+        "TP01.Cube.concentration",
+        "TP01.Cube.expansion"
+      ]
+    },
+    "CubeShift": {
+      "from": "replay/common/CubeShift.lean",
+      "source_sha256": "279181c137abf5fd0ee77489c9f109248a577e4798b03b5cf3168c8aa0e00ea1",
+      "generated": false,
+      "local_imports": [
+        "CubeBase"
+      ],
+      "inspections": [
+        "TP01.Cube.zero_mem",
+        "TP01.Cube.shift_lt",
+        "TP01.Cube.card_bound",
+        "TP01.Cube.sparse",
+        "TP01.Cube.realize"
+      ]
+    },
+    "Cube": {
+      "from": "replay/common/Cube.lean",
+      "source_sha256": "fcb1dd6b923f88d3a6db68a46a305fa1a5f83f42f0f845383e60b3c10c90e2ec",
+      "generated": false,
+      "local_imports": [
+        "CubeMass",
+        "CubeShift"
+      ],
+      "inspections": [
+        "TP01.Cube.majority",
+        "TP01.Cube.thin",
+        "TP01.Cube.sparse_majority"
+      ]
+    },
+    "DonorW": {
+      "from": "replay/common/assemble.py",
+      "source_sha256": "257e46b1fc17884b152432415bb1e62aaf8d5cc140db4330c0642fbcf4a4633c",
+      "generated": true,
+      "local_imports": [
+        "Cube"
+      ],
+      "inspections": [
+        "TP01.Common.m_eq",
+        "TP01.Common.scale_chain",
+        "TP01.Common.linForm_hub_add",
+        "TP01.Common.GadgetK_subset_Ico",
+        "TP01.Common.exists_cfg_of_partition",
+        "TP01.Common.mem_baseWFinset",
+        "TP01.Common.baseW_size",
+        "TP01.Common.pow_le_pred_pow_add"
+      ]
+    },
+    "Window": {
+      "from": "replay/common/Window.lean",
+      "source_sha256": "c5a69ab94193bd88f59207edffa1934eda4644df3e39a25ff44e6311357299b4",
+      "generated": false,
+      "local_imports": [
+        "BaseCount",
+        "DonorW"
+      ],
+      "inspections": [
+        "TP01.Common.stage_le_scale"
+      ]
+    },
+    "InitialW": {
+      "from": "replay/common/InitialW.lean",
+      "source_sha256": "ea31bc556125e33a4b983e96887cef3480ee272cbd2840ec54a7a9cbdc5bf64b",
+      "generated": false,
+      "local_imports": [
+        "Window"
+      ],
+      "inspections": [
+        "TP01.Common.interval_mem",
+        "TP01.Common.initial",
+        "TP01.Common.bridge_grid",
+        "TP01.Common.bridge"
+      ]
+    },
+    "RowsW": {
+      "from": "replay/common/RowsW.lean",
+      "source_sha256": "dfed0e738ce01d4c0171446d48f5c4a34decf622855da63e424358f6b7195008",
+      "generated": false,
+      "local_imports": [
+        "Window"
+      ],
+      "inspections": [
+        "TP01.Common.rows_card",
+        "TP01.Common.slots_cover",
+        "TP01.Common.slot_data",
+        "TP01.Common.digit_loss",
+        "TP01.Common.slot_loss",
+        "TP01.Common.period_loss"
+      ]
+    },
+    "EmitW": {
+      "from": "replay/common/EmitW.lean",
+      "source_sha256": "a3ff3ba73653ffee6122057781a59d89511b3b13f948b7de42fc82abb929d871",
+      "generated": false,
+      "local_imports": [
+        "RowsW"
+      ],
+      "inspections": [
+        "TP01.Common.point_ok",
+        "TP01.Common.carry",
+        "TP01.Common.read_label",
+        "TP01.Common.emit_inj",
+        "TP01.Common.emit_bounds",
+        "TP01.Common.fill_slot",
+        "TP01.Common.fill_period"
+      ]
+    },
+    "CoverW": {
+      "from": "replay/common/CoverW.lean",
+      "source_sha256": "388df2a6d76d05a297468ee955cb4e2714270d1d914872cfa78fe48b4b3c3747",
+      "generated": false,
+      "local_imports": [
+        "InitialW",
+        "EmitW"
+      ],
+      "inspections": [
+        "TP01.Common.grid",
+        "TP01.Common.config",
+        "TP01.Common.endpoint",
+        "TP01.Common.entrance",
+        "TP01.Common.stage",
+        "TP01.Common.full_sums"
+      ]
+    },
+    "BucketW": {
+      "from": "replay/common/BucketW.lean",
+      "source_sha256": "6955740f7d09de7c62b409d6b0e6af79cdfe426a9a5f38555b2688300cbd90d4",
+      "generated": false,
+      "local_imports": [
+        "RowsW"
+      ],
+      "inspections": [
+        "TP01.Common.small_slot",
+        "TP01.Common.bucket_mem",
+        "TP01.Common.sparse_shift",
+        "TP01.Common.bucket_bound"
+      ]
+    },
+    "DonorThin": {
+      "from": "replay/common/assemble_thin.py",
+      "source_sha256": "f82e6b1915d57733f9f187e16081465fd4bb6649fcc7f363a87b5c5ff76a76cb",
+      "generated": true,
+      "local_imports": [
+        "BucketW"
+      ],
+      "inspections": [
+        "TP01.Common.mem_target_lt_NScale_cases",
+        "TP01.Common.target_sumset_ncard_bound"
+      ]
+    },
+    "CommonW": {
+      "from": "replay/common/CommonW.lean",
+      "source_sha256": "1cc0123c29b2a518b0c51c1873f31c28c1c116e5ab014045e975c38a07354e5f",
+      "generated": false,
+      "local_imports": [
+        "CoverW",
+        "DonorThin"
+      ],
+      "inspections": [
+        "TP01.Common.alternative",
+        "TP01.Common.cannot_split",
+        "TP01.Common.common_witness",
+        "TP01.Common.same_witness_all"
+      ]
+    },
+    "AnalyticW": {
+      "from": "replay/common/AnalyticW.lean",
+      "source_sha256": "4ca85010886ab9ad8e7c6a862d8e7747e938a375a8521a1d411e61194d965ad3",
+      "generated": false,
+      "local_imports": [
+        "CommonW",
+        "Frequency"
+      ],
+      "inspections": [
+        "TP01.Common.common_limits"
+      ]
+    },
+    "Seven": {
+      "from": "replay/exact/Seven.lean",
+      "source_sha256": "e46f157108301a9a6abf4b0e10e3acc1128c102014c24146d0e30e547f48a4ed",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Seven.sums",
+        "TP01.Seven.twice_card",
+        "TP01.Seven.seed_balance",
+        "TP01.Seven.difference",
+        "TP01.Seven.meet",
+        "TP01.Seven.one_good",
+        "TP01.Seven.light"
+      ]
+    },
+    "Design": {
+      "from": "replay/exact/construct.py",
+      "source_sha256": "877ba832fdd08c4bbc5a4150a24dafa5a6bf425dc21d627c5278f4a5c48bc01d",
+      "generated": true,
+      "local_imports": [
+        "Seven"
+      ],
+      "inspections": [
+        "TP01.Exact.RParam_pos",
+        "TP01.Exact.scale_chain",
+        "TP01.Exact.coeffPair_apply",
+        "TP01.Exact.linForm_hub_add",
+        "TP01.Exact.hub_bounds",
+        "TP01.Exact.GadgetK_subset_Ico",
+        "TP01.Exact.exists_cfg_of_partition"
+      ]
+    },
+    "StageX": {
+      "from": "replay/exact/StageX.lean",
+      "source_sha256": "857de85c899bfc3d332235883e87682190d3dd28964606bded6f3d7830915877",
+      "generated": false,
+      "local_imports": [
+        "Design",
+        "BaseCount"
+      ],
+      "inspections": [
+        "TP01.Exact.stage_le_m",
+        "TP01.Exact.early",
+        "TP01.Exact.full_blocks",
+        "TP01.Exact.small_slot",
+        "TP01.Exact.transition"
+      ]
+    },
+    "AllX": {
+      "from": "replay/exact/AllX.lean",
+      "source_sha256": "66d5b8e253b7c953c8b01eda13bab30e0363074aa329cc109c82e5b7b55c649c",
+      "generated": false,
+      "local_imports": [
+        "StageX"
+      ],
+      "inspections": [
+        "TP01.Exact.choose_slot",
+        "TP01.Exact.fit",
+        "TP01.Exact.make_sum",
+        "TP01.Exact.whole"
+      ]
+    },
+    "LightX": {
+      "from": "replay/exact/LightX.lean",
+      "source_sha256": "ae0c662418ceec81ca394ee159c29edf59ebd86bd7f0e7c161b853ecc25f0843",
+      "generated": false,
+      "local_imports": [
+        "StageX"
+      ],
+      "inspections": [
+        "TP01.Exact.shifted_sum",
+        "TP01.Exact.bucket_mem",
+        "TP01.Exact.bucket_bound"
+      ]
+    },
+    "DigitX": {
+      "from": "replay/exact/DigitX.lean",
+      "source_sha256": "6b367c0996157062abf1ced78401a6f5da749be395ecd7e72303343c9f0e6504",
+      "generated": false,
+      "local_imports": [
+        "StageX"
+      ],
+      "inspections": [
+        "TP01.Exact.saturated",
+        "TP01.Exact.dirty",
+        "TP01.Exact.dirty_add",
+        "TP01.Exact.other_zero",
+        "TP01.Exact.control"
+      ]
+    },
+    "CountX": {
+      "from": "replay/exact/CountX.lean",
+      "source_sha256": "874097bc82fa6ecddb4f38b4a35c424e656c83cafcf74b9efae00df7174f94d8",
+      "generated": false,
+      "local_imports": [
+        "DigitX"
+      ],
+      "inspections": [
+        "TP01.Exact.col_mem",
+        "TP01.Exact.col_bound",
+        "TP01.Exact.marked_mem",
+        "TP01.Exact.mark_bound"
+      ]
+    },
+    "ClassifyX": {
+      "from": "replay/exact/ClassifyX.lean",
+      "source_sha256": "65fac377c81718f4a848d8e81f9a89deccba11d9df1a926918dfc01ad38698c8",
+      "generated": false,
+      "local_imports": [
+        "StageX"
+      ],
+      "inspections": [
+        "TP01.Exact.classify"
+      ]
+    },
+    "FiberX": {
+      "from": "replay/exact/FiberX.lean",
+      "source_sha256": "c0ea42745e1786844a16b26237d1fdbee6c79c6de840ad45845e4c737d1ddad4",
+      "generated": false,
+      "local_imports": [
+        "StageX"
+      ],
+      "inspections": [
+        "TP01.Exact.fiber_inj",
+        "TP01.Exact.fiber_bound"
+      ]
+    },
+    "EstimateX": {
+      "from": "replay/exact/EstimateX.lean",
+      "source_sha256": "3e34784ccf781e9df11661abe0654c662a9017a6c499742eb27b68aa4dfbe43c",
+      "generated": false,
+      "local_imports": [
+        "LightX",
+        "ClassifyX",
+        "CountX",
+        "FiberX"
+      ],
+      "inspections": [
+        "TP01.Exact.support_card",
+        "TP01.Exact.both_slots",
+        "TP01.Exact.old_new",
+        "TP01.Exact.opposite"
+      ]
+    },
+    "ExactX": {
+      "from": "replay/exact/ExactX.lean",
+      "source_sha256": "a45c36dd97f93714733a1dd5dee4c8157da5d814212793de1b83ff5e396e2633",
+      "generated": false,
+      "local_imports": [
+        "AllX",
+        "EstimateX",
+        "Frequency"
+      ],
+      "inspections": [
+        "TP01.Exact.contradict_pos",
+        "TP01.Exact.incompatible",
+        "TP01.Exact.fixed_colour",
+        "TP01.Exact.exact_witness",
+        "TP01.Exact.one_object_all"
+      ]
+    },
+    "ConsequencesX": {
+      "from": "replay/exact/ConsequencesX.lean",
+      "source_sha256": "4dbaf61117ae9feefab30ed9b1ebd35430d87c35a599865aefcdca7450d86aac",
+      "generated": false,
+      "local_imports": [
+        "ExactX"
+      ],
+      "inspections": [
+        "TP01.Exact.gaps_positive",
+        "TP01.Exact.univ_full",
+        "TP01.Exact.univ_limit",
+        "TP01.Exact.simultaneous"
+      ]
+    },
+    "OscillateX": {
+      "from": "replay/exact/OscillateX.lean",
+      "source_sha256": "2a110458530a21d502097995194c7316880267075e0ffbbc9d47f81b2a82126f",
+      "generated": false,
+      "local_imports": [
+        "ExactX",
+        "Peak"
+      ],
+      "inspections": [
+        "TP01.Exact.colour_union",
+        "TP01.Exact.owns_blue",
+        "TP01.Exact.bridge_long",
+        "TP01.Exact.high_at",
+        "TP01.Exact.low_at",
+        "TP01.Exact.fixed",
+        "TP01.Exact.explicit_split"
+      ]
+    },
+    "ProfileX": {
+      "from": "replay/exact/ProfileX.lean",
+      "source_sha256": "0e6867e8599a290daa6da80ccd220f17ec7a4c3cae7bf6a81c7f290f09da0c05",
+      "generated": false,
+      "local_imports": [
+        "OscillateX",
+        "RankAPI",
+        "ConsequencesX"
+      ],
+      "inspections": [
+        "TP01.Exact.basis_osc",
+        "TP01.Exact.controlled_example"
+      ]
+    },
+    "FullZ": {
+      "from": "replay/profiles/FullZ.lean",
+      "source_sha256": "f9df47e78114c368e8791b12e6735a30fca968ef4312f268ade764d359205f7c",
+      "generated": false,
+      "local_imports": [
+        "RankAPI",
+        "Eight"
+      ],
+      "inspections": [
+        "TP01.Witness.hue_split",
+        "TP01.Witness.early",
+        "TP01.Witness.advanceZ",
+        "TP01.Witness.holesZ",
+        "TP01.Witness.cube",
+        "TP01.Witness.zone_full",
+        "TP01.Witness.density_one_Z"
+      ]
+    },
+    "Roles": {
+      "from": "replay/profiles/Roles.lean",
+      "source_sha256": "9409bd291c77dfad0d825ec78a565d62c46cbde222af8f89dd209bf6fd9942e3",
+      "generated": false,
+      "local_imports": [
+        "ConsequencesX",
+        "FullZ",
+        "GapB",
+        "Band125"
+      ],
+      "inspections": [
+        "TP01.Witness.must",
+        "TP01.Witness.exact_double",
+        "TP01.Witness.bounded",
+        "TP01.Witness.blocked",
+        "TP01.Witness.absentL",
+        "TP01.Witness.roleZ",
+        "TP01.Witness.roleB",
+        "TP01.Witness.roleX"
+      ]
+    },
+    "Patterns": {
+      "from": "replay/profiles/Patterns.lean",
+      "source_sha256": "967d18fc1212a2669e7b3ebf3be6ad08ed72564fa63504b789d2ac6c5da6e0f2",
+      "generated": false,
+      "local_imports": [
+        "Roles"
+      ],
+      "inspections": [
+        "TP01.Witness.high",
+        "TP01.Witness.syndetic",
+        "TP01.Witness.role0",
+        "TP01.Witness.free_gap",
+        "TP01.Witness.roleN",
+        "TP01.Witness.classify"
+      ]
+    },
+    "Quarter": {
+      "from": "replay/profiles/Quarter.lean",
+      "source_sha256": "fc3129b4b3f02aef1bdb83a1f0c2f2c4491bedb59ea42e346ebe32909bbbcb49",
+      "generated": false,
+      "local_imports": [
+        "RankAPI"
+      ],
+      "inspections": [
+        "TP01.Witness.prog_card",
+        "TP01.Witness.estimate",
+        "TP01.Witness.decay3",
+        "TP01.Witness.bands4",
+        "TP01.Witness.quarter"
+      ]
+    },
+    "Discard": {
+      "from": "replay/profiles/Discard.lean",
+      "source_sha256": "3a840f6085778293fd6352949d5704d458b9a13b1235b2f13aaf70e4ff8ec17c",
+      "generated": false,
+      "local_imports": [
+        "Quarter",
+        "Patterns"
+      ],
+      "inspections": [
+        "TP01.Witness.only_cross",
+        "TP01.Witness.inside",
+        "TP01.Witness.apart",
+        "TP01.Witness.slices",
+        "TP01.Witness.discard"
+      ]
+    },
+    "Records": {
+      "from": "replay/profiles/Records.lean",
+      "source_sha256": "eef484d6f3d5d6392a73433a812b8226434f870e9e4bd98f69dd1e76fa4a3390",
+      "generated": false,
+      "local_imports": [
+        "Roles",
+        "Erasure"
+      ],
+      "inspections": [
+        "TP01.Witness.hZ",
+        "TP01.Witness.hX",
+        "TP01.Witness.checked_equality",
+        "TP01.Witness.any_readout",
+        "TP01.Witness.records_differ",
+        "TP01.Witness.unequal_sets",
+        "TP01.Witness.no_recovery",
+        "TP01.Witness.no_N",
+        "TP01.Witness.keeping_data"
+      ]
+    },
+    "ScaleCost": {
+      "from": "replay/profiles/ScaleCost.lean",
+      "source_sha256": "1110f24e6d9972f799edca831d3ab4d7be01ce754a64396b0d5ba952e449f5ac",
+      "generated": false,
+      "local_imports": [
+        "RankAPI",
+        "Scales"
+      ],
+      "inspections": [
+        "TP01.Scales.agree",
+        "TP01.Scales.good_iff",
+        "TP01.Scales.limit",
+        "TP01.Scales.bin_size",
+        "TP01.Scales.capacity",
+        "TP01.Scales.raw_fixed",
+        "TP01.Scales.raw_iff",
+        "TP01.Scales.raw_fails",
+        "TP01.Scales.raw_capacity",
+        "TP01.Scales.raw_count",
+        "TP01.Scales.separation"
+      ]
+    },
+    "ScaleRecords": {
+      "from": "replay/profiles/ScaleRecords.lean",
+      "source_sha256": "cdfeaad71c62bd3f0cedcb2f5af85ad50570a14d586337894c7fbd139a6712ae",
+      "generated": false,
+      "local_imports": [
+        "Records",
+        "ScaleCost"
+      ],
+      "inspections": [
+        "TP01.Witness.full_up",
+        "TP01.Witness.paint_altered",
+        "TP01.Witness.same_profile",
+        "TP01.Witness.equal_values",
+        "TP01.Witness.no_named_step",
+        "TP01.Witness.no_unsigned_shortcut",
+        "TP01.Witness.no_menu_from_value"
+      ]
+    },
+    "Bound26": {
+      "from": "replay/profiles/Bound26.lean",
+      "source_sha256": "84812faa23ae6260c6ecdcade219a63a69f621cd83e45723db86cb501b20b995",
+      "generated": false,
+      "local_imports": [
+        "Frequency"
+      ],
+      "inspections": [
+        "TP01.Replay.from_all_counts"
+      ]
+    },
+    "Thinning": {
+      "from": "replay/profiles/Thinning.lean",
+      "source_sha256": "5d626984f1db2d1be399a35864221fdbd594c3e83f1c81945e64c0e13a6d3174",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Thin.cnt_step",
+        "TP01.Thin.cnt_mono",
+        "TP01.Thin.diff_mono",
+        "TP01.Thin.increasing",
+        "TP01.Thin.jump",
+        "TP01.Thin.subset",
+        "TP01.Thin.budget",
+        "TP01.Thin.quota",
+        "TP01.Thin.touches",
+        "TP01.Thin.least"
+      ]
+    },
+    "CountLimit": {
+      "from": "replay/profiles/CountLimit.lean",
+      "source_sha256": "06800d171848c771826cde5cac493afac4befdeb4e67db7d9c459ea8974a9f5a",
+      "generated": false,
+      "local_imports": [
+        "Thinning",
+        "Frequency"
+      ],
+      "inspections": [
+        "TP01.Thin.unbounded_zero",
+        "TP01.Thin.eventual_of_real",
+        "TP01.Thin.unbounded_ampleness",
+        "TP01.Thin.infinite",
+        "TP01.Thin.mono_demand",
+        "TP01.Thin.reaches",
+        "TP01.Thin.often_low",
+        "TP01.Thin.eventually_high",
+        "TP01.Thin.exact_liminf",
+        "TP01.Thin.transfer",
+        "TP01.Thin.root_grows",
+        "TP01.Thin.root_transfer"
+      ]
+    },
+    "Transfer12": {
+      "from": "replay/profiles/Transfer12.lean",
+      "source_sha256": "be060a434dcc624ea7c9871053f1c4f94e3c0d08c252335acdb4412cb311e21f",
+      "generated": false,
+      "local_imports": [
+        "CountLimit"
+      ],
+      "inspections": [
+        "TP01.Thin.hereditary",
+        "TP01.Thin.exact_infinite",
+        "TP01.Thin.distinct",
+        "TP01.Thin.existential",
+        "TP01.Thin.divergence_of_growth",
+        "TP01.Thin.same_or_changed"
+      ]
+    },
+    "RealPos": {
+      "from": "replay/profiles/RealPos.lean",
+      "source_sha256": "fbf46657c6c593b58586ac6cf8043240299f371c4b7a8c6c2dc9f1c97d369883",
+      "generated": false,
+      "local_imports": [
+        "CountLimit"
+      ],
+      "inspections": [
+        "TP01.Thin.positive_real_iff",
+        "TP01.Thin.bounded_returns",
+        "TP01.Thin.fixed_iff"
+      ]
+    },
+    "Power12": {
+      "from": "replay/profiles/Power12.lean",
+      "source_sha256": "66c3ce5421c8b896959efc161c79ed587b5de21d327d2321cbe0ee8b77b4caf6",
+      "generated": false,
+      "local_imports": [
+        "Transfer12",
+        "RealPos"
+      ],
+      "inspections": [
+        "TP01.Thin.orderB",
+        "TP01.Thin.quarter",
+        "TP01.Thin.transform",
+        "TP01.Thin.transferB"
+      ]
+    },
+    "Cubic12": {
+      "from": "replay/profiles/Cubic12.lean",
+      "source_sha256": "8f7da9dc9e16105ff4e788d8b4f3f03888fed455c61e762e44365085a7064cba",
+      "generated": false,
+      "local_imports": [
+        "Power12"
+      ],
+      "inspections": [
+        "TP01.Cubic.posM",
+        "TP01.Cubic.QE",
+        "TP01.Cubic.small",
+        "TP01.Cubic.gap",
+        "TP01.Cubic.increasing",
+        "TP01.Cubic.bracket",
+        "TP01.Cubic.count_bound",
+        "TP01.Cubic.exponent",
+        "TP01.Cubic.fits"
+      ]
+    },
+    "Uniform12": {
+      "from": "replay/profiles/Uniform12.lean",
+      "source_sha256": "bf8935da8be823354083f55b67e42cba2a19f6dde9de9f72e5e908413538e3f3",
+      "generated": false,
+      "local_imports": [
+        "Cubic12"
+      ],
+      "inspections": [
+        "TP01.Cubic.prefix_mono",
+        "TP01.Cubic.uniform",
+        "TP01.Cubic.from_counts",
+        "TP01.Cubic.uniform_implies_good_size"
+      ]
+    },
+    "Boundary12": {
+      "from": "replay/profiles/Boundary12.lean",
+      "source_sha256": "a18bd02d56388e40b4e4afe7b4511d78b8545992ad2a853ee5238d1bbe987a5c",
+      "generated": false,
+      "local_imports": [
+        "Uniform12"
+      ],
+      "inspections": [
+        "TP01.Range.weight_pos",
+        "TP01.Range.weight_mono",
+        "TP01.Range.weight_grows",
+        "TP01.Range.up",
+        "TP01.Range.dominates",
+        "TP01.Range.above",
+        "TP01.Range.below",
+        "TP01.Range.lower_test",
+        "TP01.Range.closed_cut",
+        "TP01.Range.open_cut"
+      ]
+    },
+    "Profile12": {
+      "from": "replay/profiles/Profile12.lean",
+      "source_sha256": "e5b84833c38af6eb65bf1ebfc1ce8c636c138ec61ae790ec89e5a1deb92c718a",
+      "generated": false,
+      "local_imports": [
+        "Boundary12"
+      ],
+      "inspections": [
+        "TP01.Range.trim",
+        "TP01.Range.realize",
+        "TP01.Range.twins",
+        "TP01.Range.family",
+        "TP01.Range.hereditary_nonuniform",
+        "TP01.Range.separate"
+      ]
+    },
+    "Panel12": {
+      "from": "replay/profiles/Panel12.lean",
+      "source_sha256": "caa929f2e7d45fa708db08b8498a4ea31e5c35fabc6e86ad950fa48e6e193423",
+      "generated": false,
+      "local_imports": [
+        "Profile12"
+      ],
+      "inspections": [
+        "TP01.Range.clamp_pos",
+        "TP01.Range.clamp_lt",
+        "TP01.Range.slice_value",
+        "TP01.Range.reply_ok",
+        "TP01.Range.cnt_upper",
+        "TP01.Range.demand_order",
+        "TP01.Range.ordered_counts",
+        "TP01.Range.power_self",
+        "TP01.Range.enough",
+        "TP01.Range.agrees"
+      ]
+    },
+    "Union12": {
+      "from": "replay/profiles/Union12.lean",
+      "source_sha256": "18955902ac0b193439f219d096cea9f449c5c36799b6ccf66f0457547f46c55f",
+      "generated": false,
+      "local_imports": [
+        "Panel12"
+      ],
+      "inspections": [
+        "TP01.Range.panel_bound",
+        "TP01.Range.panel_cut",
+        "TP01.Range.finite_fails",
+        "TP01.Range.reconstruct"
+      ]
+    },
+    "Probes12": {
+      "from": "replay/profiles/Probes12.lean",
+      "source_sha256": "c033c09e4f7720bc98e7dd2466590405aefa1abf7e3fa9ba13a7063de1d19410",
+      "generated": false,
+      "local_imports": [
+        "Panel12"
+      ],
+      "inspections": [
+        "TP01.Range.not_zero",
+        "TP01.Range.choose_query",
+        "TP01.Range.indistinguishable",
+        "TP01.Range.no_local_certificate"
+      ]
+    },
+    "Limits": {
+      "from": "replay/inquiry/Limits.lean",
+      "source_sha256": "1a51e316e0a4e34637ce96cd15c5be4908bec072e92c018d2227a95929e90780",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Test.lift_height",
+        "TP01.Test.compose",
+        "TP01.Test.eventually_true",
+        "TP01.Test.often_true",
+        "TP01.Test.same.shrink",
+        "TP01.Test.seen_neg",
+        "TP01.Test.uniform_finite",
+        "TP01.Test.seen_all"
+      ]
+    },
+    "Diagonal": {
+      "from": "replay/inquiry/Diagonal.lean",
+      "source_sha256": "1401a9a035a646733b305d3309e95b0aae449cc536efa5a35c8b36b2eff2f6e4",
+      "generated": false,
+      "local_imports": [
+        "Limits"
+      ],
+      "inspections": [
+        "TP01.Test.stamp_iff",
+        "TP01.Test.base_point",
+        "TP01.Test.check_seen",
+        "TP01.Test.code_open",
+        "TP01.Test.diagonal_two",
+        "TP01.Test.diagonal_three"
+      ]
+    },
+    "Levels": {
+      "from": "replay/inquiry/Levels.lean",
+      "source_sha256": "8bfd8d776e719ddbdd8427158928ddf12c18d2601ba9b95ae994060d994a47f1",
+      "generated": false,
+      "local_imports": [
+        "Probes12",
+        "Union12"
+      ],
+      "inspections": [
+        "TP01.Inquiry.dpos",
+        "TP01.Inquiry.dsmall",
+        "TP01.Inquiry.danti",
+        "TP01.Inquiry.cofinal",
+        "TP01.Inquiry.epos",
+        "TP01.Inquiry.elower",
+        "TP01.Inquiry.e_hit",
+        "TP01.Inquiry.weaker",
+        "TP01.Inquiry.reduce",
+        "TP01.Inquiry.absorb",
+        "TP01.Inquiry.margin",
+        "TP01.Inquiry.small_often"
+      ]
+    },
+    "Stages": {
+      "from": "replay/inquiry/Stages.lean",
+      "source_sha256": "c84015afdf4d3db14f1431f82762581eeac90d2e8e634a4e31ec38979c53498c",
+      "generated": false,
+      "local_imports": [
+        "Levels"
+      ],
+      "inspections": [
+        "TP01.Inquiry.build_step",
+        "TP01.Inquiry.build",
+        "TP01.Inquiry.Plan.edges",
+        "TP01.Inquiry.Plan.starts",
+        "TP01.Inquiry.Plan.locate"
+      ]
+    },
+    "Windows": {
+      "from": "replay/inquiry/Windows.lean",
+      "source_sha256": "b748330aac0dcf7135ad9088b3d72cba9fe19b26398b3d6123398a8b9fa4d7e6",
+      "generated": false,
+      "local_imports": [
+        "Stages"
+      ],
+      "inspections": [
+        "TP01.Inquiry.incr",
+        "TP01.Inquiry.Plan.sub",
+        "TP01.Inquiry.Plan.local_bit",
+        "TP01.Inquiry.Plan.index",
+        "TP01.Inquiry.Plan.before",
+        "TP01.Inquiry.Plan.lower_free",
+        "TP01.Inquiry.Plan.lower_keep",
+        "TP01.Inquiry.Plan.spoil"
+      ]
+    },
+    "Events": {
+      "from": "replay/inquiry/Events.lean",
+      "source_sha256": "5e4474c689a486a2185fc582068fea40a308fd5274ad9e194af14699b99874ba",
+      "generated": false,
+      "local_imports": [
+        "Windows"
+      ],
+      "inspections": [
+        "TP01.Inquiry.Plan.tail_of_safe",
+        "TP01.Inquiry.Plan.good",
+        "TP01.Inquiry.Plan.no_unsafe",
+        "TP01.Inquiry.Plan.exact_level",
+        "TP01.Inquiry.Plan.exact_events",
+        "TP01.Inquiry.Plan.each_bad_row"
+      ]
+    },
+    "Rows": {
+      "from": "replay/inquiry/Rows.lean",
+      "source_sha256": "6c1c30f99a1188efbeff9ce8d81ef6213bd009dbc96a093a9563fbe0dced856c",
+      "generated": false,
+      "local_imports": [
+        "Events",
+        "Limits"
+      ],
+      "inspections": [
+        "TP01.Inquiry.index_eq",
+        "TP01.Inquiry.row_pair",
+        "TP01.Inquiry.col_pair",
+        "TP01.Inquiry.first_bound",
+        "TP01.Inquiry.from_row",
+        "TP01.Inquiry.to_row",
+        "TP01.Inquiry.many",
+        "TP01.Inquiry.Plan.rows"
+      ]
+    },
+    "Signals": {
+      "from": "replay/inquiry/Signals.lean",
+      "source_sha256": "f138ec21137bf070d16f60dc1df1609478df98fcd975e833fb4c6e1dff3b9a39",
+      "generated": false,
+      "local_imports": [
+        "Rows",
+        "Diagonal"
+      ],
+      "inspections": [
+        "TP01.Inquiry.seen_const",
+        "TP01.Inquiry.seen_both",
+        "TP01.Inquiry.seen_any",
+        "TP01.Inquiry.seen_lost",
+        "TP01.Inquiry.seen_pulse",
+        "TP01.Inquiry.quiet",
+        "TP01.Inquiry.Plan.triple"
+      ]
+    },
+    "Channels": {
+      "from": "replay/inquiry/Channels.lean",
+      "source_sha256": "035814c846dbe04f3e38cdf8b1a17b4e9a30cd1e7d77ac8c54193369ccc11620",
+      "generated": false,
+      "local_imports": [
+        "Signals"
+      ],
+      "inspections": [
+        "TP01.Inquiry.ask_zero",
+        "TP01.Inquiry.seen_queries",
+        "TP01.Inquiry.transport",
+        "TP01.Inquiry.cnt_agrees",
+        "TP01.Inquiry.count_test",
+        "TP01.Inquiry.Plan.data",
+        "TP01.Inquiry.Plan.seen_bits",
+        "TP01.Inquiry.Plan.seen_counts",
+        "TP01.Inquiry.three_lower"
+      ]
+    },
+    "Upper": {
+      "from": "replay/inquiry/Upper.lean",
+      "source_sha256": "feab6580e653418efd40f546a6439eb904a5fe7675c76966391278e8b1e7f7c5",
+      "generated": false,
+      "local_imports": [
+        "Channels"
+      ],
+      "inspections": [
+        "TP01.Inquiry.height_neg",
+        "TP01.Inquiry.height_and",
+        "TP01.Inquiry.height_true",
+        "TP01.Inquiry.height_all",
+        "TP01.Inquiry.height_ex",
+        "TP01.Inquiry.form1",
+        "TP01.Inquiry.form2",
+        "TP01.Inquiry.form3",
+        "TP01.Inquiry.three_upper",
+        "TP01.Inquiry.two_upper",
+        "TP01.Inquiry.one_upper"
+      ]
+    },
+    "Tails": {
+      "from": "replay/inquiry/Tails.lean",
+      "source_sha256": "14397cef3cf28ffe7df15c7ee37d905dc70f04ad3bc04d40d1aecb7c8e29a8f1",
+      "generated": false,
+      "local_imports": [
+        "Channels"
+      ],
+      "inspections": [
+        "TP01.Inquiry.wait_seen",
+        "TP01.Inquiry.eventually_quiet",
+        "TP01.Inquiry.pair_reduction",
+        "TP01.Inquiry.protected_tail",
+        "TP01.Inquiry.tail_seen",
+        "TP01.Inquiry.two_lower"
+      ]
+    },
+    "Shadows": {
+      "from": "replay/inquiry/Shadows.lean",
+      "source_sha256": "e2897b92e851a0e671014a4ed982f83c208ae2290ff96c9dae368c14a09dd324",
+      "generated": false,
+      "local_imports": [
+        "Channels"
+      ],
+      "inspections": [
+        "TP01.Inquiry.Plan.fails",
+        "TP01.Inquiry.Plan.indist",
+        "TP01.Inquiry.Plan.safe",
+        "TP01.Inquiry.Plan.protected_one",
+        "TP01.Inquiry.Plan.tail_probe",
+        "TP01.Inquiry.Plan.growth_probe",
+        "TP01.Inquiry.Plan.probes",
+        "TP01.Inquiry.Plan.bundle",
+        "TP01.Inquiry.one_lower"
+      ]
+    },
+    "Ladder": {
+      "from": "replay/inquiry/Ladder.lean",
+      "source_sha256": "a1942611107587a231d12b23af7e271c7123acc87f360dc666812bc07294cc3d",
+      "generated": false,
+      "local_imports": [
+        "Upper",
+        "Tails",
+        "Shadows"
+      ],
+      "inspections": [
+        "TP01.Inquiry.mono_height",
+        "TP01.Inquiry.restrict_domain",
+        "TP01.Inquiry.threshold_of_step",
+        "TP01.Inquiry.exact_heights",
+        "TP01.Inquiry.global_height",
+        "TP01.Inquiry.inside_height",
+        "TP01.Inquiry.hard_three",
+        "TP01.Inquiry.hard_two"
+      ]
+    },
+    "Complete": {
+      "from": "replay/inquiry/Complete.lean",
+      "source_sha256": "8faa9090a7c710c9b0b46e9a5ec3448dcd12545b83eab0e5f911c48a9a065d1b",
+      "generated": false,
+      "local_imports": [
+        "Ladder"
+      ],
+      "inspections": [
+        "TP01.Inquiry.delayed",
+        "TP01.Inquiry.delayed_iff",
+        "TP01.Inquiry.delayed_seen",
+        "TP01.Inquiry.hard_one",
+        "TP01.Inquiry.complete_levels"
+      ]
+    },
+    "Size": {
+      "from": "replay/magnitude/Size.lean",
+      "source_sha256": "f7b220b3a13d7e72a21b9478cc8ace56cb7115ed8a32b01c3de0b300849388c9",
+      "generated": false,
+      "local_imports": [
+        "Complete"
+      ],
+      "inspections": [
+        "TP01.Size.root_eq",
+        "TP01.Size.positive",
+        "TP01.Size.eventually_large",
+        "TP01.Size.near",
+        "TP01.Size.return_often",
+        "TP01.Size.escape",
+        "TP01.Size.eps_hit",
+        "TP01.Size.next_stage"
+      ]
+    },
+    "Bands": {
+      "from": "replay/magnitude/Bands.lean",
+      "source_sha256": "e9e5cec16da40055bc53d134d0321364b9fcbe25f8e5666f985a4bf3533fb591",
+      "generated": false,
+      "local_imports": [
+        "Size"
+      ],
+      "inspections": [
+        "TP01.Size.arrange_from",
+        "TP01.Size.arrange",
+        "TP01.Size.Strip.edges",
+        "TP01.Size.Strip.starts",
+        "TP01.Size.Strip.locate",
+        "TP01.Size.Strip.sub",
+        "TP01.Size.Strip.local_bit",
+        "TP01.Size.Strip.index",
+        "TP01.Size.Strip.before",
+        "TP01.Size.Strip.lower_free",
+        "TP01.Size.Strip.lower_keep",
+        "TP01.Size.Strip.spoil"
+      ]
+    },
+    "Mass": {
+      "from": "replay/magnitude/Mass.lean",
+      "source_sha256": "c4d896b4f60afae268197e0a0cb171ab873cdb08753d0b9bbcc9b6236ec82806",
+      "generated": false,
+      "local_imports": [
+        "Bands"
+      ],
+      "inspections": [
+        "TP01.Size.Strip.root_positive",
+        "TP01.Size.Strip.on_lower",
+        "TP01.Size.Strip.off_lower",
+        "TP01.Size.Strip.at_edge",
+        "TP01.Size.Strip.minimum",
+        "TP01.Size.Strip.plenty",
+        "TP01.Size.Strip.admissible",
+        "TP01.Size.Strip.half_tail",
+        "TP01.Size.Strip.escape_iff",
+        "TP01.Size.Strip.polarity",
+        "TP01.Size.Strip.no_small",
+        "TP01.Size.Strip.same_profile"
+      ]
+    },
+    "Peaks": {
+      "from": "replay/magnitude/Peaks.lean",
+      "source_sha256": "99ac5f3b7fbe12a14a99b780c596c131c175f2580ed6797d1ebab056b5e39830",
+      "generated": false,
+      "local_imports": [
+        "Mass"
+      ],
+      "inspections": [
+        "TP01.Size.after_rows",
+        "TP01.Size.small_error",
+        "TP01.Size.Strip.high",
+        "TP01.Size.Strip.bounded_by",
+        "TP01.Size.Strip.first_value",
+        "TP01.Size.Strip.alternatives"
+      ]
+    },
+    "Access": {
+      "from": "replay/magnitude/Access.lean",
+      "source_sha256": "ce245241b50871425e719311bc513cf0a755ca3cbafe954fca903abacab0a0d6",
+      "generated": false,
+      "local_imports": [
+        "Complete"
+      ],
+      "inspections": [
+        "TP01.Size.gains",
+        "TP01.Size.pull",
+        "TP01.Size.transfer_more",
+        "TP01.Size.table_decides",
+        "TP01.Size.value_decides",
+        "TP01.Size.whole_table",
+        "TP01.Size.higher",
+        "TP01.Size.combine"
+      ]
+    },
+    "SameTable": {
+      "from": "replay/magnitude/SameTable.lean",
+      "source_sha256": "93298361bf24416f7236017749cd765ebfc89e2c69abe22f940b4561e0ee2c95",
+      "generated": false,
+      "local_imports": [
+        "Mass",
+        "Access"
+      ],
+      "inspections": [
+        "TP01.Size.force_often",
+        "TP01.Size.force_inert",
+        "TP01.Size.force_seen",
+        "TP01.Size.Strip.initial_same",
+        "TP01.Size.Strip.change_tail",
+        "TP01.Size.Strip.equal_tables",
+        "TP01.Size.Strip.observe",
+        "TP01.Size.Strip.two_readings"
+      ]
+    },
+    "Readings": {
+      "from": "replay/magnitude/Readings.lean",
+      "source_sha256": "7f556399543e578a18a4000abc0e93a3580538e124bf5d0af559435192216daa",
+      "generated": false,
+      "local_imports": [
+        "SameTable",
+        "Peaks"
+      ],
+      "inspections": [
+        "TP01.Size.recurring",
+        "TP01.Size.other_rows",
+        "TP01.Size.silent_escape",
+        "TP01.Size.one_table"
+      ]
+    },
+    "Bounded": {
+      "from": "replay/magnitude/Bounded.lean",
+      "source_sha256": "b8edc03080721abbb38c5d340fb7c058c2364f36020a05aecf31a5d44bd176e6",
+      "generated": false,
+      "local_imports": [
+        "Access"
+      ],
+      "inspections": [
+        "TP01.Size.atom",
+        "TP01.Size.condition_low",
+        "TP01.Size.condition_high",
+        "TP01.Size.size_upper"
+      ]
+    },
+    "Unchanged": {
+      "from": "replay/magnitude/Unchanged.lean",
+      "source_sha256": "19afc3953bca8971f53a2b384de3b1599585e7c6760f94e0d485125becd50c51",
+      "generated": false,
+      "local_imports": [
+        "Readings",
+        "Bounded"
+      ],
+      "inspections": [
+        "TP01.Size.flip_seen",
+        "TP01.Size.constant_table",
+        "TP01.Size.size_lower",
+        "TP01.Size.no_help"
+      ]
+    },
+    "Reverse": {
+      "from": "replay/magnitude/Reverse.lean",
+      "source_sha256": "201297829bbb3400133f287916a5bcf3d889159679a3c1ecffca267ca2d54a43",
+      "generated": false,
+      "local_imports": [
+        "Access"
+      ],
+      "inspections": [
+        "TP01.Size.number_high",
+        "TP01.Size.no_first",
+        "TP01.Size.shift_iff",
+        "TP01.Size.three_still",
+        "TP01.Size.two_still",
+        "TP01.Size.one_still",
+        "TP01.Size.no_help_reverse"
+      ]
+    },
+    "Dual": {
+      "from": "replay/magnitude/Dual.lean",
+      "source_sha256": "863175720e6ffd424954167a93d6de4acd105d8b624069548b848ebeab341b4e",
+      "generated": false,
+      "local_imports": [
+        "Unchanged",
+        "Reverse"
+      ],
+      "inspections": [
+        "TP01.Size.contrast_of",
+        "TP01.Size.global_contrast"
+      ]
+    },
+    "Recover": {
+      "from": "replay/magnitude/Recover.lean",
+      "source_sha256": "20218a7b627498f6df981687ce954ef3eccd91405ae86b7be0da3b783270aef9",
+      "generated": false,
+      "local_imports": [
+        "Dual"
+      ],
+      "inspections": [
+        "TP01.Size.diagonal_term",
+        "TP01.Size.calibration",
+        "TP01.Size.recover",
+        "TP01.Size.exact_ample",
+        "TP01.Size.one_bit",
+        "TP01.Size.datum_suffices",
+        "TP01.Size.ample_zero"
+      ]
+    },
+    "Patch": {
+      "from": "replay/magnitude/Patch.lean",
+      "source_sha256": "1c2438882df4aa812573a89af454efbe7bed128503e124c6ace6fa84160dd40f",
+      "generated": false,
+      "local_imports": [
+        "Recover"
+      ],
+      "inspections": [
+        "TP01.Size.spare",
+        "TP01.Size.want_mono",
+        "TP01.Size.smaller",
+        "TP01.Size.unchanged",
+        "TP01.Size.low_target",
+        "TP01.Size.patch_bound",
+        "TP01.Size.cap_target",
+        "TP01.Size.patch_value"
+      ]
+    },
+    "Fibre": {
+      "from": "replay/magnitude/Fibre.lean",
+      "source_sha256": "3e20b7237bb46448c6155730e407bd13fbb665d16f5fe1065b1d2482de8f0e59",
+      "generated": false,
+      "local_imports": [
+        "Patch"
+      ],
+      "inspections": [
+        "TP01.Size.include_growth",
+        "TP01.Size.critical_of_split",
+        "TP01.Size.same_tail_after",
+        "TP01.Size.fill",
+        "TP01.Size.fill_all",
+        "TP01.Size.classification",
+        "TP01.Size.value_range",
+        "TP01.Size.spectrum"
+      ]
+    },
+    "Coding": {
+      "from": "replay/magnitude/Coding.lean",
+      "source_sha256": "c73356f0b4c4c0429a60dd01e897022888493ebceeb8766e768252eec4de5f99",
+      "generated": false,
+      "local_imports": [
+        "Recover"
+      ],
+      "inspections": [
+        "TP01.Size.invert",
+        "TP01.Size.exchange",
+        "TP01.Size.recode_iff",
+        "TP01.Size.ordinary",
+        "TP01.Size.recode_trans",
+        "TP01.Size.direct_ok",
+        "TP01.Size.masked_ok",
+        "TP01.Size.mutual_decoding",
+        "TP01.Size.collapse",
+        "TP01.Size.no_raw_least"
+      ]
+    },
+    "Cells": {
+      "from": "replay/magnitude/Cells.lean",
+      "source_sha256": "ebce73124de9514b661848a3f7beed6412f15ce7f049458bad6d35e2ada86e73",
+      "generated": false,
+      "local_imports": [
+        "Fibre",
+        "Coding"
+      ],
+      "inspections": [
+        "TP01.Size.Cell.alternative",
+        "TP01.Size.Cell.values",
+        "TP01.Size.Cell.upper",
+        "TP01.Size.Cell.trivial_read",
+        "TP01.Size.Cell.pullback"
+      ]
+    },
+    "Within": {
+      "from": "replay/magnitude/Within.lean",
+      "source_sha256": "43b93a2901125ed916f47fdd64f094b675b48fcccb43ce79f6264042969a7664",
+      "generated": false,
+      "local_imports": [
+        "Cells"
+      ],
+      "inspections": [
+        "TP01.Size.rows_iff",
+        "TP01.Size.delay_iff",
+        "TP01.Size.Strip.prior",
+        "TP01.Size.Strip.fixed",
+        "TP01.Size.Strip.dependent",
+        "TP01.Size.Strip.finite_at",
+        "TP01.Size.Cell.reduction_at",
+        "TP01.Size.Cell.lower"
+      ]
+    },
+    "Dichotomy": {
+      "from": "replay/magnitude/Dichotomy.lean",
+      "source_sha256": "87f1aca4218fd91eaf91d5618f4d0dccfac835459bb19e41ce33d58a530134d0",
+      "generated": false,
+      "local_imports": [
+        "Within"
+      ],
+      "inspections": [
+        "TP01.Size.Cell.every_split",
+        "TP01.Size.Cell.three",
+        "TP01.Size.Cell.dichotomy",
+        "TP01.Size.Cell.nontrivial",
+        "TP01.Size.Cell.threshold_sharp"
+      ]
+    },
+    "Quadratic": {
+      "from": "replay/scales/Quadratic.lean",
+      "source_sha256": "4ecbd3c7e33601dcd90ca30a334e9fdb658926e7f3ec5f674a2d742bedb24a51",
+      "generated": false,
+      "local_imports": [
+        "Probes12"
+      ],
+      "inspections": [
+        "TP01.Quadratic.mod_succ",
+        "TP01.Quadratic.Dyadic.pos",
+        "TP01.Quadratic.Dyadic.mod_pos",
+        "TP01.Quadratic.Dyadic.bounds",
+        "TP01.Quadratic.rad_pos",
+        "TP01.Quadratic.grows",
+        "TP01.Quadratic.doubling"
+      ]
+    },
+    "Capacity": {
+      "from": "replay/scales/Capacity.lean",
+      "source_sha256": "c9c6e70a92038b1f835a808cb76cc50601cd8d62e30872fd41d8b3044e10c839",
+      "generated": false,
+      "local_imports": [
+        "Quadratic"
+      ],
+      "inspections": [
+        "TP01.Quadratic.room",
+        "TP01.Quadratic.enough",
+        "TP01.Quadratic.capacity",
+        "TP01.Quadratic.single_bound",
+        "TP01.Quadratic.through_zero",
+        "TP01.Quadratic.through_step",
+        "TP01.Quadratic.through_finite",
+        "TP01.Quadratic.through_bound"
+      ]
+    },
+    "Edges": {
+      "from": "replay/scales/Edges.lean",
+      "source_sha256": "0b0311571db7aeb02f711fca5bbef1297b0e72a01c180b5c7589547c03d58c4c",
+      "generated": false,
+      "local_imports": [
+        "Quadratic"
+      ],
+      "inspections": [
+        "TP01.Quadratic.cut_pos",
+        "TP01.Quadratic.cut_le",
+        "TP01.Quadratic.line",
+        "TP01.Quadratic.right_margin",
+        "TP01.Quadratic.edge_margin",
+        "TP01.Quadratic.left_margin"
+      ]
+    },
+    "Pressure": {
+      "from": "replay/scales/Pressure.lean",
+      "source_sha256": "0a0e4a60a55a0d5091adc83c304b47cd217a3c8e8d4efe88febb2092d1dcf7ea",
+      "generated": false,
+      "local_imports": [
+        "Capacity",
+        "Edges"
+      ],
+      "inspections": [
+        "TP01.Quadratic.strict_radius",
+        "TP01.Quadratic.bounds_ratio",
+        "TP01.Quadratic.before",
+        "TP01.Quadratic.at_end",
+        "TP01.Quadratic.fails"
+      ]
+    },
+    "Envelope": {
+      "from": "replay/scales/Envelope.lean",
+      "source_sha256": "6234951314b80092d2f2d63fe1c84a9d52635493ee8f4d175719712fbc513428",
+      "generated": false,
+      "local_imports": [
+        "Pressure"
+      ],
+      "inspections": [
+        "TP01.Quadratic.bracket",
+        "TP01.Quadratic.under",
+        "TP01.Quadratic.after",
+        "TP01.Quadratic.over"
+      ]
+    },
+    "SharpEdge": {
+      "from": "replay/scales/SharpEdge.lean",
+      "source_sha256": "4d6c5c9534d3561bd425b86a8600a9f9aa73a8115ac3b1290334dbec062d8761",
+      "generated": false,
+      "local_imports": [
+        "Envelope"
+      ],
+      "inspections": [
+        "TP01.Quadratic.sharp_margin",
+        "TP01.Quadratic.sharp_end",
+        "TP01.Quadratic.no_amplitude",
+        "TP01.Quadratic.exact_profile"
+      ]
+    },
+    "FinitePool": {
+      "from": "replay/scales/FinitePool.lean",
+      "source_sha256": "82299f521aa566275df6862e88805ef68b5231e3c0f6ecf0a313fcfa4fbc8ac2",
+      "generated": false,
+      "local_imports": [
+        "Envelope"
+      ],
+      "inspections": [
+        "TP01.Quadratic.extend_deficit",
+        "TP01.Quadratic.deficit.merge",
+        "TP01.Quadratic.deficit.finite",
+        "TP01.Quadratic.deficit.denies",
+        "TP01.Quadratic.no_pool"
+      ]
+    },
+    "Release": {
+      "from": "replay/scales/Release.lean",
+      "source_sha256": "4018f8111c29363b1781481cdfa7e72db278a7d900faedc64c1bbc986cee3b70",
+      "generated": false,
+      "local_imports": [
+        "SharpEdge",
+        "FinitePool"
+      ],
+      "inspections": [
+        "TP01.Quadratic.integer_size",
+        "TP01.Quadratic.separation",
+        "TP01.Quadratic.specified"
+      ]
+    },
+    "Printed": {
+      "from": "replay/scales/Printed.lean",
+      "source_sha256": "00ddbf285fdc898a0a11a16fdb4332b9edd9b39f2a9ccec7a0f2b56cc905817d",
+      "generated": false,
+      "local_imports": [
+        "FinitePool"
+      ],
+      "inspections": [
+        "TP01.Printed.agree",
+        "TP01.Printed.lower_digits"
+      ]
+    },
+    "Translations": {
+      "from": "replay/scales/Translations.lean",
+      "source_sha256": "9f6e3bc70c9c15427d3b83f2050fc1fc4e710d420a0f0bc097319de5d9ba25c2",
+      "generated": false,
+      "local_imports": [
+        "Printed"
+      ],
+      "inspections": [
+        "TP01.Printed.grows",
+        "TP01.Printed.scale_mono",
+        "TP01.Printed.gain",
+        "TP01.Printed.prior_dvd",
+        "TP01.Printed.from_crt"
+      ]
+    },
+    "DigitTotals": {
+      "from": "replay/scales/DigitTotals.lean",
+      "source_sha256": "bfa5a839483e9b87f409bde30092777ad7bad1f91b5d20611891c3653302c343",
+      "generated": false,
+      "local_imports": [
+        "Translations"
+      ],
+      "inspections": [
+        "TP01.Printed.split_at",
+        "TP01.Printed.reduce",
+        "TP01.Printed.total_bound"
+      ]
+    },
+    "DigitProfile": {
+      "from": "replay/scales/DigitProfile.lean",
+      "source_sha256": "08b38e96fbb40450b3ffd12a489eb03ddbe4e5428f870bcaf8a4917952714548",
+      "generated": false,
+      "local_imports": [
+        "DigitTotals"
+      ],
+      "inspections": [
+        "TP01.Printed.theta_range",
+        "TP01.Printed.radix_power",
+        "TP01.Printed.power_bound",
+        "TP01.Printed.loses",
+        "TP01.Printed.fixed_digits",
+        "TP01.Printed.mixed"
+      ]
+    },
+    "SmallTail": {
+      "from": "replay/scales/SmallTail.lean",
+      "source_sha256": "12f09800efba19988519c88ff02e738f79178019242797f698ea60c05ae5a33e",
+      "generated": false,
+      "local_imports": [
+        "DigitProfile"
+      ],
+      "inspections": [
+        "TP01.Printed.finite_piece",
+        "TP01.Printed.separate",
+        "TP01.Printed.small_tail"
+      ]
+    },
+    "Fading": {
+      "from": "replay/scales/Fading.lean",
+      "source_sha256": "c895ed845976f9c15beecac403b4c0ba7aa42515eaedc50038a5e20c5e003cfc",
+      "generated": false,
+      "local_imports": [
+        "SmallTail"
+      ],
+      "inspections": [
+        "TP01.Printed.fading",
+        "TP01.Printed.vanishes",
+        "TP01.Printed.at_edge"
+      ]
+    },
+    "Stable": {
+      "from": "replay/code/Stable.lean",
+      "source_sha256": "f8345495e8db8d31d6fbd9de0b33590f17e8f7a61c198f11e2dfaefd88651ed0",
+      "generated": false,
+      "local_imports": [
+        "Dichotomy"
+      ],
+      "inspections": [
+        "TP01.Scripts.between",
+        "TP01.Scripts.difference",
+        "TP01.Scripts.transmit",
+        "TP01.Scripts.stable"
+      ]
+    },
+    "Frame": {
+      "from": "replay/code/Frame.lean",
+      "source_sha256": "c1f79f39940cb808ab07a957f18fb3fd1dab5bc8355f8c7eaa1974b9595ad559",
+      "generated": false,
+      "local_imports": [
+        "Stable"
+      ],
+      "inspections": [
+        "TP01.Scripts.frame_iff",
+        "TP01.Scripts.Frame.inside",
+        "TP01.Scripts.Frame.mix",
+        "TP01.Scripts.Frame.membership",
+        "TP01.Scripts.Frame.inactive",
+        "TP01.Scripts.Frame.active"
+      ]
+    },
+    "Gate": {
+      "from": "replay/code/Gate.lean",
+      "source_sha256": "10e9e886282dc2cd469f78996adda45119a5bd5514a127dd65b52ff331158c6c",
+      "generated": false,
+      "local_imports": [],
+      "inspections": [
+        "TP01.Scripts.gate_primitive",
+        "TP01.Scripts.gate_sound",
+        "TP01.Scripts.gate_stable",
+        "TP01.Scripts.gate_complete",
+        "TP01.Scripts.gate_limit",
+        "TP01.Scripts.no_complete_list"
+      ]
+    },
+    "Judgement": {
+      "from": "replay/code/Judgement.lean",
+      "source_sha256": "ac53a080895794902f7b9c942bc8af6cbfdc45156a36ec681d0e599f3906cedb",
+      "generated": false,
+      "local_imports": [
+        "Frame",
+        "Gate"
+      ],
+      "inspections": [
+        "TP01.Scripts.Frame.correctF",
+        "TP01.Scripts.Frame.correctB",
+        "TP01.Scripts.Frame.no_enumeration",
+        "TP01.Scripts.Frame.no_algorithm",
+        "TP01.Scripts.Frame.one_change",
+        "TP01.Scripts.Frame.missed_cases",
+        "TP01.Scripts.any_record"
+      ]
+    },
+    "Combined": {
+      "from": "replay/code/Combined.lean",
+      "source_sha256": "0403b50a8c9420965e8bb006e984180a3c537484014fd9c4a02d7d15e66b8c0e",
+      "generated": false,
+      "local_imports": [
+        "Judgement"
+      ],
+      "inspections": [
+        "TP01.Scripts.phase_primitive",
+        "TP01.Scripts.guess_primitive",
+        "TP01.Scripts.one_flip",
+        "TP01.Scripts.preimage",
+        "TP01.Scripts.Frame.yes_side",
+        "TP01.Scripts.Frame.no_side",
+        "TP01.Scripts.Frame.two_sides",
+        "TP01.Scripts.Frame.correct_guess",
+        "TP01.Scripts.Frame.membership_primitive"
+      ]
+    },
+    "BasePR": {
+      "from": "replay/code/BasePR.lean",
+      "source_sha256": "c3ab5d1f8710dca148627dee6bc05e4e9efe8cd0f08bdcaa482de6a0abd9fe19",
+      "generated": false,
+      "local_imports": [
+        "Combined"
+      ],
+      "inspections": [
+        "TP01.Effective.pow_pr",
+        "TP01.Effective.rem_pr",
+        "TP01.Effective.prime_pr",
+        "TP01.Effective.top_pr",
+        "TP01.Effective.M_pr",
+        "TP01.Effective.portion_pr",
+        "TP01.Effective.source_pr"
+      ]
+    },
+    "Canonical": {
+      "from": "replay/code/Canonical.lean",
+      "source_sha256": "a9f3b3a536523149c1125150a6aeac5659c06a6ead8603c25e696e2359c0b533",
+      "generated": false,
+      "local_imports": [
+        "BasePR"
+      ],
+      "inspections": [
+        "TP01.Effective.dyadic",
+        "TP01.Effective.primes",
+        "TP01.Effective.positive_source",
+        "TP01.Effective.from_residues"
+      ]
+    },
+    "FiniteSearch": {
+      "from": "replay/code/FiniteSearch.lean",
+      "source_sha256": "f12849051b7c852fc836b23fe9c23f2aff8ae7a51ef52234458727dbc929fb1c",
+      "generated": false,
+      "local_imports": [
+        "Combined"
+      ],
+      "inspections": [
+        "TP01.Effective.count_pr",
+        "TP01.Effective.bounded",
+        "TP01.Effective.valid_pr",
+        "TP01.Effective.drop_pr",
+        "TP01.Effective.select_pr"
+      ]
+    },
+    "Slow": {
+      "from": "replay/code/Slow.lean",
+      "source_sha256": "2a79a7f935ad82c275d26bcba5fa899588de6102455a75648567152e487928c8",
+      "generated": false,
+      "local_imports": [
+        "BasePR"
+      ],
+      "inspections": [
+        "TP01.Effective.step_pr",
+        "TP01.Effective.target_pr",
+        "TP01.Effective.step_mono",
+        "TP01.Effective.target_mono",
+        "TP01.Effective.step_large",
+        "TP01.Effective.step_small",
+        "TP01.Effective.small",
+        "TP01.Effective.large"
+      ]
+    },
+    "Controlled": {
+      "from": "replay/code/Controlled.lean",
+      "source_sha256": "c91cf3a62f5f871ba312df67446ad4b58a684d230c8d596851781e7bd3784b69",
+      "generated": false,
+      "local_imports": [
+        "Slow",
+        "FiniteSearch"
+      ],
+      "inspections": [
+        "TP01.Effective.excess",
+        "TP01.Effective.high_pr",
+        "TP01.Effective.high_escape",
+        "TP01.Effective.high_critical",
+        "TP01.Effective.high_good"
+      ]
+    },
+    "FiniteFrame": {
+      "from": "replay/code/FiniteFrame.lean",
+      "source_sha256": "70a47e159655bc7c7337331ffba24ed7de97e404a07351b504a5b226b106531e",
+      "generated": false,
+      "local_imports": [
+        "Controlled"
+      ],
+      "inspections": [
+        "TP01.Effective.want_exact",
+        "TP01.Effective.want_pr",
+        "TP01.Effective.patch_excess",
+        "TP01.Effective.patched_pr",
+        "TP01.Effective.give_frame",
+        "TP01.Effective.complete"
+      ]
+    },
+    "RateCode": {
+      "from": "replay/code/RateCode.lean",
+      "source_sha256": "4ecc11f1942693d4129c5c01a49952d4f33f7df7024fe1ebf0e8f8b3708373e8",
+      "generated": false,
+      "local_imports": [
+        "BasePR"
+      ],
+      "inspections": [
+        "TP01.Effective.at_zero",
+        "TP01.Effective.at_pos",
+        "TP01.Effective.pass_correct",
+        "TP01.Effective.rate_cut",
+        "TP01.Effective.cut_pr",
+        "TP01.Effective.pass_pr"
+      ]
+    },
+    "Compact": {
+      "from": "replay/code/Compact.lean",
+      "source_sha256": "2a7db2806bbabf118c1160c87421728ae2be8fdc9d28652b1cecdf0ddb7ce032",
+      "generated": false,
+      "local_imports": [
+        "RateCode",
+        "FiniteSearch"
+      ],
+      "inspections": [
+        "TP01.Effective.finite_tail",
+        "TP01.Effective.description",
+        "TP01.Effective.simple_table"
+      ]
+    },
+    "Coverage": {
+      "from": "replay/sampling/Coverage.lean",
+      "source_sha256": "12dc9474df9a5e8d9f98caccb061dca54fece4df5e32021cfcb47611e06dfc03",
+      "generated": false,
+      "local_imports": [
+        "Dichotomy"
+      ],
+      "inspections": [
+        "TP01.Sampling.get",
+        "TP01.Sampling.ratio_test",
+        "TP01.Sampling.test",
+        "TP01.Sampling.transmit",
+        "TP01.Sampling.sufficient"
+      ]
+    },
+    "Horizon": {
+      "from": "replay/sampling/Horizon.lean",
+      "source_sha256": "67a7add3a3fb42aa81d5c50ebe1c286a3704ba284be78349c70028c08281ddd4",
+      "generated": false,
+      "local_imports": [
+        "Coverage"
+      ],
+      "inspections": [
+        "TP01.Sampling.Supply.fits",
+        "TP01.Sampling.Supply.spare",
+        "TP01.Sampling.Supply.local_min",
+        "TP01.Sampling.Supply.local_drop",
+        "TP01.Sampling.Supply.near",
+        "TP01.Sampling.available",
+        "TP01.Sampling.root_cube"
+      ]
+    },
+    "Gaps": {
+      "from": "replay/sampling/Gaps.lean",
+      "source_sha256": "f15e0ff134224cf3ad1f40c2c3172bbdd2d34bb59aa2e7e0d2607cf135895256",
+      "generated": false,
+      "local_imports": [
+        "Coverage"
+      ],
+      "inspections": [
+        "TP01.Sampling.avoid",
+        "TP01.Sampling.rounding",
+        "TP01.Sampling.gaps"
+      ]
+    },
+    "Schedules": {
+      "from": "replay/sampling/Schedules.lean",
+      "source_sha256": "99184322a2f1a2fb7f481fc59135cc01c12e5b4b55e8e7758291571aa04c3f5f",
+      "generated": false,
+      "local_imports": [
+        "Horizon",
+        "Gaps"
+      ],
+      "inspections": [
+        "TP01.Sampling.Supply.cp",
+        "TP01.Sampling.Supply.cs",
+        "TP01.Sampling.Supply.tiny",
+        "TP01.Sampling.Supply.pick",
+        "TP01.Sampling.Supply.arrange",
+        "TP01.Sampling.Supply.Calendar.grows",
+        "TP01.Sampling.Supply.Calendar.start",
+        "TP01.Sampling.Supply.Calendar.positive",
+        "TP01.Sampling.Supply.Calendar.unique",
+        "TP01.Sampling.Supply.Calendar.later",
+        "TP01.Sampling.Supply.Calendar.width"
+      ]
+    },
+    "Quotas": {
+      "from": "replay/sampling/Quotas.lean",
+      "source_sha256": "4a51a3fffca5410487b9c4cb2872e7a5b53911048f44d9754ff3aafbb177e43d",
+      "generated": false,
+      "local_imports": [
+        "Schedules"
+      ],
+      "inspections": [
+        "TP01.Sampling.Supply.Calendar.is_allowed",
+        "TP01.Sampling.Supply.Calendar.basic",
+        "TP01.Sampling.Supply.Calendar.cap",
+        "TP01.Sampling.Supply.Calendar.keep",
+        "TP01.Sampling.Supply.Calendar.monotone",
+        "TP01.Sampling.Supply.Calendar.light_quota",
+        "TP01.Sampling.Supply.Calendar.change",
+        "TP01.Sampling.Supply.Calendar.at_span",
+        "TP01.Sampling.Supply.Calendar.quota_comp",
+        "TP01.Sampling.Supply.monotone_base",
+        "TP01.Sampling.Supply.base_light"
+      ]
+    },
+    "ReadingsQ": {
+      "from": "replay/sampling/ReadingsQ.lean",
+      "source_sha256": "21455f0c8a7238b1ae9462ac8296b1ee211adac8ae9b2acfb236b17af3e64f21",
+      "generated": false,
+      "local_imports": [
+        "Quotas"
+      ],
+      "inspections": [
+        "TP01.Sampling.Supply.Calendar.sub",
+        "TP01.Sampling.Supply.Calendar.front",
+        "TP01.Sampling.Supply.Calendar.hits",
+        "TP01.Sampling.Supply.Calendar.lower",
+        "TP01.Sampling.Supply.Calendar.lower_span",
+        "TP01.Sampling.Supply.Calendar.normal",
+        "TP01.Sampling.Supply.Calendar.later_low",
+        "TP01.Sampling.Supply.Calendar.sq_root",
+        "TP01.Sampling.Supply.Calendar.dip"
+      ]
+    },
+    "TracesQ": {
+      "from": "replay/sampling/TracesQ.lean",
+      "source_sha256": "aa9a60f4c56300c23d32cca54cc1ed71539cf1c1f6dd853595e5417408194948",
+      "generated": false,
+      "local_imports": [
+        "ReadingsQ"
+      ],
+      "inspections": [
+        "TP01.Sampling.Supply.Calendar.ample_iff",
+        "TP01.Sampling.Supply.Calendar.safe",
+        "TP01.Sampling.Supply.Calendar.profile",
+        "TP01.Sampling.Supply.Calendar.good",
+        "TP01.Sampling.open_value"
+      ]
+    },
+    "Impact": {
+      "from": "replay/sampling/Impact.lean",
+      "source_sha256": "9912bbcd4159058aa3b3f45cb13e910150b7780aae73b6e964b3c73ccc5bcac4",
+      "generated": false,
+      "local_imports": [
+        "TracesQ"
+      ],
+      "inspections": [
+        "TP01.Sampling.Supply.Calendar.fixed_quota",
+        "TP01.Sampling.Supply.Calendar.fixed_count",
+        "TP01.Sampling.Supply.Calendar.transmit",
+        "TP01.Sampling.Supply.Calendar.identical",
+        "TP01.Sampling.Supply.Calendar.local_bit"
+      ]
+    },
+    "LocalQ": {
+      "from": "replay/sampling/LocalQ.lean",
+      "source_sha256": "5f64266bc75f684e35b06eb030cb4de28359f56d91fa883be86ea9ba6d2d6c5d",
+      "generated": false,
+      "local_imports": [
+        "Impact"
+      ],
+      "inspections": [
+        "TP01.Sampling.Supply.Calendar.member_seen",
+        "TP01.Sampling.Supply.Calendar.tail_seen",
+        "TP01.Sampling.Supply.Calendar.probes"
+      ]
+    },
+    "AmpleCost": {
+      "from": "replay/sampling/AmpleCost.lean",
+      "source_sha256": "428710397b22144c6b0095a5b91a0d27ebffc8db838ba1c2803cf878eaab5e36",
+      "generated": false,
+      "local_imports": [
+        "Coverage"
+      ],
+      "inspections": [
+        "TP01.Sampling.pair_test",
+        "TP01.Sampling.upper",
+        "TP01.Sampling.with_values"
+      ]
+    },
+    "HardQ": {
+      "from": "replay/sampling/HardQ.lean",
+      "source_sha256": "83a056fb36273a38fdb1ea34ec790c5ba489257134da77dc4f08f0e3ca78a562",
+      "generated": false,
+      "local_imports": [
+        "LocalQ",
+        "AmpleCost"
+      ],
+      "inspections": [
+        "TP01.Sampling.simulation",
+        "TP01.Sampling.diagonal",
+        "TP01.Sampling.necessary",
+        "TP01.Sampling.level",
+        "TP01.Sampling.raw_channels"
+      ]
+    },
+    "Spacing": {
+      "from": "replay/sampling/Spacing.lean",
+      "source_sha256": "ef9f90b22311f3c6d99decbba50b6eda0c6f3985cfc687987d2106b2fa53d92c",
+      "generated": false,
+      "local_imports": [
+        "HardQ"
+      ],
+      "inspections": [
+        "TP01.Sampling.covers_grid",
+        "TP01.Sampling.rapid_small",
+        "TP01.Sampling.rapid_sq",
+        "TP01.Sampling.decreasing",
+        "TP01.Sampling.misses_rare",
+        "TP01.Sampling.criterion"
+      ]
+    },
+    "Sheets": {
+      "from": "replay/sampling/Sheets.lean",
+      "source_sha256": "9d81f4cd6b939f34d2bfc25b99667cab81ec5eab18cbd2dc417a0c2b98a6c6e8",
+      "generated": false,
+      "local_imports": [
+        "HardQ"
+      ],
+      "inspections": [
+        "TP01.Sampling.Sheet.inherited",
+        "TP01.Sampling.Sheet.fixed_cost",
+        "TP01.Sampling.Sheet.no_half",
+        "TP01.Sampling.Sheet.passes_half",
+        "TP01.Sampling.Sheet.open_profile",
+        "TP01.Sampling.Sheet.closed_profile"
+      ]
+    },
+    "ThreeCases": {
+      "from": "replay/sampling/ThreeCases.lean",
+      "source_sha256": "a81dd94090672d33b03fcd09e367a3a5a6ff897971fdecc1b55e3668d2cbacc9",
+      "generated": false,
+      "local_imports": [
+        "Sheets"
+      ],
+      "inspections": [
+        "TP01.Sampling.Sheet.height_open",
+        "TP01.Sampling.Sheet.forced",
+        "TP01.Sampling.Sheet.height_closed",
+        "TP01.Sampling.Sheet.trichotomy"
+      ]
+    },
+    "Achievable": {
+      "from": "replay/sampling/Achievable.lean",
+      "source_sha256": "7349477877d8e81b80f1501b7186e696c35224a9a1c949f9660cd39e764a3c98",
+      "generated": false,
+      "local_imports": [
+        "ThreeCases",
+        "Spacing"
+      ],
+      "inspections": [
+        "TP01.Sampling.Sheet.split_open",
+        "TP01.Sampling.Sheet.split_closed",
+        "TP01.Sampling.Sheet.open_cost",
+        "TP01.Sampling.Sheet.closed_cost"
+      ]
+    },
+    "Endpoints": {
+      "from": "replay/readings/Endpoints.lean",
+      "source_sha256": "6aa2dede641cf0516128511ff859b81471f4520414a351324ab134e0e7a36072",
+      "generated": false,
+      "local_imports": [
+        "Probes12"
+      ],
+      "inspections": [
+        "TP01.Reading.before_finite",
+        "TP01.Reading.right",
+        "TP01.Reading.comparison",
+        "TP01.Reading.left",
+        "TP01.Reading.equivalent"
+      ]
+    },
+    "Steps": {
+      "from": "replay/readings/Steps.lean",
+      "source_sha256": "2be9e20901e09cf5187bbdc6775d7fe8e790a6c672d1999ddacd1f66515e657a",
+      "generated": false,
+      "local_imports": [
+        "Probes12"
+      ],
+      "inspections": [
+        "TP01.Reading.capacity",
+        "TP01.Reading.spread",
+        "TP01.Reading.base_increases",
+        "TP01.Reading.second_margin",
+        "TP01.Reading.ranges"
+      ]
+    },
+    "Sites": {
+      "from": "replay/readings/Sites.lean",
+      "source_sha256": "437313fd9a69e03dc3767d74f615cb34ed8b3ba41df3fcdfb611c52464c29032",
+      "generated": false,
+      "local_imports": [
+        "Steps",
+        "Quadratic",
+        "Envelope",
+        "Endpoints"
+      ],
+      "inspections": [
+        "TP01.Reading.Layout.inputs",
+        "TP01.Reading.Layout.ybounds",
+        "TP01.Reading.Layout.package",
+        "TP01.Reading.Layout.positive",
+        "TP01.Reading.Layout.at_all"
+      ]
+    },
+    "Congruences": {
+      "from": "replay/readings/Congruences.lean",
+      "source_sha256": "769263670aec6c9ca3ca8ffbe2f41acf5946a3ef56c70ab86d66ece7e7aaf728",
+      "generated": false,
+      "local_imports": [
+        "Sites"
+      ],
+      "inspections": [
+        "TP01.Reading.Layout.key_eq",
+        "TP01.Reading.Layout.order",
+        "TP01.Reading.Layout.on_key",
+        "TP01.Reading.Layout.later",
+        "TP01.Reading.Layout.stay"
+      ]
+    },
+    "Repeat": {
+      "from": "replay/readings/Repeat.lean",
+      "source_sha256": "df7e7a25f8c4e7b0b1346c41b8dfee32c0267708d28d857656caf3ffe950830b",
+      "generated": false,
+      "local_imports": [
+        "Congruences"
+      ],
+      "inspections": [
+        "TP01.Reading.condition",
+        "TP01.Reading.Layout.legal",
+        "TP01.Reading.Layout.exact_repeat",
+        "TP01.Reading.Layout.strong_iff"
+      ]
+    },
+    "Registers": {
+      "from": "replay/readings/Registers.lean",
+      "source_sha256": "638b8c242ef259a7cd4a76e049bc2754c53bcf43d8de4627d5803f1bdef37965",
+      "generated": false,
+      "local_imports": [
+        "Sites"
+      ],
+      "inspections": [
+        "TP01.Reading.Layout.y_mono",
+        "TP01.Reading.Layout.y_high",
+        "TP01.Reading.Layout.y_free",
+        "TP01.Reading.Layout.counts",
+        "TP01.Reading.Layout.initial"
+      ]
+    },
+    "Plateau": {
+      "from": "replay/readings/Plateau.lean",
+      "source_sha256": "80b04d991309e885977a7cf9a67b74ff8cd45580b39fb15699d652fb15972ebd",
+      "generated": false,
+      "local_imports": [
+        "Registers"
+      ],
+      "inspections": [
+        "TP01.Reading.Layout.pause",
+        "TP01.Reading.Layout.step_once",
+        "TP01.Reading.Layout.deep",
+        "TP01.Reading.Layout.deficit_location"
+      ]
+    },
+    "Hidden": {
+      "from": "replay/readings/Hidden.lean",
+      "source_sha256": "85469a68c828e4a50ea897b5a803f2201c1bfeb45811dbfcb189ed194e9cf8a7",
+      "generated": false,
+      "local_imports": [
+        "Plateau",
+        "Access"
+      ],
+      "inspections": [
+        "TP01.Reading.Layout.grows_past",
+        "TP01.Reading.Layout.transmit_tail",
+        "TP01.Reading.Layout.same_table",
+        "TP01.Reading.Layout.value_0"
+      ]
+    },
+    "Rounding": {
+      "from": "replay/readings/Rounding.lean",
+      "source_sha256": "51ed01ef8f746e375619c7b9dd045b1b7b0b248757978588b80cc3776d2fef37",
+      "generated": false,
+      "local_imports": [
+        "Hidden"
+      ],
+      "inspections": [
+        "TP01.Reading.opened_bound",
+        "TP01.Reading.closed_bound",
+        "TP01.Reading.endpoint_count",
+        "TP01.Reading.exceed",
+        "TP01.Reading.Layout.fine",
+        "TP01.Reading.Layout.any_rounding"
+      ]
+    },
+    "Realize": {
+      "from": "replay/readings/Realize.lean",
+      "source_sha256": "da919c857737d6de514a9ec0ec58c4f6a0e8f79f3c657f19cd1e5b238d356b02",
+      "generated": false,
+      "local_imports": [
+        "Sites"
+      ],
+      "inspections": [
+        "TP01.Reading.shifted_bds",
+        "TP01.Reading.earlier",
+        "TP01.Reading.space",
+        "TP01.Reading.inhabited"
+      ]
+    },
+    "OneTest": {
+      "from": "replay/readings/OneTest.lean",
+      "source_sha256": "46b9be79d1186226257b66c9d61470afdd1b1842c681d95870caa096f74a4b47",
+      "generated": false,
+      "local_imports": [
+        "Repeat",
+        "Registers",
+        "Access"
+      ],
+      "inspections": [
+        "TP01.Reading.finite_trial",
+        "TP01.Reading.limit_strict",
+        "TP01.Reading.low",
+        "TP01.Reading.Layout.coordinate",
+        "TP01.Reading.Layout.injective"
+      ]
+    },
+    "ReadingClass": {
+      "from": "replay/readings/ReadingClass.lean",
+      "source_sha256": "baba0e1d3775124a0ab87e179a126cab35478f1679d510b6253512724232b624",
+      "generated": false,
+      "local_imports": [
+        "Rounding",
+        "OneTest"
+      ],
+      "inspections": [
+        "TP01.Reading.Layout.report",
+        "TP01.Reading.Layout.same",
+        "TP01.Reading.Layout.late",
+        "TP01.Reading.Layout.class_cost",
+        "TP01.Reading.Layout.full_strength"
+      ]
+    },
+    "Consequences": {
+      "from": "replay/readings/Consequences.lean",
+      "source_sha256": "3dbf33605b201d98feeacb1644dc6a2e901ee8b195a76adb7032fad66d93ab99",
+      "generated": false,
+      "local_imports": [
+        "OneTest"
+      ],
+      "inspections": [
+        "TP01.Reading.strict_thinning",
+        "TP01.Reading.answers"
+      ]
+    },
+    "FCAPI": {
+      "from": "replay/FCAPI.lean",
+      "source_sha256": "8d11892c5ceb019153fcacff857996cb70255a9372941e0a2c8189697308ce4a",
+      "generated": false,
+      "local_imports": [
+        "ProfileX",
+        "AnalyticW",
+        "Analytic125"
+      ],
+      "inspections": [
+        "TP01.Interfaces.X",
+        "TP01.Interfaces.X_selfsum",
+        "TP01.Interfaces.X_forces_zero",
+        "TP01.Interfaces.X_partition",
+        "TP01.Interfaces.X_oscillates",
+        "TP01.Interfaces.partial_eq",
+        "TP01.Interfaces.lower",
+        "TP01.Interfaces.upper",
+        "TP01.Interfaces.natural",
+        "TP01.Interfaces.positive",
+        "TP01.Interfaces.common_W",
+        "TP01.Interfaces.common_X",
+        "TP01.Interfaces.versions_X",
+        "TP01.Interfaces.lower_125",
+        "TP01.Interfaces.natural_125",
+        "TP01.Interfaces.digits_125",
+        "TP01.Interfaces.transfer_125"
+      ]
+    },
+    "Classification": {
+      "from": "replay/Classification.lean",
+      "source_sha256": "3f4b3b2e2f1d9ed0b9af46d9d0c367c4c5e0c6dac3c96fe4d62e9c702e0d321f",
+      "generated": false,
+      "local_imports": [
+        "APNSandor",
+        "FCAPI",
+        "Discard"
+      ],
+      "inspections": [
+        "TP01.Witness.factors",
+        "TP01.Witness.sandor_grid",
+        "TP01.Witness.roleS",
+        "TP01.Witness.sandor_loose",
+        "TP01.Witness.five",
+        "TP01.Witness.five_FC"
+      ]
+    }
+  },
+  "std_modules_repeated": [
+    "Gap",
+    "Lower125",
+    "Zone",
+    "ZoneRatio",
+    "Rank",
+    "Bases",
+    "FiniteTransfer",
+    "Eight",
+    "GapB",
+    "Erasure",
+    "Scales"
+  ],
+  "APNSandor": {
+    "url": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean",
+    "input_sha256": "481e87ebaa4058e5ce4f2cf85f229cf4382a633c6de02cd4617c8bf1212184df",
+    "assembled_sha256": "8fe7985c6643d992c5b0f183943c12755317a59a0124ce10d6f2dd34c39bc3f2",
+    "file_warnings": 375
+  },
+  "axiom_inspections": 908,
+  "new_axiom_inspections": 837
+}

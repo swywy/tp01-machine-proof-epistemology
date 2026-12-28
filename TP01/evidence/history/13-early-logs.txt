@@ -1,0 +1,84 @@
+# Endpoints
+'TP01.Reading.before_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Steps
+'TP01.Reading.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.base_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.second_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Sites
+'TP01.Reading.Layout.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.ybounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.package' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.at_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Congruences
+'TP01.Reading.Layout.key_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.on_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Repeat
+'TP01.Reading.condition' does not depend on any axioms
+'TP01.Reading.Layout.legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.exact_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.strong_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Registers
+'TP01.Reading.Layout.y_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.y_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.y_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Plateau
+'TP01.Reading.Layout.pause' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.step_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.deficit_location' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Hidden
+'TP01.Reading.Layout.grows_past' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.transmit_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.same_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.value_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Rounding
+'TP01.Reading.opened_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.closed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.endpoint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.exceed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.any_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Realize
+'TP01.Reading.shifted_bds' depends on axioms: [propext, Quot.sound]
+'TP01.Reading.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# OneTest
+'TP01.Reading.finite_trial' depends on axioms: [propext, Quot.sound]
+'TP01.Reading.limit_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# ReadingClass
+'TP01.Reading.Layout.report' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.class_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.Layout.full_strength' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Consequences
+'TP01.Reading.strict_thinning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Reading.answers' depends on axioms: [propext, Classical.choice, Quot.sound]

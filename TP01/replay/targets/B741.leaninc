@@ -1,0 +1,19 @@
+open scoped Pointwise
+namespace TP01.Replay
+
+def bounded (Y : Set ℕ) : Prop := ∃ p : ℕ, ∀ n : ℕ, (Y ∩ Set.Icc n (n+p)).Nonempty
+
+theorem checkedB :
+    ∃ A : Set ℕ, (∀ n : ℕ, n ∈ (A ∪ {0}) + (A ∪ {0})) ∧
+      ∀ T O : Set ℕ, A=T ∪ O → Disjoint T O → ¬(bounded (T+T) ∧ bounded (O+O)) := by
+  obtain ⟨A,b,q⟩ := UPSTREAM_TARGET.mp True.intro
+  refine ⟨A,?_,q⟩
+  change ∀ n : ℕ, n ∈ 2 • (A ∪ {0}) at b
+  rw [two_smul] at b
+  exact b
+
+#check UPSTREAM_TARGET
+#print axioms UPSTREAM_TARGET
+#check checkedB
+#print axioms checkedB
+end TP01.Replay

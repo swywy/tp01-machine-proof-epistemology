@@ -1,0 +1,4 @@
+# Receipts and manifests are byte-sensitive, including on Windows.
+* -text
+*.pdf binary
+*.gz binary

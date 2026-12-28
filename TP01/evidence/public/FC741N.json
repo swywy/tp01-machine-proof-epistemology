@@ -1,0 +1,48 @@
+{
+  "id": "FC741N",
+  "part": "whole",
+  "source": "https://raw.githubusercontent.com/mo271/formal-conjectures/486bc8afae062b6711cd16d3466d651ee2880a52/FormalConjectures/ErdosProblems/741.lean",
+  "source_sha256": "e5c9beacb4bf765bdf1d10210d370771382ff6ca0a46773f78c057c970807ebe",
+  "test_sha256": "1aa7bd9916e283763b478e48cc8f19feb4242071cd8d240bc1f5c3386be848da",
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "environment_manifest": "d5f3544a12eb2b6ae6913524e16b0e62cad4ca279d0cfa89e4d4bd5c467bffd5",
+  "warning_count": 270,
+  "sorry_warnings_in_entire_test_file": 0,
+  "target_axioms": {
+    "Erdos741.erdos_741.parts.i": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.checkedN": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.erdos_741.parts.ii": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.checkedB": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Replay.zone_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.A_is_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.no_syndetic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

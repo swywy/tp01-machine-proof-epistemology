@@ -1,0 +1,52 @@
+TP01　来源与使用说明
+2026 年 12 月 28 日　中文研究工作稿
+
+本包为原研究档案的公开整理版。原稿完成时尚未外审或对外发表。
+本版在不改变研究内容的前提下略去内部运行与协调细节，重建相应索引。
+各第三方材料保留其作者署名、著作权和许可条件。对原始论文的摘要、解释和
+本项目的判断分别标识，外部链接不表示原作者参与或认可本研究。外部论文、
+完整 Git 仓库、第三方依赖库、Lean 发行包和编译产物均未随包分发。
+书目、所读版本、核对位置和来源限制见 assets/sources.jsonl 与 assets/sources.md。
+
+以下项目的原件采用 Apache License, Version 2.0。完整文本随附在
+LICENSE-Apache-2.0.txt。适用原许可的源片段、引用及改写保留原许可条件。
+
+Copyright 2025 Google LLC
+Copyright 2025 The Formal Conjectures Authors.
+Copyright 2026 The Formal Conjectures Authors.
+
+来源及改动
+
+1. Google DeepMind, AlphaProof Nexus Results
+   https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88
+   重新取得时按固定提交核对。部分重放只在文件末尾添加重述和检查，也有
+   隔离辅助片段和改变尺度的新工作。第 12 题早期试编将辅助引理列作参数。
+   该历史文本作为证据保留在 evidence/history/conditional.lean.txt。
+   replay/public_check.py、replay/targets 与单项 JSON 说明输入、替换和接口。
+
+2. Formal Conjectures
+   https://github.com/google-deepmind/formal-conjectures
+   版本和文件分别固定在 replay/replay-sources.json、replay/lower-ledger.json
+   及 replay/native741-sources.json。重放涉及原件加查询、片段隔离、重命名、
+   按另一版本的库适配和独立的对照文件，详见各脚本和相应题目的笔记。
+
+3. Ilia Pauzner 的下密度反例和标明来源的移植
+   https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean
+   https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean
+   第二份文件第 18–20 行说明原反例来自 Ilia Pauzner，由 @marcusbuffett 适配。
+   注意该归属基于公开文件的自述。移植并非另一项独立发现。
+   对照时有命名空间抽换、头部导入、属性、局部假设和末条签名变更。
+   新见证 X 采用已有配置思路并改变设计、计数和覆盖论证。
+   replay/common/assemble.py、assemble_thin.py、replay/exact 内生成器、
+   replay/paired741.py 等在复做时读取固定源。明确依原论证的步骤和
+   本研究另证的精确界限见 cases/741-exact.md、741-provenance.md、
+   741-separation.md 及 replay/targets/Pair741.leaninc。
+
+4. 第 26 题四月分支
+   https://github.com/mo271/formal-conjectures/blob/09c54540aa51cb40dff73660c94a82e2631386f8/FormalConjectures/ErdosProblems/26.lean
+   原件失败的 Lake 输出与之后局部增加 open scoped Classical in 的检查分存。
+   修补是本研究的尝试，不归于原作者。细节见 cases/26.md。
+
+程序输出会复述软件包的诊断、建议的版权头、公理名、类型或声明名。
+本研究另作的证明不因工具显示一段建议的版权头而被署给第三方。
+记录仅表示特定工具、项目、提交和输入下的检查，不构成任何担保。

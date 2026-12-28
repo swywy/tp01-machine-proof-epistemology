@@ -1,0 +1,428 @@
+{
+  "Model": "TP-01/1.0",
+  "Property": "Synthetic evidence enumeration, without estimates of actual error rates",
+  "Decision windows": [
+    {
+      "id": "triangle",
+      "Description": "Three items of evidence with pairwise shared dependencies",
+      "Evidence": {
+        "A": {
+          "Dependencies": "ab",
+          "Assertion": [
+            "1"
+          ]
+        },
+        "B": {
+          "Dependencies": "ac",
+          "Assertion": [
+            "1"
+          ]
+        },
+        "C": {
+          "Dependencies": "bc",
+          "Assertion": [
+            "1"
+          ]
+        }
+      },
+      "Minimal failure sets": {
+        "0": [
+          "ab",
+          "ac",
+          "bc"
+        ],
+        "1": [
+          "∅"
+        ]
+      },
+      "α": 0,
+      "β": 2,
+      "Single item removed": "A",
+      "γ": 1,
+      "k from 0 to 3": [
+        "Uniformly affirmative",
+        "Uniformly affirmative",
+        "Some reading is unsettled",
+        "Some reading is unsettled"
+      ],
+      "Values of k for which the item is indispensable to the affirmative conclusion": [
+        1
+      ],
+      "Only a may fail": "Uniformly affirmative"
+    },
+    {
+      "id": "copies",
+      "Description": "Copies from the same source",
+      "Evidence": {
+        "D": {
+          "Dependencies": "a",
+          "Assertion": [
+            "1"
+          ]
+        },
+        "E": {
+          "Dependencies": "a",
+          "Assertion": [
+            "1"
+          ]
+        }
+      },
+      "Minimal failure sets": {
+        "0": [
+          "a"
+        ],
+        "1": [
+          "∅"
+        ]
+      },
+      "α": 0,
+      "β": 1,
+      "Single item removed": "D",
+      "γ": 1,
+      "k from 0 to 3": [
+        "Uniformly affirmative",
+        "Some reading is unsettled",
+        "Some reading is unsettled",
+        "Some reading is unsettled"
+      ],
+      "Values of k for which the item is indispensable to the affirmative conclusion": [],
+      "Only a may fail": "Some reading is unsettled"
+    },
+    {
+      "id": "windows",
+      "Description": "Identical reports from two distinct sources",
+      "Evidence": {
+        "D": {
+          "Dependencies": "a",
+          "Assertion": [
+            "1"
+          ]
+        },
+        "J": {
+          "Dependencies": "b",
+          "Assertion": [
+            "1"
+          ]
+        }
+      },
+      "Minimal failure sets": {
+        "0": [
+          "ab"
+        ],
+        "1": [
+          "∅"
+        ]
+      },
+      "α": 0,
+      "β": 2,
+      "Single item removed": "D",
+      "γ": 1,
+      "k from 0 to 3": [
+        "Uniformly affirmative",
+        "Uniformly affirmative",
+        "Some reading is unsettled",
+        "Some reading is unsettled"
+      ],
+      "Values of k for which the item is indispensable to the affirmative conclusion": [
+        1
+      ],
+      "Only a may fail": "Uniformly affirmative"
+    },
+    {
+      "id": "middle",
+      "Description": "Conflicting reports on the same reading",
+      "Evidence": {
+        "D": {
+          "Dependencies": "a",
+          "Assertion": [
+            "1"
+          ]
+        },
+        "J": {
+          "Dependencies": "b",
+          "Assertion": [
+            "0"
+          ]
+        },
+        "C": {
+          "Dependencies": "bc",
+          "Assertion": [
+            "1"
+          ]
+        }
+      },
+      "Minimal failure sets": {
+        "0": [
+          "ab",
+          "ac"
+        ],
+        "1": [
+          "b"
+        ]
+      },
+      "α": 1,
+      "β": 2,
+      "Single item removed": "D",
+      "γ": 1,
+      "k from 0 to 3": [
+        "Incompatible",
+        "Uniformly affirmative",
+        "Some reading is unsettled",
+        "Some reading is unsettled"
+      ],
+      "Values of k for which the item is indispensable to the affirmative conclusion": [
+        1
+      ],
+      "Only a may fail": "Incompatible"
+    },
+    {
+      "id": "star_a",
+      "Description": "Two reports share a",
+      "Evidence": {
+        "A": {
+          "Dependencies": "ab",
+          "Assertion": [
+            "1"
+          ]
+        },
+        "B": {
+          "Dependencies": "ac",
+          "Assertion": [
+            "1"
+          ]
+        }
+      },
+      "Minimal failure sets": {
+        "0": [
+          "a",
+          "bc"
+        ],
+        "1": [
+          "∅"
+        ]
+      },
+      "α": 0,
+      "β": 1,
+      "Single item removed": "A",
+      "γ": 1,
+      "k from 0 to 3": [
+        "Uniformly affirmative",
+        "Some reading is unsettled",
+        "Some reading is unsettled",
+        "Some reading is unsettled"
+      ],
+      "Values of k for which the item is indispensable to the affirmative conclusion": [],
+      "Only a may fail": "Some reading is unsettled"
+    },
+    {
+      "id": "star_b",
+      "Description": "Two reports share b",
+      "Evidence": {
+        "A": {
+          "Dependencies": "ab",
+          "Assertion": [
+            "1"
+          ]
+        },
+        "C": {
+          "Dependencies": "bc",
+          "Assertion": [
+            "1"
+          ]
+        }
+      },
+      "Minimal failure sets": {
+        "0": [
+          "b",
+          "ac"
+        ],
+        "1": [
+          "∅"
+        ]
+      },
+      "α": 0,
+      "β": 1,
+      "Single item removed": "A",
+      "γ": 1,
+      "k from 0 to 3": [
+        "Uniformly affirmative",
+        "Some reading is unsettled",
+        "Some reading is unsettled",
+        "Some reading is unsettled"
+      ],
+      "Values of k for which the item is indispensable to the affirmative conclusion": [],
+      "Only a may fail": "Uniformly affirmative"
+    }
+  ],
+  "Information hierarchy": {
+    "Number of failure domains": 3,
+    "Number of readings": 2,
+    "Readings ordered": true,
+    "Number of failure subsets": 8,
+    "Upward-closed families for one vector": 20,
+    "Nonconstant families": 18,
+    "Downward-closed policies including the empty policy": 20,
+    "Checks with arbitrary policies across families": 5120,
+    "Number of joint tables": 5832,
+    "Classes in the absence of faults": 1,
+    "Classes for rechecking by failure count alone": 9,
+    "Itemwise classes for rechecking named sources": 324,
+    "Classes after adding constraints on trusted answers": 5832,
+    "Group sizes under classification by count": {
+      "1/1": 4040,
+      "1/2": 630,
+      "1/3": 10,
+      "2/1": 630,
+      "2/2": 497,
+      "2/3": 7,
+      "3/1": 10,
+      "3/2": 7,
+      "3/3": 1
+    },
+    "Distribution of group sizes under itemwise classification": {
+      "1": 53,
+      "2": 6,
+      "3": 60,
+      "4": 6,
+      "5": 33,
+      "6": 12,
+      "9": 42,
+      "12": 6,
+      "14": 6,
+      "15": 12,
+      "18": 6,
+      "19": 12,
+      "25": 9,
+      "26": 6,
+      "27": 8,
+      "29": 9,
+      "42": 6,
+      "45": 6,
+      "57": 12,
+      "97": 6,
+      "125": 1,
+      "145": 3,
+      "213": 3,
+      "431": 1
+    }
+  },
+  "Joint counterexample": {
+    "X": {
+      "Joint minimal sets": {
+        "00": [
+          "a"
+        ],
+        "01": [
+          "abc"
+        ],
+        "10": [
+          "abc"
+        ],
+        "11": [
+          "∅"
+        ]
+      },
+      "Itemwise minimal sets": {
+        "1=0": [
+          "a"
+        ],
+        "1=1": [
+          "∅"
+        ],
+        "2=0": [
+          "a"
+        ],
+        "2=1": [
+          "∅"
+        ]
+      },
+      "Allow a to fail": [
+        "00",
+        "11"
+      ],
+      "Additionally confirm that the first entry is 1": [
+        "11"
+      ]
+    },
+    "Y": {
+      "Joint minimal sets": {
+        "00": [
+          "abc"
+        ],
+        "01": [
+          "a"
+        ],
+        "10": [
+          "a"
+        ],
+        "11": [
+          "∅"
+        ]
+      },
+      "Itemwise minimal sets": {
+        "1=0": [
+          "a"
+        ],
+        "1=1": [
+          "∅"
+        ],
+        "2=0": [
+          "a"
+        ],
+        "2=1": [
+          "∅"
+        ]
+      },
+      "Allow a to fail": [
+        "01",
+        "10",
+        "11"
+      ],
+      "Additionally confirm that the first entry is 1": [
+        "10",
+        "11"
+      ]
+    }
+  },
+  "Conditional reasoning for Problem 125": {
+    "no_N_D": {
+      "Evidence": "Consult only the digit-set theorem",
+      "Assignments still possible": [
+        "0000",
+        "0001",
+        "0011",
+        "1011"
+      ],
+      "Conclusion for the original set": {
+        "Natural": "Some reading is unsettled",
+        "Lower": "Some reading is unsettled",
+        "Upper": "Some reading is unsettled"
+      }
+    },
+    "gap": {
+      "Evidence": "Obtain an empty-interval lemma transferable to subsets",
+      "Assignments still possible": [
+        "0000",
+        "0001",
+        "0011"
+      ],
+      "Conclusion for the original set": {
+        "Natural": "Uniformly negative",
+        "Lower": "Some reading is unsettled",
+        "Upper": "Some reading is unsettled"
+      }
+    },
+    "lower": {
+      "Evidence": "Obtain the conclusion of lower density zero",
+      "Assignments still possible": [
+        "0000",
+        "0001"
+      ],
+      "Conclusion for the original set": {
+        "Natural": "Uniformly negative",
+        "Lower": "Uniformly negative",
+        "Upper": "Some reading is unsettled"
+      }
+    }
+  }
+}

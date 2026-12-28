@@ -1,0 +1,5 @@
+Port741Alignment.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+TP01.Compared.equal_objects : TP01.Compared.CounterexampleA = Erdos741.LowerDensityCounterexample.CounterexampleA
+'TP01.Compared.equal_objects' depends on axioms: [propext, Classical.choice, Quot.sound]

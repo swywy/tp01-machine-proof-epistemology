@@ -1,0 +1,241 @@
+[
+  {
+    "Additional admissible conclusion sets as bit masks": [],
+    "Admissible row families per scenario": 61,
+    "Admissible archives": 16425,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      19,
+      12,
+      0
+    ],
+    "Minimum opposite premises under named policies": 0,
+    "Minimum opposite premises under an anonymous budget": 1
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      3
+    ],
+    "Admissible row families per scenario": 79,
+    "Admissible archives": 28558,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      18,
+      12
+    ],
+    "Minimum opposite premises under named policies": 1,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      5
+    ],
+    "Admissible row families per scenario": 79,
+    "Admissible archives": 28558,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      18,
+      12
+    ],
+    "Minimum opposite premises under named policies": 1,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      3,
+      5
+    ],
+    "Admissible row families per scenario": 98,
+    "Admissible archives": 44180,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      18,
+      12
+    ],
+    "Minimum opposite premises under named policies": 1,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      6
+    ],
+    "Admissible row families per scenario": 79,
+    "Admissible archives": 28558,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      18,
+      12
+    ],
+    "Minimum opposite premises under named policies": 1,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      3,
+      6
+    ],
+    "Admissible row families per scenario": 98,
+    "Admissible archives": 44180,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      18,
+      12
+    ],
+    "Minimum opposite premises under named policies": 1,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      5,
+      6
+    ],
+    "Admissible row families per scenario": 98,
+    "Admissible archives": 44180,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      18,
+      12
+    ],
+    "Minimum opposite premises under named policies": 1,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      3,
+      5,
+      6
+    ],
+    "Admissible row families per scenario": 120,
+    "Admissible archives": 66250,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      18,
+      12
+    ],
+    "Minimum opposite premises under named policies": 1,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      7
+    ],
+    "Admissible row families per scenario": 90,
+    "Admissible archives": 36625,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      0,
+      30
+    ],
+    "Minimum opposite premises under named policies": 2,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      3,
+      7
+    ],
+    "Admissible row families per scenario": 100,
+    "Admissible archives": 46000,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      0,
+      30
+    ],
+    "Minimum opposite premises under named policies": 2,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      5,
+      7
+    ],
+    "Admissible row families per scenario": 100,
+    "Admissible archives": 46000,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      0,
+      30
+    ],
+    "Minimum opposite premises under named policies": 2,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      3,
+      5,
+      7
+    ],
+    "Admissible row families per scenario": 112,
+    "Admissible archives": 58750,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      0,
+      30
+    ],
+    "Minimum opposite premises under named policies": 2,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      6,
+      7
+    ],
+    "Admissible row families per scenario": 100,
+    "Admissible archives": 46000,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      0,
+      30
+    ],
+    "Minimum opposite premises under named policies": 2,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      3,
+      6,
+      7
+    ],
+    "Admissible row families per scenario": 112,
+    "Admissible archives": 58750,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      0,
+      30
+    ],
+    "Minimum opposite premises under named policies": 2,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      5,
+      6,
+      7
+    ],
+    "Admissible row families per scenario": 112,
+    "Admissible archives": 58750,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      0,
+      30
+    ],
+    "Minimum opposite premises under named policies": 2,
+    "Minimum opposite premises under an anonymous budget": 2
+  },
+  {
+    "Additional admissible conclusion sets as bit masks": [
+      3,
+      5,
+      6,
+      7
+    ],
+    "Admissible row families per scenario": 128,
+    "Admissible archives": 78125,
+    "Menu frequencies by minimum number of premises allowed to reverse, starting at 0": [
+      1,
+      0,
+      30
+    ],
+    "Minimum opposite premises under named policies": 2,
+    "Minimum opposite premises under an anonymous budget": 2
+  }
+]

@@ -1,0 +1,27 @@
+Port741.lean:22:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMA.disproof :
+  ¬∀ (A : Set ℕ),
+      0 < (A + A).lowerDensity →
+        ∃ A₁ A₂, A = A₁ ∪ A₂ ∧ Disjoint A₁ A₂ ∧ 0 < (A₁ + A₁).lowerDensity ∧ 0 < (A₂ + A₂).lowerDensity
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos741.LowerDensityCounterexample.CounterexampleA : Set ℕ
+'Erdos741.LowerDensityCounterexample.CounterexampleA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos741.LowerDensityCounterexample.sumset_scale_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos741.LowerDensityCounterexample.lowerDensity_CounterexampleA_add_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos741.LowerDensityCounterexample.exists_cfg_of_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos741.LowerDensityCounterexample.target_sumset_ncard_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TP01.Native.by_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Native.verified : ¬problem
+'TP01.Native.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Native.identified : positiveLower (CounterexampleA + CounterexampleA)
+'TP01.Native.identified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos741.erdos_741.variants.lower (A : Set ℕ) :
+  0 < (A + A).lowerDensity →
+    ∃ A₁ A₂, A = A₁ ∪ A₂ ∧ Disjoint A₁ A₂ ∧ 0 < (A₁ + A₁).lowerDensity ∧ 0 < (A₂ + A₂).lowerDensity
+'Erdos741.erdos_741.variants.lower' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

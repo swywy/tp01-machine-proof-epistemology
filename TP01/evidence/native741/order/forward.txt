@@ -1,0 +1,3 @@
+theorem TP01.Citation.answer : verdict false true ↔ smaller false true :=
+comparison false true
+'TP01.Citation.answer' depends on axioms: [propext, Classical.choice, Quot.sound]

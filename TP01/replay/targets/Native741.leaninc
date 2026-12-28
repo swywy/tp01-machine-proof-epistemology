@@ -1,0 +1,45 @@
+/-
+TP01. A direct negative statement and an explicit type bridge.
+The control is intentionally an unrelated placeholder (Pauzner source)
+or the positive statement with its proof missing (imported catalogue).
+No proof below invokes its value.
+-/
+open Set
+open scoped Pointwise
+namespace TP01.Native
+
+def positiveLower (S : Set ℕ) : Prop :=
+  0 < Filter.liminf (fun n : ℕ =>
+    (((S ∩ Iio n).ncard : ℝ) / (n:ℝ))) Filter.atTop
+
+theorem by_count (S : Set ℕ) : positiveLower S ↔ 0 < S.lowerDensity := by
+  simp only [positiveLower,Set.lowerDensity,Set.partialDensity,Set.inter_univ,
+    Set.univ_inter,Nat.ncard_Iio]
+
+def problem : Prop := ∀ A : Set ℕ, positiveLower (A+A) →
+    ∃ T O : Set ℕ, A=T∪O ∧ Disjoint T O ∧ positiveLower (T+T) ∧ positiveLower (O+O)
+
+theorem verified : ¬ problem := by
+  unfold problem
+  simp only [by_count]
+  exact TP01_ROOT_TARGET
+
+theorem identified : positiveLower (TP01_NS.CounterexampleA + TP01_NS.CounterexampleA) :=
+  (by_count _).mpr TP01_NS.lowerDensity_CounterexampleA_add_pos
+
+#check TP01_ROOT_TARGET
+#print axioms TP01_ROOT_TARGET
+#check TP01_NS.CounterexampleA
+#print axioms TP01_NS.CounterexampleA
+#print axioms TP01_NS.sumset_scale_bound
+#print axioms TP01_NS.lowerDensity_CounterexampleA_add_pos
+#print axioms TP01_NS.exists_cfg_of_partition
+#print axioms TP01_NS.target_sumset_ncard_bound
+#print axioms by_count
+#check verified
+#print axioms verified
+#check identified
+#print axioms identified
+#check TP01_CONTROL
+#print axioms TP01_CONTROL
+end TP01.Native

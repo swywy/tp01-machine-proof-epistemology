@@ -1,0 +1,76 @@
+/-
+TP01. In the initial part of each stage we can bound all prefixes
+without appealing to the previous stage except on [M,L).
+-/
+open Set
+open scoped Pointwise
+open SOURCE_NAMESPACE
+set_option autoImplicit false
+set_option maxHeartbeats 600000
+namespace TP01.Original
+noncomputable section
+
+lemma count_mono {a b : ℕ} (u : a ≤ b) : count a ≤ count b :=
+  Common.hit_mono _ u
+
+lemma run_add {k n : ℕ} (i : M_end k ≤ n) (j : n ≤ L0 k) :
+    count (M_end k) + (n-M_end k) ≤ count n := by
+  rw [← Nat.card_Ico]
+  apply Common.hit_extra i
+  intro x hx
+  obtain ⟨lo,hi⟩ := Finset.mem_Ico.mp hx
+  refine ⟨?_,lo,hi⟩
+  have e : x ∈ CounterexampleA :=
+    Or.inr (mem_iUnion.mpr ⟨k,Or.inl (Or.inl (Or.inl ⟨lo,hi.trans_le j⟩))⟩)
+  have z : (0:ℕ) ∈ CounterexampleA := Or.inl (show 0 < (16:ℕ) by decide)
+  simpa only [add_zero] using Set.add_mem_add e z
+
+lemma bridge {k n : ℕ} (i : L0 k ≤ n) (j : n ≤ N0 k) : n ≤ 4*count n := by
+  have sc := scale_chain k
+  have m := M_end_ge_16 k
+  have l : 0 < L0 k := by omega
+  let t := n/L0 k
+  have nlow : 1 ≤ t := (Nat.le_div_iff_mul_le l).mpr (by simpa)
+  have nhigh : t ≤ 80*(mParam k)^3 := by
+    rw [N0_eq_mul_L0] at j
+    exact Nat.div_le_of_le_mul (by rw [mul_comm];exact j)
+  let D := Finset.range t ×ˢ Finset.Ico (M_end k) (L0 k)
+  let f := fun p : ℕ × ℕ => p.1*L0 k + p.2
+  have inj : Set.InjOn f D := by
+    rintro ⟨a,b⟩ p ⟨c,d⟩ q e
+    have u : b < L0 k := (Finset.mem_Ico.mp (Finset.mem_product.mp p).2).2
+    have v : d < L0 k := (Finset.mem_Ico.mp (Finset.mem_product.mp q).2).2
+    change a*L0 k+b = c*L0 k+d at e
+    have g : a=c := by rw [←(mul_add_div_mod a u).1,e,(mul_add_div_mod c v).1]
+    subst c
+    rw [Nat.add_left_cancel e]
+  have z : (D.image f).card ≤ count n := by
+    apply card_le_ncard_inter_Iio
+    intro x hx
+    obtain ⟨⟨a,b⟩,q,rfl⟩ := Finset.mem_image.mp hx
+    have h : a<t ∧ M_end k ≤ b ∧ b<L0 k := by simpa [D] using q
+    have ha : a * L0 k ∈ CounterexampleA := by
+      by_cases u : a=0
+      · rw [u,zero_mul]; exact Or.inl (show 0 < (16:ℕ) by decide)
+      exact Or.inr (mem_iUnion.mpr ⟨k,Or.inl (Or.inl (Or.inr ⟨a,by omega,by omega,rfl⟩))⟩)
+    have hb : b ∈ CounterexampleA :=
+      Or.inr (mem_iUnion.mpr ⟨k,Or.inl (Or.inl (Or.inl h.2))⟩)
+    refine ⟨Set.add_mem_add ha hb,?_⟩
+    have g := (Nat.mul_le_mul_right (L0 k) h.1).trans (Nat.div_mul_le_self n (L0 k))
+    rw [Nat.succ_mul] at g
+    dsimp [f]; omega
+  rw [Finset.card_image_of_injOn inj] at z
+  dsimp [D] at z
+  rw [Finset.card_product,Finset.card_range,Nat.card_Ico] at z
+  have a : n < (t+1)*L0 k := (Nat.div_lt_iff_lt_mul l).mp (Nat.lt_succ_self t)
+  have b := Nat.mul_le_mul_right (L0 k) (show t+1≤2*t by omega)
+  have g := Nat.mul_le_mul_left t (show 2*L0 k ≤ 4*(L0 k-M_end k) by omega)
+  rw [mul_assoc 2] at b
+  rw [mul_left_comm t 2,mul_left_comm t 4] at g
+  omega
+
+#print axioms count_mono
+#print axioms run_add
+#print axioms bridge
+end
+end TP01.Original

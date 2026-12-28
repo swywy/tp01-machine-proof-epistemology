@@ -1,0 +1,23 @@
+namespace TP01.Replay
+open Erdos12 Set Filter TP01.Cubic TP01.Thin TP01.Range
+
+theorem actual_limit12 :
+    ∃ A : Set ℕ, IsGood A ∧ (∀ n ∈ A, 0<n) ∧ allExponents A ∧
+      (∀ n S, ∃ B ⊆ A, IsGood B ∧ compatible12 A B n S ∧ ¬allExponents B) ∧
+      (∀ c>0, reply A c ⊆ A ∧ IsGood (reply A c) ∧ largeFor c (reply A c)) ∧
+      (∀ S : Finset ℝ, S.Nonempty → (∀ c ∈ S, 0<c) →
+          IsGood (panel A S) ∧ ∀ B ⊆ panel A S, ¬allExponents B) ∧
+      (⋃ n : ℕ, reply A ((n:ℝ)+1)⁻¹) = A := by
+  obtain ⟨A,p,g,h⟩ := simultaneous12
+  refine ⟨A,p,g,h,indistinguishable p h,?_,?_,reconstruct A⟩
+  · intro c v
+    obtain ⟨s,u,w,_⟩ := reply_ok p h v
+    exact ⟨s,u,w⟩
+  · intro S v r
+    exact ⟨(panel_cut p h S v r).2.1, finite_fails p h S v r⟩
+
+#print axioms TP01.Range.panel_cut
+#print axioms TP01.Range.indistinguishable
+#print axioms actual_limit12
+#check actual_limit12
+end TP01.Replay

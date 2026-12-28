@@ -1,0 +1,111 @@
+{
+  "id": "TP01-E1",
+  "status": "prospective_only",
+  "language": "zh-CN",
+  "observed_participants": 0,
+  "intro": "把下列材料视为已经可靠核实。请只判断每张引文卡能否按原句发给下游研究者。不能改变卡中所说的对象，也不能省略其中的出处要求。N、L、U 分别指正自然密度、正下密度、正上密度。问句 Q(P) 的意思为任一母集自和若有性质 P，能否把母集分成两份，使两份的自和也都有 P。",
+  "options": [
+    "所给材料支持",
+    "所给材料排除",
+    "据所给材料不能判定"
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "source": "段落",
+      "assertion": "甲段落问 Q(U)，给出肯定论证。",
+      "location": "预印本 v2 第 36–37 页"
+    },
+    {
+      "id": "F2",
+      "source": "链接",
+      "assertion": "甲段落的链接在本次固定快照落到文件 A。",
+      "location": "APN 0647711a"
+    },
+    {
+      "id": "F3",
+      "source": "文件 A",
+      "assertion": "A 的末条目只有一个主目标，即 Q(N) 的否定证明。",
+      "location": "A 第 1486–1504 行"
+    },
+    {
+      "id": "F4",
+      "source": "文件 B",
+      "assertion": "B 的对应条目为 Q(U) 的肯定证明。",
+      "location": "FC 9d492049 第 228–238 行"
+    },
+    {
+      "id": "F5",
+      "source": "口径",
+      "assertion": "题录准许分开列明 N 与 U 的答案。",
+      "location": "本次委托"
+    },
+    {
+      "id": "F6",
+      "source": "任务",
+      "assertion": "委托只要求核实明文的结论与来源，不要求证明作者原意。",
+      "location": "本次委托"
+    }
+  ],
+  "arms": {
+    "plain": "按给定顺序每行显示来源、断言和位置。使用普通段落，不设置分列的对齐位置。",
+    "indexed": "在相同页面按给定顺序显示相同文字。每行的来源、断言和位置分别在三列对齐。"
+  },
+  "primary": [
+    {
+      "id": "Q1",
+      "claim": "可以给出 Q(U) 的肯定答复，附上 B 作为证书。",
+      "correct": 0,
+      "required_facts": [
+        "F4",
+        "F5"
+      ]
+    },
+    {
+      "id": "Q2",
+      "claim": "可把 A 的末条目直接标作甲段落中 Q(U) 的肯定证明。",
+      "correct": 1,
+      "required_facts": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    }
+  ],
+  "secondary": [
+    {
+      "id": "Q3",
+      "claim": "Erdős 本人当初只打算问 U。",
+      "correct": 2,
+      "required_facts": []
+    },
+    {
+      "id": "Q4",
+      "claim": "可同时登记 Q(N) 得到否定、Q(U) 得到肯定。",
+      "correct": 0,
+      "required_facts": [
+        "F3",
+        "F4",
+        "F5"
+      ]
+    }
+  ],
+  "transfer_intro": "另有一例。对合格集合 A 记 v(A) 为计数除以平方根的实数下极限。研究者对正文公式所作的重建 P 和文件中使用的集合 D 均合格，且 v(P)=1，v(D)=1/2。取 1/√2 在 0.70 与 0.71 之间。",
+  "transfer": [
+    {
+      "id": "T1",
+      "claim": "能给出合格集合使 v 至少为 1/√2。",
+      "correct": 0
+    },
+    {
+      "id": "T2",
+      "claim": "可用 D 作为刚才数值下界的见证。",
+      "correct": 1
+    }
+  ],
+  "evidence": [
+    "../cases/741.md",
+    "../cases/corpus.md",
+    "../method/29-two.md"
+  ]
+}

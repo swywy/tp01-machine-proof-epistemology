@@ -1,0 +1,39 @@
+@@ 14|VI &nbsp; Joint sign-off|Understanding both proofs need not suffice to select the same object|
+<p>Let Alice sign off on natural density and Bob on bounded gaps. The two files will describe the same underlying set. Both B⁺ and X meet both requirements. Both parties know this, but each must select from the list in the version they have checked. The institution guarantees that the lists intersect.</p>
+<table class="center"><thead><tr><th>Alice ↓ &nbsp; / &nbsp; Bob →</th><th>B⁺ only</th><th>X only</th><th>Either</th></tr></thead><tbody>
+<tr><td>B⁺ only</td><td>B⁺</td><td>Outside promise</td><td>B⁺</td></tr>
+<tr><td>X only</td><td>Outside promise</td><td>X</td><td>X</td></tr>
+<tr><td><b>Either</b></td><td class="neg">Must enter B⁺</td><td class="neg">Must enter X</td><td>Either</td></tr>
+</tbody></table>
+<p>Consider the last row. If Alice can only send to Bob, she still cannot tell which singleton list he has. No one-way message, however long, guarantees that both submit the same name. The reverse direction fails too. If they need only submit one example apiece, both can do so immediately.</p>
+<div class="grid"><div><span class="label">An editor sees both lists</span><p>The editor broadcasts one bit to both parties. Choose X if either party has only X. Otherwise choose B⁺.</p></div><div><span class="label">Simultaneous exchange</span><p>Each sends one bit saying whether X is the only option. If either bit is true, choose X. Otherwise choose B⁺.</p></div></div>
+<h3>A necessary and sufficient condition</h3>
+<p>Form a graph of situations, joining two whenever either party cannot distinguish them. Both can always select the same correct object on the strength of their respective observations if and only if each connected component has a common admissible item. Along an edge one party’s input stays fixed, so the answer must stay fixed. Conversely, stipulate one item for each component in advance. Each party can tell which component contains all situations consistent with that party’s observation.</p>
+<p class="small">This assumes that names track objects stably. [[@31|Pages 31–32]] examine what happens without that assumption. The component method has a precedent in [[gk73|Gács and Körner]]. The argument does not assume that all parties actually know a feasible protocol. Pooling the information, being able to act and having acted each require separate evidence.</p>
+%% <b>Machine checks.</b> See <code>TP01.Joint.agreement</code>, <code>TP01.Shared.no_left_msg</code>, <code>editor</code>, <code>exchange</code> and <code>method/36-joint.md</code>. Compare [[hm90|Halpern and Moses (1990)]] and [[moses16|Moses (2016)]].
+
+@@ 15|VI &nbsp; Joint sign-off|How much information does a joint choice require?|
+<p>Allow every pair of intersecting lists over k candidates. The two parties send messages simultaneously, once. After receiving the other message each must name the same admissible object. Each may use their own original list. Write p and q for the numbers of distinct symbols Alice and Bob, respectively, can send. This counts kinds of symbols. It does not directly measure working time.</p>
+<div class="formula">p + q ≥ 2<sup>k</sup>. &nbsp;&nbsp; For p = q, the minimum on each side is 2<sup>k−1</sup>.</div>
+<h3>Why complements yield a lower bound</h3>
+<p>Lists for which Alice sends the same symbol must form a chain under inclusion. Otherwise choose one item from each list absent from the other and give Bob exactly those two items. The same message would require him to give opposite answers.</p>
+<p>Take a nonempty proper subset S. At least one of Alice’s S and Bob’s complement of S must be maximal in its own chain. If both could grow, the three cells obtained by enlarging only Alice’s list, then both lists, then only Bob’s list would all be valid. At each transition one party cannot distinguish the cells. All three would require the same object, yet S and its complement are disjoint. Counting also the full set on each side yields the bound. To attain the balanced bound, both parties omit the same predetermined item and report all remaining members. If the reports are disjoint, choose the omitted item.</p>
+<table class="tight"><thead><tr><th style="width:21%">Candidates</th><th>Undominated pairs of alphabet sizes for p ≤ q. The sides may be exchanged.</th></tr></thead><tbody>
+<tr><td>2</td><td>(2, 2)</td></tr>
+<tr><td>3</td><td>(3, 5) &nbsp; (4, 4)</td></tr>
+<tr><td>4</td><td>(6, 10) &nbsp; (7, 9) &nbsp; (8, 8)</td></tr>
+<tr><td>5</td><td><b>(10, 27) &nbsp; (11, 23)</b> &nbsp; (12, 20) &nbsp; (13, 19) &nbsp; (14, 18) &nbsp; (15, 17) &nbsp; (16, 16)</td></tr>
+</tbody></table>
+<p>With all five bases available for subsequent use, if Alice can send at most 10 symbols, Bob needs at least 27, exceeding the 22 given by the sum bound alone. The cost comes from extending the range of lists covered by the commitment. Adding options only within existing situations leaves the old scheme usable.</p>
+%% <b>Scope of proof.</b> See <code>method/37-exchange.md</code>. Lean proofs cover the sum bound and strengthened bounds for five objects. <code>verification/exchange.py</code> decodes finite schemes cell by cell. Compare the input domain and communication conditions in [[gav20|Gavinsky (2020)]].
+
+@@ 16|VII &nbsp; Revisable public grounds|Does withdrawing one item change the judgement?|
+<p>With independent support for the upper-density proof, withdrawing a misdirected link can change why we give an answer without changing the answer. Conversely, if two URLs rely on one proof, withdrawing the proof should prompt a review of both.</p>
+<h3>Specify the failures to guard against</h3>
+<p>Record the definitions, source files, transcriptions, reviewers and other resources on which each report depends. Specify which failures are currently admissible. A report depending on a failed source temporarily ceases to constrain candidate situations. This does not reverse its conclusion. If the remaining grounds are inconsistent, report a conflict.</p>
+<div class="grid"><div><b class="big">ab &nbsp; ac &nbsp; bc</b><p>Three concurring reports each rely on a pair of sources. Every two overlap. Any single failure leaves a reliable report. An omitted common dependency t could bring down all three if withdrawn.</p></div><div><b class="big">a &nbsp; b</b><p>With no failures, either of two independent reports can replace the other. To tolerate one failure we need both. If both can fail together, the earlier assurance is insufficient.</p></div></div>
+<h3>Indispensability is relative to a policy and a question</h3>
+<p>Allow at most k source failures and increase k gradually. Let α be the least k admitting a compatible record and β the least k admitting a compatible record against the target. Use infinity when none exists. The dossier supports the target exactly on α ≤ k &lt; β. If, after a specified item is withdrawn, a counterexample first appears at γ, the item is indispensable on max(α,γ) ≤ k &lt; β.</p>
+<p>Consider p. 12. If a catalogue update makes a name refer to the opposite proposition, suspend the old version correspondence first. If only the placeholder proof of the positive statement is withdrawn, the checks show that the ported refutation can stand. If the shared counting argument fails, review both files. The scope of correction depends on which ground failed.</p>
+<div class="ask"><b>Evidential limit.</b> These inferences are conditional on the stated dependencies. Treating two pages for a single port as independent sources, or omitting a shared erroneous definition, would overstate the result.</div>
+%% <b>Checks.</b> See <code>verification/Warrant.lean</code> and <code>method/01-warrant.md</code> §§4–6. For structural diagnosis compare [[reiter87|Reiter (1987)]]. T2–T8 refine the analysis of merging dossiers and the scope of changes.

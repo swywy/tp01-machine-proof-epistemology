@@ -1,0 +1,10 @@
+OMA.disproof :
+  ¬∀ (A : Set ℕ),
+      0 < (A + A).lowerDensity →
+        ∃ A₁ A₂, A = A₁ ∪ A₂ ∧ Disjoint A₁ A₂ ∧ 0 < (A₁ + A₁).lowerDensity ∧ 0 < (A₂ + A₂).lowerDensity
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Scoped.direct :
+  ¬∀ (A : Set ℕ),
+      0 < (A + A).lowerDensity →
+        ∃ A₁ A₂, A = A₁ ∪ A₂ ∧ Disjoint A₁ A₂ ∧ 0 < (A₁ + A₁).lowerDensity ∧ 0 < (A₂ + A₂).lowerDensity
+'TP01.Scoped.direct' depends on axioms: [propext, Classical.choice, Quot.sound]

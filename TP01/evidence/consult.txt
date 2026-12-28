@@ -1,0 +1,55 @@
+# Crosscheck
+'TP01.Crosscheck.diagnostic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Crosscheck.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Crosscheck.one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Crosscheck.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Capacity
+'TP01.Consult.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.differs' depends on axioms: [propext]
+'TP01.Consult.separate' depends on axioms: [propext]
+'TP01.Consult.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# SlotPlan
+'TP01.Consult.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Diverse
+'TP01.Consult.position' depends on axioms: [propext, Quot.sound]
+'TP01.Consult.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.step_inj' depends on axioms: [propext, Quot.sound]
+'TP01.Consult.disjoint_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.capacity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# WholePlan
+'TP01.Consult.affirmative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.all_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.exact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# ReplyTree
+'TP01.Consult.Tree.seen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.Tree.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.Tree.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.Tree.always' depends on axioms: [propext, Quot.sound]
+'TP01.Consult.Tree.trusted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Adaptive
+'TP01.Consult.root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.fewer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.helper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.active_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Deliver
+'TP01.Consult.delivery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.as_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.named' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Consult.adaptive_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

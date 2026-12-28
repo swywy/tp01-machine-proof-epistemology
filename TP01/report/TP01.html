@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>机器证明何以支持对原题的回答</title><style>@page{size:A4;margin:0}
+:root{--ink:#173440;--deep:#123e48;--sea:#006a65;--soft:#edf6f2;--light:#f1f5f6;--rus:#a14b30;--sand:#fbf3ea;--dim:#4e656d;--line:#c3d2d2;
+ --serif:"Liberation Serif","Noto Serif CJK SC","Noto Sans CJK SC",serif;
+ --sans:"Liberation Sans","Noto Sans CJK SC",sans-serif;
+ --code:"Liberation Mono","Noto Sans Mono CJK SC",monospace}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{background:#dde4e4;color:var(--ink);font:12pt/1.76 var(--serif);-webkit-print-color-adjust:exact;print-color-adjust:exact;text-rendering:optimizeLegibility;font-kerning:normal}
+.sheet{width:210mm;height:296.8mm;position:relative;background:white;margin:12mm auto;break-after:page;padding:14mm 18.3mm 0;box-shadow:0 1mm 4mm #19303a24}
+.sheet:last-child{break-after:auto}
+.top,.bottom,.label,.small,table,.lede,.sub,.deck,.coverfoot,.k,.badge,nav,.guide,.note{font-family:var(--sans)}
+.top{display:flex;align-items:center;justify-content:space-between;font-size:9.2pt;letter-spacing:.04em;color:var(--dim);
+ border-bottom:.4mm solid var(--deep);height:10mm;line-height:1.2;padding:0 0 3mm}
+.top b{font-size:10pt;color:var(--sea);letter-spacing:.05em}
+.top b::before{content:"";background:var(--sea);display:inline-block;width:2mm;height:2mm;margin-right:2.4mm;vertical-align:.5mm}
+.top .right{display:flex;gap:3.2mm;align-items:center}
+.top .n{font:bold 13pt var(--serif);letter-spacing:0;color:var(--ink)}
+h1,h2,h3,p,ol,ul,figure,blockquote{margin:0}
+h2{font:bold 22pt/1.38 var(--serif);letter-spacing:.02em;padding:7.5mm 0 5.5mm;color:var(--deep);text-wrap:balance}
+h3{font:bold 12.4pt/1.43 var(--sans);color:var(--sea);margin:5mm 0 1.7mm;break-after:avoid}
+h3:first-child{margin-top:0}
+p{line-break:strict;overflow-wrap:anywhere;margin:0 0 3.25mm}
+p:last-child{margin-bottom:0}
+a{color:#006564;text-decoration:none;border-bottom:.22mm solid #81aeaa}
+b,strong{font-weight:700;color:var(--deep)}
+i{font-style:italic}
+em{font-style:normal;color:var(--rus);font-weight:700}
+code{font: .91em/1.35 var(--code);overflow-wrap:anywhere;color:#154d56}
+ul,ol{padding:0 0 0 1.44em;margin-bottom:3mm}
+li{padding-left:.18em;line-height:1.63;margin-bottom:2.2mm}
+li::marker{color:var(--sea);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:10.1pt;line-height:1.48;margin:3.8mm 0 4.1mm;text-align:left;font-variant-numeric:tabular-nums}
+thead th{background:var(--deep);color:#fff;font-weight:500}
+th,td{padding:2.65mm 2.7mm;vertical-align:top;overflow-wrap:anywhere}
+th:first-child,td:first-child{padding-left:3.4mm}
+td{border-bottom:.22mm solid var(--line)}
+tbody tr:nth-child(even){background:var(--light)}
+td b,td strong{color:var(--deep)}
+td.pos,.pos{color:var(--sea);font-weight:bold}
+td.neg,.neg{color:var(--rus);font-weight:bold}
+.center th:not(:first-child),.center td:not(:first-child){text-align:center}
+.tight th,.tight td{padding:1.85mm 2.5mm}
+.tight{font-size:9.6pt;margin:3mm 0}
+.box,.ask,blockquote{margin:4.7mm 0;padding:3.9mm 4.6mm;border-left:1.05mm solid var(--sea);background:var(--soft)}
+.box:last-child,.ask:last-child,blockquote:last-child{margin-bottom:0}
+.ask{border-color:var(--rus);background:var(--sand)}
+blockquote{font-size:12.4pt;line-height:1.66;font-weight:600}
+.formula{font:13pt/1.64 "DejaVu Serif","Noto Sans Math","Noto Serif CJK SC",serif;text-align:center;background:var(--light);padding:3.5mm 2mm;margin:3.5mm 0;letter-spacing:.008em}
+sub,sup{line-height:0;font-size:70%}
+.lede,.deck{font-size:12pt;color:var(--deep);line-height:1.62}
+.label{display:block;color:var(--sea);font-size:9.2pt;line-height:1.4;font-weight:bold;letter-spacing:.055em;margin-bottom:1.55mm}
+.ask .label{color:var(--rus)}
+.small,.note{font-size:9.65pt;line-height:1.55;color:var(--dim)}
+.note{margin:2mm 0 3.6mm}
+.bottom{position:absolute;left:18.3mm;right:18.3mm;bottom:12.7mm;border-top:.24mm solid var(--line);padding-top:2.6mm;color:var(--dim);font-size:9.15pt;line-height:1.55}
+.bottom b{font-weight:bold;color:var(--sea)}
+.bottom code{font-size:.98em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:5.6mm;margin:4.5mm 0}
+.grid>div{border-top:.54mm solid var(--sea);background:var(--light);padding:4mm}
+.grid h3{margin-bottom:2mm}
+.grid p{font-size:10.7pt;line-height:1.58}
+.big{font:bold 22pt/1.22 var(--serif);color:var(--sea);margin:0 0 1.6mm;display:block}
+.toc{font-family:var(--sans);display:grid;grid-template-columns:1fr 1fr;gap:0 6mm;margin-top:3mm}
+.toc a{color:var(--ink);border:0;border-top:.25mm solid var(--line);padding:3mm 0;font-size:10.5pt}
+.toc a b{font:700 11pt var(--sans);color:var(--sea);padding-right:2.5mm}
+.cover{background:var(--deep);color:#fff;padding:17.8mm 19mm 0}
+.cover .sign{display:flex;justify-content:space-between;align-items:center;border-top:.72mm solid #99cdc4;padding-top:4.5mm;font:600 10.4pt var(--sans);letter-spacing:.09em;color:#d1eae5}
+.cover h1{font:700 35pt/1.48 var(--serif);color:white;letter-spacing:.045em;margin:23mm 0 6.7mm}
+.cover .sub{font-size:15.2pt;line-height:1.68;color:#c4e6df;letter-spacing:.02em;max-width:150mm}
+.cover .answer{color:white;font-size:15.2pt;max-width:147mm;line-height:1.83;margin-top:15mm}
+.cover .coverfoot{position:absolute;left:19mm;right:19mm;bottom:15mm;border-top:.28mm solid #7da9a9;display:flex;justify-content:space-between;font-size:9.55pt;letter-spacing:.02em;padding-top:3.8mm;color:#d1eae5}
+.cover svg{width:100%;display:block;margin-top:20mm;font-family:var(--sans)}
+.strip{padding:3.6mm 0;border-top:.28mm solid var(--line);display:flex;gap:5mm;align-items:flex-start}
+.strip .k{flex:0 0 28mm;font-size:11pt;font-weight:bold;color:var(--sea)}
+.strip p{margin:0;font-size:11.45pt;line-height:1.68}
+.flow{display:grid;gap:3mm;grid-template-columns:repeat(3,1fr);margin:5.5mm 0}
+.flow>div{background:var(--light);padding:3.5mm 3.7mm;font-size:10.3pt;line-height:1.58;border-top:.7mm solid var(--sea)}
+.flow .label{font-size:10.4pt}
+.guide{padding:3.7mm 0;border-bottom:.2mm solid var(--line);font-size:10.25pt;line-height:1.5}
+.guide b{margin-right:2.2mm}
+.guide:last-child{border:none}
+.guide i{color:var(--dim)}
+.dense{font-size:10.95pt;line-height:1.6}
+.dense h3{margin-top:4.2mm}
+.dense .box,.dense .ask{margin:3mm 0}
+.dense p{margin-bottom:2.65mm}
+.dense p:last-child{margin-bottom:0}
+.framed{margin:4.3mm 0 2.4mm;border:.25mm solid var(--line);display:block;width:100%;font-family:var(--sans)}
+.jumpbar{max-width:210mm;display:flex;align-items:center;gap:12px 21px;flex-wrap:wrap;margin:0 auto;padding:16px 22px;background:white;font-size:10.5pt}
+.jumpbar span{font-weight:700;color:var(--deep);margin-right:auto}
+@media print{.jumpbar{display:none}html,body{background:white}.sheet{margin:0;box-shadow:none}}
+@media screen and (max-width:800px){body{background:white}.sheet{width:auto;min-height:0;height:auto;padding:7vw 5vw;box-shadow:none;margin:0 auto 9mm}.cover h1{font-size:clamp(19pt,6.6vw,31pt)}.cover .sub,.cover .answer{font-size:12pt}.cover .coverfoot,.bottom{position:static;margin-top:9mm;font-size:8.6pt}.sheet h2{font-size:18pt}.grid,.flow,.toc{grid-template-columns:1fr}.grid{gap:3mm}.top{font-size:8pt}.top b{font-size:8.8pt}th,td{padding:1.8mm 1.3mm;font-size:9pt}.top .right{gap:2mm}.formula{font-size:10pt;overflow-wrap:anywhere}.strip .k{flex-basis:21mm}.strip{gap:3mm}.strip p{font-size:10.3pt}.cover .sign{font-size:9pt}}
+</style></head><body>
+<nav class="jumpbar" aria-label="研究包"><span>TP01　研究包</span><a href="#s02">报告目录</a><a href="../assets/TP01-reader.html">证据阅读器</a><a href="../assets/TP01-lab.html">交互实验</a><a href="../REPRODUCE.md">复核步骤</a></nav>
+<main><section class="sheet cover" id="s01" lang="zh-CN"><div class="content"><div class="sign"><span>技术哲学研究　/　TP01</span><span>2026.12.28</span></div>
+<h1>机器证明何以支持<br>对原题的回答</h1>
+<div class="sub">人工智能生成的证明、数学知识的转交与见证的同一性</div>
+<svg viewBox="0 0 650 223" role="img" aria-label="同一道第741题第一问，按三种密度得到不同答案">
+<rect x="0" y="0" width="650" height="223" fill="#194c56"/>
+<g fill="#d3ebe6" font-size="15"><text x="21" y="37">主案例</text><text x="285" y="37">“正密度”的读法</text><text x="556" y="37">可答复</text></g>
+<path d="M22 51H627" stroke="#72a9a7" stroke-width="1"/>
+<g stroke="#87c5b6" stroke-width="1.7" fill="none"><path d="M173 130H220V81H265M220 130H265M220 130V179H265"/><path d="M408 81H549M408 130H549M408 179H549" stroke-dasharray="3 6"/></g>
+<g fill="#f8fffd" font-size="20"><text x="22" y="117">Erdős</text><text x="22" y="150" font-size="25" font-weight="600">741 (i)</text><text x="285" y="88">正自然密度</text><text x="285" y="137">正下密度</text><text x="285" y="186">正上密度</text></g>
+<g fill="#ffccad" font-size="22" font-weight="700"><text x="568" y="88">否</text><text x="568" y="137">否</text><text x="568" y="186" fill="#aaebcc">是</text></g>
+</svg>
+<p class="answer">两份证明可以让两类读者接受同一个“否”，却未必允许他们沿用同一个反例。把后一句也写进题录，就多了一项必须核验的承诺。</p></div><div class="coverfoot"><span>研究报告　/　含可复查的形式论证与反例</span><span>研究稿　·　未送外审</span></div></section>
+<section class="sheet " id="s02" aria-labelledby="h02">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">摘要与阅读路径<span class="n">02</span></span></header>
+<h2 id="h02">读者拿到“已解决”以后能做什么</h2><div class="content"><p class="lede">一个检查器接受了证明。编辑能据此把原题标成“已解决”，并允许读者在下一篇论文里直接使用附件中的例子吗？</p>
+<blockquote>本文主张，先说明授予读者哪一步推断。凡会照此行事、且按约有权这样做的读者，其推断都要有依据。若还要共同指认对象，就得核验指认能在实际分工下完成。</blockquote>
+<p>本文对照 AlphaProof Nexus 所涉 Erdős 题目原刊、两版预印本、实际链接和 Lean 声明。第 741(i) 题的上密度版答是，另两版答否。Nexus 的自然密度反例与 Pauzner 的下密度反例不能互换。</p>
+<p>为检验差异能否修复，本文另构造集合 <b>X</b>，证明其自和覆盖全部自然数，任意两个不交子集至少一方自和下密度为零。随后把保留对象、传达出处和分头签收写成不同任务，查明各自需要哪些信息。机器核验支持这些形式结论。规范主张还取决于对委托与责任的论证。</p>
+<h3>按阅读目的进入</h3>
+<nav class="toc">
+<a href="#s03"><b>03</b> 哲学争论与问题边界</a>
+<a href="#s04"><b>04</b> 原文、链接与三个答案</a>
+<a href="#s07"><b>07</b> 规范论证与最强异议</a>
+<a href="#s09"><b>09</b> 五个集合与新构造 X</a>
+<a href="#s12"><b>12</b> 源码谱系与证明身份</a>
+<a href="#s14"><b>14</b> 双方如何指认同一对象</a>
+<a href="#s16"><b>16</b> 撤回、复问与材料选取</a>
+<a href="#s19"><b>19</b> 第 125、12、26 题</a>
+<a href="#s23"><b>23</b> 待检验预测与适用界限</a>
+<a href="#s25"><b>25</b> 题录模板与核验总账</a>
+<a href="#s27"><b>27</b> 主要文献与原始依据</a>
+<a href="#s28"><b>28</b> 查阅与复做路径</a>
+<a href="#s29"><b>29</b> 附录　只改一个导入词</a>
+<a href="#s30"><b>30</b> 附录　只换两个参数的顺序</a>
+<a href="#s31"><b>31</b> 附录　填对与选对的区别</a>
+<a href="#s32"><b>32</b> 附录　互换委托的条件</a>
+</nav></div>
+<footer class="bottom"><b>阅读提示</b>　带下划线的文字可跳转。页脚以研究包根目录为起点。N、L、U 可追溯到第 4 页的密度定义。第 9 页起，表中的 N、L、G 列记录固定集合的反例用途。</footer></section>
+<section class="sheet " id="s03" aria-labelledby="h03">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">一　问题与争论<span class="n">03</span></span></header>
+<h2 id="h03">检查器替谁完成了哪项工作</h2><div class="content"><p class="lede">我可以不知道模型如何找到一个证明，仍然有充分理由相信检查过的定理。由此能否再推出，我已经有资格向别人保证原题得到了回答？</p>
+<h3>两个需要分开的争议</h3>
+<p><a href="https://doi.org/10.2307/2025976">Tymoczko（1979）</a>以四色问题质疑人类能否总览计算机参与的证明，以及数学知识是否因此改变性质。<a href="https://doi.org/10.7146/brics.v4i18.18945">Pollack（1997）</a>把另一个风险摆在前面。即使检查程序值得信赖，也还要弄清它检查的命题是不是读者以为的那个。生成式 AI 为这个老问题增加了一层分工。生成、翻译、复核和发出题录可能由不同的人和系统分别负责。</p>
+<p><a href="https://doi.org/10.1017/psa.2025.10160">Duede 与 Davey（2025）</a>给出一条有力的肯定路线。数学上不透明的程序若留下证明，借助数学上透明的检查器，人仍可能间接获得先验数学知识。本文暂且给这条路线最有利的条件，假定验证完全成功，再问这份理由能走多远。</p>
+<p><a href="https://doi.org/10.2307/2026523">Hardwig（1985）</a>论证了依赖专家取得理由的重要性。<a href="https://doi.org/10.1017/epi.2021.26">Habgood-Coote 与 Tanswell（2023）</a>对有限单群分类的考察表明，各人检查不同片段，还须有人掌握连接。若一方担保推导，一方担保题面，读者可以信任这个分工。悬而未决的是，它是否也覆盖了下一位读者实际要沿用的那个对象。</p>
+<div class="box"><span class="label">本文只追问一项资格</span>一份题录向几个使用不同术语的群体供给理由。当读法尚未唯一确定时，何时能把同一句答复无保留地交给这些读者，并担保他们按明示范围继续推理？</div>
+<h3>把可解释性放回任务</h3>
+<p><a href="https://doi.org/10.1093/bjps/axz035">Sullivan（2022）</a>区分模型自身不透明与从模型达至研究对象的联系是否充分。<a href="https://research.utwente.nl/en/publications/toward-a-theory-of-technological-mediation-a-program-for-postphen/">Verbeek（2016）</a>研究技术如何塑造人与世界的关系。本文作一项可检验的延伸。保持生成器、推导与数学事实不动，只改变交付给下一环的输入，观察还能否保证回答同一追问。第 13 页给出一对方向相反的实际见证。</p></div>
+<footer class="bottom"><b>文献与归属</b>　<code>argument/dispute.md</code> §§1–4、8–12。原文观点按所列段落转述。关于题录职责和下一步使用的推论由本文承担。本文没有裁决机器能否成为认识主体。</footer></section>
+<section class="sheet " id="s04" aria-labelledby="h04">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">二　读法与证据<span class="n">04</span></span></header>
+<h2 id="h04">一个没有写明的限定词</h2><div class="content"><p class="lede">若集合 A 的自和有正密度，是否总能把 A 分成不交的两部分，使每部分的自和也有正密度？</p>
+<p><a href="https://pea.lib.pte.hu/server/api/core/bitstreams/1976b9df-4842-4a0e-b726-fb8c3ebc599d/content#page=117">Erdős 1994 年原刊第 263 页 §1.5</a>提到与 Burr 共同提出的这个问题。邻近的 §1.3 用严格递增整数序列说明求和，明确提及上密度。§1.5 的相应措辞没有明说是哪一种。最近的编辑可以规定题库如何用词，历史作者的原意还需另证。</p>
+<div class="formula">A + A = { a + b　|　a, b ∈ A }<br>ρ<sub>E</sub>(n) = |E ∩ [0, n)| / n　　(n &gt; 0)</div>
+<p>令 Q(P) 表示上述全称命题，两处“正密度”一律按 P 理解。允许 a、b 相同。从 0 起计自然数。原序列有下界，平移至非负区间使和集平移两倍常数。有限平移对前缀计数只造成有界误差，不影响这三种密度。</p>
+<table><thead><tr><th style="width:23%">读法 P</th><th style="width:40%">ρ<sub>E</sub>(n) 须满足</th><th>Q(P)</th><th>证明入口</th></tr></thead><tbody>
+<tr><td>N　自然</td><td>存在极限，且极限大于 0</td><td class="neg">否</td><td><a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean#L1486-L1504">APN 第 1486 行</a></td></tr>
+<tr><td>L　下</td><td>下极限大于 0</td><td class="neg">否</td><td><a href="https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L932-L967">Pauzner 第 932 行</a></td></tr>
+<tr><td>U　上</td><td>上极限大于 0</td><td class="pos">是</td><td><a href="https://github.com/google-deepmind/formal-conjectures/blob/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean#L228-L238">题库第 228 行</a></td></tr>
+</tbody></table>
+<div class="ask"><span class="label">不能用强弱关系替代查证</span>对一个集合，N 推出 L，L 推出 U。可在 Q(P) 里，放宽 P 既扩大须处理的母集范围，也放宽对分割后两色的要求。两种作用方向相反。</div>
+<p><a href="https://github.com/google-deepmind/formal-conjectures/commit/82929dcea450c594e1e8b065447506b4391480b2">2026 年 8 月 7 日的修改</a>把上密度版用作题库第一问，保留自然读法。<a href="https://github.com/google-deepmind/formal-conjectures/blob/d9f6ffa8dd7fc2b8b597dd1f7a824d27b12b88af/FormalConjectures/ErdosProblems/741.lean#L38-L80">10 月 29 日快照</a>主条目答是，自然版答否，下密度版仍标为开放。此后另有已写出证明的材料，见第 12 页。</p>
+<p><b>原句要求分完 A。</b> 若允许舍去元素，第 9 页的 S 有两不交子集，自和的自然密度均为 1/4。分完时它却是 N 的反例。</p>
+<p class="small">自然读法和上密度读法另有历史与题库根据。下密度版是明确列出的变体，适合检验不同答案能否合用。本文没有把三者当作历史上同样可能的意思。</p></div>
+<footer class="bottom"><b>版次</b>　<i>Mathematica Pannonica</i> 5(2), 1994, 261–269。扫描合订本第 117 页为印刷第 263 页。核对 <a href="https://github.com/google-deepmind/formal-conjectures/blob/7862bf6a6976c26acb086b6b2cec12ad1d92ce5d/FormalConjecturesForMathlib/Data/Set/Density.lean#L43-L102">密度定义第 43–102 行</a>。原文、对象转换与全文链接见 <code>cases/741.md</code>。</footer></section>
+<section class="sheet " id="s05" aria-labelledby="h05">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">二　读法与证据<span class="n">05</span></span></header>
+<h2 id="h05">从预印本上的链接走到定理</h2><div class="content"><p class="lede">两版预印本都把读者从第 741(i) 题的上密度论证引向一份证明自然密度版为假的文件。两边各有数学依据，链接却不能承担读者交给它的工作。</p>
+<h3>逐个提取实际可点的注释对象</h3>
+<table class="tight"><thead><tr><th>论文段落</th><th>v1　标题 → 链接</th><th>v2　标题 → 链接</th><th style="width:37%">固定提交中的目标</th></tr></thead><tbody>
+<tr><td>12(i) ／ 12(ii)</td><td>30 → 33 ／ 31 → 33</td><td>31 → 34 ／ 32 → 34</td><td>各自的 12(i)、12(ii)</td></tr>
+<tr><td>125 ／ 138</td><td>34 → 35 ／ 35 → 35</td><td>34 → 35 ／ 35 → 36</td><td>各题所列变体</td></tr>
+<tr><td><b>741(i)</b></td><td>35 → 37</td><td>36 → 37</td><td><em>741(i) 的 N，非 U</em></td></tr>
+<tr><td><b>741(ii)</b></td><td>37 → 37</td><td>37 → 38</td><td><em>12(ii)</em>，实数指数与计数</td></tr>
+<tr><td>26 ／ 846</td><td>38 → 39 ／ 39 → 41</td><td>38 → 40 ／ 40 → 42</td><td>26 变体、846</td></tr>
+<tr><td>152</td><td>41 → 42</td><td>42 → 43</td><td>152</td></tr>
+</tbody></table>
+<p class="note">按 PDF 物理页计。<a href="https://arxiv.org/pdf/2605.22763v1#page=37">v1 共 59 页</a>，<a href="https://arxiv.org/pdf/2605.22763v2#page=37">v2 共 60 页</a>。每版在此目录均有 23 个可点区域。网址跨行时按页码与网址合并，剩九组，指向八个不同文件。</p>
+<p><a href="https://arxiv.org/pdf/2605.22763v2#page=6">作者在 v2 第 6 页</a>报告曾改变读法。第 36–37 页支持 U，并将解读意见归给 Thomas Bloom。同页链接的末条 Lean 声明形如 <code>answer(False) ↔ Q(N)</code>。另有<a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/NaturalLanguageProofs/ErdosProblems/erdos741i.pdf">上密度的文字证明</a>。第 38 页的另一处链接落在 <a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L762-L771">12(ii) 第 762 行</a>。按题号另找的 <a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.ii.lean#L625-L635">741(ii) 第 625 行</a>确有相应存在定理。</p>
+<div class="box"><span class="label">判决所及的版本</span>原网址指向可变的 main。六次所查提交中，<a href="https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems">该目录</a>的 Git 树标识相同。这里只判断该目录中两版链接与目标的关系。没有推断作者写作时实际所见、发现者身份、<a href="https://doi.org/10.1126/science.aej2213">期刊版</a>的链接或 AI 出错率。</div>
+<p>形式上，若有 <code>False ↔ Q(N)</code>，假设 Q(N) 即得矛盾。该声明本身没有给出 Q(U)。若因上密度证书另在别处，就自动把它记在这个链接名下，日后原链接被纠正时，便分不清哪一项真的需要撤回。</p>
+<p class="small"><a href="https://carlostoledo.co/reports/alphaproof-nexus.html">Toledo 的复核</a>与 Erdős Problems AI 读书卡已有相关记录。本轮另外提取 PDF 注释、固定提交并在本地核验目标。九个文件的形式核读深度不相同。</p></div>
+<footer class="bottom"><b>复做</b>　APN 提交 <code>0647711a71183c1ea492ad60860776617ce1ea88</code>。参见 <code>cases/corpus.md</code> 与 <code>evidence/corpus.json</code>。以摘要段落判定读法是人工解释。</footer></section>
+<section class="sheet " id="s06" aria-labelledby="h06">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">二　读法与证据<span class="n">06</span></span></header>
+<h2 id="h06">为什么上密度能保住两种颜色</h2><div class="content"><p class="lede">把一长段全部交给红色，下一长段全部交给蓝色。只要每种颜色不断在自己擅长的尺度上取得正比例，上密度就有了保证。</p>
+<svg class="framed" viewBox="0 0 636 138" role="img" aria-label="分段交替着色示意，红蓝两色分别在不同前缀占优">
+<g font-size="14" fill="#34505b"><text x="22" y="26">成功前缀可以交替出现</text><text x="505" y="26">示意，非实测</text></g>
+<g fill="#ad5939"><rect x="24" y="49" width="30" height="35"/><rect x="113" y="49" width="93" height="35"/><rect x="366" y="49" width="245" height="35"/></g>
+<g fill="#14736e"><rect x="56" y="49" width="55" height="35"/><rect x="208" y="49" width="156" height="35"/></g>
+<g fill="white" font-size="15" text-anchor="middle"><text x="39" y="72">红</text><text x="83" y="72">蓝</text><text x="160" y="72">红</text><text x="286" y="72">蓝</text><text x="489" y="72">红</text></g>
+<path stroke="#79949a" d="M24 94H611M24 90V100M112 90V100M205 90V100M365 90V100M611 90V100"/>
+<g font-size="14" fill="#344f58"><text x="22" y="120">0</text><text x="322" y="120">前一端点 K</text><text x="538" y="120">本次终点 n</text></g></svg>
+<h3>若 A 本身有正上密度</h3>
+<p>设在任意大的 n 上，A 至少占前 n 个数的比例 c&gt;0。给定上一段终点 K，挑一次成功的 n，使 K≤cn/2。新段就至少有 cn/2 个元素。两色各接收无穷多次这样的新段。每色固定一个同色元素，把整色平移这一步，所得集合包含在该色自和里，上密度仍正。</p>
+<h3>若 A 很稀，而 A+A 有正上密度</h3>
+<p>令 a(n) 为 A 在 [0,n) 的计数。在自和计数至少为 cn 的尺度中，取 n 足够大，使 Ka(n)≤cn/2。这可以做到，因为 K 已固定，而 a(n)/n 趋于 0。小于 n 的和中，至少用一个旧加数的至多有 Ka(n) 种。至少 cn/2 个和可只用新段表示，故整段交给当次颜色就够了。</p>
+<div class="ask"><span class="label">论证停在上密度</span>两色不必在同一前缀占优，更不保证从某处起每个前缀都占优。不能把这段分块论证直接套到 L 或 N。</div>
+<h3>程序也查了对应的签名</h3>
+<p>在固定版本下，分别检查整份文件和所需片段。完整文件中另有三个声明使用占位证明。分离以后，<code>Erdos741.erdos_741.variants.upper</code> 与按前缀比例写出的重述 <code>TP01.Replay.checkedU</code> 都通过。文件仍有风格或弃用警告。</p></div>
+<footer class="bottom"><b>来源</b>　按 <a href="https://arxiv.org/pdf/2605.22763v2#page=36">Tsoukalas 等 v2 第 36–37 页</a>的论证改写，统一采用半开区间。本地另核对 <a href="https://github.com/google-deepmind/formal-conjectures/blob/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean#L228-L238">上密度声明</a>。<code>evidence/public/FC741UOnly.json</code> 记录隔离核验。</footer></section>
+<section class="sheet " id="s07" aria-labelledby="h07">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">三　何时可以无保留作答<span class="n">07</span></span></header>
+<h2 id="h07">先辨认承诺，再决定证据够不够</h2><div class="content"><p class="lede">一份题录允许读者省去某项检查，也就接下了这项检查的责任。在它明示要防范的异议内，不能把选择读法的负担悄悄退还给读者。</p>
+<h3>三项可以分别质疑的理由</h3>
+<ol>
+<li><b>防止可预见的误用。</b> 已知道有两类读者获准直接使用同一个答案，仍让其中一类用它删掉真定理，违反给这类读者的承诺。只需一行限定词就能避免这一点。</li>
+<li><b>允许各有根据。</b> 若两类使用者做的是同一件事，且各自有充分而相容的理由，不能仅因历史作者的意图无法恢复就冻结它。专为校勘原意的档案承担另一项任务。</li>
+<li><b>来源也须有根据。</b> 甲核查 F，乙证明 F 推出 G，编辑可以据此接受 G。但“甲已核查 G”仍可能是假的。若乙后来更正，误记会让人找错应当复核的材料。</li>
+</ol>
+<div class="box"><span class="label">单一签发点的判据　·　条件性主张</span>签发者能查齐适用关系。Ω 是对这一可见记录仍须防范的情形，J(ω) 是在情形 ω 中已有相容依据、可交付的动作。要无保留交付 a，须且只须</div>
+<div class="formula">Ω ≠ ∅　　且　　a ∈ ⋂<sub>ω ∈ Ω</sub> J(ω)</div>
+<p>某一情形不许 a，读者却仍会照做，第一项理由要求限缩。各项都许 a，且无未处理的跨分支反驳，第二项理由允许合并。第三项理由令“据本附件”成为额外条件。若没有一个相容情形，先报冲突。</p>
+<p>例如只授权 N、L 两类读者撤下相应的全称命题，交集里就有“否”。若还说“用附件里的 S”，该动作却不在交集里。增加一个 U 版读者后，连共同的否定也不能再给。</p>
+<p class="small">须以题面、邻文、机构约定或真实用途给出读法集合，且每一种读法都须有适用情形。若多人分头签收，汇集后的共同许可未必可执行，见第 14 页。</p></div>
+<footer class="bottom"><b>论证分层</b>　<code>argument/answer.md</code> §§2–3，<code>method/01-warrant.md</code>、<code>09-use.md</code>。Lean 核验所设模型内的推论。要求接受上述规范的理由仍须以哲学论证评判。</footer></section>
+<section class="sheet " id="s08" aria-labelledby="h08">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">三　何时可以无保留作答<span class="n">08</span></span></header>
+<h2 id="h08">最有力的异议在哪里</h2><div class="content"><div class="strip"><div class="k">真实就够了</div><p><a href="https://doi.org/10.1093/019925656x.003.0012">Williamson</a> 以知识约束断言，<a href="https://doi.org/10.1215/00318108-114-2-227">Weiner</a> 对其普遍性提出反对，支持真规范。即使采用较宽的要求，仍须先分辨在说什么。“U 版为真”与“这份附件给了 U 版证明”是两句可取不同真值的话。受托提供对应材料的责任也可能超过一次断言。</p></div>
+<div class="strip"><div class="k">可靠就够了</div><p>若读者同意按误差预算推荐最可能的解释，就应估计误差和损失。这里针对允许直接使用、并承诺防住已列异议的服务。已知一组获准读者会据此作出错误推断时，默认他们愿为总体较高的正确率而承担后果，仍需单独理由。</p></div>
+<div class="strip"><div class="k">让专家担保</div><p>可以。<a href="https://philosophy.commons.gc.cuny.edu/wp-content/blogs.dir/1146/files/2017/11/Moran-Getting-Told-and-Being-Believed.pdf">Moran（2005）</a>提醒我们把担保关系和旁观者利用迹象区分开。若专业人员确实查了题面及用途，并承诺负责，就多了一条依据。只看到绿色勾号，仍须确认它担保的对象。分别查过的几段也可能缺少可靠的对应。</p></div>
+<div class="strip"><div class="k">已有理论<br>足以容纳</div><p><a href="https://doi.org/10.3390/philosophies11060224">Vallverdú（2026）</a>已经要求说明规格、信任基础、检查与复核路径。<a href="https://arxiv.org/abs/2603.13680v2">DeDeo 与 Duede 的预印本</a>区分正确表达定理和追踪论证。<a href="https://arxiv.org/abs/2611.13042v1">Eigner 等</a>明确演示拆分读法。我们可以把每个继续动作分别写成规格。本文接受这一点。</p></div>
+<div class="box"><span class="label">还需要论证的部分</span>哪些规格确实欠给读者？为何有时不必选唯一读法，而在同号时又不能沿用已有反例？若声称这仅是给规格改名，还需说明，改用另一种交付形式后，可完成的数学追问为什么会变。下五页给出可逐步反驳的实际检验。</div>
+<p>更新的检验方法同样值得区分。<a href="https://arxiv.org/abs/2612.29792v1">He 等的 Refuto 预印本</a>给出打击特定解释的测试。找到反例能排除相应解释，没找到反例不担保忠实。本文进一步考察两份都无误、但后续使用范围不同的证明。</p>
+<p class="small">DeDeo 与 Duede、Eigner 等及 He 等的三篇稿件为预印本，未视为同行评审结论。关于 Williamson 与 Weiner，仅据出版者或作者摘要定位争议。本文未给任何一方补写更强的立场。</p></div>
+<footer class="bottom"><b>对照</b>　<code>argument/dispute.md</code> §§4、6、10–12。另见 <a href="https://doi.org/10.1093/philmat/nkaf019">De Toffoli 与 Tanswell（2026）</a>对数学信任的讨论，<a href="https://doi.org/10.18653/v1/2025.emnlp-main.907">Poiroux 等（2025）</a>对自动形式化评估的工作。</footer></section>
+<section class="sheet " id="s09" aria-labelledby="h09">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">四　同一个见证能做什么<span class="n">09</span></span></header>
+<h2 id="h09">五个集合，五种恰可实现的用途</h2><div class="content"><p>从这里起，表中的 <b>N、L、G 表示某个具体集合能否构成障碍</b>。固定 A+A=ℕ。若任意二分都不能使两色自和同时具有某项性质，就在相应列填“能”。三项性质依次为正自然密度、正下密度、有界间隙。记有界间隙为存在 p，使每个 [n,n+p] 都碰到该集合。</p>
+<table><thead><tr><th style="width:17%">母集 A</th><th style="width:11%">N</th><th style="width:11%">L</th><th style="width:11%">G</th><th>可直接核对的区分</th></tr></thead><tbody>
+<tr><td>ℕ</td><td>否</td><td>否</td><td>否</td><td>两色自和都可包含从 8 起的全部数。</td></tr>
+<tr><td>S</td><td class="pos">能</td><td>否</td><td>否</td><td>APN 的 SandorA。两色自和可分别含一个完整的模 4 剩余类。</td></tr>
+<tr><td>Z</td><td>否</td><td>否</td><td class="pos">能</td><td>按预印本构造重建。两色自和的自然密度可同时为 1。</td></tr>
+<tr><td>B⁺</td><td class="pos">能</td><td>否</td><td class="pos">能</td><td>在 Alexeev 等的集合上有限增补。两色自和可都有正下密度。</td></tr>
+<tr><td><b>X</b></td><td class="pos">能</td><td class="pos">能</td><td class="pos">能</td><td>本文构造。任意两不交子集至少一方的自和下密度为零。</td></tr>
+</tbody></table>
+<h3>为什么没有第六行</h3>
+<p>正自然密度蕴涵正下密度。有界间隙也蕴涵正下密度，因为每长 p+1 的区间至少贡献一个点。因此 L 的障碍必同时阻断 N 和 G。若不阻断 L，则另两列有四种组合，表中均有实例。上密度没有障碍列，第 6 页的一般定理已经排除了它。</p>
+<div class="ask"><span class="label">第二问的语气相反</span>741(i) 问“是否总能分”。741(ii) 问“是否有这样一个不能分好的基”。因此同一个 X 可以使第一问的 N、L 版都答否，又使第二问答有。</div></div>
+<footer class="bottom"><b>机核入口</b>　<code>TP01.Witness.five_FC</code> 对接题库定义。见 <code>cases/741-five.md</code>、<code>replay/Classification.lean</code>。<a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean#L79-L96">S 的原定义</a>、<a href="https://arxiv.org/abs/2603.29961v2">B 的来源</a>与各次改动分别记录。</footer></section>
+<section class="sheet " id="s10" aria-labelledby="h10">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">四　同一个见证能做什么<span class="n">10</span></span></header>
+<h2 id="h10">一个可沿用的新集合 X</h2><div class="content"><p>先前的两个否定定理并不推出有同一个反例。下面直接指定一例，记作 <code>TP01.Interfaces.X</code>，它是 <code>TP01.Exact.CounterexampleA</code> 的缩写。</p>
+<div class="formula">X = [0,16) ∪ ⋃<sub>k≥1</sub> (I<sub>k</sub> ∪ J<sub>k</sub> ∪ H<sub>k</sub> ∪ ⋃<sub>i&lt;R</sub> W<sub>k,i</sub>)</div>
+<p><b>造一层。</b> 以 M=16 起步。第 k 层令 r=6k，m=7<sup>r</sup>。U 取所有仅用 0、1、3 写成的 r 位七进制数，容许前导零。令 d=2m²，B=8m³，Q=B<sup>d+1</sup>，L₀=4MQ，D=4mL₀，P=mD，S₀=10mP。</p>
+<p>I 是 [M,L₀)，J 是 [M,S₀) 内所有 Q 的倍数。H 有 m 组，每组 2m 个特殊数 (m+j)D+B<sup>τ</sup>，j 从 0 起，τ 将各个特殊数的位置一一编号为 1 到 d。</p>
+<p><b>枚举配置。</b> 选一批组，使组号与 U 的和模 m 覆盖全部余数。每个入选组取 m 个特殊数，各给一个不同的模 m 标号。枚举全部 R 种配置，第 i 段为 [S,T)，其中 S=S<sub>i</sub>，T=S<sub>i+1</sub>=4mS。最后的终点作为下一层起点 M。令 φ 为 B 进制最低位加各高位乘对应标号之和模 m，未选的高位系数为零。</p>
+<p><b>补齐每个数。</b> W 收入满足 S≤w+2P、w&lt;T，且存在 0≤b,x&lt;D 和 u∈U 使 (w+b) mod P=uD+x 的自然数 w。若第 1 至 d 位均未满 B−1，还须 φ(w)=0。对段中 n，按余数选一组，再减去组内标号 φ(n) 的特殊数。余项即落在 W，满位例外防止进位破坏覆盖。</p>
+<p><b>阻止两色一起稠密。</b> U−U 模 m 覆盖，而 |U+U|≤6<sup>r</sup>。任一二分必命中某配置，入选的特殊数全属同色。对另一色 E，在 n=T/2 有 ρ<sub>E+E</sub>(n)≤5/(2m)+4(6/7)<sup>6k</sup>≤7/k。固定一色在无穷多层满足它。</p>
+<div class="box"><span class="label">同一命名空间 TP01.Interfaces</span><code>X_selfsum</code> 证明 X+X=ℕ。<code>X_forces_zero</code> 证明任意两个不交子集至少一方自和下密度为零。<code>X_partition</code> 给出覆盖 X 的二分特例。</div>
+<p class="small">另在两套 4.33.1 环境中，把 X 与下一页的 A₀ 写进同一条 <code>TP01.Pair741.named_separation</code>。两次都通过了内核检查。</p></div>
+<footer class="bottom"><b>构造与归属</b>　<code>cases/741-exact.md</code> §§2–5 给出递推、过渡段及四项计数。程序层号从 0 起。沿用 <a href="https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L185-L415">Pauzner 的配置方法</a>与 <a href="https://www.thomasbloom.org/notes/sumdifferences.html">Bloom 的数位种子</a>。本轮的对象没有主张世界优先权。</footer></section>
+<section class="sheet " id="s11" aria-labelledby="h11">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">四　同一个见证能做什么<span class="n">11</span></span></header>
+<h2 id="h11">原集合为何不能靠有限修补取代 X</h2><div class="content"><p>称 <a href="https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L360-L374">Pauzner 第 374 行的集合</a>为 A₀。其名字是 <code>Erdos741.CounterexampleA</code>。原证明为 A₀+A₀ 给出 3/256 的正下界，这足以满足 L 问的前提。下界本身没有证明这个自和有自然密度，也没有给出全覆盖。</p>
+<div class="grid"><div><span class="label">本轮另证的下密度</span><b class="big">1 / 8</b><p><code>TP01.Original.exact_lower</code></p></div><div><span class="label">本轮另证的上密度</span><b class="big">1</b><p><code>TP01.Original.exact_upper</code></p></div></div>
+<p>两值不相等，故 A₀+A₀ 没有自然密度。记其前缀计数为 c。沿原配置右端 T，得 8m c(T)≤(m+21)T。另在每个完整周期计入互不重复的和，控制残段得下极限至少 1/8。阶段里的长连续段又使上极限达到 1。证明的量词覆盖所有足够大前缀，未以孤立数值猜测极限。</p>
+<h3>更强的分离来自空档</h3>
+<p>沿原构造的参数，P=2mD，配置起点为 S。以下 m−1 个连续数在自和中全部缺席，且 m 可任意大。</p>
+<div class="formula">2S + (m+2)D + u，　1 ≤ u &lt; m</div>
+<p>若能表示，其中一个加数须来自该配置。对另一个加数分类，要么模 P 余数达不到所需区间，要么数位线性式必须为 0，却算出 u。因而若 B 中每项距 A₀ 至多 d，则 B+B 中每点距 A₀+A₀ 至多 2d。把长空档两头各缩去 2d 项，中间仍为空。</p>
+<div class="ask"><b>结论。</b> 有限增补或有界挪移均无济于事。另证 X 中有点离 A₀ 任意远。这没有排除所有无界改动，X 本身就是换构造后取得完整覆盖的证据。</div></div>
+<footer class="bottom"><b>复核</b>　<code>cases/741-separation.md</code>、<code>evidence/741-objects.json</code>。另查 <code>no_density</code>、<code>unbounded_gaps</code>、<code>robust</code> 和 <code>X_far</code>。A₀ 与 X 的阶段参数不能混用。</footer></section>
+<section class="sheet " id="s12" aria-labelledby="h12">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">五　源码的身份<span class="n">12</span></span></header>
+<h2 id="h12">两处可查，一条共享的证明路线</h2><div class="content"><div class="strip"><div class="k">原始材料</div><p><a href="https://github.com/google-deepmind/formal-conjectures/pull/7679">Formal Conjectures #7679</a> 是目录修改提案。核查时仍开放。<a href="https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L932-L967">固定源文件 aa88a549… 第 932 行</a>的 <code>Erdos741.erdos_741.variants.lower</code> 给出 L 版否定。该文件的提交与提案当前分支头不同。</p></div>
+<div class="strip"><div class="k">署明来源<br>的移植</div><p><a href="https://github.com/lefttosolve2/open-math-agents/pull/5190">Left to Solve #5190</a> 于 2026 年 11 月 27 日合并。<a href="https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean#L18-L20">移植文件第 18–20 行</a>标明依据。<a href="https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean#L840-L896">第 840 行</a>是辅助论证。最终声明 <code>OMA.disproof</code> 在第 864–896 行，以题录声明的类型为目标。<a href="https://proofxiv.org/problems/erdos-problem-741-erdos-741-variants-lower">ProofXiv</a> 指向这里，不能再计作第三份证明。</p></div>
+<h3>三种比较有不同的证明力</h3>
+<p><b>逐行比较。</b> 两端辅助部分各保留 769 行。去掉指定注释、分类属性、空行和尾部空格后仅余两处不可约标记差异。末尾证明体有 32 行连空格也相同。结合明确的来源说明，有理由记录复用关系。</p>
+<p><b>对象比较。</b> 把对方截至集合处的 31 项定义放进单独命名空间，在共同库内用 <code>TP01.Compared.equal_objects</code> 核验。两份材料指认的确为同一集合 A₀。该检查不以符号长得相同为依据。</p>
+<p><b>原工具链重放。</b> 在 Lean 4.33.1 下，完整文件字节各自保持为前缀，追加重述和查询。两边的否定目标均通过。每边还核对了 42 项原集合的结论。移植所依赖的<a href="https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/741.lean#L57-L60">题录第 57 行</a>也叫 <code>variants.lower</code>，却是带占位证明的正句。移植取其类型，证明其否定。<a href="#s29">去掉题录再查</a>，反驳仍然成立。</p>
+<div class="box"><span class="label">实际追踪的范围</span>沿类型、值和构造子的用名递归到导入项，原稿可达 12,647 个名字，移植稿 12,630 个，均涉及 490 个模块。两张表有实际差异。即使相同，也不能由此断定证明或发现过程相同。</div></div>
+<footer class="bottom"><b>证据</b>　<code>cases/741-provenance.md</code>、<code>evidence/741-records.json</code>、<code>evidence/741-lineage.json</code>。<code>evidence/native741</code> 另存两边的源文件指纹、模块重放及声明图。</footer></section>
+<section class="sheet " id="s13" aria-labelledby="h13">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">五　源码的身份<span class="n">13</span></span></header>
+<h2 id="h13">即使定理相同，哪一项仍会丢失</h2><div class="content"><p class="lede">两份记录都证明“存在一个完全二阶加法基，使两色自和不能同时有界间隙”。接下来只问一句，原例是否也能反驳正自然密度版？</p>
+<table><thead><tr><th style="width:29%">送给后续步骤的记录</th><th style="width:25%">存在命题</th><th>能否沿用原件去反驳 N 版</th></tr></thead><tbody>
+<tr><td>带有 Z 的数据</td><td>成立</td><td><em>不能。</em> 两色自和可以都有自然密度 1。</td></tr>
+<tr><td>带有 X 的数据</td><td>成立</td><td><b>能。</b> 每种二分至少一色自和下密度为 0。</td></tr>
+</tbody></table>
+<h3>把输入改成一个存在证明值</h3>
+<p>在 Lean 内令 <code>Required A</code> 表示 A+A=ℕ 且 G(A)。以 Z 和 X 分别构成该存在命题的证明 <code>hZ</code>、<code>hX</code>。在证明无关性下，它们作为同一命题的证明值定义相等。实际检查如下。</p>
+<div class="box"><code>theorem checked_equality : hZ = hX := rfl</code></div>
+<p>只接收这个证明值的普通函数，在两项输入上须给相同结果。但表中所问的两项真值相反。因此不存在一个这样的函数总能给出与原见证的 N 用途等价的命题。若交付带有对象的记录，投影与询问 N 就有定义。</p>
+<div class="ask"><b>异议。</b> 读者可以直接打印声明体。确实可以，两个引入项也看得出不同。此时多了语法或文件来源这一项输入。本文没有说源码相同，也没有排除元程序、人工识别或重新选一个合格对象。可定义某项性质还不等于已有对任意输入都能运行的判定器。</div>
+<p>这一对照固定了所有数学事实。它也说明，哪怕有人能够解释每一步推导，只要不保留这份记录用了哪个对象，就仍然缺少所问的一项对应。反过来，一个经过核对的名字可以补足它，却未必让读者理解证明为何奏效。</p></div>
+<footer class="bottom"><b>证明</b>　<code>replay/profiles/Records.lean</code> 中的 <code>any_readout</code>、<code>records_differ</code>、<code>no_N</code>、<code>keeping_data</code>。一般化条件见 <code>method/11-lean.md</code>。</footer></section>
+<section class="sheet " id="s14" aria-labelledby="h14">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">六　各自核验与共同签收<span class="n">14</span></span></header>
+<h2 id="h14">两个人都懂证明，却未必能选中同一对象</h2><div class="content"><p>现在让甲在自然密度卷签字，乙在有界间隙卷签字，两卷将作为同一母集的说明书。B⁺、X 都满足两项要求。双方知道这一切，各自却只能在自己核过版本的清单里选一个。机构保证两张清单有交集。</p>
+<table class="center"><thead><tr><th>甲所见 ／ 乙所见</th><th>只有 B⁺</th><th>只有 X</th><th>二者都可</th></tr></thead><tbody>
+<tr><td>只有 B⁺</td><td>B⁺</td><td>不在承诺内</td><td>B⁺</td></tr>
+<tr><td>只有 X</td><td>不在承诺内</td><td>X</td><td>X</td></tr>
+<tr><td><b>二者都可</b></td><td class="neg">只能填 B⁺</td><td class="neg">只能填 X</td><td>任选一个</td></tr>
+</tbody></table>
+<p>看最后一行。若甲只能向乙发信，甲仍然不知道乙手中是哪张单项清单。任意长的单向消息都无法保证双方交出同一个名字。反向亦然。若分别交一份例子即可，两人都能当场办妥。</p>
+<div class="grid"><div><span class="label">编辑看过两张清单</span><p>编辑向两人广播同一位。任何一人只能选 X，就填 X。否则填 B⁺。</p></div><div><span class="label">二人同时传信</span><p>各自传一位，表示自己是否只能用 X。有一位为真就填 X，其余情况填 B⁺。</p></div></div>
+<h3>一个充要条件</h3>
+<p>把情形连成图。只要任一方分不出两个情形，就连一条边。要保证双方各凭所见始终选对同一个对象，恰须每一连通分量有共同可用项。沿边一方的输入不变，结果就得相同。反过来，每个分量预先指定一项，每人都知道自己所见只属于哪个分量。</p>
+<p class="small">这里假定名字能稳定指到对象。<a href="#s31">第 31–32 页</a>给出撤去这一假定的检验。分量方法有 <a href="https://cs-web.bu.edu/faculty/gacs/papers/commoninf.pdf">Gács 与 Körner</a> 的先例。这里未假定所有人实际上都已掌握可行协议。可汇集、可执行、已经执行，三者仍须分别取证。</p></div>
+<footer class="bottom"><b>机核</b>　<code>TP01.Joint.agreement</code>、<code>TP01.Shared.no_left_msg</code>、<code>editor</code>、<code>exchange</code>。见 <code>method/36-joint.md</code>。另参 <a href="https://doi.org/10.1145/79147.79161">Halpern 与 Moses（1990）</a>、<a href="https://doi.org/10.4204/eptcs.215.17">Moses（2016）</a>。</footer></section>
+<section class="sheet " id="s15" aria-labelledby="h15">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">六　各自核验与共同签收<span class="n">15</span></span></header>
+<h2 id="h15">共同选择到底要传多少信息</h2><div class="content"><p>允许所有有交集的两张清单。候选有 k 个，两方同时发一次消息，各自收到后必须指出同一可用对象。各方可以使用自己的原清单。记甲、乙能够分别发送的不同标记数为 p、q。这里计标记种类，不直接计人时。</p>
+<div class="formula">p + q ≥ 2<sup>k</sup>　　　p = q 时，最少各用 2<sup>k−1</sup> 种</div>
+<h3>下界为何来自补集</h3>
+<p>甲发同一个标记的清单必须能按包含关系排成链。否则从两张清单各挑对方没有的一项，交给乙这两项。乙收到相同的消息，却被迫给相反答案。</p>
+<p>取一张非空真子集清单 S。甲的 S 和乙的补集至少有一个是各自链的末项。若两者都还能向上增加，则只增加甲、双方都增加、只增加乙这三格都有效。每次过渡有一人无法区分。三格只能报同一个对象，原来的 S 与补集却不相交。加上两端各自的全集，便得下界。两人各隐去同一预定对象，报告其余全部成员。若两份报告不相交，就选隐去的对象，恰达均衡下界。</p>
+<table class="tight"><thead><tr><th style="width:21%">候选数</th><th>标记数互不支配的配对，只列 p≤q，左右可交换</th></tr></thead><tbody>
+<tr><td>2</td><td>(2, 2)</td></tr>
+<tr><td>3</td><td>(3, 5)　(4, 4)</td></tr>
+<tr><td>4</td><td>(6, 10)　(7, 9)　(8, 8)</td></tr>
+<tr><td>5</td><td><b>(10, 27)　(11, 23)</b>　(12, 20)　(13, 19)　(14, 18)　(15, 17)　(16, 16)</td></tr>
+</tbody></table>
+<p>五个基都可供后续使用时，若甲方上限是 10 种，乙方至少要 27 种，超过总和界直接给出的 22 种。这个代价源于扩大了须负责的清单范围。仅在原有情形中增加可选项，原方案仍然可用。</p></div>
+<footer class="bottom"><b>证明范围</b>　<code>method/37-exchange.md</code>。总和与五对象强化界有 Lean 证明，有限方案由 <code>verification/exchange.py</code> 逐格解码。比较 <a href="https://doi.org/10.4086/cjtcs.2020.003">Gavinsky（2020）</a> 时应留意不同的输入域与通信条件。</footer></section>
+<section class="sheet " id="s16" aria-labelledby="h16">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">七　可更正的公共理由<span class="n">16</span></span></header>
+<h2 id="h16">撤回一条材料，原判断会变吗</h2><div class="content"><p>上密度的证明若有独立出处，撤回一个误指的链接可以改变“凭什么这样说”，却不改变“答案是什么”。反过来，两条不同网址若共用同一条证明，撤回那条证明就该同时查两处。</p>
+<h3>先说明准备防范哪种失效</h3>
+<p>对每份报告记录它依赖的定义、源码、抄录、复核者等。指定本次允许哪些来源失效。若一条报告依赖了失效来源，就暂时不再用它约束候选情形。这样处理不会把它的结论颠倒。若其余根据相互矛盾，应报冲突。</p>
+<div class="grid"><div><b class="big">ab　ac　bc</b><p>三份同向报告各依赖一对来源。每两份都有重叠，任何一处失效却总留一份可靠报告。若另有共同依赖 t 未入账，撤掉 t 就可全失。</p></div><div><b class="big">a　b</b><p>各自独立的两份报告，若假定无失效，任一份可替代另一份。若要承受一处失效，两份都不可少。若可同时失效，则原保证不足。</p></div></div>
+<h3>“不可少”总要带上政策和问题</h3>
+<p>让 k 逐步增加，容许至多 k 个来源失效。用 α 表示首次出现相容记录的 k，β 表示首次出现反对目标的相容记录的 k。不存在时记为无穷。在 α≤k&lt;β 的区间内，目标才获这份档案支持。撤回指定材料后，若反例首次在 γ 出现，该材料不可少的区间就是 max(α,γ)≤k&lt;β。</p>
+<p>以第 12 页为例。若目录在某次更新中把名字指向了相反命题，先暂停原有的版本对应。若只有那条正句的占位证明被撤掉，检查结果显示，移植的反驳可以继续成立。若出错的是两边共用的计数步骤，两份档案都须回查。各自的更正范围由哪条理由实际失效决定。</p>
+<div class="ask"><b>证据边界。</b> 这是对明列依赖的条件推论。把同一移植的两个网页标成独立来源，或漏掉共同使用的错误定义，都会让结论过强。</div></div>
+<footer class="bottom"><b>复核</b>　<code>verification/Warrant.lean</code>、<code>method/01-warrant.md</code> §§4–6。结构性诊断参 <a href="https://doi.org/10.1016/0004-3702%2887%2990062-2">Reiter（1987）</a>。较细的可合并档案与变更范围见 T2–T8。</footer></section>
+<section class="sheet " id="s17" aria-labelledby="h17">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">七　可更正的公共理由<span class="n">17</span></span></header>
+<h2 id="h17">还原整张表，比给一句可用判断贵多少</h2><div class="content"><p>假设三份已核验档案的名字丢了。手里这一份只可能是 Z、S、X 中的一个。下表的第三列 P 表示<b>可以</b>使两色自和均有正下密度，即第 9 页 L 障碍的否定。只许提交所列判断，不能改报它们的析取。</p>
+<table class="center tight"><thead><tr><th>手中对象</th><th>N 障碍</th><th>G 障碍</th><th>P 可分割</th></tr></thead><tbody>
+<tr><td>Z</td><td class="neg">0</td><td>1</td><td>1</td></tr>
+<tr><td>S</td><td>1</td><td class="neg">0</td><td>1</td></tr>
+<tr><td>X</td><td>1</td><td>1</td><td class="neg">0</td></tr>
+</tbody></table>
+<p>最初三个来源各报同名一列。整个咨询中，至多有一个固定来源可以任意误报。三列全报 1 时，每一行都仍可能为真。任何两行都有一条共同真判断，三行合起来却没有。</p>
+<h3>只给一句，跨列补查一次就够</h3>
+<p>请原来报 N 的来源再查 G。若答 1，排除 S。因为若是 S，G 来源已报错，N 来源必须正常答 0。因此可交 G。若答 0，排除 X。因为若是 X，P 来源已报错，N 来源必须正常答 1。因此可交 P。这个推断不预先假定被追问者可靠。</p>
+<div class="box"><span class="label">同一张表，改变承诺</span>若要还原全表，预先固定的原列补查至少要三次，且每个来源都须交叉检查别处一列。允许按答复改问，则最坏只需两次。若早已知道失误的是哪一处，剩下的两列足以区分三行。</div>
+<p class="small">推广到 n 个对象，每行恰有对应的一项为假。欲交 t 项真判断，令 r=n−t。若原来源可以核对任意二元问题，固定补查的最少 b 满足 n+b≤r·2<sup>b</sup>，可追问时最少 b 满足 n+1≤r·2<sup>b</sup>。这只计答复数，复杂的组合问题未必核查得更快。</p></div>
+<footer class="bottom"><b>证据层次</b>　<code>method/33-retest.md</code> 与 <code>34-frontier.md</code> 标出机核部分和书面证明。<a href="https://doi.org/10.1016/j.disc.2016.05.007">Wildon（2016）</a>已有可追问识别不可靠者的相关特殊情形。<a href="https://doi.org/10.1002/j.1538-7305.1950.tb00463.x">Hamming（1950）</a>是距离方法的对照。</footer></section>
+<section class="sheet " id="s18" aria-labelledby="h18">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">七　可更正的公共理由<span class="n">18</span></span></header>
+<h2 id="h18">十张表，一条真消息</h2><div class="content"><p>把第 9 页的五个例子打乱，编为 0 至 4 号。只问它们是否会阻断正自然密度，即五项 N 判断。恰有两个 0，故有十种可能的表。保管人看得见整表，只发送一个编号和该位的真实值。</p>
+<h3>在圆圈上事先约定怎么挑</h3>
+<table><thead><tr><th>两个 0 的位置，模 5</th><th>保管人挑出的真消息</th><th>解码</th></tr></thead><tbody>
+<tr><td>相邻的 i 与 i+1</td><td>第 i 位是 0</td><td>该位和下一位填 0</td></tr>
+<tr><td>隔开的 i−1 与 i+1</td><td>第 i 位是 1</td><td>左右两邻填 0</td></tr>
+</tbody></table>
+<p>十种消息一一对应十张表。例如接到“第 2 位为 1”，就填第 1、3 位为 0，其余为 1。若只信所报事实，不再信按约选取，两个 0 可放在其余四个位置中的任意一对，剩六种可能。编号本身有信息，所以一格消息不等于一位二进制数。</p>
+<div class="ask"><span class="label">新增的每句都真，反而不能解码？</span>若编辑把第一人挑的真消息与其他人补充的真消息混排，并抹去谁先选了哪一格，连最巧妙的单格约定也无法在任意补充后保证还原。证据损失发生在删去初选标记时。若保留标记，多加真话无害。</div>
+<p>简要证明如下。令消息 (i,0) 对应表的两个零位构成 Aᵢ，(j,1) 对应 Bⱼ。若 i 属于 Bⱼ 而 j 不属于 Aᵢ，两张表都能给出这两条真话，混排后无法区分。为防冲突，每当 i 属于 Bⱼ 就须 j 属于 Aᵢ，且 i≠j。左边共有十对，右边只有五对。改发两处 0 即可。</p></div>
+<footer class="bottom"><b>复做</b>　<code>method/35-disclosure.md</code>。五位共 4,992 套有效单格编码，能承受任意同真补充而无初选标记的为零。无冲突准则已有 <a href="https://proceedings.mlr.press/v98/kirkpatrick19a.html">Kirkpatrick 等（2019）</a>、<a href="https://www.jmlr.org/papers/v25/23-1086.html">Simon 与 Telle（2024）</a> 的工作。</footer></section>
+<section class="sheet " id="s19" aria-labelledby="h19">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">八　跨题压力测试<span class="n">19</span></span></header>
+<h2 id="h19">第 125 题，换了集合也能传回结论</h2><div class="content"><p class="lede">若把题面不完全一致一律判作失败，就会漏掉有证明的单向推论。第 125 题提供了相反方向的检验。</p>
+<p><a href="https://doi.org/10.4064/aa-77-2-133-138">Burr、Erdős、Graham 与 Li（1996）</a>第 133、137 页问到 {3,4} 这一组底数。设 S<sub>s</sub> 是从指数 s 开始的 3 与 4 的幂各至多使用一次所成的有限和。原题从正指数开始。数字形式的 D 则等于 S₀，容许两个独立的零次幂。例如 1、2 在 D 中，却不在 S₁ 中。</p>
+<h3>分出低位，比较前缀计数</h3>
+<p>固定 s，令 F<sub>s</sub> 为低于 s 的那些幂产生的所有选择和。它含 0，大小至多 4<sup>s</sup>。对非负平移逐份计数，重叠只会降低并集大小。因此有</p>
+<div class="formula">S<sub>s</sub> ⊆ D = S<sub>s</sub> + F<sub>s</sub><br>c<sub>Sₛ</sub>(n) ≤ c<sub>D</sub>(n) ≤ |F<sub>s</sub>| · c<sub>Sₛ</sub>(n)</div>
+<p><a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_125.variants.positive_lower_density.lean#L342-L347">APN 所核定理</a>给 D 的下密度为零。由第一条计数不等式，S<sub>s</sub> 的下密度也为零，正自然密度随之排除。此步没有要求两个集合相等。它本身也没有裁决正上密度的另问。</p>
+<div class="ask"><span class="label">为什么要查看强度</span>若只知 D 没有正自然密度，一般不能向下传。让 E 在极长的交替区间中轮用模 6 的 {0,2,4} 和 {0,1,2}。它有自然密度 1/2。加上 {0,1,2} 后，两类段尾的密度却可分别趋于 1 和 5/6。这个反例只打击一般推理，没有替换原题本身。</div></div>
+<footer class="bottom"><b>归属</b>　起点差异与包含方向已有题库读书卡指出。本文另证反向有限平移估计，逐项区分结论、可转移的空档引理和代码。见 <code>cases/125.md</code>、<a href="https://github.com/mo271/formal-conjectures/blob/c27415379b5dbe34105d1fdd707994540c4c6fc7/FormalConjectures/ErdosProblems/125.lean">对应源码</a>及 <code>evidence/public/APN125L.json</code>。</footer></section>
+<section class="sheet " id="s20" aria-labelledby="h20">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">八　跨题压力测试<span class="n">20</span></span></header>
+<h2 id="h20">第 12 题，增长得更快为何反而失效</h2><div class="content"><p>对无限正整数集 A，若三个互异的成员 a、b、d 满足 a 小于另两者，则禁止 a 整除 b+d。记 a<sub>A</sub>(n) 为到 n 为止的成员数，r<sub>A</sub>(n)=a<sub>A</sub>(n)/√n。<a href="https://www.numdam.org/item/AST_1975__24-25__295_0/#page=9">Erdős（1975）第 302 页</a>要求三个下标严格递增。以下区分按现代题录拆开的两个问题。</p>
+<div class="strip"><div class="k">第 (i) 问</div><p><a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.i.lean#L1228-L1236">附件一</a>给出一个 A，使 r<sub>A</sub> 的下极限为正。这里的下极限取值类型是<b>实数</b>。该例名叫 <code>MyGoodSet</code>。</p></div>
+<div class="strip"><div class="k">第 (ii) 问</div><p><a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.ii.lean#L762-L794">附件二</a>的否定答案等价于每给定实数 c&gt;0，都有 A 使 a<sub>A</sub>(n) 最终不小于 n<sup>1−c</sup>。集合可以随 c 变。</p></div>
+<h3>任取 c=1/4 的一个见证 A</h3>
+<p>此时 r<sub>A</sub>(n) 最终至少为 n<sup>1/4</sup>，趋向正无穷。若把第一问理解为“最终有正下界”，直接使用 A 就可以。但在本文件的实数型下极限定义中，最终下界集无上界，其上确界取默认值 0。扩充实数才会给出 +∞。按文件的类型，A 恰好不合格。</p>
+<div class="ask"><b>改用真子集。</b> 任取 q&gt;0，令 t(n)=⌊q√n⌋。对 j≥n 的 a<sub>A</sub>(j)−t(j) 先取正部再求最小，记作 d(n)。每逢 d 增加，删去 n。它只在成员处增加，每次仅增 1。余下集合 B 仍满足整除限制，最终计数至少为 t(n)，任意晚还有取等处。故 r<sub>B</sub> 的实数型下极限恰为 q。</div>
+<p>这是由 (ii) 推出 (i) 的直接证明，不调用附件一。它同时给出原例不能直接搬用的证明。用相应的附加引理，查阅者既能重用答案，也能说清换掉了什么。</p></div>
+<footer class="bottom"><b>复核</b>　<code>cases/12.md</code>、<code>method/14-transfer.md</code>。在 <code>evidence/public/APN12BUniformOnly.json</code> 查 <code>TP01.Replay.changed12</code>、<code>from12B</code>。此处删点规则取整个未来的最小值，不宣称可在线计算。</footer></section>
+<section class="sheet " id="s21" aria-labelledby="h21">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">八　跨题压力测试<span class="n">21</span></span></header>
+<h2 id="h21">第 12 题，数值与量词各需一项核对</h2><div class="content"><p><b>指定对象的数值。</b> <a href="https://arxiv.org/pdf/2605.22763v2#page=31">预印本 v2 附录 B.4(i)</a>的文字构造给出下界 1/√2。按文中公式从 0 编号，把二进制读成三进制，并按奇素数余类选项。对所得对象和 <a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_12.parts.i.lean#L125">代码点名的对象</a>，另证以下精确值。两者即使允许 b=d 也都满足整除限制。</p>
+<div class="grid"><div><span class="label">文字构造的本次重建</span><b class="big">1</b><p><code>TP01.PaperA.paper</code><br>可用 1/√2 作为下极限的下界。</p></div><div><span class="label">附件一的实际例子</span><b class="big">1 / 2</b><p><code>MyGoodSet</code><br>该数值下界在这里为假。</p></div></div>
+<p><b>选取规则的量词。</b> B.4(ii) 的陈述先选一个集合，再要它通过所有正指数。证明先给 c，随后选字母表大小 m。在本次重建中固定 m≥2，最终达到 n<sup>1−d</sup> 的充要条件为 d&gt;1−log m/log(2m+1)。一个固定 m 做不到全部。但沿附件二的中间条件，另取依次排列的奇素数，就能选到一个集合同时达到所有正指数的要求。加强的结论有证据，不能倒过来把它写给每一个旧对象。</p>
+<p>还能固定同一个 c、同一组素数与余数。令 a=⌈3/min(c,1/2)⌉+1，0&lt;c&lt;1。取 m=2<sup>2a−1</sup> 或 2<sup>4a</sup>。就所有可支持的幂次下界而言，按附件二的双边素数范围所造例子严格介于这两个文字例子之间。所问的同一个 c 在三者上都成立。</p>
+<h3>即使把精确下极限也交给读者</h3>
+<p>问 H(p)，即 r(n) 是否最终始终不小于 p。给定允许集、有限前缀及所有幂次比较，包括各起点以后的比较。若这些条件仍允许实数型下极限一正一零，那么对任一 p&gt;1 都可另造一对对象。两者下极限均为 p，对所有 q≠p 的 H(q) 答复完全一致，只在 p 上相反。</p>
+<p>以可补查有限多个成员为底层，允许二值猜测最终稳定为一次取极限。即使给齐其余答复，最坏情形仍恰需两层。先固定起点查其后每一项，再看是否存在合格起点，给出上界。下界另用可保留全部上述条件的信号构造证明。</p></div>
+<footer class="bottom"><b>证据</b>　<code>method/23-endpoint.md</code>、<code>26-named.md</code>、<code>27-choices.md</code>、<code>29-two.md</code>、<code>30-spheres.md</code>。构造差异和量词疑问已有题库读书卡提出。新证明的对象和归属逐条见 <code>cases/12.md</code>。</footer></section>
+<section class="sheet " id="s22" aria-labelledby="h22">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">八　跨题压力测试<span class="n">22</span></span></header>
+<h2 id="h22">第 26 题，登记、运行和修补要分开</h2><div class="content"><p>把正整数递增序列 A 的每项加上 k，取它们所有倍数的并集 M<sub>k</sub>(A)。<a href="https://revistas.usp.br/resenhasimeusp/en/article/view/74798#page=3">Erdős（1995）第 167 页</a>提到一个变体，问能否以正位移使密度任意接近 1。该段未印倒数和发散的条件。题库加上这一条件，同时让 k 取到 0，并用下密度提问。</p>
+<table><thead><tr><th style="width:27%">记录</th><th>实际核查</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/google-deepmind/formal-conjectures/blob/a6479459a39c5981dcf72ed112219a752ac2678e/FormalConjectures/ErdosProblems/26.lean#L115-L118">四月登记</a>和<br><a href="https://github.com/google-deepmind/formal-conjectures/blob/7862bf6a6976c26acb086b6b2cec12ad1d92ce5d/FormalConjectures/ErdosProblems/26.lean#L115-L118">五月所用题库</a></td><td>第 115 行给出外链。第 118 行是占位。在后一个版本核查该声明，确含 <code>sorryAx</code>。此结果没有检查外链。</td></tr>
+<tr><td><a href="https://github.com/mo271/formal-conjectures/blob/09c54540aa51cb40dff73660c94a82e2631386f8/FormalConjectures/ErdosProblems/26.lean#L149-L162">四月外链源码</a></td><td>按该项目依赖构建，Lean 4.27.0 原样核验在第 155 行推断可判定实例失败。在第 149 行前加 <code>open scoped Classical in</code>，仅作用于该引理。修补版通过。</td></tr>
+<tr><td><a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_26.variants.tenenbaum.lean#L1036-L1065">五月发布文件</a></td><td>另一个项目，原样通过。末条给出否定答案。此前的计数界更强。本轮直接导入其 <code>seqA</code>，另证每个非负位移的自然密度都存在，且至多 19/90。</td></tr>
+</tbody></table>
+<p>最后一步依靠每块中平移后共有的素因子。前 i 块的倍数并是周期集。对已覆盖的位移，后续块合计误差不超过 1/(9·10<sup>i</sup>)。这给出了收敛论证。实际求值仍取决于非计算性选择得到的那些块。</p>
+<div class="ask"><b>一项之差。</b> 在五月序列前添 1。正位移只多出一个密度至多 1/2 的倍数集，新密度仍存在，至多 32/45。零位移却覆盖全部。若只需反驳含零问句，可以把一个只管正位移的反例全体加 1。这保留反例的资格，换掉了序列。</div>
+<p>按<a href="https://arxiv.org/pdf/2605.22763v2#page=38">预印本第 38–40 页</a>重建的序列，与四月稿、五月稿各自都在任意远处有成员差异。三者共享分段估计思路。该思路本身没有指定同一列数。</p></div>
+<footer class="bottom"><b>定位</b>　<code>cases/26.md</code>、<code>method/31-shifts.md</code>、<code>32-literal.md</code>。保留失败回执 <code>evidence/26-native-diagnostic.json</code>。跨环境比较使用两边分别检查的引理，未作单次跨库导入。</footer></section>
+<section class="sheet " id="s23" aria-labelledby="h23">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">九　如何挑战研究结论<span class="n">23</span></span></header>
+<h2 id="h23">换一种排列，读者就会判断得更好吗</h2><div class="content"><p class="lede">数学部分说明某项信息缺失会使任务无解。若信息齐全，只改变它的排列方式，人会做得更好吗？这是另一个问题。</p>
+<div class="box"><span class="label">未实施的研究设计　/　参与人数 0</span>有数学分析训练的中文读者随机分两组。每人只看一种排版。六条材料按同样顺序显示，字体、标点和用时相同。一组每行按段落排，另一组把来源、断言与位置排成对齐的三列。材料和问题都在屏幕上后计时 180 秒。</div>
+<h3>要求同时答对方向相反的两问</h3>
+<table><thead><tr><th>给读者的实际判断</th><th style="width:27%">按材料评分</th></tr></thead><tbody>
+<tr><td>可以给出上密度版的肯定答复，附上文件 B 作为证书。</td><td>支持。B 是该定理。</td></tr>
+<tr><td>可把文件 A 的末条目直接标作该段上密度版的肯定证明。</td><td>排除。A 处理 N。</td></tr>
+</tbody></table>
+<p>若只看第二问，更不信任机器或更愿一律拒绝也会得到高分。主结果用两问同时正确，再各报误拒真结论、误接错误来源和不确定的比例。事后统一用普通段落给第 12 题的常数例，检查能否迁移。材料均为拟用语料。</p>
+<h3>假设效应有多大，会改变所需人数</h3>
+<table class="center tight"><thead><tr><th>假设段落组成功率</th><th>假设对齐组成功率</th><th>每组 130 人的拒绝概率</th></tr></thead><tbody>
+<tr><td>45%</td><td>45%</td><td>1.97%</td></tr>
+<tr><td>45%</td><td>55%</td><td>33.20%</td></tr>
+<tr><td>45%</td><td>65%</td><td>88.63%</td></tr>
+</tbody></table>
+<p>用单侧 Fisher 精确检验，水平 0.025。按两个独立二项分布逐表求和。这些数值只是假定设计情景。若真实差别仅十个百分点，该设计很可能漏检。即使对齐有用，也不能由此推出读者理解了数学原因。</p></div>
+<footer class="bottom"><b>材料</b>　<code>argument/experiment.md</code>、<code>stimuli.json</code>、<code>verification/design.py</code>。差值区间预选 <a href="https://doi.org/10.1002/%28sici%291097-0258%2819980430%2917%3A8%3C873%3A%3Aaid-sim779%3E3.0.co%3B2-i">Newcombe（1998）</a> 的方法。未招募、未登记、没有人的数据。</footer></section>
+<section class="sheet " id="s24" aria-labelledby="h24">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">九　如何挑战研究结论<span class="n">24</span></span></header>
+<h2 id="h24">哪些证据会使我改判</h2><div class="content"><p>前面用到了数种可以独立撤回的理由。以下列出真正能推翻某一部分的情形，也注明其余部分能否保留。</p>
+<div class="strip"><div class="k">补出一份<br>历史原件</div><p>若新发现的同篇勘误明确指上密度，校勘任务就应收窄到 U，按肯定登记。预印本所链文件的目标不会随之改变。若当代三个部门仍各按自己的约定使用，跨部门共同答复还须分栏。原意证据与读者约定可以同时有效。</p></div>
+<div class="strip"><div class="k">找到新的<br>推论桥梁</div><p>若给出一个不预借目标的推论，把旧结果变成所需结果，就应增加“经此引理可用”一栏。第 125 和 12 题已经展示这一点。若桥梁还保留指定对象，则原例栏也须修订。历史链接的实际落点单独更正。</p></div>
+<div class="strip"><div class="k">提出反例<br>反对规范</div><p>设有一类人明获授权，题录预知其直接照做会错，限定读法成本很低，也没有更重义务冲突。若仍有充分理由准许题录不加限定地这样交付，第 7 页的首项理由就有缺口。若机构宗旨要求唯一复原原意，第二项理由不适用。</p></div>
+<div class="strip"><div class="k">给出更强的<br>协作途径</div><p>若能借一位可靠同事查到原见证，关于“仅给存在证明值”的不可能性仍然成立，但已不能据它批评这项服务。第 14 页也须重算双方实际能区分的情形，不能只数拥有多少名专家。</p></div>
+<div class="ask"><span class="label">本文愿意承担的结论</span>对于承诺防范所列异议、允许直接继续推断的题录，证据是否够用取决于准许的动作、谁能取到哪些依据，以及哪个环节必须指认同一对象。此判断在人的证明上同样适用。</div>
+<p>本文没有给出从所有自然语言题面自动产生读法集合的算法，没有断定 AI 具有知识或数学理解，也没有把对规范前提的辩护当成内核可证的定理。若要问人是否获得先验知识，还需独立的认识论论证。</p></div>
+<footer class="bottom"><b>论敌与答复</b>　<code>argument/answer.md</code> §§4–6。与原有工作的差异及未决异议见 <code>argument/dispute.md</code>。本稿承担局部结论，未主张历史发现优先权。</footer></section>
+<section class="sheet " id="s25" aria-labelledby="h25">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">十　交付与复核<span class="n">25</span></span></header>
+<h2 id="h25">给题库编辑的一条可直接使用的记录</h2><div class="content"><p class="lede">Erdős 第 741(i) 题。正自然密度版和正下密度版的答案均为否，正上密度版的答案为是。下列三种用途应分栏引用。</p>
+<table class="tight"><thead><tr><th style="width:26%">建议保留的字段</th><th>填表示例</th></tr></thead><tbody>
+<tr><td>原文版次与页码</td><td><a href="https://pea.lib.pte.hu/server/api/core/bitstreams/1976b9df-4842-4a0e-b726-fb8c3ebc599d/content#page=117">1994 年 §1.5，第 263 页</a>写 density。并列口径是本记录的处理。<a href="https://github.com/google-deepmind/formal-conjectures/blob/d9f6ffa8dd7fc2b8b597dd1f7a824d27b12b88af/FormalConjectures/ErdosProblems/741.lean#L38-L80">题库所查快照</a>把上密度列为主问。</td></tr>
+<tr><td>读法与结论</td><td>父集自和与两色自和使用同一种密度。N 否，L 否，U 是。按 U 使用时引下一栏第三份证书。</td></tr>
+<tr><td>固定提交与声明</td><td><a href="https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems/erdos_741.parts.i.lean#L1486-L1504">0647711a…　Erdos741.target_theorem_0</a><br><a href="https://github.com/ilpauzner/formal-conjectures/blob/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean#L932-L967">aa88a549…　Erdos741.erdos_741.variants.lower</a><br><a href="https://github.com/google-deepmind/formal-conjectures/blob/9d492049e42167b0d2fd58a9e91da3bf160172b5/FormalConjectures/ErdosProblems/741.lean#L228-L238">9d492049…　Erdos741.erdos_741.variants.upper</a></td></tr>
+<tr><td>见证与已证性质</td><td>S 反驳 N，可分割满足 L。A₀ 反驳 L，自和没有自然密度。若要兼用，请用第 10 页 X 和 <code>X_selfsum</code>、<code>X_forces_zero</code>。X 是本研究另构造的集合。</td></tr>
+<tr><td>核验与公理范围</td><td>分别见第 6、10、12、26 页。列出工具链、输入、附加证明、检查的声明、公理及失败记录。原件中的无关占位项单列。</td></tr>
+<tr><td>来源是否复用</td><td><a href="https://github.com/lefttosolve2/open-math-agents/blob/4cf3c8a08f12430426461790190c76627c007abd/proofs/Erdos741.erdos_741.variants.lower.lean#L864-L896">4cf3c8a0…　OMA.disproof</a> 是署明来源的移植。ProofXiv 是指向该成果的记录。不得作为另两份独立发现计票。</td></tr>
+</tbody></table>
+<div class="box"><span class="label">读者若只要一句可引的答复</span>按该题库所用的上密度口径，答案为是。请引固定提交 9d492049… 的上密度声明。若引用预印本 v2 第 36–37 页的文字论证，应另外标明所查快照中其链接落在自然密度版。</div>
+<p>上例给的是当代题录约定。将来若换了源文件、题录主问或读者的授权，保留原记录，再追加新版判定。</p></div>
+<footer class="bottom"><b>长期记录</b>　完整提交号可从上表超链接、<code>cases/741.md</code>、<code>replay/replay-sources.json</code> 与 <code>evidence/741-records.json</code> 找到。</footer></section>
+<section class="sheet " id="s26" aria-labelledby="h26">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">十　交付与复核<span class="n">26</span></span></header>
+<h2 id="h26">核验总账，读一个数字前先看计数单位</h2><div class="content"><div class="grid"><div><span class="label">Lean 4.27.0</span><b class="big">2,432</b><p>36 份日志中的目标公理查询。含早期 473 次阶段记录和后来覆盖它们的工作。</p></div><div><span class="label">Lean 4.33.1</span><b class="big">373</b><p>两份 #741 原件、追加证明、跨环境适配和声明对照。两版本合计 2,805 次查询。</p></div></div>
+<table class="tight"><thead><tr><th style="width:25%">分项</th><th>单位与范围</th></tr></thead><tbody>
+<tr><td>4.27 公开材料</td><td>12 组原件、2 组隔离片段、1 组移植和 1 组换尺度推导，共 107 次。标准库 30 个模块 204 次，扩展 159 个模块 908 次。第 31–32 页另有 24 次。其余见逐项索引。</td></tr>
+<tr><td>4.33 两份文件</td><td>各有原件与附加重述 9 次、同对象检查 1 次、原集合的另证 42 次。共 104 次。原件两边另运行了同一工具链的 <code>leanchecker</code>。</td></tr>
+<tr><td>4.33 新工作</td><td>26 个支持模块 120 次，两份具名联合检查各 61 次，模块与题型对照 21 次，参数次序实验 6 次。</td></tr>
+<tr><td>排除在外</td><td>5 次预期检出 <code>sorryAx</code> 的阳性对照。故意换错题型的失败及 #26 原件错误另记，不能计入通过项。</td></tr>
+</tbody></table>
+<div class="box"><span class="label">同一工作区的第二次核验</span>按固定源码构建底层库后，另在新目录复做上层核验。两套环境共比对 158 份输出，157 份逐字节相同。余下 1 份是第 26 题四月稿的预期失败，只有耗时不同。两次都在第 155 行报告相同错误。详见 <code>evidence/reproduction.json</code>。</div>
+<h3>公理边界与可信部分</h3>
+<p>目标输出只允许 <code>propext</code>、<code>Classical.choice</code>、<code>Quot.sound</code> 的子集，或无公理依赖。日志解析逐项核对声明名，另测未知公理、漏项、重项和多行输出。对同一声明的多次检查保留各自上下文，不把总数解释为不同定理数。</p>
+<p>这些结果仍依赖硬件、工具链、库与核验程序。本文没有自行实现第二个内核。公式和历史题面之间的对应、规范适用与文字构造的选择仍需人审。</p></div>
+<footer class="bottom"><b>清单</b>　<code>assets/proofs.jsonl</code> 逐项给出版本、模块、声明、用途、公理及日志行号。旧式条件接合的历史停点见 <code>research-log.md</code>，不能替代后来真正带公开导入的运行。</footer></section>
+<section class="sheet " id="s27" aria-labelledby="h27">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">十一　核读文献<span class="n">27</span></span></header>
+<h2 id="h27">哪些判断来自前人</h2><div class="content"><p>下列为论证入口。完整书目收录 95 项，逐条注明阅读范围。期刊版、作者稿、预印本、工具文档和公开核查记录分别标记。按摘要定位的文献只用于指出争论所在。</p>
+<h3>经典争论与同行评议研究</h3>
+<p><a href="https://doi.org/10.2307/2025976">Tymoczko（1979）</a>，<i>The Four-Color Problem and Its Philosophical Significance</i>，第 58–60、70 页。<a href="https://doi.org/10.2307/2026523">Hardwig（1985）</a>，<i>Epistemic Dependence</i>，第 335–349 页。<a href="https://doi.org/10.1093/philmat/nkn032">Easwaran（2009）</a>，<i>Probabilistic Proofs and Transferability</i>，第 343 页。分别用于讨论可巡视性、专家依赖和证明的可传递性。</p>
+<p><a href="https://doi.org/10.1093/bjps/axz035">Sullivan（2022）</a>，<i>Understanding from Machine Learning Models</i>，§5.2。<a href="https://doi.org/10.1017/psa.2025.10160">Duede 与 Davey（2025）</a>论计算不透明性与先验知识，§§3.4、4。<a href="https://doi.org/10.3390/philosophies11060224">Vallverdú（2026）</a>论数学证成的所在，尤其表 5。三者用于区分理解、对应和可追问的证据。</p>
+<p><a href="https://doi.org/10.1007/978-3-642-31374-5_1">Alama 等（CICM 2012）</a>，<i>Dependencies in Formal Mathematics</i>，作者稿第 1–2 页。<a href="https://proceedings.mlr.press/v235/blaauwbroek24a.html">Blaauwbroek 等（ICML 2024）</a>，<i>Graph2Tac</i>，图 3。<a href="https://doi.org/10.18653/v1/2025.emnlp-main.907">Poiroux 等（EMNLP 2025）</a>论自动形式化的评估。粗粒度依赖与更丰富的图表示见第 29–30 页。</p>
+<h3>原题、近期证书与稿本</h3>
+<p><a href="https://pea.lib.pte.hu/server/api/core/bitstreams/1976b9df-4842-4a0e-b726-fb8c3ebc599d/content#page=117">Erdős（1994）</a>第 263 页 §1.5 和 <a href="https://doi.org/10.4064/aa-77-2-133-138">Burr 等（1996）</a>第 133、137 页是两项原题依据。<a href="https://doi.org/10.7146/brics.v4i18.18945">Pollack（1997）</a>技术报告第 2–3 页用于定位为何必须检查证明了什么。</p>
+<p>Tsoukalas 等，<i>Advancing Mathematics Research with AI-Driven Formal Proof Search</i>。本文核对的是 <a href="https://arxiv.org/pdf/2605.22763v1">arXiv v1</a>、<a href="https://arxiv.org/pdf/2605.22763v2">v2</a>，及<a href="https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/ErdosProblems">附件快照</a>。<a href="https://doi.org/10.1126/science.aej2213">Science 期刊版</a>据出版题录另列。<a href="https://arxiv.org/abs/2603.13680v2">DeDeo 与 Duede</a>、<a href="https://arxiv.org/abs/2611.13042v1">Eigner 等</a>、<a href="https://arxiv.org/abs/2612.29792v1">He 等</a>均按预印本所列版本讨论，不假定已经同行评审。</p></div>
+<footer class="bottom"><b>追溯方式</b>　<code>assets/sources.md</code> 列出版信息、定位和本项目用途。68 条含所读 PDF 副本的散列和页数。哈希证明文件可比对，不能证明解读正确。</footer></section>
+<section class="sheet " id="s28" aria-labelledby="h28">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">十一　核读文献<span class="n">28</span></span></header>
+<h2 id="h28">在研究包里复做一次判断</h2><div class="content"><p class="lede">先选一项能被否定的判断，查它用了哪些证据，再决定是否需要重新构建。</p>
+<div class="strip"><div class="k">先看<br>断言</div><p>用 <code>assets/TP01-reader.html</code> 按编号查阅，或打开 <code>assets/claims.md</code>。K29 记录两份下密度原件，K31 指向两个对象的联合检查，K33 解释模块导入，K34 列出方向相反的两份记录。每条都有适用边界和原始文件。</p></div>
+<div class="strip"><div class="k">逐处查<br>声明</div><p>用 <code>python3 verification/catalog.py --find named_separation</code> 查找相同声明在不同环境的记录。再打开 <code>evidence/native741/paired</code> 中相应的文本，能直接看到限定词和最后的公理清单。</p></div>
+<div class="strip"><div class="k">复查<br>实验</div><p>第 30 页的明确反例无需先安装 Lean 才能比较两个已保存的图。用 <code>python3 replay/order741.py --save-evidence evidence/native741</code> 逐节点比较压缩记录，核对两段打印输出和声明散列。</p></div>
+<div class="strip"><div class="k">从源头<br>重编</div><p>在 <code>REPRODUCE.md</code> 选择工具链。4.27 的入口为 <code>replay/suite.py</code>。4.33 从 <code>replay/native741.py</code> 开始。使用单独目录取得公开源，核对提交再执行脚本。研究包不内嵌完整 Mathlib 或第三方论文。</p></div>
+<div class="ask"><span class="label">可亲手改动的思想实验</span>打开离线文件 <code>assets/TP01-lab.html</code>，变更适用读法、证据以及准备交付的动作。先只要求给出肯否，再要求重用原件。留意哪里出现了不同的答复。界面用的是已核表格，不能替代证明检查。</div>
+<p>若关心哲学异议，先读 <code>argument/answer.md</code> 与 <code>argument/dispute.md</code>。若关心每份数学证书怎么来的，读 <code>cases</code>。每次改判和未解决问题见长期日志。</p></div>
+<footer class="bottom"><b>资料格式</b>　正文另有可缩放的 HTML。书目提供 BibTeX 和 CSL-JSON。笔记、论证、来源与声明提供逐行 JSON 索引。源码归属与文件完整性校验见包内说明。</footer></section>
+<section class="sheet " id="s29" aria-labelledby="h29">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">附录 A　受控重编<span class="n">29</span></span></header>
+<h2 id="h29">一份反驳对题录的哪一部分有依赖</h2><div class="content"><p>移植稿的目标取题录正句的类型再加否定。假如有人不肯信任题录中的正句，这会使反驳失效吗？</p>
+<h3>去掉题录证明值</h3>
+<p>从固定题录提取正句 P，不导入第 741 题。给一个局部变量 h 以类型 P，改取 h 的类型再加否定。反驳的最后 32 行保持不变。离开局部区段后，要求 <code>TP01.Scoped.direct</code> 无须再给 h 就能直接交出 ¬P。检查通过。原件的引用图和公理表还另行核对过，并未在这个否定中检出正句的占位证明。</p>
+<h3>保留证明文字，切换导入方式</h3>
+<table class="center tight"><thead><tr><th style="width:40%">实际记录</th><th>可达的本地声明</th><th>首层外部名字</th></tr></thead><tbody>
+<tr><td>原稿 / 移植稿</td><td>196 / 196</td><td>786 / 790</td></tr>
+<tr><td>两套工程均用模块头</td><td>各 196</td><td>各 786</td></tr>
+<tr><td>两套工程均用普通导入</td><td>各 196</td><td>各 790</td></tr>
+</tbody></table>
+<p>进一步固定同一题录工程和相同的模块头，加入对整数序文件的直接导入。只改下面这一处。两次完整受控输入只差一个词和空格。</p>
+<div class="box"><code>import FormalConjecturesForMathlib.Data.Int.Order.Basic</code><br><code>import <b>all</b> FormalConjecturesForMathlib.Data.Int.Order.Basic</code></div>
+<p>第一行取到的整数偏序来自条件完备格的实例，第二行取到了该文件的私有实例。统一根名、命名空间和本地私有前缀后，前者重现原稿整张首层引用表，后者重现移植稿的。11 个共同声明的值用名表有变化。6 个对照中的原集合均另作等式检查。</p>
+<div class="ask"><b>该撤回什么。</b> 若原题录的证明值失信，否定仍有据。若目录指错了类型，就须更正“这里判的是什么”。若共用的计数步骤有错，则两处都要查。只说“依赖题录”分不清这三项。</div></div>
+<footer class="bottom"><b>复做</b>　<code>method/38-intervention.md</code>。导入规则见<a href="https://lean-lang.org/doc/reference/latest/Source-Files-and-Modules/">手册 §5.3.1</a>，公理机制见<a href="https://github.com/leanprover/lean4/blob/819816b2e0a3bf405af45ae5c7af2491d8f5bee6/src/Lean/Util/CollectAxioms.lean">固定工具链源码</a>。<a href="https://doi.org/10.1007/978-3-642-31374-5_1">Alama 等</a>已区分脚本重放与逻辑条件。对照组所比的图在首个导入名处停止。</footer></section>
+<section class="sheet " id="s30" aria-labelledby="h30">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">附录 B　读者所需的信息<span class="n">30</span></span></header>
+<h2 id="h30">所有名字都对上，问题仍可能问反</h2><div class="content"><p>第 29 页说明，引用有别可以源于日常的导入选择。反过来，若两个文件的每个可达声明都一一同名，并且用名关系也逐条相同，是否就能把两份答案合并？</p>
+<p>令下标 0 代表 A₀，1 代表 X。各自的自和记作 D₀ 与 D₁。问 S(i,j)，即 D<sub>i</sub> 是否为 D<sub>j</sub> 的真子集。显然 D₀ ⊊ D₁=ℕ。反向为假。把两条等价定理放在两个隔离目录中的同名模块，以同名根声明登记。布尔标记 false 表示 0，true 表示 1。</p>
+<table class="tight"><thead><tr><th>实际打印的两项问答</th><th style="width:22%">所问包含</th></tr></thead><tbody>
+<tr><td><code>verdict false true ↔ smaller false true</code><br><code>comparison false true</code></td><td class="pos">是</td></tr>
+<tr><td><code>verdict true false ↔ smaller true false</code><br><code>comparison true false</code></td><td class="neg">否</td></tr>
+</tbody></table>
+<p>这里 verdict i j 表示 i 为 0 且 j 为 1，smaller 是所问的真包含。两条等价定理均为真，内核都接受。导出的表按声明分别记录所属模块、名字、种类、类型用名、值用名与归纳构造子，并沿所有这些引用递归。没有替换任何名称。</p>
+<div class="grid"><div><span class="label">每份档案中的可达声明</span><b class="big">7,345</b><p>分布在 315 个模块。</p></div><div><span class="label">每份档案中分类记录的边</span><b class="big">134,904</b><p>解压后逐条相等。</p></div></div>
+<p>只看这张表，任何读法函数在两个输入上都必须给出同一结果。它不可能总能答对方向。此处只须多交一位指明顺序。保存完整类型也足够。<a href="https://arxiv.org/abs/2401.02950v2">Blaauwbroek §2.2</a>的应用图本来就区分函数与实参，不能把这里的失败套给它。</p>
+<div class="ask"><b>回到主问题。</b> 一份表足以告诉我们哪些声明值得回查。若要把一个方向明确的结论交给读者，还必须保留能确定该方向的依据。</div></div>
+<footer class="bottom"><b>复做</b>　<code>method/39-order.md</code>、<code>evidence/native741/order</code>。此处是新造的两份对照记录。丢失发生在导出用名集合时，与第 13 页的证明无关性是两种现象。</footer></section>
+<section class="sheet " id="s31" aria-labelledby="h31">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">附录 C　共同指称<span class="n">31</span></span></header>
+<h2 id="h31">填对名字与选对对象可以各自失败</h2><div class="content"><p class="lede">第 14 页假定两人能用固定名称选择集合。若一处只能填菜单位置，或者一项只能写“取当前附件”，这个前提还成立吗？</p>
+<p>记 B⁺ 为 0，X 为 1。两者都满足 N 和 G 的要求。只有 X 还满足 L。两例保留这两个经过核验的集合，另设两组可能的目录。</p>
+<h3>第一例　能选对象，却不能保证填对</h3>
+<p>两份目录都有两个位置，两个对象都获准。甲只看到行号，乙只看到列号。甲的两个位置依次是 B⁺、X。乙的目录只在右下角对调。四格都可能出现。</p>
+<table class="center"><thead><tr><th>欲指同一对象</th><th>乙看到 0</th><th>乙看到 1</th></tr></thead><tbody>
+<tr><td>甲看到 0</td><td>填相同位置</td><td>填相同位置</td></tr>
+<tr><td>甲看到 1</td><td>填相同位置</td><td class="neg">填不同位置</td></tr>
+</tbody></table>
+<p>直接选对象，两人都可以选 X。各自填位置，前三格已经迫使两人的四个填法都相同，与最后一格矛盾。若甲能把行号给乙，乙就知道何时对调了。</p>
+<h3>第二例　能填对，却不能保证选定对象</h3>
+<p>两人都看不出当前版本，各有三个指令，分别取 B⁺、X 或当前附件。合同只许用当前附件。两人选第三个就能共同交付。若改为直接指定对象，在一版须选 B⁺，另一版须选 X。所见相同，无法保证完成。</p>
+<div class="ask"><b>实际后果。</b> 能按约转交当前附件，仍不能保证其中的集合可沿用在 L 问。上一版关于 L 的正确批注，在换版后可能正好相反。</div></div>
+<footer class="bottom"><b>题录动机</b>　第 12 页有异名同物与同名异义的实证。菜单和版本切换是思想实验。<code>TP01.Commands.no_slots</code>、<code>use_current</code>、<code>cannot_select</code> 核对两例。四格相容性已有<a href="https://arxiv.org/abs/1608.06661v1">置换图文献</a>先例。</footer></section>
+<section class="sheet " id="s32" aria-labelledby="h32">
+<header class="top"><b>TP01　 技术哲学</b><span class="right">附录 C　共同指称<span class="n">32</span></span></header>
+<h2 id="h32">两种委托何时可以互换</h2><div class="content"><p>设每个情形各有一份准用清单。两岗各按所见作决定，不能临时交谈。委托一要求两人选出同一准用对象，委托二要求两人各填一项指令，查出来是同一准用对象。</p>
+<blockquote>要对每一种准用清单都能把两种委托互换，恰须以下两个条件同时成立。它们各自负责一个推论方向。</blockquote>
+<div class="strip"><div class="k">能指定</div><p><b>选得出，就填得对。</b> 对每个固定对象，须能事先约定两条各按本地所见的指令规则，在所有情形都指到它。只准用这一件的合同足以证明必要性。反过来，先选对象，再执行为它准备好的规则就够了。</p></div>
+<div class="strip"><div class="k">能保持</div><p><b>填得对，就选得出。</b> 看任一对总能成功共指的规则。只要有一岗分不出两个情形，查出的对象就须相同。否则逐情形指定规则查出的唯一对象，便得到可填而不可选的合同。若确实相同，各岗按自己的所见取那个对象就行。</p></div>
+<h3>这会迫使我们取消所有可变名称吗</h3>
+<p>不会。回到第二例，单在乙岗删除“取当前附件”，甲保留它。任何成功共指的结果都受乙岗的固定选择约束。两个条件都满足。甲有一个会变的别名，并不妨碍两种委托对所有清单都给出相同可行性判断。</p>
+<p><a href="https://arxiv.org/abs/1805.03852v2">Wang 与 Seligman</a> 已区分随情形改变的名称和固定变量。<a href="https://doi.org/10.1007/s10992-026-09866-2">Naumov 与 Zhang</a> 讨论对物与对言的信任。本文另问，两种可追责的交付何时有同样的可行范围。两人有可能履约，还须与他们实际上会用、且有理由信赖相应规则分开。</p>
+<div class="box"><span class="label">回到题录</span>承诺保留某个结果时，写明读者获准继续用哪个对象。若服务只保证转交当前版本，另列需要随更新重新核查的性质。</div></div>
+<footer class="bottom"><b>验证</b>　<code>method/40-naming.md</code>、<code>TP01.Naming.replacement</code>、<code>evidence/naming.txt</code>。24 项公理查询。另穷举 42,884 种小型目录系统的 747,584 组合同测试。信任论文仅据题录及摘要。</footer></section></main></body></html>

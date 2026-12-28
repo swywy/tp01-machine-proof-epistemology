@@ -1,0 +1,85 @@
+/-
+TP01. Integer estimates with explicit uniformity over all cutoffs.
+-/
+open Set
+open scoped Pointwise
+open SOURCE_NAMESPACE
+set_option autoImplicit false
+set_option maxHeartbeats 600000
+namespace TP01.Original
+noncomputable section
+
+lemma smaller {K m n : ℕ} (e : K ≤ m)
+    (h : m*n ≤ 8*m*count n + 2*n) : K*n ≤ 8*K*count n + 2*n := by
+  by_cases u : n ≤ 8*count n
+  · apply (Nat.mul_le_mul_left K u).trans
+    rw [mul_left_comm K,←mul_assoc]
+    exact Nat.le_add_right _ _
+  · have b := Nat.mul_le_mul_right (n-8*count n) e
+    rw [Nat.mul_sub,Nat.mul_sub,mul_left_comm m 8,mul_left_comm K 8,
+      ←mul_assoc 8,←mul_assoc 8] at b
+    omega
+
+lemma end_le (k : ℕ) : N0 k ≤ M_end (k+1) := by
+  rw [M_end_succ]; exact le_stepScale _ _ _
+
+theorem uniform_lower (K : ℕ) {n : ℕ} (g : M_end (K+1) ≤ n) :
+    K*n ≤ 8*K*count n + 2*n := by
+  have first := (M_end_strictMono.monotone (Nat.zero_le _)).trans g
+  obtain ⟨u,_,lo,hi⟩ := exists_step_interval (n+1) first
+    ((Nat.lt_succ_self n).trans_le (M_end_strictMono.id_le _))
+  have h : K+1 ≤ u := by
+    by_contra! z
+    exact (not_le.mpr hi) ((M_end_strictMono.monotone z).trans g)
+  have m : K ≤ mParam u := by unfold mParam qParam;omega
+  by_cases l : N0 u ≤ n
+  · exact smaller m (late l hi.le)
+  by_cases v : L0 u ≤ n
+  · have y := Nat.mul_le_mul_left K (bridge v (not_le.mp l).le)
+    rw [mul_left_comm K] at y
+    rw [mul_assoc 8];omega
+  rcases u with _|k
+  · omega
+  have a := smaller (show K ≤ mParam k by unfold mParam qParam;omega)
+    (late (end_le k) le_rfl)
+  have f := Nat.mul_le_mul_left (8*K) (run_add lo (not_le.mp v).le)
+  rw [mul_add,Nat.mul_sub] at f
+  rw [mul_assoc 8,mul_assoc 8 (K) n] at f
+  rw [mul_assoc 8] at a ⊢
+  have b := Nat.mul_le_mul_left K lo
+  rw [mul_assoc 8 K (M_end _),mul_assoc 8 K (count n)] at f
+  omega
+
+theorem low_subsequence (K N : ℕ) : ∃ m n : ℕ, K ≤ m ∧ N ≤ n ∧
+    8*m*count n ≤ m*n + 21*n := by
+  let k := K+N
+  let r : Fin (RParam k) := ⟨0,RParam_pos k⟩
+  refine ⟨mParam k,NScale k (r.val+1),by unfold mParam qParam k;omega,?_,upper_endpoint r⟩
+  have sc := scale_chain k
+  have g : k ≤ M_end k := M_end_strictMono.id_le k
+  have h : N0 k ≤ NScale k (r.val+1) := le_stepScale k (N0 k) _
+  have v : N ≤ k := Nat.le_add_left _ _
+  omega
+
+theorem density_peaks : Common.Peak (CounterexampleA + CounterexampleA) := by
+  intro K N
+  let k := K+N
+  have sc := scale_chain k
+  have g : k ≤ M_end k := M_end_strictMono.id_le k
+  have v : N ≤ k := Nat.le_add_left _ _
+  have w : K ≤ mParam k := by unfold mParam qParam k;omega
+  have z : BParam k ≤ QParam k := Nat.le_of_dvd (pow_pos (BParam_pos k) (dParam k)) (BParam_dvd_QParam k)
+  have c := mParam_lt_BParam k
+  have u := run_add (show M_end k ≤ L0 k by omega) le_rfl
+  refine ⟨L0 k,by omega,?_⟩
+  change K * (L0 k - count (L0 k)) ≤ L0 k
+  apply (Nat.mul_le_mul (show K ≤ 4*QParam k by omega) (show L0 k-count (L0 k) ≤ M_end k by omega)).trans_eq
+  unfold L0;ring
+
+#print axioms smaller
+#print axioms end_le
+#print axioms uniform_lower
+#print axioms low_subsequence
+#print axioms density_peaks
+end
+end TP01.Original

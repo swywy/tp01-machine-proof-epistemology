@@ -1,0 +1,15 @@
+{
+  "lean": "Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)",
+  "exit": 1,
+  "source_sha256": "d73523e80012aab575b713103a3bf6030028bdf87c1918a8c33532b741ada77c",
+  "against": "0647711a71183c1ea492ad60860776617ce1ea88",
+  "errors": [
+    "April26.lean:94:19: error: unexpected identifier; expected 'open' or 'solved'",
+    "April26.lean:130:99: error(lean.unknownIdentifier): Unknown constant `Set.interIio`",
+    "April26.lean:130:99: error: `simp` made no progress",
+    "April26.lean:152:107: error(lean.unknownIdentifier): Unknown constant `Set.interIio`",
+    "April26.lean:155:78: error: 'show' tactic failed, pattern",
+    "April26.lean:169:79: error: `simp` made no progress"
+  ],
+  "scope": "Deliberate version mismatch. Not a failure of the native file."
+}

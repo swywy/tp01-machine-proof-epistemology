@@ -1,0 +1,27 @@
+# Selection
+'TP01.Disclose.deg_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.sameRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.rowBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.rowsFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.code_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Delegation
+'TP01.Disclose.list_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.cloneMov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.plan_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.anonymous_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Profiles35
+'TP01.Disclose.reorder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.histogramRotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.agreesRotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.stabilize' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# Licence
+'TP01.Disclose.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.Disclose.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,127 @@
+FC741UOnly.lean:35:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:35:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC741UOnly.lean:55:76: warning: `Nat.lt_succ` has been deprecated: Use `Nat.lt_succ_iff` instead
+
+Note: `Nat.lt_succ_iff` is protected. References to this constant must include its prefix `Nat` even when inside its namespace.
+FC741UOnly.lean:51:43: warning: This simp argument is unused:
+  true
+
+Hint: Omit it from the simp argument list.
+  simp_all ̲[Filter.limsup_eq, A.inter_comm, t̵r̵u̵e̵,̵Set.partialDensity]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FC741UOnly.lean:44:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:44:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC741UOnly.lean:59:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:59:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC741UOnly.lean:64:3: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FC741UOnly.lean:65:3: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FC741UOnly.lean:66:3: warning: unused variable `A`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FC741UOnly.lean:66:19: warning: unused variable `B`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FC741UOnly.lean:67:19: warning: unused variable `m`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FC741UOnly.lean:69:55: warning: unused variable `and`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FC741UOnly.lean:70:58: warning: unused variable `and`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FC741UOnly.lean:63:8: warning: The namespace 'Erdos741' is duplicated in the declaration 'Erdos741.Erdos741.upperDensity_pos_implies_seq.extracted_1_3'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+FC741UOnly.lean:63:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:63:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC741UOnly.lean:73:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:73:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC741UOnly.lean:85:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:85:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC741UOnly.lean:113:69: warning: `Nat.lt_succ` has been deprecated: Use `Nat.lt_succ_iff` instead
+
+Note: `Nat.lt_succ_iff` is protected. References to this constant must include its prefix `Nat` even when inside its namespace.
+FC741UOnly.lean:98:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:98:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC741UOnly.lean:118:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:118:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC741UOnly.lean:163:234: warning: `Nat.lt_succ` has been deprecated: Use `Nat.lt_succ_iff` instead
+
+Note: `Nat.lt_succ_iff` is protected. References to this constant must include its prefix `Nat` even when inside its namespace.
+FC741UOnly.lean:129:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:129:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC741UOnly.lean:166:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:166:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC741UOnly.lean:177:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:177:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC741UOnly.lean:182:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:182:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+FC741UOnly.lean:221:0: warning: Missing AMS attribute.
+
+Note: This linter can be disabled with `set_option linter.style.ams_attribute false`
+FC741UOnly.lean:221:0: warning: Missing problem category attribute
+
+Note: This linter can be disabled with `set_option linter.style.category_attribute false`
+Erdos741.erdos_741.variants.upper :
+  True ↔
+    ∀ (A : Set ℕ),
+      0 < (A + A).upperDensity →
+        ∃ A₁ A₂, A = A₁ ∪ A₂ ∧ Disjoint A₁ A₂ ∧ 0 < (A₁ + A₁).upperDensity ∧ 0 < (A₂ + A₂).upperDensity
+'Erdos741.erdos_741.variants.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+TP01.Replay.checkedU (S : Set ℕ) :
+  expectedU (S + S) → ∃ S₁ S₂, S = S₁ ∪ S₂ ∧ Disjoint S₁ S₂ ∧ expectedU (S₁ + S₁) ∧ expectedU (S₂ + S₂)
+'TP01.Replay.checkedU' depends on axioms: [propext, Classical.choice, Quot.sound]

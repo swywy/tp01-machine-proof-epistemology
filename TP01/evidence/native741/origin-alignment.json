@@ -1,0 +1,238 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "parent_file_sha256": "25545da400003c3589b4b251f6358f430c5b9ce011cbe94934613496d0518bb3",
+  "source_sha256": "bfcf2cf5cc279edfeb73558ecd225c5f0b7437a2e03f193691e39afb77819f07",
+  "scope": {
+    "other_input": "OMA741",
+    "definition_ranges": [
+      {
+        "name": "digit",
+        "inclusive": [
+          53,
+          53
+        ]
+      },
+      {
+        "name": "boundedDigits",
+        "inclusive": [
+          83,
+          85
+        ]
+      },
+      {
+        "name": "qParam",
+        "inclusive": [
+          152,
+          152
+        ]
+      },
+      {
+        "name": "mParam",
+        "inclusive": [
+          153,
+          153
+        ]
+      },
+      {
+        "name": "d0Param",
+        "inclusive": [
+          154,
+          154
+        ]
+      },
+      {
+        "name": "dParam",
+        "inclusive": [
+          155,
+          155
+        ]
+      },
+      {
+        "name": "BParam",
+        "inclusive": [
+          156,
+          156
+        ]
+      },
+      {
+        "name": "QParam",
+        "inclusive": [
+          157,
+          157
+        ]
+      },
+      {
+        "name": "Cfg",
+        "inclusive": [
+          159,
+          160
+        ]
+      },
+      {
+        "name": "RParam",
+        "inclusive": [
+          162,
+          162
+        ]
+      },
+      {
+        "name": "getCfg",
+        "inclusive": [
+          163,
+          164
+        ]
+      },
+      {
+        "name": "stepScale",
+        "inclusive": [
+          175,
+          177
+        ]
+      },
+      {
+        "name": "M_end",
+        "inclusive": [
+          179,
+          184
+        ]
+      },
+      {
+        "name": "L0",
+        "inclusive": [
+          186,
+          186
+        ]
+      },
+      {
+        "name": "DHalf",
+        "inclusive": [
+          187,
+          187
+        ]
+      },
+      {
+        "name": "D0",
+        "inclusive": [
+          188,
+          188
+        ]
+      },
+      {
+        "name": "PParam",
+        "inclusive": [
+          189,
+          189
+        ]
+      },
+      {
+        "name": "N0",
+        "inclusive": [
+          190,
+          190
+        ]
+      },
+      {
+        "name": "NScale",
+        "inclusive": [
+          191,
+          191
+        ]
+      },
+      {
+        "name": "coordIdx",
+        "inclusive": [
+          258,
+          259
+        ]
+      },
+      {
+        "name": "coeffPair",
+        "inclusive": [
+          261,
+          265
+        ]
+      },
+      {
+        "name": "hiForm",
+        "inclusive": [
+          277,
+          279
+        ]
+      },
+      {
+        "name": "linForm",
+        "inclusive": [
+          281,
+          282
+        ]
+      },
+      {
+        "name": "Ik",
+        "inclusive": [
+          308,
+          308
+        ]
+      },
+      {
+        "name": "Jk",
+        "inclusive": [
+          309,
+          310
+        ]
+      },
+      {
+        "name": "hub",
+        "inclusive": [
+          311,
+          312
+        ]
+      },
+      {
+        "name": "Hk",
+        "inclusive": [
+          313,
+          313
+        ]
+      },
+      {
+        "name": "hubSet",
+        "inclusive": [
+          314,
+          315
+        ]
+      },
+      {
+        "name": "Wk",
+        "inclusive": [
+          316,
+          319
+        ]
+      },
+      {
+        "name": "GadgetK",
+        "inclusive": [
+          320,
+          321
+        ]
+      },
+      {
+        "name": "CounterexampleA",
+        "inclusive": [
+          322,
+          322
+        ]
+      }
+    ],
+    "recopied_into": "TP01.Compared",
+    "comparison_target": "Erdos741.CounterexampleA",
+    "meaning": "Equality checked under a common import context. This is not a theorem about proof discovery or transitive dependencies."
+  },
+  "warning_count": 1,
+  "inspected_targets": {
+    "TP01.Compared.equal_objects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

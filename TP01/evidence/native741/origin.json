@@ -1,0 +1,85 @@
+{
+  "source": {
+    "name": "741-aa88a549a5.lean",
+    "url": "https://raw.githubusercontent.com/ilpauzner/formal-conjectures/aa88a549a5c17fce7cc97aef62949ebab69e2fb9/FormalConjectures/ErdosProblems/741.lean",
+    "sha256": "4b3740639627c2916bdd69be8e5a6961d6d1b480a05951cd2cbfb0cf46918027"
+  },
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "working_tree": {
+    "url": "https://github.com/ilpauzner/formal-conjectures",
+    "rev": "aa88a549a5c17fce7cc97aef62949ebab69e2fb9"
+  },
+  "file": "Source741.lean",
+  "file_sha256": "25545da400003c3589b4b251f6358f430c5b9ce011cbe94934613496d0518bb3",
+  "unchanged_prefix_bytes": 52710,
+  "appendix_sha256": "bc24d8f3d198296917413d538aa566d0c9e873051d8035909fc789f62d4d6406",
+  "command": [
+    "lean",
+    "-j",
+    "1",
+    "-o",
+    "Source741.olean",
+    "Source741.lean"
+  ],
+  "number_of_source_sorry_warnings": 3,
+  "all_warnings": 3,
+  "inspected_targets": {
+    "Erdos741.erdos_741.variants.lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.CounterexampleA": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.sumset_scale_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.lowerDensity_CounterexampleA_add_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.exists_cfg_of_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Erdos741.target_sumset_ncard_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Native.by_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Native.verified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TP01.Native.identified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "control_not_counted": {
+    "name": "Erdos741.erdos_741.parts.i",
+    "expected_placeholder": true,
+    "reported": "propext, sorryAx, Classical.choice, Quot.sound"
+  },
+  "trace_summary": {
+    "target": "Erdos741.erdos_741.variants.lower",
+    "excluded_control": "Erdos741.erdos_741.parts.i",
+    "local_declarations": 196,
+    "immediate_imports": 786,
+    "immediate_import_modules": 158
+  }
+}

@@ -1,0 +1,33 @@
+namespace TP01.Replay
+open Erdos741
+
+theorem zone_formula :
+    A_set = {n : ℕ | ∀ i : ℕ, 550*100^i ≤ n →
+      n ≤ 1100*100^i+i+1 → n = 1000*100^i} := by
+  ext n
+  change (¬∃ k, k≥1 ∧ minZ k ≤ n ∧ n ≤ maxZ k ∧ n ≠ x k) ↔ _
+  rw [Set.mem_setOf_eq]
+  constructor
+  · intro h i a b
+    by_contra g
+    apply h
+    refine ⟨i+1,by omega,?_⟩
+    unfold minZ maxZ x P
+    rw [pow_succ]
+    omega
+  · rintro h ⟨k,large,a,b,g⟩
+    cases k with
+    | zero => omega
+    | succ i =>
+      unfold minZ P at a
+      unfold maxZ P at b
+      unfold x P at g
+      rw [pow_succ] at a b g
+      have e := h i (by omega) (by omega)
+      omega
+
+#check zone_formula
+#print axioms zone_formula
+#print axioms Erdos741.A_is_basis
+#print axioms Erdos741.no_syndetic
+end TP01.Replay

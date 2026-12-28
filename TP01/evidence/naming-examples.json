@@ -1,0 +1,663 @@
+{
+  "test": "TP01-T40",
+  "scope": "same two objects, labelled counterfactual systems, no participants",
+  "input_systems": 42884,
+  "tests": 747584,
+  "alias_traces": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "one_sided_alias_traces": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "groups": [
+    {
+      "case": "partial-two",
+      "local_observations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lookup_rows": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "systems": 6561,
+      "no_alias_systems": 2401,
+      "rules_per_site": [
+        2,
+        2
+      ],
+      "policies": 16,
+      "tests": 104976,
+      "policy_results": {
+        "both": 4006,
+        "object_only": 41921,
+        "designator_only": 578,
+        "neither": 58471
+      },
+      "coverage_and_persistence": {
+        "no_no": 574,
+        "no_yes": 5983,
+        "yes_no": 0,
+        "yes_yes": 4
+      }
+    },
+    {
+      "case": "partial-two",
+      "local_observations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "lookup_rows": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "systems": 6561,
+      "no_alias_systems": 2401,
+      "rules_per_site": [
+        2,
+        4
+      ],
+      "policies": 16,
+      "tests": 104976,
+      "policy_results": {
+        "both": 5774,
+        "object_only": 40153,
+        "designator_only": 850,
+        "neither": 58199
+      },
+      "coverage_and_persistence": {
+        "no_no": 842,
+        "no_yes": 5711,
+        "yes_no": 0,
+        "yes_yes": 8
+      }
+    },
+    {
+      "case": "partial-two",
+      "local_observations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lookup_rows": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "systems": 6561,
+      "no_alias_systems": 2401,
+      "rules_per_site": [
+        4,
+        2
+      ],
+      "policies": 16,
+      "tests": 104976,
+      "policy_results": {
+        "both": 5774,
+        "object_only": 40153,
+        "designator_only": 850,
+        "neither": 58199
+      },
+      "coverage_and_persistence": {
+        "no_no": 842,
+        "no_yes": 5711,
+        "yes_no": 0,
+        "yes_yes": 8
+      }
+    },
+    {
+      "case": "partial-two",
+      "local_observations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "lookup_rows": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "systems": 6561,
+      "no_alias_systems": 2401,
+      "rules_per_site": [
+        4,
+        4
+      ],
+      "policies": 16,
+      "tests": 104976,
+      "policy_results": {
+        "both": 9216,
+        "object_only": 49833,
+        "designator_only": 0,
+        "neither": 45927
+      },
+      "coverage_and_persistence": {
+        "no_no": 0,
+        "no_yes": 6545,
+        "yes_no": 0,
+        "yes_yes": 16
+      }
+    },
+    {
+      "case": "total-three",
+      "local_observations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lookup_rows": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "systems": 4096,
+      "no_alias_systems": 0,
+      "rules_per_site": [
+        3,
+        3
+      ],
+      "policies": 16,
+      "tests": 65536,
+      "policy_results": {
+        "both": 16070,
+        "object_only": 12602,
+        "designator_only": 2738,
+        "neither": 34126
+      },
+      "coverage_and_persistence": {
+        "no_no": 2342,
+        "no_yes": 1430,
+        "yes_no": 72,
+        "yes_yes": 252
+      }
+    },
+    {
+      "case": "total-three",
+      "local_observations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "lookup_rows": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "systems": 4096,
+      "no_alias_systems": 0,
+      "rules_per_site": [
+        3,
+        9
+      ],
+      "policies": 16,
+      "tests": 65536,
+      "policy_results": {
+        "both": 18902,
+        "object_only": 9770,
+        "designator_only": 3626,
+        "neither": 33238
+      },
+      "coverage_and_persistence": {
+        "no_no": 2546,
+        "no_yes": 902,
+        "yes_no": 432,
+        "yes_yes": 216
+      }
+    },
+    {
+      "case": "total-three",
+      "local_observations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lookup_rows": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "systems": 4096,
+      "no_alias_systems": 0,
+      "rules_per_site": [
+        9,
+        3
+      ],
+      "policies": 16,
+      "tests": 65536,
+      "policy_results": {
+        "both": 18902,
+        "object_only": 9770,
+        "designator_only": 3626,
+        "neither": 33238
+      },
+      "coverage_and_persistence": {
+        "no_no": 2546,
+        "no_yes": 902,
+        "yes_no": 432,
+        "yes_yes": 216
+      }
+    },
+    {
+      "case": "total-three",
+      "local_observations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "lookup_rows": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "systems": 4096,
+      "no_alias_systems": 0,
+      "rules_per_site": [
+        9,
+        9
+      ],
+      "policies": 16,
+      "tests": 65536,
+      "policy_results": {
+        "both": 25600,
+        "object_only": 11264,
+        "designator_only": 0,
+        "neither": 28672
+      },
+      "coverage_and_persistence": {
+        "no_no": 0,
+        "no_yes": 2800,
+        "yes_no": 0,
+        "yes_yes": 1296
+      }
+    },
+    {
+      "case": "square-bijections",
+      "local_observations": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "lookup_rows": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "systems": 256,
+      "no_alias_systems": 256,
+      "rules_per_site": [
+        4,
+        4
+      ],
+      "policies": 256,
+      "tests": 65536,
+      "policy_results": {
+        "both": 2208,
+        "object_only": 5728,
+        "designator_only": 1760,
+        "neither": 55840
+      },
+      "coverage_and_persistence": {
+        "no_no": 112,
+        "no_yes": 128,
+        "yes_no": 0,
+        "yes_yes": 16
+      }
+    }
+  ]
+}

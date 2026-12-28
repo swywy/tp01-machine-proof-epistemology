@@ -1,0 +1,2828 @@
+[
+  {
+    "id": "alama12",
+    "type": "paper-conference",
+    "title": "Dependencies in Formal Mathematics: Applications and Extraction for Coq and Mizar",
+    "author": [
+      {
+        "family": "Alama",
+        "given": "Jesse"
+      },
+      {
+        "family": "Mamane",
+        "given": "Lionel"
+      },
+      {
+        "family": "Urban",
+        "given": "Josef"
+      }
+    ],
+    "URL": "https://doi.org/10.1007/978-3-642-31374-5_1",
+    "DOI": "10.1007/978-3-642-31374-5_1",
+    "container-title": "Intelligent Computer Mathematics",
+    "page": "1-16",
+    "volume": "7362",
+    "publisher": "Springer",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Advancing Mathematics Research with AI-Driven Formal Proof Search",
+    "author": [
+      {
+        "family": "Tsoukalas",
+        "given": "George"
+      },
+      {
+        "family": "Kovsharov",
+        "given": "Anton"
+      },
+      {
+        "family": "Shirobokov",
+        "given": "Sergey"
+      },
+      {
+        "family": "Surina",
+        "given": "Anja"
+      },
+      {
+        "family": "Firsching",
+        "given": "Moritz"
+      },
+      {
+        "family": "Bérczi",
+        "given": "Gergely"
+      },
+      {
+        "family": "Ruiz",
+        "given": "Francisco J. R."
+      },
+      {
+        "family": "Suggala",
+        "given": "Arun"
+      },
+      {
+        "family": "Wagner",
+        "given": "Adam Zsolt"
+      },
+      {
+        "family": "Wieser",
+        "given": "Eric"
+      },
+      {
+        "family": "Yu",
+        "given": "Lei"
+      },
+      {
+        "family": "Huang",
+        "given": "Aja"
+      },
+      {
+        "family": "Horváth",
+        "given": "Miklós Z."
+      },
+      {
+        "family": "Ferraiuolo",
+        "given": "Andrew"
+      },
+      {
+        "family": "Michalewski",
+        "given": "Henryk"
+      },
+      {
+        "family": "Lockhart",
+        "given": "Edward"
+      },
+      {
+        "family": "Grosu",
+        "given": "Codrut"
+      },
+      {
+        "family": "Hubert",
+        "given": "Thomas"
+      },
+      {
+        "family": "Balog",
+        "given": "Matej"
+      },
+      {
+        "family": "Kohli",
+        "given": "Pushmeet"
+      },
+      {
+        "family": "Chaudhuri",
+        "given": "Swarat"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/2605.22763v1",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          21
+        ]
+      ]
+    },
+    "id": "apnv1"
+  },
+  {
+    "title": "Advancing Mathematics Research with AI-Driven Formal Proof Search",
+    "author": [
+      {
+        "family": "Tsoukalas",
+        "given": "George"
+      },
+      {
+        "family": "Kovsharov",
+        "given": "Anton"
+      },
+      {
+        "family": "Shirobokov",
+        "given": "Sergey"
+      },
+      {
+        "family": "Surina",
+        "given": "Anja"
+      },
+      {
+        "family": "Firsching",
+        "given": "Moritz"
+      },
+      {
+        "family": "Bérczi",
+        "given": "Gergely"
+      },
+      {
+        "family": "Ruiz",
+        "given": "Francisco J. R."
+      },
+      {
+        "family": "Suggala",
+        "given": "Arun"
+      },
+      {
+        "family": "Wagner",
+        "given": "Adam Zsolt"
+      },
+      {
+        "family": "Wieser",
+        "given": "Eric"
+      },
+      {
+        "family": "Yu",
+        "given": "Lei"
+      },
+      {
+        "family": "Huang",
+        "given": "Aja"
+      },
+      {
+        "family": "Horváth",
+        "given": "Miklós Z."
+      },
+      {
+        "family": "Ferraiuolo",
+        "given": "Andrew"
+      },
+      {
+        "family": "Michalewski",
+        "given": "Henryk"
+      },
+      {
+        "family": "Lockhart",
+        "given": "Edward"
+      },
+      {
+        "family": "Grosu",
+        "given": "Codrut"
+      },
+      {
+        "family": "Hubert",
+        "given": "Thomas"
+      },
+      {
+        "family": "Balog",
+        "given": "Matej"
+      },
+      {
+        "family": "Kohli",
+        "given": "Pushmeet"
+      },
+      {
+        "family": "Chaudhuri",
+        "given": "Swarat"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/2605.22763v2",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          8
+        ]
+      ]
+    },
+    "id": "apnv2"
+  },
+  {
+    "title": "Short proofs in combinatorics and number theory",
+    "author": [
+      {
+        "family": "Alexeev",
+        "given": "Boris"
+      },
+      {
+        "family": "Putterman",
+        "given": "Moe"
+      },
+      {
+        "family": "Sawhney",
+        "given": "Mehtaab"
+      },
+      {
+        "family": "Sellke",
+        "given": "Mark"
+      },
+      {
+        "family": "Valiant",
+        "given": "Gregory"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/2603.29961v2",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          2
+        ]
+      ]
+    },
+    "id": "apssv26"
+  },
+  {
+    "type": "article-journal",
+    "title": "Learning definite Horn formulas from closure queries",
+    "author": [
+      {
+        "given": "Marta",
+        "family": "Arias"
+      },
+      {
+        "given": "José L.",
+        "family": "Balcázar"
+      },
+      {
+        "given": "Cristina",
+        "family": "Tîrnăucă"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.tcs.2015.12.019",
+    "DOI": "10.1016/j.tcs.2015.12.019",
+    "volume": "658",
+    "page": "346-356",
+    "publisher": "Elsevier BV",
+    "container-title": "Theoretical Computer Science",
+    "id": "arias17"
+  },
+  {
+    "title": "Formalizing inverse problems in the age of AI: possibilities, pitfalls, and an invitation",
+    "author": [
+      {
+        "family": "Clason",
+        "given": "Christian"
+      },
+      {
+        "family": "Helin",
+        "given": "Tapio"
+      },
+      {
+        "family": "Nursultanov",
+        "given": "Medet"
+      },
+      {
+        "family": "Oksanen",
+        "given": "Lauri"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/2611.06962v1",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          4
+        ]
+      ]
+    },
+    "id": "autoip26"
+  },
+  {
+    "type": "article-journal",
+    "title": "Reliability of mathematical inference",
+    "author": [
+      {
+        "given": "Jeremy",
+        "family": "Avigad"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          8
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s11229-019-02524-y",
+    "DOI": "10.1007/s11229-019-02524-y",
+    "volume": "198",
+    "issue": "8",
+    "page": "7377-7399",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Synthese",
+    "id": "avigad21"
+  },
+  {
+    "type": "article-journal",
+    "title": "Hypergraph-Based Source Codes for Function Computation Under Maximal Distortion",
+    "author": [
+      {
+        "given": "Sourya",
+        "family": "Basu"
+      },
+      {
+        "given": "Daewon",
+        "family": "Seo"
+      },
+      {
+        "given": "Lav R.",
+        "family": "Varshney"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          12
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1109/jsait.2022.3232222",
+    "DOI": "10.1109/jsait.2022.3232222",
+    "volume": "3",
+    "issue": "4",
+    "page": "824-838",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "container-title": "IEEE Journal on Selected Areas in Information Theory",
+    "id": "basu22"
+  },
+  {
+    "type": "chapter",
+    "title": "Comparison of Experiments",
+    "author": [
+      {
+        "given": "David",
+        "family": "Blackwell"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1951,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1525/9780520411586-009",
+    "DOI": "10.1525/9780520411586-009",
+    "page": "93-102",
+    "publisher": "University of California Press",
+    "container-title": "Proceedings of the Second Berkeley Symposium on Mathematical Statistics and Probability",
+    "id": "blackwell51"
+  },
+  {
+    "title": "A sum-difference construction",
+    "author": [
+      {
+        "family": "Bloom",
+        "given": "Thomas"
+      }
+    ],
+    "type": "webpage",
+    "URL": "https://www.thomasbloom.org/notes/sumdifferences.html",
+    "id": "bloom"
+  },
+  {
+    "title": "Median Algebras",
+    "author": [
+      {
+        "family": "Bowditch",
+        "given": "Brian H."
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://warwick.ac.uk/fac/sci/maths/people/staff/brian_bowditch/median-algebras.pdf",
+    "id": "bowditch"
+  },
+  {
+    "type": "article-journal",
+    "title": "Complete sequences of sets of integer powers",
+    "author": [
+      {
+        "given": "S.",
+        "family": "Burr"
+      },
+      {
+        "given": "P.",
+        "family": "Erdős"
+      },
+      {
+        "given": "R.",
+        "family": "Graham"
+      },
+      {
+        "given": "W.",
+        "family": "Li"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4064/aa-77-2-133-138",
+    "DOI": "10.4064/aa-77-2-133-138",
+    "volume": "77",
+    "issue": "2",
+    "page": "133-138",
+    "publisher": "Institute of Mathematics, Polish Academy of Sciences",
+    "container-title": "Acta Arithmetica",
+    "id": "burr96"
+  },
+  {
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Carneiro",
+        "given": "Mario"
+      }
+    ],
+    "title": "Formalizing Computability Theory via Partial Recursive Functions",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4230/lipics.itp.2019.12",
+    "DOI": "10.4230/lipics.itp.2019.12",
+    "volume": "141",
+    "number": "12",
+    "page": "12:1-12:17",
+    "container-title": "LIPIcs, Volume 141, ITP 2019",
+    "id": "carneiro19"
+  },
+  {
+    "title": "Questions in Logic",
+    "author": [
+      {
+        "family": "Ciardelli",
+        "given": "Ivano A."
+      }
+    ],
+    "type": "thesis",
+    "URL": "https://projects.illc.uva.nl/inquisitivesemantics/assets/files/theses/Ciardelli2016_QuestionsInLogic.pdf",
+    "container-title": "University of Amsterdam, ILLC",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "id": "ciardelli16",
+    "publisher": "University of Amsterdam",
+    "genre": "PhD thesis"
+  },
+  {
+    "type": "article-journal",
+    "title": "Question Meaning = Resolution Conditions",
+    "author": [
+      {
+        "given": "Ivano",
+        "family": "Ciardelli"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          6,
+          11
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.12775/llp.2017.017",
+    "DOI": "10.12775/llp.2017.017",
+    "publisher": "Uniwersytet Mikolaja Kopernika/Nicolaus Copernicus University",
+    "container-title": "Logic and Logical Philosophy",
+    "id": "ciardelli17",
+    "page": "383-416",
+    "volume": "26"
+  },
+  {
+    "title": "A correspondence problem for mathematical proof",
+    "author": [
+      {
+        "family": "DeDeo",
+        "given": "Simon"
+      },
+      {
+        "family": "Duede",
+        "given": "Eamon"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/2603.13680v2",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          18
+        ]
+      ]
+    },
+    "id": "corr26"
+  },
+  {
+    "type": "chapter",
+    "title": "About Trust and Proof: An Experimental Framework for Heterogeneous Verification",
+    "author": [
+      {
+        "given": "Farah",
+        "family": "Al Wardani"
+      },
+      {
+        "given": "Kaustuv",
+        "family": "Chaudhuri"
+      },
+      {
+        "given": "Dale",
+        "family": "Miller"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/978-3-031-66673-5_9",
+    "DOI": "10.1007/978-3-031-66673-5_9",
+    "page": "162-183",
+    "publisher": "Springer Nature Switzerland",
+    "container-title": "The Practice of Formal Methods",
+    "id": "damf24",
+    "collection-title": "Lecture Notes in Computer Science"
+  },
+  {
+    "type": "article-journal",
+    "title": "An assumption-based TMS",
+    "author": [
+      {
+        "given": "Johan",
+        "family": "de Kleer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1986,
+          3
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/0004-3702%2886%2990080-9",
+    "DOI": "10.1016/0004-3702(86)90080-9",
+    "volume": "28",
+    "issue": "2",
+    "page": "127-162",
+    "publisher": "Elsevier BV",
+    "container-title": "Artificial Intelligence",
+    "id": "dekleer86"
+  },
+  {
+    "type": "article-journal",
+    "title": "Groundwork for a Fallibilist Account of Mathematics",
+    "author": [
+      {
+        "given": "Silvia",
+        "family": "De Toffoli"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          9,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/pq/pqaa076",
+    "DOI": "10.1093/pq/pqaa076",
+    "volume": "71",
+    "issue": "4",
+    "publisher": "Oxford University Press (OUP)",
+    "container-title": "The Philosophical Quarterly",
+    "number": "pqaa076",
+    "id": "detoffoli21"
+  },
+  {
+    "type": "article-journal",
+    "title": "How to make (mathematical) assertions with directives",
+    "author": [
+      {
+        "given": "Laura",
+        "family": "Caponetto"
+      },
+      {
+        "given": "Luca",
+        "family": "San Mauro"
+      },
+      {
+        "given": "Giorgio",
+        "family": "Venturi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          10,
+          17
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s11229-023-04360-7",
+    "DOI": "10.1007/s11229-023-04360-7",
+    "volume": "202",
+    "issue": "5",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Synthese",
+    "number": "127",
+    "id": "directive23"
+  },
+  {
+    "type": "article-journal",
+    "title": "A Priori Knowledge in an Era of Computational Opacity: The Role of Artificial Intelligence in Mathematical Discovery",
+    "author": [
+      {
+        "given": "Eamon",
+        "family": "Duede"
+      },
+      {
+        "given": "Kevin",
+        "family": "Davey"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1017/psa.2025.10160",
+    "DOI": "10.1017/psa.2025.10160",
+    "volume": "92",
+    "issue": "5",
+    "page": "1394-1404",
+    "publisher": "Cambridge University Press (CUP)",
+    "container-title": "Philosophy of Science",
+    "id": "duede25"
+  },
+  {
+    "type": "article-journal",
+    "title": "Probabilistic Proofs and Transferability",
+    "author": [
+      {
+        "given": "K.",
+        "family": "Easwaran"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          10,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/philmat/nkn032",
+    "DOI": "10.1093/philmat/nkn032",
+    "volume": "17",
+    "issue": "3",
+    "page": "341-362",
+    "publisher": "Oxford University Press (OUP)",
+    "container-title": "Philosophia Mathematica",
+    "id": "easwaran09"
+  },
+  {
+    "type": "article-journal",
+    "title": "REBUTTING AND UNDERCUTTING IN MATHEMATICS",
+    "author": [
+      {
+        "given": "Kenny",
+        "family": "Easwaran"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          12
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1111/phpe.12058",
+    "DOI": "10.1111/phpe.12058",
+    "volume": "29",
+    "issue": "1",
+    "page": "146-162",
+    "publisher": "Wiley",
+    "container-title": "Philosophical Perspectives",
+    "id": "easwaran15"
+  },
+  {
+    "type": "article-journal",
+    "title": "Mathematical proof in context",
+    "author": [
+      {
+        "given": "Günther",
+        "family": "Eder"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s11229-026-05879-1",
+    "DOI": "10.1007/s11229-026-05879-1",
+    "volume": "208",
+    "issue": "6",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Synthese",
+    "number": "228",
+    "id": "eder26"
+  },
+  {
+    "title": "Trust, but verify, audit and attribute: a human-in-the-loop framework for checking AI-produced research results",
+    "author": [
+      {
+        "family": "Eigner",
+        "given": "György"
+      },
+      {
+        "family": "Süli",
+        "given": "Patrik P."
+      },
+      {
+        "family": "Hollós",
+        "given": "Roland"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/2611.13042v1",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          9
+        ]
+      ]
+    },
+    "id": "eigner26"
+  },
+  {
+    "title": "Does the Proof Prove It That Way? Faithful Formalization of Elements Proofs",
+    "author": [
+      {
+        "family": "Mao",
+        "given": "Tadd"
+      },
+      {
+        "family": "Zhong",
+        "given": "Tianjun"
+      },
+      {
+        "family": "Arekar",
+        "given": "Dhruva"
+      },
+      {
+        "family": "Feng",
+        "given": "Yuming"
+      },
+      {
+        "family": "An",
+        "given": "One"
+      },
+      {
+        "family": "Huang",
+        "given": "Jiani"
+      },
+      {
+        "family": "Si",
+        "given": "Xujie"
+      },
+      {
+        "family": "Li",
+        "given": "Ziyang"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/2608.15432v1",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          15
+        ]
+      ]
+    },
+    "id": "elements26"
+  },
+  {
+    "type": "article-journal",
+    "title": "How to play the one-lie Rényi–Ulam game",
+    "author": [
+      {
+        "given": "Robert B.",
+        "family": "Ellis"
+      },
+      {
+        "given": "Vadim",
+        "family": "Ponomarenko"
+      },
+      {
+        "given": "Catherine H.",
+        "family": "Yan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          12
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.disc.2007.09.052",
+    "DOI": "10.1016/j.disc.2007.09.052",
+    "volume": "308",
+    "issue": "23",
+    "page": "5805-5808",
+    "publisher": "Elsevier BV",
+    "container-title": "Discrete Mathematics",
+    "id": "ellis08"
+  },
+  {
+    "type": "article-journal",
+    "title": "On the Divisibility Properties of Sequences of Integers",
+    "author": [
+      {
+        "given": "P.",
+        "family": "Erdös"
+      },
+      {
+        "given": "A.",
+        "family": "Sárközi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1970,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1112/plms/s3-21.1.97",
+    "DOI": "10.1112/plms/s3-21.1.97",
+    "volume": "s3-21",
+    "issue": "1",
+    "page": "97-101",
+    "publisher": "Wiley",
+    "container-title": "Proceedings of the London Mathematical Society",
+    "id": "erdos70"
+  },
+  {
+    "title": "Problems and results in combinatorial number theory",
+    "author": [
+      {
+        "family": "Erdős",
+        "given": "Paul"
+      }
+    ],
+    "type": "chapter",
+    "URL": "https://www.numdam.org/item/AST_1975__24-25__295_0/",
+    "volume": "24-25",
+    "page": "295-310",
+    "container-title": "Journées arithmétiques de Bordeaux, Astérisque",
+    "issued": {
+      "date-parts": [
+        [
+          1975
+        ]
+      ]
+    },
+    "id": "erdos75"
+  },
+  {
+    "title": "Some Problems in Number Theory, Combinatorics and Combinatorial Geometry",
+    "author": [
+      {
+        "family": "Erdős",
+        "given": "Paul"
+      }
+    ],
+    "type": "article-journal",
+    "URL": "https://pea.lib.pte.hu/server/api/core/bitstreams/1976b9df-4842-4a0e-b726-fb8c3ebc599d/content#page=117",
+    "volume": "5",
+    "issue": "2",
+    "page": "261-269",
+    "container-title": "Mathematica Pannonica",
+    "issued": {
+      "date-parts": [
+        [
+          1994
+        ]
+      ]
+    },
+    "id": "erdos94"
+  },
+  {
+    "title": "Some of my Favourite Problems in Number Theory, Combinatorics, and Geometry",
+    "author": [
+      {
+        "family": "Erdős",
+        "given": "Paul"
+      }
+    ],
+    "type": "article-journal",
+    "URL": "https://revistas.usp.br/resenhasimeusp/en/article/view/74798",
+    "DOI": "10.11606/resimeusp.v2i2.74798",
+    "volume": "2",
+    "issue": "2",
+    "page": "165-186",
+    "container-title": "Resenhas do Instituto de Matemática e Estatística da Universidade de São Paulo",
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "id": "erdos95"
+  },
+  {
+    "type": "paper-conference",
+    "title": "Strategically knowing how",
+    "author": [
+      {
+        "given": "Raul",
+        "family": "Fervari"
+      },
+      {
+        "given": "Andreas",
+        "family": "Herzig"
+      },
+      {
+        "given": "Yanjun",
+        "family": "Li"
+      },
+      {
+        "given": "Yanjing",
+        "family": "Wang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          8
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.24963/ijcai.2017/143",
+    "DOI": "10.24963/ijcai.2017/143",
+    "page": "1031-1038",
+    "publisher": "International Joint Conferences on Artificial Intelligence Organization",
+    "container-title": "Proceedings of the Twenty-Sixth International Joint Conference on Artificial Intelligence",
+    "id": "fervari17"
+  },
+  {
+    "type": "article-journal",
+    "title": "Vagueness, truth and logic",
+    "author": [
+      {
+        "given": "Kit",
+        "family": "Fine"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1975
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/bf00485047",
+    "DOI": "10.1007/bf00485047",
+    "volume": "30",
+    "issue": "3-4",
+    "page": "265-300",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Synthese",
+    "id": "fine75"
+  },
+  {
+    "type": "article-journal",
+    "title": "Transferable and Fixable Proofs",
+    "author": [
+      {
+        "given": "William",
+        "family": "D'Alessandro"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          3
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1017/epi.2023.54",
+    "DOI": "10.1017/epi.2023.54",
+    "volume": "22",
+    "issue": "1",
+    "page": "271-282",
+    "publisher": "Cambridge University Press (CUP)",
+    "container-title": "Episteme",
+    "id": "fix25"
+  },
+  {
+    "type": "article-journal",
+    "title": "Adequate formalization",
+    "author": [
+      {
+        "given": "Michael",
+        "family": "Baumgartner"
+      },
+      {
+        "given": "Timm",
+        "family": "Lampert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          9
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s11229-007-9218-1",
+    "DOI": "10.1007/s11229-007-9218-1",
+    "volume": "164",
+    "issue": "1",
+    "page": "93-115",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Synthese",
+    "id": "formal08"
+  },
+  {
+    "id": "g2t24",
+    "type": "paper-conference",
+    "title": "Graph2Tac: Online Representation Learning of Formal Math Concepts",
+    "author": [
+      {
+        "family": "Blaauwbroek",
+        "given": "Lasse"
+      },
+      {
+        "family": "Olšák",
+        "given": "Mirek"
+      },
+      {
+        "family": "Rute",
+        "given": "Jason"
+      },
+      {
+        "family": "Schaposnik Massolo",
+        "given": "Fidel Ivan"
+      },
+      {
+        "family": "Piepenbrock",
+        "given": "Jelle"
+      },
+      {
+        "family": "Pestun",
+        "given": "Vasily"
+      }
+    ],
+    "URL": "https://proceedings.mlr.press/v235/blaauwbroek24a.html",
+    "container-title": "Proceedings of the 41st International Conference on Machine Learning",
+    "page": "4046-4076",
+    "volume": "235",
+    "publisher": "PMLR",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    }
+  },
+  {
+    "title": "The communication complexity of the inevitable intersection problem",
+    "author": [
+      {
+        "family": "Gavinsky",
+        "given": "Dmitry"
+      }
+    ],
+    "type": "article-journal",
+    "URL": "https://doi.org/10.4086/cjtcs.2020.003",
+    "DOI": "10.4086/cjtcs.2020.003",
+    "volume": "26",
+    "issue": "1",
+    "page": "1-15",
+    "container-title": "Chicago Journal of Theoretical Computer Science",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "id": "gav20"
+  },
+  {
+    "type": "paper-conference",
+    "title": "The Topology of Statistical Verifiability",
+    "author": [
+      {
+        "given": "Konstantin",
+        "family": "Genin"
+      },
+      {
+        "given": "Kevin T.",
+        "family": "Kelly"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          7,
+          25
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4204/eptcs.251.17",
+    "DOI": "10.4204/eptcs.251.17",
+    "volume": "251",
+    "page": "236-250",
+    "publisher": "Open Publishing Association",
+    "container-title": "Electronic Proceedings in Theoretical Computer Science",
+    "id": "genin17"
+  },
+  {
+    "title": "Getting the (In)formal Statement Right",
+    "author": [
+      {
+        "family": "George",
+        "given": "Robert Joseph"
+      }
+    ],
+    "type": "webpage",
+    "URL": "https://www.robertj1.com/ai4science/getting-the-statement-right/",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "id": "george26"
+  },
+  {
+    "title": "Common Information Is Far Less Than Mutual Information",
+    "author": [
+      {
+        "family": "Gács",
+        "given": "Péter"
+      },
+      {
+        "family": "Körner",
+        "given": "János"
+      }
+    ],
+    "type": "article-journal",
+    "URL": "https://cs-web.bu.edu/faculty/gacs/papers/commoninf.pdf",
+    "volume": "2",
+    "issue": "2",
+    "page": "149-162",
+    "container-title": "Problems of Control and Information Theory",
+    "issued": {
+      "date-parts": [
+        [
+          1973
+        ]
+      ]
+    },
+    "id": "gk73"
+  },
+  {
+    "type": "article-journal",
+    "title": "On minimal constraint networks",
+    "author": [
+      {
+        "given": "Georg",
+        "family": "Gottlob"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          11
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.artint.2012.07.006",
+    "DOI": "10.1016/j.artint.2012.07.006",
+    "volume": "191-192",
+    "page": "42-60",
+    "publisher": "Elsevier BV",
+    "container-title": "Artificial Intelligence",
+    "id": "gottlob12"
+  },
+  {
+    "type": "article-journal",
+    "title": "Group Knowledge and Mathematical Collaboration: A Philosophical Examination of the Classification of Finite Simple Groups",
+    "author": [
+      {
+        "given": "Joshua",
+        "family": "Habgood-Coote"
+      },
+      {
+        "given": "Fenner Stanley",
+        "family": "Tanswell"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          6
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1017/epi.2021.26",
+    "DOI": "10.1017/epi.2021.26",
+    "volume": "20",
+    "issue": "2",
+    "page": "281-307",
+    "publisher": "Cambridge University Press (CUP)",
+    "container-title": "Episteme",
+    "id": "group23"
+  },
+  {
+    "type": "article-journal",
+    "title": "On Representatives of Subsets",
+    "author": [
+      {
+        "given": "P.",
+        "family": "Hall"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1935,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1112/jlms/s1-10.37.26",
+    "DOI": "10.1112/jlms/s1-10.37.26",
+    "volume": "s1-10",
+    "issue": "1",
+    "page": "26-30",
+    "publisher": "Wiley",
+    "container-title": "Journal of the London Mathematical Society",
+    "id": "hall35"
+  },
+  {
+    "type": "article-journal",
+    "title": "Proofs, Reliable Processes, and Justification in Mathematics",
+    "author": [
+      {
+        "given": "Yacin",
+        "family": "Hamami"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1086/715137",
+    "DOI": "10.1086/715137",
+    "volume": "74",
+    "issue": "4",
+    "page": "1027-1045",
+    "publisher": "University of Chicago Press",
+    "container-title": "The British Journal for the Philosophy of Science",
+    "id": "hamami23"
+  },
+  {
+    "type": "article-journal",
+    "title": "Error Detecting and Error Correcting Codes",
+    "author": [
+      {
+        "given": "R. W.",
+        "family": "Hamming"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1950,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1002/j.1538-7305.1950.tb00463.x",
+    "DOI": "10.1002/j.1538-7305.1950.tb00463.x",
+    "volume": "29",
+    "issue": "2",
+    "page": "147-160",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "container-title": "Bell System Technical Journal",
+    "id": "hamming50"
+  },
+  {
+    "type": "article-journal",
+    "title": "Epistemic Dependence",
+    "author": [
+      {
+        "given": "John",
+        "family": "Hardwig"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1985,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.2307/2026523",
+    "DOI": "10.2307/2026523",
+    "volume": "82",
+    "issue": "7",
+    "page": "335-349",
+    "publisher": "Philosophy Documentation Center",
+    "container-title": "The Journal of Philosophy",
+    "id": "hardwig85"
+  },
+  {
+    "title": "The Three Parts of Erdős Problem 12: Counting Functions and Reciprocal Sums",
+    "author": [
+      {
+        "family": "Howe",
+        "given": "Will"
+      },
+      {
+        "family": "Huffman",
+        "given": "Grant"
+      },
+      {
+        "family": "Kohlmeyer",
+        "given": "Jensen"
+      },
+      {
+        "family": "Kruer",
+        "given": "Liam"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://hexagonmath.org/pdf/2611.00765v1",
+    "container-title": "Hexagon",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "id": "hexagon12"
+  },
+  {
+    "type": "article-journal",
+    "title": "Knowledge and common knowledge in a distributed environment",
+    "author": [
+      {
+        "given": "Joseph Y.",
+        "family": "Halpern"
+      },
+      {
+        "given": "Yoram",
+        "family": "Moses"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1990,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/79147.79161",
+    "DOI": "10.1145/79147.79161",
+    "volume": "37",
+    "issue": "3",
+    "page": "549-587",
+    "publisher": "Association for Computing Machinery (ACM)",
+    "container-title": "Journal of the ACM",
+    "id": "hm90"
+  },
+  {
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Hoyrup",
+        "given": "Mathieu"
+      }
+    ],
+    "title": "The Decidable Properties of Subrecursive Functions",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4230/lipics.icalp.2016.108",
+    "DOI": "10.4230/lipics.icalp.2016.108",
+    "volume": "55",
+    "number": "108",
+    "page": "108:1-108:13",
+    "container-title": "LIPIcs, Volume 55, ICALP 2016",
+    "id": "hoyrup16"
+  },
+  {
+    "title": "HumanLean: Faithful Lean Formalization for Human Proof Review",
+    "author": [
+      {
+        "family": "Mao",
+        "given": "Yuhao"
+      },
+      {
+        "family": "Sun",
+        "given": "Chenhao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yani"
+      },
+      {
+        "family": "Vechev",
+        "given": "Martin"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://files.sri.inf.ethz.ch/website/papers/yuhao2026humanlean.pdf",
+    "id": "humanlean"
+  },
+  {
+    "type": "book",
+    "title": "Inquisitive Semantics",
+    "author": [
+      {
+        "given": "Ivano",
+        "family": "Ciardelli"
+      },
+      {
+        "given": "Jeroen",
+        "family": "Groenendijk"
+      },
+      {
+        "given": "Floris",
+        "family": "Roelofsen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          11,
+          22
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/oso/9780198814788.001.0001",
+    "DOI": "10.1093/oso/9780198814788.001.0001",
+    "publisher": "Oxford University PressOxford",
+    "id": "inq18"
+  },
+  {
+    "type": "manuscript",
+    "title": "The Limits of Machine-Certified Mathematics in the Age of Artificial Intelligence: A Constructive Adversarial Experiment in Lean 4",
+    "author": [
+      {
+        "given": "Miltiadis",
+        "family": "Karazoupis"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.20944/preprints202612.0461.v1",
+    "DOI": "10.20944/preprints202612.0461.v1",
+    "publisher": "MDPI AG",
+    "id": "karazoupis26"
+  },
+  {
+    "title": "Optimal Collusion-Free Teaching",
+    "author": [
+      {
+        "family": "Kirkpatrick",
+        "given": "David"
+      },
+      {
+        "family": "Simon",
+        "given": "Hans U."
+      },
+      {
+        "family": "Zilles",
+        "given": "Sandra"
+      }
+    ],
+    "type": "paper-conference",
+    "URL": "https://proceedings.mlr.press/v98/kirkpatrick19a.html",
+    "volume": "98",
+    "page": "506-528",
+    "container-title": "Proceedings of the 30th International Conference on Algorithmic Learning Theory, PMLR",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "id": "kirk19"
+  },
+  {
+    "title": "Reasoning with Characteristic Models",
+    "author": [
+      {
+        "family": "Kautz",
+        "given": "Henry A."
+      },
+      {
+        "family": "Kearns",
+        "given": "Michael J."
+      },
+      {
+        "family": "Selman",
+        "given": "Bart"
+      }
+    ],
+    "type": "paper-conference",
+    "URL": "https://cdn.aaai.org/AAAI/1993/AAAI93-006.pdf",
+    "container-title": "Proceedings of the Eleventh National Conference on Artificial Intelligence (AAAI-93)",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "id": "kks93",
+    "page": "34-39"
+  },
+  {
+    "type": "article-journal",
+    "title": "Knowing more (about questions)",
+    "author": [
+      {
+        "given": "Joshua",
+        "family": "Habgood-Coote"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          2
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s11229-022-03594-1",
+    "DOI": "10.1007/s11229-022-03594-1",
+    "volume": "200",
+    "issue": "1",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Synthese",
+    "number": "37",
+    "id": "know22"
+  },
+  {
+    "id": "leanax",
+    "type": "webpage",
+    "title": "Lean.Util.CollectAxioms",
+    "author": [
+      {
+        "literal": "Lean Project"
+      }
+    ],
+    "URL": "https://github.com/leanprover/lean4/blob/819816b2e0a3bf405af45ae5c7af2491d8f5bee6/src/Lean/Util/CollectAxioms.lean"
+  },
+  {
+    "id": "leanmods",
+    "type": "webpage",
+    "title": "The Lean Language Reference — Source Files and Modules",
+    "author": [
+      {
+        "literal": "Lean Project"
+      }
+    ],
+    "URL": "https://lean-lang.org/doc/reference/latest/Source-Files-and-Modules/"
+  },
+  {
+    "type": "paper-conference",
+    "title": "Questioning the AI: Informing Design Practices for Explainable AI User Experiences",
+    "author": [
+      {
+        "given": "Q. Vera",
+        "family": "Liao"
+      },
+      {
+        "given": "Daniel",
+        "family": "Gruen"
+      },
+      {
+        "given": "Sarah",
+        "family": "Miller"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          4,
+          21
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/3313831.3376590",
+    "DOI": "10.1145/3313831.3376590",
+    "page": "1-15",
+    "publisher": "ACM",
+    "container-title": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+    "id": "liao20"
+  },
+  {
+    "title": "Getting Told and Being Believed",
+    "author": [
+      {
+        "family": "Moran",
+        "given": "Richard"
+      }
+    ],
+    "type": "article-journal",
+    "URL": "https://philosophy.commons.gc.cuny.edu/wp-content/blogs.dir/1146/files/2017/11/Moran-Getting-Told-and-Being-Believed.pdf",
+    "volume": "5",
+    "issue": "5",
+    "page": "1-29",
+    "container-title": "Philosophers’ Imprint",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "id": "moran05"
+  },
+  {
+    "type": "article-journal",
+    "title": "Relating Knowledge and Coordinated Action: The Knowledge of Preconditions Principle",
+    "author": [
+      {
+        "given": "Yoram",
+        "family": "Moses"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          6,
+          23
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4204/eptcs.215.17",
+    "DOI": "10.4204/eptcs.215.17",
+    "volume": "215",
+    "page": "231-245",
+    "publisher": "Open Publishing Association",
+    "container-title": "Electronic Proceedings in Theoretical Computer Science",
+    "id": "moses16"
+  },
+  {
+    "id": "names18",
+    "type": "paper-conference",
+    "title": "When Names Are Not Commonly Known: Epistemic Logic with Assignments",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Yanjing"
+      },
+      {
+        "family": "Seligman",
+        "given": "Jeremy"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/1805.03852v2",
+    "container-title": "Advances in Modal Logic",
+    "volume": "12",
+    "page": "611-628",
+    "publisher": "College Publications",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    }
+  },
+  {
+    "type": "article-journal",
+    "title": "Views and queries: Determinacy and rewriting",
+    "author": [
+      {
+        "given": "Alan",
+        "family": "Nash"
+      },
+      {
+        "given": "Luc",
+        "family": "Segoufin"
+      },
+      {
+        "given": "Victor",
+        "family": "Vianu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/1806907.1806913",
+    "DOI": "10.1145/1806907.1806913",
+    "volume": "35",
+    "issue": "3",
+    "page": "1-41",
+    "publisher": "Association for Computing Machinery (ACM)",
+    "container-title": "ACM Transactions on Database Systems",
+    "id": "nash10"
+  },
+  {
+    "title": "The Haight-Ruzsa method for sets with more differences than multiple sums",
+    "author": [
+      {
+        "family": "Nathanson",
+        "given": "Melvyn B."
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/1604.03015",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "id": "nath16"
+  },
+  {
+    "type": "article-journal",
+    "title": "Interval estimation for the difference between independent proportions: comparison of eleven methods",
+    "author": [
+      {
+        "given": "Robert G.",
+        "family": "Newcombe"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998,
+          4,
+          30
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1002/%28sici%291097-0258%2819980430%2917%3A8%3C873%3A%3Aaid-sim779%3E3.0.co%3B2-i",
+    "DOI": "10.1002/(sici)1097-0258(19980430)17:8<873::aid-sim779>3.0.co;2-i",
+    "volume": "17",
+    "issue": "8",
+    "page": "873-890",
+    "publisher": "Wiley",
+    "container-title": "Statistics in Medicine",
+    "id": "newcombe98"
+  },
+  {
+    "type": "article-journal",
+    "title": "Normal numbers and the Borel hierarchy",
+    "author": [
+      {
+        "given": "Verónica",
+        "family": "Becher"
+      },
+      {
+        "given": "Pablo Ariel",
+        "family": "Heiber"
+      },
+      {
+        "given": "Theodore A.",
+        "family": "Slaman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.4064/fm226-1-4",
+    "DOI": "10.4064/fm226-1-4",
+    "volume": "226",
+    "issue": "1",
+    "page": "63-77",
+    "publisher": "Institute of Mathematics, Polish Academy of Sciences",
+    "container-title": "Fundamenta Mathematicae",
+    "id": "normal14"
+  },
+  {
+    "id": "nzt26",
+    "type": "article-journal",
+    "title": "De Re and De Dicto Trust",
+    "author": [
+      {
+        "family": "Naumov",
+        "given": "Pavel"
+      },
+      {
+        "family": "Zhang",
+        "given": "Wenxuan"
+      }
+    ],
+    "URL": "https://doi.org/10.1007/s10992-026-09866-2",
+    "container-title": "Journal of Philosophical Logic",
+    "volume": "55",
+    "issue": "6",
+    "page": "1371-1407",
+    "DOI": "10.1007/s10992-026-09866-2",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "type": "article-journal",
+    "title": "Testimony and Assertion",
+    "author": [
+      {
+        "given": "David",
+        "family": "Owens"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s11098-005-3237-x",
+    "DOI": "10.1007/s11098-005-3237-x",
+    "volume": "130",
+    "issue": "1",
+    "page": "105-129",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Philosophical Studies",
+    "id": "owens06"
+  },
+  {
+    "type": "article-journal",
+    "title": "Towards an epistemology of artificial mathematical reasoning",
+    "author": [
+      {
+        "given": "Markus",
+        "family": "Pantsar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1007/s11229-026-05905-2",
+    "DOI": "10.1007/s11229-026-05905-2",
+    "volume": "208",
+    "issue": "6",
+    "publisher": "Springer Science and Business Media LLC",
+    "container-title": "Synthese",
+    "number": "261",
+    "id": "pantsar26"
+  },
+  {
+    "id": "partial16",
+    "type": "article-journal",
+    "title": "Designing FPT Algorithms for Cut Problems Using Randomized Contractions",
+    "author": [
+      {
+        "family": "Chitnis",
+        "given": "Rajesh"
+      },
+      {
+        "family": "Cygan",
+        "given": "Marek"
+      },
+      {
+        "family": "Hajiaghayi",
+        "given": "MohammadTaghi"
+      },
+      {
+        "family": "Pilipczuk",
+        "given": "Marcin"
+      },
+      {
+        "family": "Pilipczuk",
+        "given": "Michał"
+      }
+    ],
+    "URL": "https://doi.org/10.1137/15M1032077",
+    "container-title": "SIAM Journal on Computing",
+    "volume": "45",
+    "issue": "4",
+    "page": "1171-1229",
+    "DOI": "10.1137/15M1032077",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    }
+  },
+  {
+    "id": "perm16",
+    "type": "article",
+    "title": "Permutation graphs and unique games",
+    "author": [
+      {
+        "family": "Rosicka",
+        "given": "Monika"
+      },
+      {
+        "family": "Severini",
+        "given": "Simone"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/1608.06661v1",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    }
+  },
+  {
+    "type": "paper-conference",
+    "title": "Reliable Evaluation and Benchmarks for Statement Autoformalization",
+    "author": [
+      {
+        "given": "Auguste",
+        "family": "Poiroux"
+      },
+      {
+        "given": "Gail",
+        "family": "Weiss"
+      },
+      {
+        "given": "Viktor",
+        "family": "Kunčak"
+      },
+      {
+        "given": "Antoine",
+        "family": "Bosselut"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.18653/v1/2025.emnlp-main.907",
+    "DOI": "10.18653/v1/2025.emnlp-main.907",
+    "page": "17958-17980",
+    "publisher": "Association for Computational Linguistics",
+    "container-title": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+    "id": "poiroux25"
+  },
+  {
+    "type": "report",
+    "title": "How to Believe a Machine-Checked Proof",
+    "author": [
+      {
+        "given": "Robert",
+        "family": "Pollack"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1997
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.7146/brics.v4i18.18945",
+    "DOI": "10.7146/brics.v4i18.18945",
+    "volume": "4",
+    "issue": "18",
+    "publisher": "BRICS",
+    "container-title": "BRICS Report Series",
+    "number": "RS-97-18",
+    "id": "pollack97"
+  },
+  {
+    "type": "chapter",
+    "title": "How to believe a machine-checked proof",
+    "author": [
+      {
+        "given": "Robert",
+        "family": "Pollack"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998,
+          10,
+          15
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/oso/9780198501275.003.0013",
+    "DOI": "10.1093/oso/9780198501275.003.0013",
+    "publisher": "Oxford University Press",
+    "container-title": "Twenty Five Years of Constructive Type Theory",
+    "id": "pollack98"
+  },
+  {
+    "title": "Refuto: Testing Formalized Mathematics by Interpretation",
+    "author": [
+      {
+        "family": "He",
+        "given": "Yifeng"
+      },
+      {
+        "family": "Gong",
+        "given": "Xiaoyun"
+      },
+      {
+        "family": "Zhao",
+        "given": "Yinzhe"
+      },
+      {
+        "family": "Wang",
+        "given": "Jicheng"
+      },
+      {
+        "family": "Chen",
+        "given": "Wenbo"
+      },
+      {
+        "family": "Chen",
+        "given": "Hao"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/2612.29792v1",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          17
+        ]
+      ]
+    },
+    "id": "refuto26"
+  },
+  {
+    "type": "article-journal",
+    "title": "A theory of diagnosis from first principles",
+    "author": [
+      {
+        "given": "Raymond",
+        "family": "Reiter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/0004-3702%2887%2990062-2",
+    "DOI": "10.1016/0004-3702(87)90062-2",
+    "volume": "32",
+    "issue": "1",
+    "page": "57-95",
+    "publisher": "Elsevier BV",
+    "container-title": "Artificial Intelligence",
+    "id": "reiter87"
+  },
+  {
+    "type": "article-journal",
+    "title": "Information structure in discourse: Towards an integrated formal theory of pragmatics",
+    "author": [
+      {
+        "given": "Craige",
+        "family": "Roberts"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          12,
+          19
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3765/sp.5.6",
+    "DOI": "10.3765/sp.5.6",
+    "volume": "5",
+    "page": "1-69",
+    "publisher": "Linguistic Society of America",
+    "container-title": "Semantics and Pragmatics",
+    "number": "6",
+    "id": "roberts12"
+  },
+  {
+    "title": "A Computational Trichotomy for Connectivity of Boolean Satisfiability",
+    "author": [
+      {
+        "family": "Schwerdtfeger",
+        "given": "Konrad W."
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/1312.4524v6",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          10,
+          25
+        ]
+      ]
+    },
+    "id": "schwerdt15"
+  },
+  {
+    "type": "article-journal",
+    "title": "New barriers in complexity theory: On the solvability complexity index and the towers of algorithms",
+    "author": [
+      {
+        "given": "Jonathan",
+        "family": "Ben-Artzi"
+      },
+      {
+        "given": "Anders C.",
+        "family": "Hansen"
+      },
+      {
+        "given": "Olavi",
+        "family": "Nevanlinna"
+      },
+      {
+        "given": "Markus",
+        "family": "Seidel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          10,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.crma.2015.08.002",
+    "DOI": "10.1016/j.crma.2015.08.002",
+    "volume": "353",
+    "issue": "10",
+    "page": "931-936",
+    "publisher": "MathDoc/Centre Mersenne",
+    "container-title": "Comptes Rendus. Mathématique",
+    "id": "sci15"
+  },
+  {
+    "type": "article-journal",
+    "title": "Advancing mathematics research with AI-driven formal proof search",
+    "author": [
+      {
+        "given": "George",
+        "family": "Tsoukalas"
+      },
+      {
+        "given": "Anton",
+        "family": "Kovsharov"
+      },
+      {
+        "given": "Sergey",
+        "family": "Shirobokov"
+      },
+      {
+        "given": "Anja",
+        "family": "Surina"
+      },
+      {
+        "given": "Moritz",
+        "family": "Firsching"
+      },
+      {
+        "given": "Gergely",
+        "family": "Bérczi"
+      },
+      {
+        "given": "Francisco J. R.",
+        "family": "Ruiz"
+      },
+      {
+        "given": "Arun",
+        "family": "Suggala"
+      },
+      {
+        "given": "Adam Zsolt",
+        "family": "Wagner"
+      },
+      {
+        "given": "Eric",
+        "family": "Wieser"
+      },
+      {
+        "given": "Lei",
+        "family": "Yu"
+      },
+      {
+        "given": "Aja",
+        "family": "Huang"
+      },
+      {
+        "given": "Miklós Z.",
+        "family": "Horváth"
+      },
+      {
+        "given": "Andrew",
+        "family": "Ferraiuolo"
+      },
+      {
+        "given": "Henryk",
+        "family": "Michalewski"
+      },
+      {
+        "given": "Codrut",
+        "family": "Grosu"
+      },
+      {
+        "given": "Edward",
+        "family": "Lockhart"
+      },
+      {
+        "given": "Thomas",
+        "family": "Hubert"
+      },
+      {
+        "given": "Matej",
+        "family": "Balog"
+      },
+      {
+        "given": "Pushmeet",
+        "family": "Kohli"
+      },
+      {
+        "given": "Swarat",
+        "family": "Chaudhuri"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          8
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1126/science.aej2213",
+    "DOI": "10.1126/science.aej2213",
+    "volume": "394",
+    "issue": "6820",
+    "page": "234-239",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "container-title": "Science",
+    "id": "science26"
+  },
+  {
+    "type": "article-journal",
+    "title": "Knowledge compilation and theory approximation",
+    "author": [
+      {
+        "given": "Bart",
+        "family": "Selman"
+      },
+      {
+        "given": "Henry",
+        "family": "Kautz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1996,
+          3
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/226643.226644",
+    "DOI": "10.1145/226643.226644",
+    "volume": "43",
+    "issue": "2",
+    "page": "193-224",
+    "publisher": "Association for Computing Machinery (ACM)",
+    "container-title": "Journal of the ACM",
+    "id": "selman96"
+  },
+  {
+    "title": "MAP- and MLE-Based Teaching",
+    "author": [
+      {
+        "family": "Simon",
+        "given": "Hans Ulrich"
+      },
+      {
+        "family": "Telle",
+        "given": "Jan Arne"
+      }
+    ],
+    "type": "article-journal",
+    "URL": "https://www.jmlr.org/papers/v25/23-1086.html",
+    "volume": "25",
+    "issue": "96",
+    "page": "1-34",
+    "container-title": "Journal of Machine Learning Research",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "id": "simon24"
+  },
+  {
+    "title": "Foundational Analysis of the Solvability Complexity Index",
+    "author": [
+      {
+        "family": "Sorg",
+        "given": "Christopher"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/2603.18955v4",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          12
+        ]
+      ]
+    },
+    "id": "sorg26"
+  },
+  {
+    "type": "article-journal",
+    "title": "Understanding from Machine Learning Models",
+    "author": [
+      {
+        "given": "Emily",
+        "family": "Sullivan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          3,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/bjps/axz035",
+    "DOI": "10.1093/bjps/axz035",
+    "volume": "73",
+    "issue": "1",
+    "page": "109-133",
+    "publisher": "University of Chicago Press",
+    "container-title": "The British Journal for the Philosophy of Science",
+    "id": "sullivan22"
+  },
+  {
+    "title": "Some of Erdős’ unconventional problems in number theory, thirty-four years later",
+    "author": [
+      {
+        "family": "Tenenbaum",
+        "given": "Gérald"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/1908.00488v1",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          8,
+          1
+        ]
+      ]
+    },
+    "id": "tenenbaum19"
+  },
+  {
+    "title": "AlphaProof Nexus: the proofs hold under two kernels; three OEIS conjectures were already proved, and two statements are degenerate",
+    "author": [
+      {
+        "family": "Toledo",
+        "given": "Carlos"
+      }
+    ],
+    "type": "webpage",
+    "URL": "https://carlostoledo.co/reports/alphaproof-nexus.html",
+    "id": "toledo"
+  },
+  {
+    "type": "article-journal",
+    "title": "Trust in Mathematics",
+    "author": [
+      {
+        "given": "Silvia",
+        "family": "De Toffoli"
+      },
+      {
+        "given": "Fenner Stanley",
+        "family": "Tanswell"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/philmat/nkaf019",
+    "DOI": "10.1093/philmat/nkaf019",
+    "volume": "34",
+    "issue": "2",
+    "page": "241-265",
+    "publisher": "Oxford University Press (OUP)",
+    "container-title": "Philosophia Mathematica",
+    "id": "trust26"
+  },
+  {
+    "id": "tw24",
+    "type": "manuscript",
+    "title": "The Tactician's Web of Large-Scale Formal Knowledge",
+    "author": [
+      {
+        "family": "Blaauwbroek",
+        "given": "Lasse"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2401.02950v2",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    }
+  },
+  {
+    "type": "article-journal",
+    "title": "The Four-Color Problem and Its Philosophical Significance",
+    "author": [
+      {
+        "given": "Thomas",
+        "family": "Tymoczko"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1979,
+          2
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.2307/2025976",
+    "DOI": "10.2307/2025976",
+    "volume": "76",
+    "issue": "2",
+    "page": "57-83",
+    "publisher": "Philosophy Documentation Center",
+    "container-title": "The Journal of Philosophy",
+    "id": "tymo79"
+  },
+  {
+    "type": "article-journal",
+    "title": "Where Does Mathematical Warrant Live? From the Four-Color Theorem to Mass-Released AI “Results”",
+    "author": [
+      {
+        "given": "Jordi",
+        "family": "Vallverdú"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          17
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3390/philosophies11060224",
+    "DOI": "10.3390/philosophies11060224",
+    "volume": "11",
+    "issue": "6",
+    "publisher": "MDPI AG",
+    "container-title": "Philosophies",
+    "id": "vall26",
+    "number": "224"
+  },
+  {
+    "title": "Toward a Theory of Technological Mediation: A Program for Postphenomenological Research",
+    "author": [
+      {
+        "family": "Verbeek",
+        "given": "Peter-Paul"
+      }
+    ],
+    "type": "chapter",
+    "URL": "https://research.utwente.nl/en/publications/toward-a-theory-of-technological-mediation-a-program-for-postphen/",
+    "container-title": "Technoscience and Postphenomenology: The Manhattan Papers",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "id": "verbeek16"
+  },
+  {
+    "type": "article-journal",
+    "title": "Proofs, computers, and the a priori: Is there anything to fix?",
+    "author": [
+      {
+        "given": "Concha",
+        "family": "Martínez‐Vidal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1111/meta.70006",
+    "DOI": "10.1111/meta.70006",
+    "volume": "56",
+    "issue": "3-4",
+    "page": "312-327",
+    "publisher": "Wiley",
+    "container-title": "Metaphilosophy",
+    "id": "vidal25"
+  },
+  {
+    "title": "Correctness, Artificial Intelligence, and the Epistemic Value of Mathematical Proof",
+    "author": [
+      {
+        "family": "Weatherall",
+        "given": "James Owen"
+      },
+      {
+        "family": "Wolfson",
+        "given": "Jesse"
+      }
+    ],
+    "type": "manuscript",
+    "URL": "https://arxiv.org/abs/2602.12463v1",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          12
+        ]
+      ]
+    },
+    "id": "weatherall26"
+  },
+  {
+    "type": "article-journal",
+    "title": "Must We Know What We Say?",
+    "author": [
+      {
+        "given": "Matthew",
+        "family": "Weiner"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005,
+          4,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1215/00318108-114-2-227",
+    "DOI": "10.1215/00318108-114-2-227",
+    "volume": "114",
+    "issue": "2",
+    "page": "227-251",
+    "publisher": "Duke University Press",
+    "container-title": "The Philosophical Review",
+    "id": "weiner05"
+  },
+  {
+    "type": "article-journal",
+    "title": "Searching for knights and spies: A majority/minority game",
+    "author": [
+      {
+        "given": "Mark",
+        "family": "Wildon"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          11
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.disc.2016.05.007",
+    "DOI": "10.1016/j.disc.2016.05.007",
+    "volume": "339",
+    "issue": "11",
+    "page": "2754-2766",
+    "publisher": "Elsevier BV",
+    "container-title": "Discrete Mathematics",
+    "id": "wildon16"
+  },
+  {
+    "type": "chapter",
+    "title": "Assertion",
+    "author": [
+      {
+        "given": "Timothy",
+        "family": "Williamson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2002,
+          10,
+          10
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/019925656x.003.0012",
+    "DOI": "10.1093/019925656x.003.0012",
+    "page": "238-269",
+    "publisher": "Oxford University PressOxford",
+    "container-title": "Knowledge and its Limits",
+    "id": "williamson02"
+  }
+]

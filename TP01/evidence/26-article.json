@@ -1,0 +1,79 @@
+{
+  "v1": {
+    "url": "https://arxiv.org/pdf/2605.22763v1",
+    "pdf_sha256": "1fe6b92bb5eb0b454cd26149d7756c41cd9c48208b85c1fa447770f583e84566",
+    "locations": {
+      "where": [
+        38
+      ],
+      "quantifier": [
+        38
+      ],
+      "condition": [
+        38
+      ],
+      "primes": [
+        38
+      ],
+      "product": [
+        38
+      ],
+      "CRT": [
+        38
+      ],
+      "length": [
+        38
+      ],
+      "term": [
+        38
+      ],
+      "end": [
+        39
+      ],
+      "link": [
+        39
+      ]
+    },
+    "normalized_length": 3241,
+    "normalized_section_sha256": "ce08567e184eca1049321cb6d57042138ab477a210a2aff44906951d49a5c985"
+  },
+  "v2": {
+    "url": "https://arxiv.org/pdf/2605.22763v2",
+    "pdf_sha256": "d71b78f1ea764ea0489b7fdec3c53d394cf99cd2ac2a22c1d61e744618e9573d",
+    "locations": {
+      "where": [
+        38
+      ],
+      "quantifier": [
+        38
+      ],
+      "condition": [
+        38
+      ],
+      "primes": [
+        38
+      ],
+      "product": [
+        39
+      ],
+      "CRT": [
+        39
+      ],
+      "length": [
+        39
+      ],
+      "term": [
+        39
+      ],
+      "end": [
+        40
+      ],
+      "link": [
+        40
+      ]
+    },
+    "normalized_length": 3241,
+    "normalized_section_sha256": "ce08567e184eca1049321cb6d57042138ab477a210a2aff44906951d49a5c985"
+  },
+  "scope": "Lossy extracted text. NFKC, remove whitespace, headers and footers. Do not infer layout, powers or lower limits from text alone."
+}

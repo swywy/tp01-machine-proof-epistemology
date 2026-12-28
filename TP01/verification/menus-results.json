@@ -1,0 +1,442 @@
+{
+  "full_search": [
+    {
+      "actions": 1,
+      "policies": 3,
+      "tables": 9,
+      "partitions": 12,
+      "has_coarsest": 9,
+      "multiple_min_size": 0
+    },
+    {
+      "actions": 2,
+      "policies": 6,
+      "tables": 90,
+      "partitions": 306,
+      "has_coarsest": 88,
+      "multiple_min_size": 2
+    },
+    {
+      "actions": 3,
+      "policies": 20,
+      "tables": 5100,
+      "partitions": 422920,
+      "has_coarsest": 4294,
+      "multiple_min_size": 800
+    }
+  ],
+  "741_four": {
+    "labels": "UNGL",
+    "action_sets": {
+      "all": "U",
+      "S": "UN",
+      "Z": "UG",
+      "B+": "UNG",
+      "X": "UNGL"
+    },
+    "partitions": 52,
+    "policies": [
+      {
+        "t": 0,
+        "admissible": 52,
+        "minimum": 1,
+        "coarsest": [
+          [
+            "all",
+            "S",
+            "Z",
+            "B+",
+            "X"
+          ]
+        ],
+        "all_minimum": [
+          [
+            [
+              "all",
+              "S",
+              "Z",
+              "B+",
+              "X"
+            ]
+          ]
+        ]
+      },
+      {
+        "t": 1,
+        "admissible": 10,
+        "minimum": 3,
+        "coarsest": null,
+        "all_minimum": [
+          [
+            [
+              "all"
+            ],
+            [
+              "S",
+              "X"
+            ],
+            [
+              "Z",
+              "B+"
+            ]
+          ],
+          [
+            [
+              "all"
+            ],
+            [
+              "S",
+              "B+"
+            ],
+            [
+              "Z",
+              "X"
+            ]
+          ],
+          [
+            [
+              "all"
+            ],
+            [
+              "S",
+              "B+",
+              "X"
+            ],
+            [
+              "Z"
+            ]
+          ],
+          [
+            [
+              "all"
+            ],
+            [
+              "S"
+            ],
+            [
+              "Z",
+              "B+",
+              "X"
+            ]
+          ]
+        ]
+      },
+      {
+        "t": 2,
+        "admissible": 2,
+        "minimum": 4,
+        "coarsest": [
+          [
+            "all"
+          ],
+          [
+            "S"
+          ],
+          [
+            "Z"
+          ],
+          [
+            "B+",
+            "X"
+          ]
+        ],
+        "all_minimum": [
+          [
+            [
+              "all"
+            ],
+            [
+              "S"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "B+",
+              "X"
+            ]
+          ]
+        ]
+      },
+      {
+        "t": 3,
+        "admissible": 1,
+        "minimum": 5,
+        "coarsest": [
+          [
+            "all"
+          ],
+          [
+            "S"
+          ],
+          [
+            "Z"
+          ],
+          [
+            "B+"
+          ],
+          [
+            "X"
+          ]
+        ],
+        "all_minimum": [
+          [
+            [
+              "all"
+            ],
+            [
+              "S"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "B+"
+            ],
+            [
+              "X"
+            ]
+          ]
+        ]
+      },
+      {
+        "t": 4,
+        "admissible": 1,
+        "minimum": 5,
+        "coarsest": [
+          [
+            "all"
+          ],
+          [
+            "S"
+          ],
+          [
+            "Z"
+          ],
+          [
+            "B+"
+          ],
+          [
+            "X"
+          ]
+        ],
+        "all_minimum": [
+          [
+            [
+              "all"
+            ],
+            [
+              "S"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "B+"
+            ],
+            [
+              "X"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "741_three": {
+    "labels": "NGL",
+    "action_sets": {
+      "all": "",
+      "S": "N",
+      "Z": "G",
+      "B+": "NG",
+      "X": "NGL"
+    },
+    "partitions": 52,
+    "policies": [
+      {
+        "t": 0,
+        "admissible": 10,
+        "minimum": 3,
+        "coarsest": null,
+        "all_minimum": [
+          [
+            [
+              "all"
+            ],
+            [
+              "S",
+              "X"
+            ],
+            [
+              "Z",
+              "B+"
+            ]
+          ],
+          [
+            [
+              "all"
+            ],
+            [
+              "S",
+              "B+"
+            ],
+            [
+              "Z",
+              "X"
+            ]
+          ],
+          [
+            [
+              "all"
+            ],
+            [
+              "S",
+              "B+",
+              "X"
+            ],
+            [
+              "Z"
+            ]
+          ],
+          [
+            [
+              "all"
+            ],
+            [
+              "S"
+            ],
+            [
+              "Z",
+              "B+",
+              "X"
+            ]
+          ]
+        ]
+      },
+      {
+        "t": 1,
+        "admissible": 2,
+        "minimum": 4,
+        "coarsest": [
+          [
+            "all"
+          ],
+          [
+            "S"
+          ],
+          [
+            "Z"
+          ],
+          [
+            "B+",
+            "X"
+          ]
+        ],
+        "all_minimum": [
+          [
+            [
+              "all"
+            ],
+            [
+              "S"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "B+",
+              "X"
+            ]
+          ]
+        ]
+      },
+      {
+        "t": 2,
+        "admissible": 1,
+        "minimum": 5,
+        "coarsest": [
+          [
+            "all"
+          ],
+          [
+            "S"
+          ],
+          [
+            "Z"
+          ],
+          [
+            "B+"
+          ],
+          [
+            "X"
+          ]
+        ],
+        "all_minimum": [
+          [
+            [
+              "all"
+            ],
+            [
+              "S"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "B+"
+            ],
+            [
+              "X"
+            ]
+          ]
+        ]
+      },
+      {
+        "t": 3,
+        "admissible": 1,
+        "minimum": 5,
+        "coarsest": [
+          [
+            "all"
+          ],
+          [
+            "S"
+          ],
+          [
+            "Z"
+          ],
+          [
+            "B+"
+          ],
+          [
+            "X"
+          ]
+        ],
+        "all_minimum": [
+          [
+            [
+              "all"
+            ],
+            [
+              "S"
+            ],
+            [
+              "Z"
+            ],
+            [
+              "B+"
+            ],
+            [
+              "X"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "disjoint_examples": {
+    "tested_failure_sets": 63,
+    "max_profiles": 18,
+    "max_actions": 27
+  }
+}

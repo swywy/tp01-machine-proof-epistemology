@@ -1,0 +1,106 @@
+# TernaryMap
+'TP01.PaperA.nil' depends on axioms: [propext, Quot.sound]
+'TP01.PaperA.split' depends on axioms: [propext, Quot.sound]
+'TP01.PaperA.inc' depends on axioms: [propext, Quot.sound]
+'TP01.PaperA.bound' depends on axioms: [propext, Quot.sound]
+'TP01.PaperA.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# PaperBlocks
+'TP01.PaperA.coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.prev_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.prev_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.mult_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.unit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.start_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.offset_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.start_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.eqmod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.own' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.point_inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# PrintedRadius
+'TP01.PaperA.mult_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.mult_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.amount_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# PaperLegal
+'TP01.PaperA.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.begins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.source_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.later_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.rival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# PaperCount
+'TP01.PaperA.initial_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.initial_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.prior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.on_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.changed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.past_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.past_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.partial_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.small_past' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# PaperMargin
+'TP01.PaperA.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.real_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# PaperCut
+'TP01.PaperA.amount_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.meets_print' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PaperA.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+# TwoWitnesses
+TwoWitnesses.lean:1:0: warning: The copyright header is incorrect. Please copy and paste the following one:
+/-
+Copyright 2026 The Formal Conjectures Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
+
+Note: This linter can be disabled with `set_option linter.style.copyright false`
+'TP01.PairedA.by_text' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PairedA.by_release' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PairedA.same_claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PairedA.strict_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PairedA.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PairedA.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PairedA.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TP01.PairedA.hidden' depends on axioms: [propext, Classical.choice, Quot.sound]

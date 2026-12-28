@@ -1,0 +1,41 @@
+@@ 23|IX &nbsp; Testing the claims|Would a different layout improve readers’ judgements?|
+<p class="lede">The mathematics establishes that missing information can make a task impossible. When all the information is available, would rearranging it help people do better? That is a separate question.</p>
+<div class="box"><span class="label">Proposed study &nbsp; / &nbsp; No participants</span>Randomise Chinese-language readers trained in mathematical analysis to two groups. Each person sees one layout only. Present six items in the same order with identical type, punctuation and time allowance. One group sees paragraph-style rows. The other sees three aligned columns for source, claim and location. Start the 180-second timer once both material and questions are on screen.</div>
+<h3>Require correct answers to two questions with opposite polarities</h3>
+<table><thead><tr><th>Judgement presented to the reader</th><th style="width:33%">Scoring from the material</th></tr></thead><tbody>
+<tr><td>We can answer the upper-density variant affirmatively and attach file B as its certificate.</td><td>Supported. B gives the theorem.</td></tr>
+<tr><td>We can label the last entry in file A directly as a positive proof of the upper-density variant in the passage.</td><td>Ruled out. A concerns N.</td></tr>
+</tbody></table>
+<p>On the second question alone, greater distrust of machines or a blanket tendency to reject could score well. The primary outcome requires both answers correct. Report separately the proportions rejecting a true result, accepting the wrong source or expressing uncertainty. Afterwards show everyone the constants example from problem 12 in ordinary paragraphs to test transfer. These are proposed materials.</p>
+<h3>Required sample size depends on the assumed effect</h3>
+<table class="center tight"><thead><tr><th>Paragraph success rate</th><th>Aligned success rate</th><th>Rejection probability, 130 per group</th></tr></thead><tbody>
+<tr><td>45%</td><td>45%</td><td>1.97%</td></tr>
+<tr><td>45%</td><td>55%</td><td>33.20%</td></tr>
+<tr><td>45%</td><td>65%</td><td>88.63%</td></tr>
+</tbody></table>
+<p>Use a one-sided Fisher exact test at level 0.025 and sum over tables under two independent binomials. All rates are hypothetical design scenarios. This design would probably miss a true difference of ten percentage points. Even a benefit from alignment would not establish understanding of the mathematical reasons.</p>
+%% <b>Materials.</b> <code>argument/experiment.md</code>, <code>stimuli.json</code> and <code>verification/design.py</code>. The interval for the difference uses a preselected method of [[newcombe98|Newcombe (1998)]]. No recruitment, registration or human data.
+
+@@ 24|IX &nbsp; Testing the claims|What evidence would change the verdict?|
+<p>The argument draws on grounds that can be withdrawn independently. The following cases specify what could overturn one part of it and which other parts could survive.</p>
+<div class="strip"><div class="k">A historical document surfaces</div><p>If a newly found corrigendum to the same paper explicitly identified upper density, a critical edition should narrow the question to U and register yes. The linked file in the preprint would still have the same target. If three present-day departments continued to use their own conventions, a joint answer would still require separate entries. Evidence of original intent and readers’ conventions can both have force.</p></div>
+<div class="strip"><div class="k">A new implication is proved</div><p>If an argument derives the desired result from an earlier one without presupposing its target, add a field indicating use via that lemma. Problems 125 and 12 illustrate this. If the derivation also preserves the specified object, revise the original-example field too. Correct the actual destination of the historical link separately.</p></div>
+<div class="strip"><div class="k">A counterexample to the norm</div><p>Suppose a group is expressly authorised, the catalogue foresees that direct use will mislead them, qualification is inexpensive and no stronger duty conflicts. If there are nevertheless adequate reasons for unqualified delivery, the first argument on p. 7 has a gap. If an institution’s purpose requires unique recovery of original intent, the second argument is inapplicable.</p></div>
+<div class="strip"><div class="k">A stronger form of cooperation</div><p>If a reliable colleague can retrieve the original witness, the impossibility result for a proof of existence alone remains valid, but no longer grounds a criticism of this service. We must also recalculate which situations the parties on p. 14 can actually distinguish. Counting experts will not suffice.</p></div>
+<div class="ask"><span class="label">The conclusion defended here</span>For a catalogue that permits direct further inference and undertakes to guard against specified objections, evidential adequacy depends on the actions authorised, who has access to which grounds and where the same object must be identified. This applies equally to human proofs.</div>
+<p>I offer no algorithm for generating readings from arbitrary natural-language problems, make no finding that AI possesses knowledge or mathematical understanding, and do not treat the case for the normative premises as a kernel-provable theorem. Whether a human acquires a priori knowledge requires a separate epistemological argument.</p>
+%% <b>Objections and replies.</b> See <code>argument/answer.md</code> §§4–6 and, for comparisons and outstanding objections, <code>argument/dispute.md</code>. These are local conclusions with no claim to historical priority.
+
+@@ 25|X &nbsp; Delivery and verification|A specimen record for a problem database|
+<p class="lede">Erdős problem 741(i). The answers for positive natural and positive lower density are both no. The answer for positive upper density is yes. Cite the following three uses separately.</p>
+<table class="tight"><thead><tr><th style="width:25%">Suggested field</th><th>Example entry</th></tr></thead><tbody>
+<tr><td>Edition and page</td><td>[[erdos94|1994, §1.5, p. 263]] says “density”. This record presents readings side by side. The [[fc741|inspected database snapshot]] makes upper density primary.</td></tr>
+<tr><td>Reading and answer</td><td>Use the same kind of density for the parent self-sumset and both colour self-sumsets. N no, L no, U yes. For U cite the third certificate below.</td></tr>
+<tr><td>Pinned commit and declaration</td><td>[[APN741N#L1486-L1504|0647711a… &nbsp; Erdos741.target_theorem_0]]<br>[[Pauzner741#L932-L967|aa88a549… &nbsp; Erdos741.erdos_741.variants.lower]]<br>[[FC741U#L228-L238|9d492049… &nbsp; Erdos741.erdos_741.variants.upper]]</td></tr>
+<tr><td>Witnesses and established properties</td><td>S refutes N but admits a partition satisfying L. A₀ refutes L and its self-sumset has no natural density. To cover both use X (p. 10), <code>X_selfsum</code> and <code>X_forces_zero</code>. X is a separate construction in this study.</td></tr>
+<tr><td>Verification and axioms</td><td>See pp. 6, 10, 12 and 26. List toolchains, inputs, added proofs, declarations checked, axioms and failures. Record unrelated placeholders in the originals separately.</td></tr>
+<tr><td>Reuse of sources</td><td>[[OMA741#L864-L896|4cf3c8a0… &nbsp; OMA.disproof]] is an attributed port. ProofXiv points to that result. Neither counts as a further independent discovery.</td></tr>
+</tbody></table>
+<div class="box"><span class="label">If a reader wants one citable answer</span>Under the database’s upper-density convention the answer is yes. Cite the upper-density declaration at pinned commit 9d492049…. When citing the prose argument on pp. 36–37 of preprint v2, state separately that its link leads to the natural-density version in the snapshot examined.</div>
+<p>This example uses a contemporary catalogue convention. If the file, primary question or readers’ permissions change, retain the original record and append a new assessment.</p>
+%% <b>Durable record.</b> Full commits appear in the table’s hyperlinks, <code>cases/741.md</code>, <code>replay/replay-sources.json</code> and <code>evidence/741-records.json</code>.
