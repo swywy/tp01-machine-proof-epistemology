@@ -62,6 +62,5 @@ A [further replay for this edition](VERIFY.md#7-replay-during-preparation-of-the
 
 ## Collaborator
 
-- rhinolorin (@rhinolorin-hue)
+- <img src="https://github.com/rhinolorin-hue.png" width="32" height="32" alt="rhinolorin"> rhinolorin (@rhinolorin-hue)
 
-The archive contains original work and third-party material under different terms. No general open-source or open-content licence is granted for the original work. Consult [rights and source records](RIGHTS.md) before redistribution.
