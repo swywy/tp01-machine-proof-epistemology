@@ -60,4 +60,8 @@ A [further replay for this edition](VERIFY.md#7-replay-during-preparation-of-the
 
 *When Does a Machine-Checked Proof Answer the Original Question?* TP01, English edition 1.0.0, 28 December 2026. Include the relevant section, claim ID or declaration and the commit used. [Citation metadata](CITATION.cff) uses the archive label. No personal author, affiliation or DOI is supplied. The hosting account identifies the repository owner only.
 
+## Collaborator
+
+- rhinolorin (@rhinolorin-hue)
+
 The archive contains original work and third-party material under different terms. No general open-source or open-content licence is granted for the original work. Consult [rights and source records](RIGHTS.md) before redistribution.
