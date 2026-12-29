@@ -5,7 +5,7 @@ CITATION.cff	1153	cc571ad4e7d8d046ed25e42fb4602feb07a58a87b5594de4cb4e9967063f2c
 GUIDE.md	9154	143b2c9548de0c6251a5adb8472c3c859940ecd22322448df3e68ded502ffcd8	REFERENCE	research writing or documentation	assets/sources.md and NOTICE.txt	English counterpart	TP01/README.md
 NOTICE.txt	4252	3154d160d23dfb101ed1b321f29c6d29b8c4db6da308eff5eab2df2b8b24b8ea	NOTICE	attribution or terms	RIGHTS.md	English counterpart	TP01/NOTICE.txt
 PAGES.md	12018	cba133be8380d634ba0dcc4295a24f894b35de10c6c02a27011e8c88e120a838	INDEX	page concordance and selected queries	scripts/pages.py	edition	
-README.md	7303	e609a853c7f8495bb8a5f0a8aaad30884c3db7bbeb0dfd1300017ed9ff179a39	TP01	edition documentation or scripts	README.md	edition	
+README.md	7574	373877b0cc2be4abca0dd1401715bd96d8d04565a25af7abc4dbc7cca334ada4	TP01	edition documentation or scripts	README.md	edition	
 REPRODUCE.md	14417	2b9ef3b89cd12d15d355f98491ae91c839f78b23fe9952ee24b8241380bd2c2b	TP01	edition documentation or scripts	README.md	English counterpart	TP01/REPRODUCE.md
 RIGHTS.md	9260	b040711138d01292011192066219c1dfcd36cb998b513fc0da49d3764eceb898	NOTICE	attribution or terms	RIGHTS.md	edition	
 SHA256SUMS			INDEX	distribution integrity	VERIFY.md	edition	

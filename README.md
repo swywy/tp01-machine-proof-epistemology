@@ -31,7 +31,7 @@ A division of labour raises further questions. [Joint selection](method/36-joint
 
 ## Read or reproduce
 
-Download and unpack the entire release to retain relative links. Open the [standalone paper](paper/TP01-en.html), [searchable reader](assets/TP01-reader.html) or [interactive experiments](assets/TP01-lab.html) locally. A repository’s HTML source view does not run the applications. Search the reader for `K31`, `X_selfsum` or `named_separation`. External links are optional.
+Download and unpack the entire [audited v1.0.0 release](https://github.com/swywy/tp01-machine-proof-epistemology/releases/tag/v1.0.0) to retain relative links. Open the [standalone paper](paper/TP01-en.html), [searchable reader](assets/TP01-reader.html) or [interactive experiments](assets/TP01-lab.html) locally. A repository’s HTML source view does not run the applications. Search the reader for `K31`, `X_selfsum` or `named_separation`. External links are optional.
 
 From the **repository root**, using Python 3.12 and its standard library, run
 
@@ -59,6 +59,8 @@ A [further replay for this edition](VERIFY.md#7-replay-during-preparation-of-the
 ## Citation and rights
 
 *When Does a Machine-Checked Proof Answer the Original Question?* TP01, English edition 1.0.0, 28 December 2026. Include the relevant section, claim ID or declaration and the commit used. [Citation metadata](CITATION.cff) uses the archive label. No personal author, affiliation or DOI is supplied. The hosting account identifies the repository owner only.
+
+The archive contains original work and third-party material under different terms. No general open-source or open-content licence is granted for the original work. Consult [rights and source records](RIGHTS.md) before redistribution.
 
 ## Collaborator
 
